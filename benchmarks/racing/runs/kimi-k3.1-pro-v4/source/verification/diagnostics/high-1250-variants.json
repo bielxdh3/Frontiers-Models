@@ -1,0 +1,377 @@
+{
+  "variants": [
+    {
+      "variant": "High baseline",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 3,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": true
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 4,
+          "smaa": true,
+          "bloom": true,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Direct renderer",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 3,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": true
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 4,
+          "smaa": true,
+          "bloom": true,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          146,
+          100,
+          68
+        ],
+        "mean": 85.02841718064295,
+        "deviation": 52.723548829959924
+      }
+    },
+    {
+      "variant": "SSAO off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 3,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": false
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 4,
+          "smaa": true,
+          "bloom": true,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Bloom off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 3,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": true
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 4,
+          "smaa": true,
+          "bloom": false,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          150,
+          103,
+          70
+        ],
+        "mean": 83.59952117291886,
+        "deviation": 53.87945864901045
+      }
+    },
+    {
+      "variant": "SMAA off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 3,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": true
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 4,
+          "smaa": false,
+          "bloom": true,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "MSAA off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 3,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": true
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 0,
+          "smaa": true,
+          "bloom": true,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Shadows off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "High",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 0,
+            "shadowMapSize": 2048,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": true
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 4,
+          "smaa": true,
+          "bloom": true,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Low",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "pipeline": {
+          "quality": "Low",
+          "lighting": "Golden Hour",
+          "csm": {
+            "active": true,
+            "cascades": 3,
+            "activeCascades": 1,
+            "shadowMapSize": 1024,
+            "splitsMeters": [
+              20,
+              80,
+              250
+            ]
+          },
+          "ao": {
+            "type": "SSAO",
+            "active": false
+          },
+          "toneMapping": "ACES Filmic",
+          "msaaSamples": 0,
+          "smaa": true,
+          "bloom": false,
+          "hdri": [
+            "golden",
+            "goldenBackground",
+            "night"
+          ]
+        }
+      },
+      "image": {
+        "width": 360,
+        "height": 202,
+        "firstPixel": [
+          209,
+          158,
+          107
+        ],
+        "mean": 102.7308585175896,
+        "deviation": 47.21582470219825
+      }
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ]
+}

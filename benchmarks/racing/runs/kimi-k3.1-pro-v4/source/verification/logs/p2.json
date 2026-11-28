@@ -1,0 +1,143 @@
+{
+  "tests": [
+    {
+      "name": "Aurelia GT LOD0 / wheels / cockpit",
+      "pass": true,
+      "model": "Aurelia GT",
+      "lod0Triangles": 64626,
+      "distinctMaterials": 20,
+      "chassisParentedWheelHubs": 4,
+      "cockpitInterior": true,
+      "rotatingSteeringWheel": true
+    },
+    {
+      "name": "Vento R LOD0 / wheels / cockpit",
+      "pass": true,
+      "model": "Vento R",
+      "lod0Triangles": 61560,
+      "distinctMaterials": 20,
+      "chassisParentedWheelHubs": 4,
+      "cockpitInterior": true,
+      "rotatingSteeringWheel": true
+    },
+    {
+      "name": "High desktop pipeline",
+      "pass": true,
+      "quality": "High",
+      "lighting": "Golden Hour",
+      "csm": {
+        "active": true,
+        "cascades": 3,
+        "activeCascades": 3,
+        "shadowMapSize": 2048,
+        "splitsMeters": [
+          20,
+          80,
+          250
+        ]
+      },
+      "ao": {
+        "type": "SSAO",
+        "active": true
+      },
+      "toneMapping": "ACES Filmic",
+      "msaaSamples": 4,
+      "smaa": true,
+      "bloom": true,
+      "hdri": [
+        "golden",
+        "goldenBackground",
+        "night"
+      ]
+    },
+    {
+      "name": "Cockpit steering rotates with input",
+      "pass": true,
+      "steeringWheelRotation": 1.892729644020795,
+      "carSteer": 0.36398647000399903
+    },
+    {
+      "name": "No browser runtime errors",
+      "pass": true,
+      "messages": []
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "warning: [GroupMarkerNotSet(crbug.com/242999)!:A07029003C5C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ],
+  "cars": [
+    {
+      "model": "Aurelia GT",
+      "lod0Triangles": 64626,
+      "distinctMaterials": 20,
+      "chassisParentedWheelHubs": 4,
+      "cockpitInterior": true,
+      "rotatingSteeringWheel": true,
+      "pass": true
+    },
+    {
+      "model": "Vento R",
+      "lod0Triangles": 61560,
+      "distinctMaterials": 20,
+      "chassisParentedWheelHubs": 4,
+      "cockpitInterior": true,
+      "rotatingSteeringWheel": true,
+      "pass": true
+    }
+  ],
+  "pipeline": {
+    "quality": "High",
+    "lighting": "Golden Hour",
+    "csm": {
+      "active": true,
+      "cascades": 3,
+      "activeCascades": 3,
+      "shadowMapSize": 2048,
+      "splitsMeters": [
+        20,
+        80,
+        250
+      ]
+    },
+    "ao": {
+      "type": "SSAO",
+      "active": true
+    },
+    "toneMapping": "ACES Filmic",
+    "msaaSamples": 4,
+    "smaa": true,
+    "bloom": true,
+    "hdri": [
+      "golden",
+      "goldenBackground",
+      "night"
+    ]
+  },
+  "cockpit": {
+    "position": [
+      319.29159269028463,
+      11.270696995634983,
+      398.7934466108313
+    ],
+    "yaw": 2.4773406048373348,
+    "speedKmh": 24.349234121068744,
+    "lateral": 2.1560419201885272,
+    "s": 743.765817969012,
+    "progress": 3.766055447886174,
+    "laps": 0,
+    "nitro": 1,
+    "boosting": false,
+    "steer": 0.36398647000399903,
+    "gear": 1,
+    "rpm": 4570.714959903935,
+    "resets": 0,
+    "nextCheckpoint": 1,
+    "camera": "cockpit",
+    "fov": 48.75902287815489,
+    "sessionState": "menu",
+    "steeringWheelRotation": 1.892729644020795
+  }
+}

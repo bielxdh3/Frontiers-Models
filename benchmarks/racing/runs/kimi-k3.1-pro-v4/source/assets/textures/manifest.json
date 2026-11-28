@@ -1,0 +1,156 @@
+{
+  "asphalt": {
+    "id": "asphalt_02",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 16,
+    "diffuse": "./assets/textures/asphalt_02/asphalt_02_diffuse_2k.jpg",
+    "normal": "./assets/textures/asphalt_02/asphalt_02_normal_2k.jpg",
+    "roughness": "./assets/textures/asphalt_02/asphalt_02_roughness_2k.jpg",
+    "ao": "./assets/textures/asphalt_02/asphalt_02_ao_2k.jpg"
+  },
+  "sand": {
+    "id": "aerial_beach_01",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/aerial_beach_01/aerial_beach_01_diffuse_1k.jpg",
+    "normal": "./assets/textures/aerial_beach_01/aerial_beach_01_normal_1k.jpg",
+    "roughness": "./assets/textures/aerial_beach_01/aerial_beach_01_roughness_1k.jpg",
+    "ao": "./assets/textures/aerial_beach_01/aerial_beach_01_ao_1k.jpg"
+  },
+  "driftSand": {
+    "id": "aerial_sand",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/aerial_sand/aerial_sand_diffuse_1k.jpg",
+    "normal": "./assets/textures/aerial_sand/aerial_sand_normal_1k.jpg",
+    "roughness": "./assets/textures/aerial_sand/aerial_sand_roughness_1k.jpg",
+    "ao": "./assets/textures/aerial_sand/aerial_sand_ao_1k.jpg"
+  },
+  "rock": {
+    "id": "rock_face_03",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/rock_face_03/rock_face_03_diffuse_1k.jpg",
+    "normal": "./assets/textures/rock_face_03/rock_face_03_normal_1k.jpg",
+    "roughness": "./assets/textures/rock_face_03/rock_face_03_roughness_1k.jpg",
+    "ao": "./assets/textures/rock_face_03/rock_face_03_ao_1k.jpg"
+  },
+  "stone": {
+    "id": "stone_wall_02",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/stone_wall_02/stone_wall_02_diffuse_1k.jpg",
+    "normal": "./assets/textures/stone_wall_02/stone_wall_02_normal_1k.jpg",
+    "roughness": "./assets/textures/stone_wall_02/stone_wall_02_roughness_1k.jpg",
+    "ao": "./assets/textures/stone_wall_02/stone_wall_02_ao_1k.jpg"
+  },
+  "plaster": {
+    "id": "plastered_wall_04",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/plastered_wall_04/plastered_wall_04_diffuse_1k.jpg",
+    "normal": "./assets/textures/plastered_wall_04/plastered_wall_04_normal_1k.jpg",
+    "roughness": "./assets/textures/plastered_wall_04/plastered_wall_04_roughness_1k.jpg",
+    "ao": "./assets/textures/plastered_wall_04/plastered_wall_04_ao_1k.jpg"
+  },
+  "plasterWarm": {
+    "id": "beige_wall_001",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/beige_wall_001/beige_wall_001_diffuse_1k.jpg",
+    "normal": "./assets/textures/beige_wall_001/beige_wall_001_normal_1k.jpg",
+    "roughness": "./assets/textures/beige_wall_001/beige_wall_001_roughness_1k.jpg",
+    "ao": "./assets/textures/beige_wall_001/beige_wall_001_ao_1k.jpg"
+  },
+  "roof": {
+    "id": "roof_tiles_14",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/roof_tiles_14/roof_tiles_14_diffuse_1k.jpg",
+    "normal": "./assets/textures/roof_tiles_14/roof_tiles_14_normal_1k.jpg",
+    "roughness": "./assets/textures/roof_tiles_14/roof_tiles_14_roughness_1k.jpg",
+    "ao": "./assets/textures/roof_tiles_14/roof_tiles_14_ao_1k.jpg"
+  },
+  "gravel": {
+    "id": "aerial_ground_rock",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/aerial_ground_rock/aerial_ground_rock_diffuse_1k.jpg",
+    "normal": "./assets/textures/aerial_ground_rock/aerial_ground_rock_normal_1k.jpg",
+    "roughness": "./assets/textures/aerial_ground_rock/aerial_ground_rock_roughness_1k.jpg",
+    "ao": "./assets/textures/aerial_ground_rock/aerial_ground_rock_ao_1k.jpg"
+  },
+  "forestFloor": {
+    "id": "forest_floor",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/forest_floor/forest_floor_diffuse_1k.jpg",
+    "normal": "./assets/textures/forest_floor/forest_floor_normal_1k.jpg",
+    "roughness": "./assets/textures/forest_floor/forest_floor_roughness_1k.jpg",
+    "ao": "./assets/textures/forest_floor/forest_floor_ao_1k.jpg"
+  },
+  "bark": {
+    "id": "bark_brown_02",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/bark_brown_02/bark_brown_02_diffuse_1k.jpg",
+    "normal": "./assets/textures/bark_brown_02/bark_brown_02_normal_1k.jpg",
+    "roughness": "./assets/textures/bark_brown_02/bark_brown_02_roughness_1k.jpg",
+    "ao": "./assets/textures/bark_brown_02/bark_brown_02_ao_1k.jpg"
+  },
+  "wood": {
+    "id": "wood_planks",
+    "source": "Poly Haven",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/wood_planks/wood_planks_diffuse_1k.jpg",
+    "normal": "./assets/textures/wood_planks/wood_planks_normal_1k.jpg",
+    "roughness": "./assets/textures/wood_planks/wood_planks_roughness_1k.jpg",
+    "ao": "./assets/textures/wood_planks/wood_planks_ao_1k.jpg"
+  },
+  "leafBroad": {
+    "id": "LeafSet009",
+    "source": "ambientCG",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/LeafSet009/LeafSet009_1K-JPG_Color.jpg",
+    "normal": "./assets/textures/LeafSet009/LeafSet009_1K-JPG_NormalGL.jpg",
+    "roughness": "./assets/textures/LeafSet009/LeafSet009_1K-JPG_Roughness.jpg",
+    "opacity": "./assets/textures/LeafSet009/LeafSet009_1K-JPG_Opacity.jpg"
+  },
+  "leafFine": {
+    "id": "LeafSet010",
+    "source": "ambientCG",
+    "license": "CC0",
+    "generated": false,
+    "anisotropy": 8,
+    "diffuse": "./assets/textures/LeafSet010/LeafSet010_1K-JPG_Color.jpg",
+    "normal": "./assets/textures/LeafSet010/LeafSet010_1K-JPG_NormalGL.jpg",
+    "roughness": "./assets/textures/LeafSet010/LeafSet010_1K-JPG_Roughness.jpg",
+    "opacity": "./assets/textures/LeafSet010/LeafSet010_1K-JPG_Opacity.jpg"
+  }
+}
