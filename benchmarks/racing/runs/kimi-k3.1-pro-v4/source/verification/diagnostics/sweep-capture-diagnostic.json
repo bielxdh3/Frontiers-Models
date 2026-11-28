@@ -1,0 +1,15 @@
+{
+  "captures": [],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "error: Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES",
+    "error: Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES",
+    "warning: WebGL: CONTEXT_LOST_WEBGL: loseContext: context lost",
+    "PAGE ERROR: ",
+    "log: THREE.WebGLRenderer: Context Lost.",
+    "log: THREE.WebGLRenderer: Context Restored.",
+    "warning: [.WebGL-0x3fdc00178200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  ],
+  "error": "page.waitForFunction: Timeout 600000ms exceeded.\n    at E:\\Benchmarks\\Kimi-K3.1-Pro\\racing-v4\\[eval1]:24:14"
+}

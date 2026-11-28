@@ -97,12 +97,23 @@
     },
     "racing-v3.5": {
       "path": "prompts/racing-v3.5/racing-v3.5.md",
-      "status": "current-procedural-craft-full-race",
+      "status": "historical-procedural-craft-full-race",
       "sha256": "feb07b3f3bde403633e4b24cb2b2106a9aa24423d4af5f80f3f16cf9326dc874",
       "bytes": 45194,
       "lines": 501,
       "source_filename": "racing-v3.5.md",
       "reference_directory": "prompts/racing-v3.5/refs",
+      "reference_images": 14,
+      "required_input": "prompt-plus-14-visual-references"
+    },
+    "racing-v4": {
+      "path": "prompts/racing-v4/racing-v4.md",
+      "status": "current-procedural-craft-full-race-v4",
+      "sha256": "f4385b4bd8d7ed53f218afcc7f8fd6164dd710827219e6d94962b907b7ca9c8c",
+      "bytes": 45194,
+      "lines": 501,
+      "source_filename": "racing-v4.md",
+      "reference_directory": "prompts/racing-v4/refs",
       "reference_images": 14,
       "required_input": "prompt-plus-14-visual-references"
     }
@@ -551,9 +562,32 @@
         },
         "details": "EXECUTION-METRICS.md"
       }
+    },
+    {
+      "id": "kimi-k3.1-pro-v4",
+      "model": "Kimi K3.1 Pro",
+      "display_label": "Kimi K3.1 Pro (V4.0)",
+      "live_url": null,
+      "site_url": null,
+      "site_status": "not-published",
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "9bf6c93c9ad6bd1b3819dc408ffcba5b43674561",
+      "source_tree": "0d707e213d401f307f3c1bae15bd68a61ed1e123",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "source snapshot contains the V4.0 prompt and 14-reference package; original model delivery not independently audited",
+      "provenance": "runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-lfs-pointer-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "current-archived-source-no-live-site",
+      "archive_path": "runs/kimi-k3.1-pro-v4/source",
+      "manifest": "runs/kimi-k3.1-pro-v4/SOURCE-FILES.json",
+      "source_file_count": 502,
+      "source_bytes": 326703131,
+      "git_bundle": null
     }
   ],
-  "current_prompt": "racing-v3.5",
+  "current_prompt": "racing-v4",
   "legacy_runs": [
     "gpt-6.1-sol",
     "gemini-3.8-flash",
@@ -565,7 +599,8 @@
     "fable-5.2-v3.4.1",
     "gemini-4-hydrogen-v3.4",
     "gpt-6.2-sol-v3.5",
-    "gemini-4-neon-v3.5"
+    "gemini-4-neon-v3.5",
+    "kimi-k3.1-pro-v4"
   ],
   "non_frontier_runs": [
     "gemini-3.8-v3.4",

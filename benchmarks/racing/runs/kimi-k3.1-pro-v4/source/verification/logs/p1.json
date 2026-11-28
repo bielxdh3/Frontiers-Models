@@ -1,0 +1,374 @@
+{
+  "tests": [
+    {
+      "name": "P1 world invariants",
+      "pass": true,
+      "lengthMeters": 3019.1641453016596,
+      "samples": 2416,
+      "maxTerrainPokeMeters": 0,
+      "maxRoadEdgeGapMeters": 0.08361121777532787,
+      "maxBankingDegrees": 3.7342932608696837,
+      "maxGradePercent": 11.531866414186592,
+      "minimumCornerRadiusMeters": 73.63676773496877,
+      "rigidObstacles": 952,
+      "buildings": 106,
+      "checkpoints": 12
+    },
+    {
+      "name": "D steers right",
+      "pass": true,
+      "start": {
+        "position": [
+          -324.99689092073794,
+          4.572376785013175,
+          441.17583219121536
+        ],
+        "yaw": 1.542225126111926,
+        "speedKmh": 53.6487443666031,
+        "lateral": -0.15749760716413908,
+        "s": 96.03662220344813,
+        "progress": 16.036622659113164,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": 0,
+        "gear": 2,
+        "rpm": 2495.3083691207676,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 56.004352388433084,
+        "sessionState": "menu",
+        "steeringWheelRotation": 0
+      },
+      "end": {
+        "position": [
+          -316.5436202796599,
+          4.582755035115782,
+          438.71982274124997
+        ],
+        "yaw": 2.2788130085166514,
+        "speedKmh": 52.798990971922144,
+        "lateral": 2.347631121779486,
+        "s": 104.48486138473572,
+        "progress": 24.48486184040121,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": 0.526180420638631,
+        "gear": 2,
+        "rpm": 2926.23264403745,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 56.51872350890605,
+        "sessionState": "menu",
+        "steeringWheelRotation": 2.7361381873208814
+      },
+      "rightDisplacement": 2.539219542516517,
+      "yawDelta": 0.7365878824047254
+    },
+    {
+      "name": "A steers left",
+      "pass": true,
+      "start": {
+        "position": [
+          -324.99689092073794,
+          4.572376785013175,
+          441.17583219121536
+        ],
+        "yaw": 1.542225126111926,
+        "speedKmh": 53.6487443666031,
+        "lateral": -0.15749760716413908,
+        "s": 96.03662220344813,
+        "progress": 16.036622659113164,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": 0,
+        "gear": 2,
+        "rpm": 2495.3083691207676,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 57.001976403447145,
+        "sessionState": "menu",
+        "steeringWheelRotation": 0
+      },
+      "end": {
+        "position": [
+          -316.6976834774597,
+          4.582552390098573,
+          444.1106103366738
+        ],
+        "yaw": 0.8056372437072002,
+        "speedKmh": 52.79899097192225,
+        "lateral": -3.0434692610523553,
+        "s": 104.34255258177518,
+        "progress": 24.342553037440666,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": -0.5261804206386309,
+        "gear": 2,
+        "rpm": 2926.2326440374595,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 57.45200774338699,
+        "sessionState": "menu",
+        "steeringWheelRotation": -2.736138187320881
+      },
+      "rightDisplacement": -2.8528248279090653,
+      "yawDelta": -0.7365878824047257
+    },
+    {
+      "name": "Nitro increases speed and drains meter",
+      "pass": true,
+      "normalSpeed": 77.26562596575742,
+      "boostedSpeed": 88.83012982273894,
+      "normalNitro": 1,
+      "boostedNitro": 0.5181818181818327
+    },
+    {
+      "name": "One complete autopilot lap",
+      "pass": true,
+      "completed": 1,
+      "seconds": 105.37500000002993,
+      "wallMs": 7836.5,
+      "state": {
+        "position": [
+          -431.47332135871716,
+          5.242893814629476,
+          423.9018218195583
+        ],
+        "yaw": 7.3641218440022325,
+        "speedKmh": 62.703742860961356,
+        "lateral": 0.8370376628329611,
+        "s": 3006.123265286729,
+        "progress": 2981.1232658511444,
+        "laps": 1,
+        "nitro": 0.7813484848488417,
+        "boosting": false,
+        "steer": 0.0386083506133618,
+        "gear": 2,
+        "rpm": 4318.042488018194,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 64.32289420606072,
+        "sessionState": "menu",
+        "steeringWheelRotation": 0.20076342318948137
+      },
+      "events": []
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "warning: [GroupMarkerNotSet(crbug.com/242999)!:A070290054060000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ],
+  "world": {
+    "valid": true,
+    "errors": [],
+    "metrics": {
+      "lengthMeters": 3019.1641453016596,
+      "samples": 2416,
+      "maxTerrainPokeMeters": 0,
+      "maxRoadEdgeGapMeters": 0.08361121777532787,
+      "maxBankingDegrees": 3.7342932608696837,
+      "maxGradePercent": 11.531866414186592,
+      "minimumCornerRadiusMeters": 73.63676773496877,
+      "rigidObstacles": 952,
+      "buildings": 106,
+      "checkpoints": 12
+    }
+  },
+  "steering": {
+    "right": {
+      "start": {
+        "position": [
+          -324.99689092073794,
+          4.572376785013175,
+          441.17583219121536
+        ],
+        "yaw": 1.542225126111926,
+        "speedKmh": 53.6487443666031,
+        "lateral": -0.15749760716413908,
+        "s": 96.03662220344813,
+        "progress": 16.036622659113164,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": 0,
+        "gear": 2,
+        "rpm": 2495.3083691207676,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 56.004352388433084,
+        "sessionState": "menu",
+        "steeringWheelRotation": 0
+      },
+      "end": {
+        "position": [
+          -316.5436202796599,
+          4.582755035115782,
+          438.71982274124997
+        ],
+        "yaw": 2.2788130085166514,
+        "speedKmh": 52.798990971922144,
+        "lateral": 2.347631121779486,
+        "s": 104.48486138473572,
+        "progress": 24.48486184040121,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": 0.526180420638631,
+        "gear": 2,
+        "rpm": 2926.23264403745,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 56.51872350890605,
+        "sessionState": "menu",
+        "steeringWheelRotation": 2.7361381873208814
+      },
+      "rightDisplacement": 2.539219542516517,
+      "yawDelta": 0.7365878824047254
+    },
+    "left": {
+      "start": {
+        "position": [
+          -324.99689092073794,
+          4.572376785013175,
+          441.17583219121536
+        ],
+        "yaw": 1.542225126111926,
+        "speedKmh": 53.6487443666031,
+        "lateral": -0.15749760716413908,
+        "s": 96.03662220344813,
+        "progress": 16.036622659113164,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": 0,
+        "gear": 2,
+        "rpm": 2495.3083691207676,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 57.001976403447145,
+        "sessionState": "menu",
+        "steeringWheelRotation": 0
+      },
+      "end": {
+        "position": [
+          -316.6976834774597,
+          4.582552390098573,
+          444.1106103366738
+        ],
+        "yaw": 0.8056372437072002,
+        "speedKmh": 52.79899097192225,
+        "lateral": -3.0434692610523553,
+        "s": 104.34255258177518,
+        "progress": 24.342553037440666,
+        "laps": 0,
+        "nitro": 1,
+        "boosting": false,
+        "steer": -0.5261804206386309,
+        "gear": 2,
+        "rpm": 2926.2326440374595,
+        "resets": 0,
+        "nextCheckpoint": 1,
+        "camera": "chase",
+        "fov": 57.45200774338699,
+        "sessionState": "menu",
+        "steeringWheelRotation": -2.736138187320881
+      },
+      "rightDisplacement": -2.8528248279090653,
+      "yawDelta": -0.7365878824047257
+    }
+  },
+  "nitro": {
+    "normal": {
+      "position": [
+        -306.72819544412,
+        4.598863732948279,
+        441.69793282956044
+      ],
+      "yaw": 1.542225126111926,
+      "speedKmh": 77.26562596575742,
+      "lateral": -0.6500781569545081,
+      "s": 114.30054666973365,
+      "progress": 34.300547125399135,
+      "laps": 0,
+      "nitro": 1,
+      "boosting": false,
+      "steer": 0,
+      "gear": 2,
+      "rpm": 6363.136568314199,
+      "resets": 0,
+      "nextCheckpoint": 1,
+      "camera": "chase",
+      "fov": 59.03918914573528,
+      "sessionState": "menu",
+      "steeringWheelRotation": 0
+    },
+    "boosted": {
+      "position": [
+        -301.4880379962476,
+        4.6090027131245215,
+        441.84769117175074
+      ],
+      "yaw": 1.542225126111926,
+      "speedKmh": 88.83012982273894,
+      "lateral": -0.8394407152898593,
+      "s": 119.53629474156105,
+      "progress": 39.53629519722472,
+      "laps": 0,
+      "nitro": 0.5181818181818327,
+      "boosting": true,
+      "steer": 0,
+      "gear": 3,
+      "rpm": 1939.7426197866405,
+      "resets": 0,
+      "nextCheckpoint": 1,
+      "camera": "chase",
+      "fov": 59.638454417844365,
+      "sessionState": "menu",
+      "steeringWheelRotation": 0
+    }
+  },
+  "lap": {
+    "completed": 1,
+    "seconds": 105.37500000002993,
+    "wallMs": 7836.5,
+    "state": {
+      "position": [
+        -431.47332135871716,
+        5.242893814629476,
+        423.9018218195583
+      ],
+      "yaw": 7.3641218440022325,
+      "speedKmh": 62.703742860961356,
+      "lateral": 0.8370376628329611,
+      "s": 3006.123265286729,
+      "progress": 2981.1232658511444,
+      "laps": 1,
+      "nitro": 0.7813484848488417,
+      "boosting": false,
+      "steer": 0.0386083506133618,
+      "gear": 2,
+      "rpm": 4318.042488018194,
+      "resets": 0,
+      "nextCheckpoint": 1,
+      "camera": "chase",
+      "fov": 64.32289420606072,
+      "sessionState": "menu",
+      "steeringWheelRotation": 0.20076342318948137
+    },
+    "events": []
+  }
+}

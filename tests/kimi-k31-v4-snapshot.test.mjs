@@ -1,0 +1,47 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+
+const base = 'benchmarks/racing/';
+const registry = JSON.parse(readFileSync(base + 'RUNS.json', 'utf8'));
+const run = registry.runs.find(r => r.id === 'kimi-k3.1-pro-v4');
+const manifest = JSON.parse(readFileSync(base + run.manifest, 'utf8'));
+const git = (...args) => execFileSync('git', args, {encoding:'utf8'}).trim();
+
+test('Kimi K3.1 Pro V4 is a current frontier Racing run with exact archived tree', () => {
+  assert.ok(registry.current_arena.includes(run.id));
+  assert.equal(registry.current_prompt, 'racing-v4');
+  assert.equal(run.model, 'Kimi K3.1 Pro');
+  assert.equal(run.display_label, 'Kimi K3.1 Pro (V4.0)');
+  assert.equal(run.source_repository, null);
+  assert.equal(run.source_commit, '9bf6c93c9ad6bd1b3819dc408ffcba5b43674561');
+  assert.equal(run.source_tree, '0d707e213d401f307f3c1bae15bd68a61ed1e123');
+  assert.equal(git('rev-parse', 'HEAD:' + base + run.archive_path), run.source_tree);
+  assert.equal(run.source_file_count, 502);
+  assert.equal(run.source_bytes, 326703131);
+  assert.equal(manifest.files.length, 502);
+  assert.equal(manifest.files.reduce((n, f) => n + f.bytes, 0), 326703131);
+  assert.deepEqual(manifest.lfs_pointer_paths, ['verification/audio-volta.wav']);
+});
+
+test('Racing V4 prompt and 14 references are pinned', () => {
+  const p = registry.prompts['racing-v4'];
+  const raw = readFileSync(base + p.path);
+  assert.equal(raw.length, 45194);
+  assert.equal(createHash('sha256').update(raw).digest('hex'), 'f4385b4bd8d7ed53f218afcc7f8fd6164dd710827219e6d94962b907b7ca9c8c');
+  assert.equal(p.reference_images, 14);
+  assert.equal(git('ls-tree','-r','HEAD',base + p.reference_directory).split('\n').filter(Boolean).length,14);
+});
+
+test('showcase links only the archived Kimi source and does not invent a live site', () => {
+  for (const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']) {
+    const s = readFileSync(p,'utf8');
+    const row = s.split('\n').find(l => l.startsWith('|') && l.includes('**Kimi K3.1 Pro (V4.0)**'));
+    assert.ok(row, p);
+    assert.match(row, /kimi-k3\.1-pro-v4\/source\//);
+    assert.ok(row.includes('| — |'));
+    assert.doesNotMatch(row, /github\.com\/bielxdh3\/Kimi-K3\.1-Pro-racing-v4/i);
+  }
+});

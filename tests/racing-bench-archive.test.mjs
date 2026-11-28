@@ -25,7 +25,7 @@ test('Racing-bench V2.6 prompt is archived verbatim', () => {
 });
 
 test('Racing-bench source runs have provenance records, without claiming gameplay verification', () => {
-  assert.deepEqual(registry.runs.map(r => r.id).sort(), ['gemini-3.8-flash', 'gpt-6-astra', 'gpt-6.1-sol', 'gemini-3.8-v3.4', 'gpt-6.1-sol-v3.4', 'gpt-6-astra-v3.4', 'gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'gemini-4-argon-v3.4', 'sonnet-5.5-v3.4', 'fable-5.2-v3.4.1', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5'].sort());
+  assert.deepEqual(registry.runs.map(r => r.id).sort(), ['gemini-3.8-flash', 'gpt-6-astra', 'gpt-6.1-sol', 'gemini-3.8-v3.4', 'gpt-6.1-sol-v3.4', 'gpt-6-astra-v3.4', 'gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'gemini-4-argon-v3.4', 'sonnet-5.5-v3.4', 'fable-5.2-v3.4.1', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4'].sort());
   for (const run of registry.runs) {
     assert.equal(run.gameplay_verification, 'not-independently-verified');
     assert.ok(run.source_commit);
@@ -93,6 +93,17 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.site_url, url);
         assert.equal(run.prompt, 'prompts/racing-v3.5/racing-v3.5.md');
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
+      } else if (run.id === 'kimi-k3.1-pro-v4') {
+        assert.equal(run.model, 'Kimi K3.1 Pro');
+        assert.equal(run.source_repository, null);
+        assert.equal(run.source_commit, '9bf6c93c9ad6bd1b3819dc408ffcba5b43674561');
+        assert.equal(run.source_tree, '0d707e213d401f307f3c1bae15bd68a61ed1e123');
+        assert.equal(run.prompt, 'prompts/racing-v4/racing-v4.md');
+        assert.equal(run.live_url, null);
+        assert.equal(run.site_url, null);
+        assert.equal(run.source_file_count, 502);
+        assert.equal(run.source_bytes, 326703131);
+        assert.equal(run.archival_status, 'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle');
       } else {
         assert.equal(run.id, 'opus-5.5-v3.4');
         assert.equal(run.live_url, 'https://racing-opus-5.5.biel.dev.br/', 'owner-provided Opus URL');
@@ -147,7 +158,7 @@ test('Racing-bench V3.1 remains byte-exact in the historical archive', () => {
 });
 
 test('Racing-bench V3.2 remains byte-exact and historically archived', () => {
-  assert.equal(registry.current_prompt, 'racing-v3.5');
+  assert.equal(registry.current_prompt, 'racing-v4');
   const p = registry.prompts['racing-v3.2'];
   assert.equal(p.status, 'historical-frozen-archived');
   assert.equal(p.required_attachment, 'prompts/racing-v3.2-attach.md');
@@ -178,7 +189,7 @@ test('Racing-bench V3.2 remains byte-exact and historically archived', () => {
 
 
 test('Racing V3.3 frozen prompt preserves all legacy scopes and requires coastal world art', () => {
-  assert.equal(registry.current_prompt, 'racing-v3.5');
+  assert.equal(registry.current_prompt, 'racing-v4');
   const p=registry.prompts['racing-v3.3'];
   assert.equal(p.status,'historical-frozen-archived-unchanged');
   assert.equal(p.required_attachment,'prompts/racing-v3.3-attach.md');
@@ -212,11 +223,11 @@ test('Racing V3.4 prompt and 14 reference assets are present and pinned', () => 
   const refDir=resolve(root,'benchmarks/racing',p.reference_directory);
   assert.ok(existsSync(refDir));
   assert.equal(readdirSync(refDir).filter(x=>x.endsWith('.jpg')).length,14);
-  assert.deepEqual(registry.current_arena,['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v3.4.1', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5']);
+  assert.deepEqual(registry.current_arena,['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v3.4.1', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4']);
 });
 
 test('Racing V3.4.1 candidate pins continuous urban/forest density without rewriting V3.4', () => {
-  assert.equal(registry.current_prompt, 'racing-v3.5');
+  assert.equal(registry.current_prompt, 'racing-v4');
   const historical = registry.prompts['racing-v3.4'];
   const proposed = registry.prompts['racing-v3.4.1'];
   assert.equal(historical.sha256, 'faee98a423dde53686d63b3d8df89ebfb930e69f6f0322866fc526c06415e867');

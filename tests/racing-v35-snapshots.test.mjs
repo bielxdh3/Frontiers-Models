@@ -9,7 +9,7 @@ const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
 test('V3.5 exact prompt and 14 original reference blobs are pinned',()=>{
  const p=registry.prompts['racing-v3.5'];
  const b=readFileSync(base+p.path);
- assert.equal(registry.current_prompt,'racing-v3.5');
+ assert.equal(registry.current_prompt,'racing-v4');
  assert.equal(b.length,45194);
  assert.equal(createHash('sha256').update(b).digest('hex'),'feb07b3f3bde403633e4b24cb2b2106a9aa24423d4af5f80f3f16cf9326dc874');
  assert.equal(git('rev-parse','HEAD:'+base+p.reference_directory),'7524fe4f8ab4aae5627111eabccf21f5da64f241');
