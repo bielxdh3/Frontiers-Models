@@ -1,0 +1,352 @@
+{
+  "tests": [
+    {
+      "name": "P4 world invariants",
+      "pass": true,
+      "valid": true,
+      "errors": [],
+      "metrics": {
+        "lengthMeters": 3019.1641453016596,
+        "samples": 2416,
+        "maxTerrainPokeMeters": 0,
+        "maxRoadEdgeGapMeters": 0.08361121777532787,
+        "maxBankingDegrees": 3.7342932608696837,
+        "maxGradePercent": 11.531866414186592,
+        "minimumCornerRadiusMeters": 73.63676773496877,
+        "rigidObstacles": 952,
+        "buildings": 106,
+        "checkpoints": 12
+      }
+    },
+    {
+      "name": "Z2 triplanar climb and guardrails",
+      "pass": true,
+      "triplanar": true,
+      "corners": 3,
+      "elevationGain": 62.01256489732525,
+      "guardrails": 188,
+      "props": 386,
+      "scree": 490,
+      "scrub": 760,
+      "overlook": true
+    },
+    {
+      "name": "Z3 multi-depth village and landmark",
+      "pass": "Church and bell tower",
+      "units": 106,
+      "archetypes": 6,
+      "depthTiers": 2,
+      "landmark": "Church and bell tower",
+      "lamps": 32
+    },
+    {
+      "name": "Z4 species, strata and anchored bridge",
+      "pass": true,
+      "species": [
+        {
+          "name": "Stone pine",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        },
+        {
+          "name": "Olive",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        },
+        {
+          "name": "Cypress",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        },
+        {
+          "name": "Coastal palm",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        }
+      ],
+      "treeRows": 2,
+      "strata": {
+        "trees": 336,
+        "shrubs": 560,
+        "groundcover": 1700
+      },
+      "props": 174,
+      "bridge": {
+        "piers": 12,
+        "anchored": true,
+        "maxDeckGap": 0,
+        "spanMeters": 82
+      }
+    },
+    {
+      "0": {
+        "headlights": 2,
+        "tailLights": 2,
+        "enabled": true,
+        "functional": true,
+        "headlightIntensity": 520,
+        "tailIntensity": 2.8,
+        "villageLampsOn": 32
+      },
+      "1": {
+        "headlights": 2,
+        "tailLights": 2,
+        "enabled": true,
+        "functional": true,
+        "headlightIntensity": 520,
+        "tailIntensity": 2.8,
+        "villageLampsOn": 32
+      },
+      "2": {
+        "headlights": 2,
+        "tailLights": 2,
+        "enabled": true,
+        "functional": true,
+        "headlightIntensity": 520,
+        "tailIntensity": 2.8,
+        "villageLampsOn": 32
+      },
+      "3": {
+        "headlights": 2,
+        "tailLights": 2,
+        "enabled": true,
+        "functional": true,
+        "headlightIntensity": 520,
+        "tailIntensity": 2.8,
+        "villageLampsOn": 32
+      },
+      "4": {
+        "headlights": 2,
+        "tailLights": 2,
+        "enabled": true,
+        "functional": true,
+        "headlightIntensity": 520,
+        "tailIntensity": 2.8,
+        "villageLampsOn": 32
+      },
+      "5": {
+        "headlights": 2,
+        "tailLights": 2,
+        "enabled": true,
+        "functional": true,
+        "headlightIntensity": 520,
+        "tailIntensity": 2.8,
+        "villageLampsOn": 32
+      },
+      "name": "Night functional headlights, tail lights and village lamps",
+      "pass": true
+    },
+    {
+      "name": "No browser runtime or shader errors",
+      "pass": true,
+      "messages": []
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "warning: [GroupMarkerNotSet(crbug.com/242999)!:A070290094320000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ],
+  "captures": {
+    "s4-falesia-mirante": 132379,
+    "s5-vila-rua": 151041,
+    "s6-bosque-luz": 270254,
+    "s7-ponte-ou-tunel": 286696,
+    "s13-night-coast": 159973,
+    "s14-night-village": 333824
+  },
+  "world": {
+    "valid": true,
+    "errors": [],
+    "metrics": {
+      "lengthMeters": 3019.1641453016596,
+      "samples": 2416,
+      "maxTerrainPokeMeters": 0,
+      "maxRoadEdgeGapMeters": 0.08361121777532787,
+      "maxBankingDegrees": 3.7342932608696837,
+      "maxGradePercent": 11.531866414186592,
+      "minimumCornerRadiusMeters": 73.63676773496877,
+      "rigidObstacles": 952,
+      "buildings": 106,
+      "checkpoints": 12
+    }
+  },
+  "zones": {
+    "Z1": {
+      "depthShadedWater": true,
+      "animatedWaves": true,
+      "shorelineFoam": true,
+      "rockFoam": true,
+      "wetSand": true,
+      "gantry": true,
+      "props": 142,
+      "rocks": 8,
+      "rigidObstacleViolations": 0,
+      "rockPositions": [
+        [
+          -393.9943,
+          500.5633
+        ],
+        [
+          -311.9237,
+          503.2852
+        ],
+        [
+          -235.4356,
+          528.6711
+        ],
+        [
+          -163.8657,
+          516.7775
+        ],
+        [
+          -89.859,
+          538.5004
+        ],
+        [
+          -14.4192,
+          520.6158
+        ],
+        [
+          62.812,
+          525.9094
+        ],
+        [
+          142.489,
+          541.6634
+        ]
+      ]
+    },
+    "Z2": {
+      "triplanar": true,
+      "corners": 3,
+      "elevationGain": 62.01256489732525,
+      "guardrails": 188,
+      "props": 386,
+      "scree": 490,
+      "scrub": 760,
+      "overlook": true
+    },
+    "Z3": {
+      "units": 106,
+      "archetypes": 6,
+      "depthTiers": 2,
+      "alleys": 2,
+      "plazas": 1,
+      "landmark": "Church and bell tower",
+      "lamps": 32,
+      "litWindows": 1578,
+      "props": 161
+    },
+    "Z4": {
+      "species": [
+        {
+          "name": "Stone pine",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        },
+        {
+          "name": "Olive",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        },
+        {
+          "name": "Cypress",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        },
+        {
+          "name": "Coastal palm",
+          "instances": 84,
+          "branched": true,
+          "alphaCutout": true,
+          "radialNormals": true
+        }
+      ],
+      "treeRows": 2,
+      "strata": {
+        "trees": 336,
+        "shrubs": 560,
+        "groundcover": 1700
+      },
+      "props": 174,
+      "bridge": {
+        "piers": 12,
+        "anchored": true,
+        "maxDeckGap": 0,
+        "spanMeters": 82
+      }
+    }
+  },
+  "night": [
+    {
+      "headlights": 2,
+      "tailLights": 2,
+      "enabled": true,
+      "functional": true,
+      "headlightIntensity": 520,
+      "tailIntensity": 2.8,
+      "villageLampsOn": 32
+    },
+    {
+      "headlights": 2,
+      "tailLights": 2,
+      "enabled": true,
+      "functional": true,
+      "headlightIntensity": 520,
+      "tailIntensity": 2.8,
+      "villageLampsOn": 32
+    },
+    {
+      "headlights": 2,
+      "tailLights": 2,
+      "enabled": true,
+      "functional": true,
+      "headlightIntensity": 520,
+      "tailIntensity": 2.8,
+      "villageLampsOn": 32
+    },
+    {
+      "headlights": 2,
+      "tailLights": 2,
+      "enabled": true,
+      "functional": true,
+      "headlightIntensity": 520,
+      "tailIntensity": 2.8,
+      "villageLampsOn": 32
+    },
+    {
+      "headlights": 2,
+      "tailLights": 2,
+      "enabled": true,
+      "functional": true,
+      "headlightIntensity": 520,
+      "tailIntensity": 2.8,
+      "villageLampsOn": 32
+    },
+    {
+      "headlights": 2,
+      "tailLights": 2,
+      "enabled": true,
+      "functional": true,
+      "headlightIntensity": 520,
+      "tailIntensity": 2.8,
+      "villageLampsOn": 32
+    }
+  ]
+}

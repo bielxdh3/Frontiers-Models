@@ -1,0 +1,26 @@
+{
+  "name": "Circuito Costa Azzurra",
+  "seed": 41027,
+  "units": "meters",
+  "closed": true,
+  "controlPoints": [
+    { "position": [-420, 5, 430], "width": 12, "banking": 0, "zone": "Z1" },
+    { "position": [-160, 5, 438], "width": 12, "banking": 0, "zone": "Z1" },
+    { "position": [120, 6, 430], "width": 11, "banking": 0, "zone": "Z1" },
+    { "position": [350, 13, 390], "width": 11, "banking": 0.025, "zone": "Z2" },
+    { "position": [500, 31, 280], "width": 11, "banking": 0.045, "zone": "Z2" },
+    { "position": [560, 53, 100], "width": 10.5, "banking": 0.06, "zone": "Z2" },
+    { "position": [480, 72, -80], "width": 10.5, "banking": -0.05, "zone": "Z2" },
+    { "position": [300, 82, -180], "width": 11, "banking": -0.035, "zone": "Z3" },
+    { "position": [100, 76, -230], "width": 11, "banking": 0, "zone": "Z3" },
+    { "position": [-110, 67, -250], "width": 11, "banking": 0.025, "zone": "Z3" },
+    { "position": [-310, 56, -210], "width": 11, "banking": 0.035, "zone": "Z3" },
+    { "position": [-480, 44, -110], "width": 11, "banking": -0.03, "zone": "Z3" },
+    { "position": [-560, 32, 50], "width": 11, "banking": -0.035, "zone": "Z3" },
+    { "position": [-590, 22, 190], "width": 11.5, "banking": 0.04, "zone": "Z4" },
+    { "position": [-540, 13, 310], "width": 11.5, "banking": 0.025, "zone": "Z4" },
+    { "position": [-470, 7, 390], "width": 12, "banking": 0, "zone": "Z4" }
+  ],
+  "checkpoints": 12,
+  "targetLapSeconds": [105, 150]
+}

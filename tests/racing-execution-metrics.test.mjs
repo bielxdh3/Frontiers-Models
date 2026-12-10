@@ -21,7 +21,7 @@ test('Fable metrics are scoped to the benchmark, with explicit cache and time ac
   assert.deepEqual(m.tokens, {input_uncached:1654, output:1981943, cache_write:4531425, cache_read:469228912, total:475743934});
   const { total, ...parts } = m.tokens;
   assert.equal(total, Object.values(parts).reduce((a,b) => a+b,0));
-  for(const run of registry.runs.filter(r => !['fable-5.2-v3.4.1','gpt-astra-6.2-v3.4.1','gpt-6.2-sol-v3.5','gemini-4-neon-v3.5'].includes(r.id))) assert.equal(run.execution_metrics, undefined);
+  for(const run of registry.runs.filter(r => !['fable-5.2-v3.4.1','gpt-astra-6.2-v3.4.1','gpt-6.2-sol-v3.5','gemini-4-neon-v3.5','kimi-k3.1-pro-v4'].includes(r.id))) assert.equal(run.execution_metrics, undefined);
   assert.match(read('benchmarks/racing/' + m.details), /475,743,934/);
 });
 test('both README languages show Fable execution metrics and unknown prior values', () => {
@@ -82,3 +82,21 @@ test('V3.5 resource metrics preserve confirmed quota and transcript totals',()=>
   assert.match(lines.find(l=>l.includes('**GPT-6.2 Sol (V3.5)**')), /5[.,]75%.*1h 22/);
  }
 });
+
+ test('Kimi usage and speed measurements retain their distinct scopes', () => {
+  const m = registry.runs.find(r => r.id === 'kimi-k3.1-pro-v4').execution_metrics;
+  assert.equal(m.status, 'owner-reported-not-independently-verified');
+  assert.deepEqual(m.tokens, {input:9717169, cache_read:107244288, reasoning:423828, output:360352, total:117745637});
+  const {total, ...parts} = m.tokens;
+  assert.equal(Object.values(parts).reduce((a,b)=>a+b,0),total);
+  assert.equal(m.model_calls,887);
+  assert.equal(m.cache_read_percent,91.08);
+  assert.equal(m.active_minutes_estimate,null);
+  assert.deepEqual(m.speed, {valid_responses:852, excluded_responses:35, output_tokens:329671, reasoning_tokens:406534, generated_tokens:736205, generation_minutes:797, request_minutes:1514, generation_tps:15.39, effective_tps:8.10, median_generation_tps:19.36});
+  assert.equal(m.speed.output_tokens + m.speed.reasoning_tokens, m.speed.generated_tokens);
+  assert.equal(m.speed.valid_responses + m.speed.excluded_responses, m.model_calls);
+  assert.equal(m.primary_time_metric,'speed.request_minutes');
+  const details=read('benchmarks/racing/'+m.details);
+  assert.match(details,/117,745,637/);
+  assert.match(details,/117\.745\.637/);
+ });

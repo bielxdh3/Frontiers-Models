@@ -1,0 +1,211 @@
+{
+  "variants": [
+    {
+      "variant": "High baseline",
+      "state": {
+        "zone": "Z3",
+        "contextLost": false,
+        "glError": 0,
+        "bloom": true
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          70,
+          45,
+          33
+        ],
+        "mean": 78.96553763122994,
+        "entropy": 6.550915976171382
+      }
+    },
+    {
+      "variant": "Bloom off",
+      "state": {
+        "zone": "Z3",
+        "contextLost": false,
+        "glError": 0,
+        "bloom": false
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          70,
+          45,
+          33
+        ],
+        "mean": 78.96898989511874,
+        "entropy": 6.549610728718108
+      }
+    },
+    {
+      "variant": "Direct renderer",
+      "state": {
+        "zone": "Z3",
+        "contextLost": false,
+        "glError": 0,
+        "bloom": true
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          72,
+          46,
+          34
+        ],
+        "mean": 79.82569388586553,
+        "entropy": 6.513784070615657
+      }
+    },
+    {
+      "variant": "Low",
+      "state": {
+        "zone": "Z3",
+        "contextLost": false,
+        "glError": 0,
+        "bloom": false
+      },
+      "image": {
+        "width": 360,
+        "height": 202,
+        "firstPixel": [
+          105,
+          61,
+          40
+        ],
+        "mean": 96.62400635586451,
+        "entropy": 6.467002980207326
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "name": "Left cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5178,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Right cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5178,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Left cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5160,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Right cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5160,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Left cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5178,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Right cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5178,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Left cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5160,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Right cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5160,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Left cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5178,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Right cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5178,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Left cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5160,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    },
+    {
+      "name": "Right cutout fender and quarter panels",
+      "parent": "Panelized body and cockpit",
+      "material": "",
+      "vertices": 5160,
+      "invalidPositions": 0,
+      "invalidNormals": 0,
+      "zeroNormals": 12,
+      "outOfRange": 0
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ]
+}

@@ -1,10 +1,10 @@
-# Racing-bench V3.4 / V3.4.1 / V3.5
+# Racing-bench V3.4 / V3.4.1 / V3.5 / V4.0
 
 **Benchmark 002 — current specification**
 
 ## Current prompt and model
 
-The current package is the [V3.5 prompt](./prompts/racing-v3.5/racing-v3.5.md) with [14 references](./prompts/racing-v3.5/refs/). Previous prompts remain unchanged.
+The current package is the [V4.0 prompt](./prompts/racing-v4/racing-v4.md) with [14 references](./prompts/racing-v4/refs/). Previous prompts remain unchanged.
 
 | Current model | Play | Source | Tokens | Time |
 | --- | --- | --- | ---: | ---: |
@@ -14,6 +14,7 @@ The current package is the [V3.5 prompt](./prompts/racing-v3.5/racing-v3.5.md) w
 | ⬡ **Gemini 4 Hydrogen** | [Play racing](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./runs/gemini-4-hydrogen-v3.4/source/) | — | — |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Play racing](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./runs/gpt-6.2-sol-v3.5/source/) | 5.75%\* | 1h 22m |
 | ◈ **Gemini 4 Neon (V3.5)** | [Play racing](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./runs/gemini-4-neon-v3.5/source/) | ~33.08M | 3h 03m 19s |
+| ◆ **Kimi K3.1 Pro (V4.0)** | [Play racing](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./runs/kimi-k3.1-pro-v4/source/) | ~117.75M | 25h 14m (API) |
 
 *Since V3.4.1: total tokens (including cache) and estimated active execution time, when available. — = not recorded. [Metrics and limitations](./EXECUTION-METRICS.md).*
 

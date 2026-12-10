@@ -1,0 +1,529 @@
+{
+  "variants": [
+    {
+      "variant": "Safe normals introspection",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "programs": [
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          }
+        ]
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Unit blend",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "programs": [
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          }
+        ]
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Constant albedo",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "programs": [
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": true,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": true,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          }
+        ]
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Normal map off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "programs": [
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": true,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": true,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          }
+        ]
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Custom map off",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "programs": [
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": true,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": true,
+            "constantAlbedo": false,
+            "oldNormalize": false,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": true,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": true,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": true
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          },
+          {
+            "safe": false,
+            "unitBlend": false,
+            "constantAlbedo": false,
+            "oldNormalize": true,
+            "cliffTexelMultiply": false
+          }
+        ]
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "captures": [
+    {
+      "index": 50,
+      "s": 1250,
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "renderFrame": 246,
+        "calls": 1,
+        "canvas": [
+          480,
+          270
+        ]
+      },
+      "frozen": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      },
+      "canvas": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      },
+      "afterCanvas": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "index": 84,
+      "s": 2100,
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "renderFrame": 292,
+        "calls": 1,
+        "canvas": [
+          480,
+          270
+        ]
+      },
+      "frozen": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          148,
+          165,
+          183
+        ],
+        "mean": 70.91982033337972,
+        "deviation": 49.9676138923802
+      },
+      "canvas": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          132,
+          150,
+          171
+        ],
+        "mean": 70.95554440436793,
+        "deviation": 49.837179358015035
+      },
+      "afterCanvas": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          132,
+          150,
+          171
+        ],
+        "mean": 70.95554440436793,
+        "deviation": 49.837179358015035
+      }
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ],
+  "requestFailures": []
+}

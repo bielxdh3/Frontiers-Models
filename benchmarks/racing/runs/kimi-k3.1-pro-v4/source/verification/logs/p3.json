@@ -1,0 +1,437 @@
+{
+  "tests": [
+    {
+      "name": "P3 world invariants",
+      "pass": true,
+      "lengthMeters": 3019.1641453016596,
+      "samples": 2416,
+      "maxTerrainPokeMeters": 0,
+      "maxRoadEdgeGapMeters": 0.08361121777532787,
+      "maxBankingDegrees": 3.7342932608696837,
+      "maxGradePercent": 11.531866414186592,
+      "minimumCornerRadiusMeters": 73.63676773496877,
+      "rigidObstacles": 952,
+      "buildings": 106,
+      "checkpoints": 12
+    },
+    {
+      "name": "All PBR sets have real local albedo and normal images",
+      "pass": true
+    },
+    {
+      "name": "asphalt",
+      "pass": true,
+      "id": "asphalt_02",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/asphalt_02/asphalt_02_diffuse_2k.jpg",
+      "normal": "./assets/textures/asphalt_02/asphalt_02_normal_2k.jpg",
+      "albedoSize": [
+        2048,
+        2048
+      ],
+      "normalSize": [
+        2048,
+        2048
+      ],
+      "anisotropy": 16,
+      "generated": false
+    },
+    {
+      "name": "Z1 water, wet sand and animated foam",
+      "pass": true,
+      "depthShadedWater": true,
+      "animatedWaves": true,
+      "shorelineFoam": true,
+      "rockFoam": true,
+      "wetSand": true,
+      "gantry": true,
+      "props": 142,
+      "rocks": 8,
+      "rigidObstacleViolations": 0,
+      "rockPositions": [
+        [
+          -393.9943,
+          500.5633
+        ],
+        [
+          -311.9237,
+          503.2852
+        ],
+        [
+          -235.4356,
+          528.6711
+        ],
+        [
+          -163.8657,
+          516.7775
+        ],
+        [
+          -89.859,
+          538.5004
+        ],
+        [
+          -14.4192,
+          520.6158
+        ],
+        [
+          62.812,
+          525.9094
+        ],
+        [
+          142.489,
+          541.6634
+        ]
+      ]
+    },
+    {
+      "name": "Z1 integrated prop density and exclusion",
+      "pass": true,
+      "props": 142,
+      "z1Length": 566.0932772440611,
+      "per100m": 25.084205325897063
+    },
+    {
+      "name": "S1 chase camera has a finite 60–75 degree FOV and close framing",
+      "pass": true,
+      "fov": 67.76049986698834,
+      "distance": 6.907966415668222,
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "No browser runtime or shader errors",
+      "pass": true,
+      "messages": []
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "warning: [GroupMarkerNotSet(crbug.com/242999)!:A0B02900D4390000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ],
+  "world": {
+    "valid": true,
+    "errors": [],
+    "metrics": {
+      "lengthMeters": 3019.1641453016596,
+      "samples": 2416,
+      "maxTerrainPokeMeters": 0,
+      "maxRoadEdgeGapMeters": 0.08361121777532787,
+      "maxBankingDegrees": 3.7342932608696837,
+      "maxGradePercent": 11.531866414186592,
+      "minimumCornerRadiusMeters": 73.63676773496877,
+      "rigidObstacles": 952,
+      "buildings": 106,
+      "checkpoints": 12
+    }
+  },
+  "materials": [
+    {
+      "name": "asphalt",
+      "id": "asphalt_02",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/asphalt_02/asphalt_02_diffuse_2k.jpg",
+      "normal": "./assets/textures/asphalt_02/asphalt_02_normal_2k.jpg",
+      "albedoSize": [
+        2048,
+        2048
+      ],
+      "normalSize": [
+        2048,
+        2048
+      ],
+      "anisotropy": 16,
+      "generated": false
+    },
+    {
+      "name": "sand",
+      "id": "aerial_beach_01",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/aerial_beach_01/aerial_beach_01_diffuse_1k.jpg",
+      "normal": "./assets/textures/aerial_beach_01/aerial_beach_01_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "driftSand",
+      "id": "aerial_sand",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/aerial_sand/aerial_sand_diffuse_1k.jpg",
+      "normal": "./assets/textures/aerial_sand/aerial_sand_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "rock",
+      "id": "rock_face_03",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/rock_face_03/rock_face_03_diffuse_1k.jpg",
+      "normal": "./assets/textures/rock_face_03/rock_face_03_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "stone",
+      "id": "stone_wall_02",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/stone_wall_02/stone_wall_02_diffuse_1k.jpg",
+      "normal": "./assets/textures/stone_wall_02/stone_wall_02_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "plaster",
+      "id": "plastered_wall_04",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/plastered_wall_04/plastered_wall_04_diffuse_1k.jpg",
+      "normal": "./assets/textures/plastered_wall_04/plastered_wall_04_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "plasterWarm",
+      "id": "beige_wall_001",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/beige_wall_001/beige_wall_001_diffuse_1k.jpg",
+      "normal": "./assets/textures/beige_wall_001/beige_wall_001_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "roof",
+      "id": "roof_tiles_14",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/roof_tiles_14/roof_tiles_14_diffuse_1k.jpg",
+      "normal": "./assets/textures/roof_tiles_14/roof_tiles_14_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "gravel",
+      "id": "aerial_ground_rock",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/aerial_ground_rock/aerial_ground_rock_diffuse_1k.jpg",
+      "normal": "./assets/textures/aerial_ground_rock/aerial_ground_rock_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "forestFloor",
+      "id": "forest_floor",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/forest_floor/forest_floor_diffuse_1k.jpg",
+      "normal": "./assets/textures/forest_floor/forest_floor_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "bark",
+      "id": "bark_brown_02",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/bark_brown_02/bark_brown_02_diffuse_1k.jpg",
+      "normal": "./assets/textures/bark_brown_02/bark_brown_02_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "wood",
+      "id": "wood_planks",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "albedo": "./assets/textures/wood_planks/wood_planks_diffuse_1k.jpg",
+      "normal": "./assets/textures/wood_planks/wood_planks_normal_1k.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "leafBroad",
+      "id": "LeafSet009",
+      "source": "ambientCG",
+      "license": "CC0",
+      "albedo": "./assets/textures/LeafSet009/LeafSet009_1K-JPG_Color.jpg",
+      "normal": "./assets/textures/LeafSet009/LeafSet009_1K-JPG_NormalGL.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    },
+    {
+      "name": "leafFine",
+      "id": "LeafSet010",
+      "source": "ambientCG",
+      "license": "CC0",
+      "albedo": "./assets/textures/LeafSet010/LeafSet010_1K-JPG_Color.jpg",
+      "normal": "./assets/textures/LeafSet010/LeafSet010_1K-JPG_NormalGL.jpg",
+      "albedoSize": [
+        1024,
+        1024
+      ],
+      "normalSize": [
+        1024,
+        1024
+      ],
+      "anisotropy": 8,
+      "generated": false
+    }
+  ],
+  "waterfront": {
+    "depthShadedWater": true,
+    "animatedWaves": true,
+    "shorelineFoam": true,
+    "rockFoam": true,
+    "wetSand": true,
+    "gantry": true,
+    "props": 142,
+    "rocks": 8,
+    "rigidObstacleViolations": 0,
+    "rockPositions": [
+      [
+        -393.9943,
+        500.5633
+      ],
+      [
+        -311.9237,
+        503.2852
+      ],
+      [
+        -235.4356,
+        528.6711
+      ],
+      [
+        -163.8657,
+        516.7775
+      ],
+      [
+        -89.859,
+        538.5004
+      ],
+      [
+        -14.4192,
+        520.6158
+      ],
+      [
+        62.812,
+        525.9094
+      ],
+      [
+        142.489,
+        541.6634
+      ]
+    ]
+  },
+  "sceneCost": {
+    "meshes": 1813,
+    "triangles": 1235990
+  },
+  "s1CaptureMs": 127657
+}

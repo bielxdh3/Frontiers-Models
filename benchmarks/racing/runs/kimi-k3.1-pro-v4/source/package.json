@@ -1,0 +1,27 @@
+{
+  "name": "costa-azzurra-racing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "verify": "node verification/run.mjs",
+    "verify:p1": "node verification/p1.mjs",
+    "verify:p2": "node verification/p2.mjs",
+    "verify:p3": "node verification/p3.mjs",
+    "verify:p4": "node verification/p4.mjs",
+    "verify:p5": "node verification/p5.mjs",
+    "verify:p6": "node verification/p6.mjs && node verification/media.mjs"
+  },
+  "dependencies": {
+    "three": "0.156.1",
+    "three-csm": "4.2.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "sharp": "0.34.4",
+    "vite": "6.1.0"
+  }
+}

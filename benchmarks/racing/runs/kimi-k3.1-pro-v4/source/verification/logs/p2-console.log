@@ -1,0 +1,4 @@
+debug: [vite] connecting...
+debug: [vite] connected.
+warning: [GroupMarkerNotSet(crbug.com/242999)!:A07029003C5C0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.
+info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}

@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — independent Racing and Orbitarium benchmark collection with 11 featured runs (6 Racing and 5 Orbitarium)" width="100%" />
+<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — independent Racing and Orbitarium benchmark collection with 12 featured runs (7 Racing and 5 Orbitarium)" width="100%" />
 
 <br/>
 
 [![Benchmark](https://img.shields.io/badge/benchmark-frontier%20models-7C3AED?style=flat)](./benchmarks)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2-2563EB?style=flat)](./docs/REPOSITORY-ARCHITECTURE.md)
-[![Current runs](https://img.shields.io/badge/current%20runs-11-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
+[![Current runs](https://img.shields.io/badge/current%20runs-12-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
 
 # Frontier Models
 
@@ -22,7 +22,7 @@
 
 ## ⚔️ Current benchmark runs
 
-### Racing-bench V3.4 / V3.4.1 / V3.5 — current race-first benchmark
+### Racing-bench V3.4 / V3.4.1 / V3.5 / V4.0 — current race-first benchmark
 
 | Current model | Play | Source code | Tokens | Time |
 | --- | --- | --- | ---: | ---: |
@@ -32,6 +32,7 @@
 | ⬡ **Gemini 4 Hydrogen** | [Play racing](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./benchmarks/racing/runs/gemini-4-hydrogen-v3.4/source/) | — | — |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Play racing](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/) | 5.75%\* | 1h 22m |
 | ◈ **Gemini 4 Neon (V3.5)** | [Play racing](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./benchmarks/racing/runs/gemini-4-neon-v3.5/source/) | ~33.08M | 3h 03m 19s |
+| ◆ **Kimi K3.1 Pro (V4.0)** | [Play racing](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) | ~117.75M | 25h 14m (API) |
 
 *Since V3.4.1: total tokens (including cache) and estimated active execution time, when available. — = not recorded. [Metrics and limitations](./benchmarks/racing/EXECUTION-METRICS.md).*
 
@@ -40,6 +41,8 @@
 \* GPT-6.2 Sol: 5.75% of the weekly quota, as confirmed by the maintainer; token count and plan unspecified. Sol: reported duration; Neon: transcript-verified total execution time, not isolated active time.
 
 **V3.5 inputs:** [Prompt](./benchmarks/racing/prompts/racing-v3.5/racing-v3.5.md) · [14 reference images](./benchmarks/racing/prompts/racing-v3.5/refs/).
+
+**V4.0 inputs:** [Prompt](./benchmarks/racing/prompts/racing-v4/racing-v4.md) · [14 reference images](./benchmarks/racing/prompts/racing-v4/refs/).
 
 **V3.4 inputs:** [Racing prompt](./benchmarks/racing/prompts/racing-v3.4/racing-v3.4.md) · [14 reference images](./benchmarks/racing/prompts/racing-v3.4/refs/) · [Operational addendum](./benchmarks/racing/EXECUTION-ADDENDUM.md).
 
@@ -60,11 +63,11 @@
 ## How it fits together
 
 ```text
-FRONTIER MODELS                         2 benchmarks · 11 current runs
+FRONTIER MODELS                         2 benchmarks · 12 current runs
 │
-├── RACING-BENCH (V3.4 / V3.4.1 / V3.5)                 6 current runs
-│   ├── inputs      racing-v3.5/ · 14 visual references
-│   ├── current     GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V3.4.1) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5)
+├── RACING-BENCH (V3.4 / V3.4.1 / V3.5 / V4.0)                 7 current runs
+│   ├── inputs      racing-v4/ · 14 visual references
+│   ├── current     GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V3.4.1) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0)
 │   └── history     V2.6 runs + earlier prompts
 │
 ├── ORBITARIUM-BENCH (Frontier V2)      5 current references

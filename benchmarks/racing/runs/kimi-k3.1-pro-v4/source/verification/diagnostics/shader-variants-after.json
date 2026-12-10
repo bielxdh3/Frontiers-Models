@@ -1,0 +1,106 @@
+{
+  "pre": {
+    "compiled": true,
+    "programs": 116,
+    "milliseconds": 61705.79999998212
+  },
+  "snapshots": [
+    {
+      "label": "initial",
+      "count": 122,
+      "added": []
+    },
+    {
+      "label": "chase",
+      "count": 125,
+      "added": [
+        "",
+        "Z2 triplanar scanned cliff rock",
+        "Animated rock-edge foam"
+      ]
+    },
+    {
+      "label": "cockpit",
+      "count": 125,
+      "added": []
+    },
+    {
+      "label": "overhead",
+      "count": 160,
+      "added": [
+        "asphalt",
+        "sand",
+        "stone",
+        "forestFloor",
+        "leafBroad",
+        "leafBroad",
+        "",
+        "",
+        "",
+        "Z2 triplanar scanned cliff rock",
+        "Z2 triplanar scanned cliff rock",
+        "",
+        "",
+        "",
+        "BackgroundCubeMaterial",
+        "asphalt",
+        "sand",
+        "stone",
+        "forestFloor",
+        "leafBroad",
+        "leafBroad",
+        "",
+        "",
+        "",
+        "Z2 triplanar scanned cliff rock",
+        "Z2 triplanar scanned cliff rock",
+        "",
+        "",
+        "",
+        "",
+        "Multi-frequency Fresnel depth water",
+        "Animated shoreline foam",
+        "Animated rock-edge foam",
+        "",
+        "driftSand"
+      ]
+    },
+    {
+      "label": "low",
+      "count": 169,
+      "added": [
+        "leafBroad",
+        "",
+        "Z2 triplanar scanned cliff rock",
+        "Z2 triplanar scanned cliff rock",
+        "",
+        "Animated rock-edge foam",
+        "Animated shoreline foam",
+        "driftSand",
+        ""
+      ]
+    },
+    {
+      "label": "high-again",
+      "count": 169,
+      "added": []
+    },
+    {
+      "label": "night",
+      "count": 170,
+      "added": [
+        ""
+      ]
+    },
+    {
+      "label": "low-golden-again",
+      "count": 170,
+      "added": []
+    }
+  ],
+  "resize": {
+    "aspect": 1.7777777777777777,
+    "programs": 183
+  },
+  "errors": []
+}

@@ -1,0 +1,119 @@
+{
+  "variants": [
+    {
+      "variant": "Zero strength",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "bloom": {
+          "strength": 0,
+          "threshold": 1.35
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Huge threshold",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "bloom": {
+          "strength": 0.22,
+          "threshold": 1000000000
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    },
+    {
+      "variant": "Cliff group hidden",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "bloom": {
+          "strength": 0.22,
+          "threshold": 1.35
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          174,
+          188,
+          202
+        ],
+        "mean": 91.49464977940842,
+        "deviation": 61.09663385995588
+      }
+    },
+    {
+      "variant": "Triplanar meshes hidden",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "bloom": {
+          "strength": 0.22,
+          "threshold": 1.35
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          174,
+          188,
+          202
+        ],
+        "mean": 90.0683341297212,
+        "deviation": 61.74704070285162
+      }
+    },
+    {
+      "variant": "Finite-safe normals",
+      "state": {
+        "contextLost": false,
+        "glError": 0,
+        "bloom": {
+          "strength": 0.22,
+          "threshold": 1.35
+        }
+      },
+      "image": {
+        "width": 480,
+        "height": 270,
+        "firstPixel": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "deviation": 0
+      }
+    }
+  ],
+  "console": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected.",
+    "info: World validation passed {lengthMeters: 3019.1641453016596, samples: 2416, maxTerrainPokeMeters: 0, maxRoadEdgeGapMeters: 0.08361121777532787, maxBankingDegrees: 3.7342932608696837}"
+  ]
+}

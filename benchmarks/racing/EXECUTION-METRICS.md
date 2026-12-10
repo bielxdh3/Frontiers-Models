@@ -62,6 +62,30 @@ Exact values confirmed by the maintainer; subscription plan and timing method un
 
 Verified against the local Antigravity transcript.jsonl, inclusive steps 0-481 (482 records). The session totals include 139 model responses and one system checkpoint (389,898 input and 9,118 output tokens). Cache writes were not separately reported. The elapsed execution includes asset preparation, procedural modeling, rendering, physics, audio, iterative inspection and verification. It is not isolated model-active time.
 
+### Kimi K3.1 Pro (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Input tokens | 9,717,169 |
+| Cache read tokens | 107,244,288 |
+| Reasoning tokens | 423,828 |
+| Output tokens | 360,352 |
+| **Total accumulated tokens** | **117,745,637** |
+| Cache share | 91.08% |
+| Recorded responses | 887 |
+| Responses valid for speed calculation | 852 |
+| Excluded responses | 35 |
+| Output tokens (speed subset) | 329,671 |
+| Reasoning tokens (speed subset) | 406,534 |
+| Generated tokens (speed subset) | 736,205 |
+| Accumulated generation time | 13h 17m |
+| **Accumulated request time, including initial wait** | **25h 14m** |
+| Generation throughput | 15.39 TPS |
+| Effective throughput (including initial wait) | 8.10 TPS |
+| Median generation throughput | 19.36 TPS |
+
+Source: owner-provided screenshots of the Racing V4 NVIDIA usage and speed reports. The speed calculation includes only Kimi responses, excludes other models and intervals between requests, and excludes 35 responses with invalid timing data. The speed subset is not an additional token total. The displayed API request time is neither total benchmark active time nor wall-clock duration across the several days. No independent raw-log audit was performed. See [execution integrity and conditions](./runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md).
+
 ## Português
 
 A partir da **V3.4.1**, registrar tokens e tempo de execução quando houver evidência disponível. São métricas descritivas de recursos, não notas. As execuções utilizam cotas de diferentes assinaturas e clientes, e não uma API tarifada padronizada. Disponibilidade, precisão, contabilização e cache podem variar. Valores ausentes são desconhecidos, não zero. Não inferir custo de API a partir do uso da assinatura.
@@ -124,3 +148,27 @@ Valores exatos confirmados pelo mantenedor; plano da assinatura e método de med
 | **Total de tokens** | **33.076.190** |
 
 Conferido no transcript.jsonl local do Antigravity, passos 0-481 inclusive (482 registros). Os totais da sessão incluem 139 respostas do modelo e um checkpoint do sistema (389.898 tokens de entrada e 9.118 de saída). Escrita em cache não foi informada separadamente. O tempo inclui preparo de assets, modelagem procedural, renderização, física, áudio, inspeção iterativa e verificação. Não é tempo ativo isolado do modelo.
+
+### Kimi K3.1 Pro (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Tokens de entrada | 9.717.169 |
+| Tokens de leitura de cache | 107.244.288 |
+| Tokens de reasoning | 423.828 |
+| Tokens de saída | 360.352 |
+| **Total de tokens acumulados** | **117.745.637** |
+| Participação do cache | 91,08% |
+| Respostas registradas | 887 |
+| Respostas válidas para cálculo de velocidade | 852 |
+| Respostas excluídas | 35 |
+| Tokens de saída (subconjunto de velocidade) | 329.671 |
+| Tokens de reasoning (subconjunto de velocidade) | 406.534 |
+| Total gerado (subconjunto de velocidade) | 736.205 |
+| Tempo acumulado de geração | 13h 17min |
+| **Tempo acumulado das requisições, incluindo espera inicial** | **25h 14min** |
+| Velocidade de geração | 15,39 TPS |
+| Velocidade efetiva (incluindo espera inicial) | 8,10 TPS |
+| TPS mediano de geração | 19,36 TPS |
+
+Fonte: capturas fornecidas pelo mantenedor dos relatórios de consumo e velocidade do Racing V4 na NVIDIA. O cálculo de velocidade considera apenas respostas do Kimi, excluindo outros modelos, intervalos entre requisições e 35 respostas sem dados válidos de velocidade. O subconjunto não deve ser somado ao total de tokens. O tempo de API exibido não equivale ao tempo ativo total do benchmark nem ao tempo de relógio dos vários dias de execução. Sem auditoria independente dos registros brutos. Consulte as [condições e integridade da execução](./runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md).
