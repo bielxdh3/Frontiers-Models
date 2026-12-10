@@ -35,13 +35,17 @@ test('Racing V4 prompt and 14 references are pinned', () => {
   assert.equal(git('ls-tree','-r','HEAD',base + p.reference_directory).split('\n').filter(Boolean).length,14);
 });
 
-test('showcase links only the archived Kimi source and does not invent a live site', () => {
+test('showcase links the archived Kimi source and owner-provided live site', () => {
+  assert.equal(run.live_url, 'https://racing-kimi-k3.1-pro.biel.dev.br/');
+  assert.equal(run.site_url, run.live_url);
+  assert.equal(run.execution_integrity, 'owner-reported-compromised');
   for (const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']) {
     const s = readFileSync(p,'utf8');
     const row = s.split('\n').find(l => l.startsWith('|') && l.includes('**Kimi K3.1 Pro (V4.0)**'));
     assert.ok(row, p);
     assert.match(row, /kimi-k3\.1-pro-v4\/source\//);
-    assert.ok(row.includes('| — |'));
+    assert.ok(row.includes('](' + run.live_url + ')'), p);
+    assert.ok(row.endsWith('| — | — |'), p);
     assert.doesNotMatch(row, /github\.com\/bielxdh3\/Kimi-K3\.1-Pro-racing-v4/i);
   }
 });

@@ -99,8 +99,9 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.source_commit, '9bf6c93c9ad6bd1b3819dc408ffcba5b43674561');
         assert.equal(run.source_tree, '0d707e213d401f307f3c1bae15bd68a61ed1e123');
         assert.equal(run.prompt, 'prompts/racing-v4/racing-v4.md');
-        assert.equal(run.live_url, null);
-        assert.equal(run.site_url, null);
+        assert.equal(run.live_url, 'https://racing-kimi-k3.1-pro.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
+        assert.equal(run.execution_integrity, 'owner-reported-compromised');
         assert.equal(run.source_file_count, 502);
         assert.equal(run.source_bytes, 326703131);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle');
