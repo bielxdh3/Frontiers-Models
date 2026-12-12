@@ -171,7 +171,7 @@
       "target_path": "runs/fable-5.2/source",
       "status": "imported",
       "arena_visibility": "current",
-      "live_url": null,
+      "live_url": "https://orbitarium-fable-5.2.biel.dev.br/",
       "notes": "Complete byte-exact source snapshot; exact generating prompt not independently established.",
       "archive_status": "self-contained",
       "source_file_count": 1479,
@@ -211,7 +211,8 @@
           "has_unknown_model_cost": false
         },
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     },
     {
       "id": "gpt-6.3-astra-max-source",
@@ -223,7 +224,7 @@
       "target_path": "runs/gpt-6.3-astra-max/source",
       "status": "imported",
       "arena_visibility": "current",
-      "live_url": null,
+      "live_url": "https://orbitarium-gpt-6.3-astra-max.biel.dev.br/",
       "notes": "Complete byte-exact source snapshot; exact generating prompt not independently established.",
       "archive_status": "self-contained",
       "source_file_count": 175,
@@ -269,7 +270,8 @@
           "attribution": "observed during Astra execution; concurrent sessions may contribute"
         },
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     }
   ],
   "current_arena": [
