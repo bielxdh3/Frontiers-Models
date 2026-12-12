@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — independent Racing and Orbitarium benchmark collection with 13 featured runs (8 Racing and 5 Orbitarium)" width="100%" />
+<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — independent Racing and Orbitarium benchmark collection with 14 featured runs (9 Racing and 5 Orbitarium)" width="100%" />
 
 <br/>
 
 [![Benchmark](https://img.shields.io/badge/benchmark-frontier%20models-7C3AED?style=flat)](./benchmarks)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2-2563EB?style=flat)](./docs/REPOSITORY-ARCHITECTURE.md)
-[![Current runs](https://img.shields.io/badge/current%20runs-13-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
+[![Current runs](https://img.shields.io/badge/current%20runs-14-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
 
 # Frontier Models
 
@@ -34,6 +34,7 @@
 | ◈ **Gemini 4 Neon (V3.5)** | [Play racing](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./benchmarks/racing/runs/gemini-4-neon-v3.5/source/) | ~33.08M | 3h 03m 19s |
 | ◆ **Kimi K3.1 Pro (V4.0)** | [Play racing](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) | ~117.75M | 25h 14m (API) |
 | ✦ **GPT-6.3 Astra Persistent (V4.0)** | — | [GPT-6.3 Astra Persistent (V4.0)](./benchmarks/racing/runs/gpt-6.3-astra-persistent-v4/source/) | ~70.16M | 8h 15m (elapsed) |
+| ✦ **GPT-6.3 Astra MAX (V4.0)** | — | [GPT-6.3 Astra MAX (V4.0)](./benchmarks/racing/runs/gpt-6.3-astra-max-v4/source/) | ~12.77M | 43m 39s (elapsed) |
 
 *Metrics appear only when recorded; token totals include cache where stated. — = not recorded. [Metrics and limitations](./benchmarks/racing/EXECUTION-METRICS.md).*
 
@@ -64,11 +65,11 @@
 ## How it fits together
 
 ```text
-FRONTIER MODELS                         2 benchmarks · 13 current runs
+FRONTIER MODELS                         2 benchmarks · 14 current runs
 │
-├── RACING-BENCH (V3.4 / V3.4.1 / V3.5 / V4.0)                 8 current runs
+├── RACING-BENCH (V3.4 / V3.4.1 / V3.5 / V4.0)                 9 current runs
 │   ├── inputs      racing-v4/ · 14 visual references
-│   ├── current     GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V4.0) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0) · GPT-6.3 Astra Persistent (V4.0)
+│   ├── current     GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V4.0) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0) · GPT-6.3 Astra Persistent (V4.0) · GPT-6.3 Astra MAX (V4.0)
 │   └── history     superseded Fable 5.2 V3.4.1 · V2.6 runs + earlier prompts
 │
 ├── ORBITARIUM-BENCH (Frontier V2)      5 current references

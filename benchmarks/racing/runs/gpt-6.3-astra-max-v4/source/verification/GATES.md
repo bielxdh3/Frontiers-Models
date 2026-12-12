@@ -1,0 +1,21 @@
+﻿# Porto Lume · gate log
+
+## P1 · foundation
+Ran the 120 Hz bicycle controller for 3,003.51 m, checked both directions, the boost delta and track invariants (p1.json). First pace was 99 s with only 69–72 km/h in the small-radius group. Adjusted the straight target and corner demand independently. The second run took 109.97 s with 76.5–79.8 km/h there, peak centerline deviation 1.49 m, zero resets. Checked p1-review.png beside 01. The loop is contiguous. The test body sits firmly above the strip. The bare sloping banks, missing skyline and featureless road remain placeholders for P2–4. P1 handling and geometry accepted.
+
+## P2 · vehicle and lighting
+Checked p2-body.png against 11 and p2-cockpit.png in both cars after a clean world validation. The first hood panel crossed the cabin. Split it at the cowl, closed the front seam, raised the cluster and extended the mirror bracket. Verified a visible wheel, turned clockwise, all four readouts and an unobstructed road. The restrained profile, smaller wing and shallower intake detail remain visible differences from 11. The tyre is separated from the panel by a lined open arch. Accepted for the waterfront pass. Roadside silhouettes are still unfinished.
+
+## P3 · waterfront
+Validated 2,789 placements. Compared p3-straight.png with 01/02 and p3-shore.png with 02/04. A rock obscured the first shoreline pose, the beach was too uniformly strewn and the fronds appeared threadbare. Grouped rocks, widened fronds and added low foliage. An underwater shelf edge then showed through at grazing angles. Shortened the optical transition to opaque water and checked the new low angle. Shoreline and surface transitions accepted for integration. Water reflections approximate the surroundings and palm density is still below the photographs.
+
+## P4 · districts and night
+The world check found 148 houses across two levels and six designs, no exclusion violations or overlaps. Reviewed 04–07 and 13–14, alongside 02, 05–08, 10 and 14. In the first pass the bridge read as an ordinary verge, the leaf clusters were oversized and the headlight cone was hard to distinguish from the road. Added paired arch ribs, uprights, changed leaf scale and orientation, adjusted the lamp balance and checked both lighting states again. The light pools and arch now read at race height. Some repetitive crown silhouettes and a more regular street rhythm than 05 remain. Accepted for race integration.
+
+## P5 · driving, audio and interface
+Reviewed live frames in p5-journey.png against 13. The first accelerated simulation left the chase camera at its old position between widely spaced renders. Snapping over discontinuities fixed the invalid ground ray. A new restart assertion then detected that the final countdown step could leak into race time. Consuming the step at the transition restored zero time on restart. Three laps at sunset, six at night, real key tests, off-road invalidation, scene audit, 3 pause/restart/menu cycles and a real-time recorded lap all passed. Audio returned to 22 running loops and the second take peaked at −4.95 dBFS. Compared with 13, the racing group spreads earlier and the background has less blur. The video shows cars passing in both the climb and the village. The final verification regenerates the media.
+
+## P6 · optimization and evidence
+Low renders at 72% per axis, lowers the cascades to 1024², shortens the ambient occlusion and planting ranges, and drops the motion blur. The first S11 exposed wheel burial under the sidewalk. Added sidewalk and curb top heights to the contact query, moved the parking position to the middle of the path, and checked the visible tire contact against the door. Updated the overhead inspection to draw exact route distances on a vector plan. The changed contact surface required another full drive test.
+
+The clean npm install and verification run exited 0. Verified both Z3 lighting states on both quality levels on the RTX 3070 Ti, with local averages above 60. The High Night 1% low fell to 33.36 FPS. Reviewed gallery.png, the comparison panels and 242 samples in sweep-high.png and sweep-low.png. Repeating foliage and cliff units, detailed visual differences, audio provenance and untested hardware are documented in REPORT.md. This is a local pass of the automated checks. Visual parity and performance on other GPUs remain unverified.

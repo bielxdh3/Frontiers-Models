@@ -10,9 +10,9 @@ const read = path => readFileSync(resolve(root, path), 'utf8');
 
 for (const [path, arenaHeading, title, archivedHeading, labels] of [
   ['README.md', '## ⚔️ Current benchmark runs', '## How it fits together',
-    '## 🗂️ Other Orbitarium projects', ['8 current runs', '5 current references', 'ARCHIVE CONVENTIONS']],
+    '## 🗂️ Other Orbitarium projects', ['9 current runs', '5 current references', 'ARCHIVE CONVENTIONS']],
   ['README-PT-BR.md', '## ⚔️ Execuções atuais por benchmark', '## Como se organiza',
-    '## 🗂️ Outros projetos do Orbitarium', ['8 execuções atuais', '5 referências atuais', 'ORGANIZAÇÃO DO ACERVO']],
+    '## 🗂️ Outros projetos do Orbitarium', ['9 execuções atuais', '5 referências atuais', 'ORGANIZAÇÃO DO ACERVO']],
 ]) {
   test(path + ': benchmark-specific repository map sits between current and historical runs', () => {
     const content = read(path);
@@ -34,7 +34,7 @@ for (const [path, arenaHeading, title, archivedHeading, labels] of [
     assert.ok(racing > 0 && orbitarium > racing && archive > orbitarium,
       'two benchmark branches followed by shared archive conventions');
     for (const required of [
-      '2 benchmarks', ...labels.slice(0, 2), 'GPT-6.2 Sol', 'GPT-6.2 Astra', 'Opus 5.5', 'Gemini 4 Neon', 'Fable 5.2 (V4.0)', 'Gemini 4 Hydrogen', 'Kimi K3.1 Pro', 'GPT-6.3 Astra Persistent',
+      '2 benchmarks', ...labels.slice(0, 2), 'GPT-6.2 Sol', 'GPT-6.2 Astra', 'Opus 5.5', 'Gemini 4 Neon', 'Fable 5.2 (V4.0)', 'Gemini 4 Hydrogen', 'Kimi K3.1 Pro', 'GPT-6.3 Astra Persistent', 'GPT-6.3 Astra MAX',
       'V2.6', 'frontier-v2.md', 'racing-v4/', '14', 'RUNS.json', 'prompts/',
       'runs/', 'SHA-256',
     ]) {

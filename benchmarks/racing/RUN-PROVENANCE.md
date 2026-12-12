@@ -17,6 +17,7 @@
 | **Gemini 4 Neon** | Git `514c63c3ff…` | Current | Archived |
 | **Kimi K3.1 Pro** | Git `9bf6c93c9a…` | Current | Archived |
 | **GPT-6.3 Astra Persistent** | Git `6c8e413fab…` | Current | Archived |
+| **GPT-6.3 Astra MAX** | Git `6aafc5be06…` | Current | Archived |
 | **Fable 5.2 (V3.4.1)** | Git `6de1bddaae…` | Superseded | Archived |
 | **Gemini 3.8 Flash** | Git `8f1992b88c…` | Non-frontier | Archived |
 | **Sonnet 5.5** | Git `f2400ade4b…` | Non-frontier | Archived |
@@ -43,6 +44,7 @@ Exact source hashes and project copies are indexed by [RUNS.json](./RUNS.json) a
 | **Gemini 4 Neon** | Git `514c63c3ff…` | Atual | Arquivado |
 | **Kimi K3.1 Pro** | Git `9bf6c93c9a…` | Atual | Arquivado |
 | **GPT-6.3 Astra Persistent** | Git `6c8e413fab…` | Atual | Arquivado |
+| **GPT-6.3 Astra MAX** | Git `6aafc5be06…` | Atual | Arquivado |
 | **Fable 5.2 (V3.4.1)** | Git `6de1bddaae…` | Substituída | Arquivado |
 | **Gemini 3.8 Flash** | Git `8f1992b88c…` | Non-frontier | Arquivado |
 | **Sonnet 5.5** | Git `f2400ade4b…` | Non-frontier | Arquivado |

@@ -124,6 +124,24 @@ Source: owner-provided Claude Code 2.1.346 JSONL summary, session cb6885bb-d823-
 
 Codex CLI 0.177.1; model gpt-6.3-astra; persistent; context 828,400 tokens. Session 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), owner-supplied JSONL summary. Session created 23:11:02, first work 23:18:34, second work 07:10:22, last completion 07:33:36 (overnight, reported clock times). Elapsed includes gaps; total active time is unknown. Quota windows reset or readings changed; net consumption cannot be inferred. Cache and reasoning are included in input and output. No generation TPS or monetary cost inferred.
 
+### GPT-6.3 Astra MAX (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Total tokens | 12,770,657 |
+| Input including cache | 12,694,999 |
+| Cache read | 12,578,304 |
+| Uncached input | 116,695 |
+| Cache write | 0 |
+| Output | 75,658 |
+| Reasoning (included in output) | 7,510 |
+| Usage records | 117 |
+| Session elapsed time | 43m 39.184s |
+| Five-hour quota readings (300 min) | 0% → 25% (+25 pp) |
+| Weekly quota readings (10,080 min) | 74% → 78% (+4 pp) |
+
+Owner-supplied Codex CLI 0.177.1 JSONL summary, session 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); model gpt-6.3-astra, effort max, context 828,400 tokens. December 11, 2026 (reported UTC−4), start 20:07:43.343, completion 20:51:22.527; quota readings 20:08:27.834 and 20:51:20.885. Last call: input 176,040 (including cache 175,872), output 1,102 (including reasoning 141), total 177,142. Cache and reasoning are included, not added twice. Quotas are integer percentages; no pre-first-call snapshot or exact quota-unit conversion. Elapsed is not independently established active time. No monetary cost or generation TPS inferred.
+
 ## Português
 
 A partir da **V3.4.1**, registrar tokens e tempo de execução quando houver evidência disponível. São métricas descritivas de recursos, não notas. As execuções utilizam cotas de diferentes assinaturas e clientes, e não uma API tarifada padronizada. Disponibilidade, precisão, contabilização e cache podem variar. Valores ausentes são desconhecidos, não zero. Não inferir custo de API a partir do uso da assinatura.
@@ -248,3 +266,21 @@ Fonte: resumo do JSONL do Claude Code 2.1.346 fornecido pelo mantenedor, sessão
 | Leituras da cota semanal | 78% → 15% |
 
 Codex CLI 0.177.1; modelo gpt-6.3-astra; persistent; contexto 828.400 tokens. Sessão 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), resumo JSONL fornecido pelo mantenedor. Criação 23:11:02, primeiro trabalho 23:18:34, segundo trabalho 07:10:22, conclusão 07:33:36 (virada do dia, horários informados). Tempo decorrido inclui pausas; tempo ativo total desconhecido. A cota de cinco horas reiniciou; as leituras não determinam consumo líquido. Cache e reasoning já incluídos na entrada e saída. Não se infere TPS de geração nem custo monetário.
+
+### GPT-6.3 Astra MAX (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Total de tokens | 12.770.657 |
+| Entrada incluindo cache | 12.694.999 |
+| Leitura de cache | 12.578.304 |
+| Entrada sem cache | 116.695 |
+| Gravação de cache | 0 |
+| Saída | 75.658 |
+| Reasoning (incluído na saída) | 7.510 |
+| Registros de consumo | 117 |
+| Tempo decorrido | 43min 39,184s |
+| Leituras da cota de cinco horas (300 min) | 0% → 25% (+25 p.p.) |
+| Leituras da cota semanal (10.080 min) | 74% → 78% (+4 p.p.) |
+
+Resumo JSONL do Codex CLI 0.177.1 fornecido pelo mantenedor, sessão 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); modelo gpt-6.3-astra, esforço max, contexto 828.400 tokens. 11/12/2026 (UTC−4 informado), início 20:07:43.343, conclusão 20:51:22.527; leituras da cota 20:08:27.834 e 20:51:20.885. Última chamada: entrada 176.040 (inclui cache 175.872), saída 1.102 (inclui reasoning 141), total 177.142. Cache e reasoning não são somados novamente. Cotas em percentuais inteiros; sem leitura imediatamente anterior à primeira chamada ou conversão exata em unidades. Tempo decorrido não equivale a tempo ativo confirmado. Não se infere custo monetário nem TPS de geração.

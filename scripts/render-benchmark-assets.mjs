@@ -23,7 +23,7 @@ const currentRunCount = racingRuns.length + orbitRuns.length;
 if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 ||
     !orbitRuns.some(run => run.model === 'Gemini 4 Argon') ||
     orbitRuns.some(run => run.model === 'Gemini 3.8 Flash') ||
-    racingRuns.length !== 8 ||
+    racingRuns.length !== 9 ||
     racingRuns[0].id !== 'gpt-astra-6.2-v3.4.1' ||
     racingRuns[0].live_url !== 'https://racing-gpt-6.2-astra.biel.dev.br/' ||
     racingRuns[0].site_url !== 'https://racing-gpt-6.2-astra.biel.dev.br/' ||
@@ -41,6 +41,7 @@ if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 |
     racingRuns[5].id !== 'gemini-4-neon-v3.5' ||
     racingRuns[6].id !== 'kimi-k3.1-pro-v4' ||
     racingRuns[7].id !== 'gpt-6.3-astra-persistent-v4' ||
+    racingRuns[8].id !== 'gpt-6.3-astra-max-v4' ||
     racing.non_frontier_runs?.length !== 5 ||
     racing.non_frontier_runs[0] !== 'gemini-3.8-v3.4' ||
     racing.non_frontier_runs[1] !== 'sonnet-5.5-v3.4' ||
@@ -53,7 +54,7 @@ if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 |
     orbitRuns.some(run => !run.live_url?.startsWith('https://')) ||
     racingRuns.some(run => !run.display_status.startsWith('current-') ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')))) {
-  throw new Error('Hero expects eight current Racing sources and five current Orbitarium references; supplied game URLs must be valid');
+  throw new Error('Hero expects nine current Racing sources and five current Orbitarium references; supplied game URLs must be valid');
 }
 
 const escape = value => String(value).replaceAll('&', '&amp;')
@@ -71,8 +72,8 @@ function badge({ run, x, y, width, accent, benchmark }) {
 const racingBadges = racingRuns.map((run, i) => {
   const row = i < 3 ? 0 : i < 6 ? 1 : 2;
   const col = row === 0 ? i : row === 1 ? i - 3 : i - 6;
-  return badge({ run, x: row < 2 ? 650 + col * 239 : 769.5 + col * 239, y: [153, 211, 269][row], width: 225,
-    accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff', '#c8b6ff'][i], benchmark: 'racing' });
+  return badge({ run, x: 650 + col * 239, y: [153, 211, 269][row], width: 225,
+    accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff', '#c8b6ff', '#ffcf91'][i], benchmark: 'racing' });
 }).join('\n    ');
 const orbitBadges = orbitRuns.map((run, i) =>
   badge({ run, x: i < 3 ? 650 + i * 239 : 769.5 + (i - 3) * 239, y: i < 3 ? 455 : 517,

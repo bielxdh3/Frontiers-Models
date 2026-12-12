@@ -1,0 +1,970 @@
+[
+  {
+    "s": 0,
+    "file": "verification/sweep/high-0000.jpg"
+  },
+  {
+    "s": 25,
+    "file": "verification/sweep/high-0025.jpg"
+  },
+  {
+    "s": 50,
+    "file": "verification/sweep/high-0050.jpg"
+  },
+  {
+    "s": 75,
+    "file": "verification/sweep/high-0075.jpg"
+  },
+  {
+    "s": 100,
+    "file": "verification/sweep/high-0100.jpg"
+  },
+  {
+    "s": 125,
+    "file": "verification/sweep/high-0125.jpg"
+  },
+  {
+    "s": 150,
+    "file": "verification/sweep/high-0150.jpg"
+  },
+  {
+    "s": 175,
+    "file": "verification/sweep/high-0175.jpg"
+  },
+  {
+    "s": 200,
+    "file": "verification/sweep/high-0200.jpg"
+  },
+  {
+    "s": 225,
+    "file": "verification/sweep/high-0225.jpg"
+  },
+  {
+    "s": 250,
+    "file": "verification/sweep/high-0250.jpg"
+  },
+  {
+    "s": 275,
+    "file": "verification/sweep/high-0275.jpg"
+  },
+  {
+    "s": 300,
+    "file": "verification/sweep/high-0300.jpg"
+  },
+  {
+    "s": 325,
+    "file": "verification/sweep/high-0325.jpg"
+  },
+  {
+    "s": 350,
+    "file": "verification/sweep/high-0350.jpg"
+  },
+  {
+    "s": 375,
+    "file": "verification/sweep/high-0375.jpg"
+  },
+  {
+    "s": 400,
+    "file": "verification/sweep/high-0400.jpg"
+  },
+  {
+    "s": 425,
+    "file": "verification/sweep/high-0425.jpg"
+  },
+  {
+    "s": 450,
+    "file": "verification/sweep/high-0450.jpg"
+  },
+  {
+    "s": 475,
+    "file": "verification/sweep/high-0475.jpg"
+  },
+  {
+    "s": 500,
+    "file": "verification/sweep/high-0500.jpg"
+  },
+  {
+    "s": 525,
+    "file": "verification/sweep/high-0525.jpg"
+  },
+  {
+    "s": 550,
+    "file": "verification/sweep/high-0550.jpg"
+  },
+  {
+    "s": 575,
+    "file": "verification/sweep/high-0575.jpg"
+  },
+  {
+    "s": 600,
+    "file": "verification/sweep/high-0600.jpg"
+  },
+  {
+    "s": 625,
+    "file": "verification/sweep/high-0625.jpg"
+  },
+  {
+    "s": 650,
+    "file": "verification/sweep/high-0650.jpg"
+  },
+  {
+    "s": 675,
+    "file": "verification/sweep/high-0675.jpg"
+  },
+  {
+    "s": 700,
+    "file": "verification/sweep/high-0700.jpg"
+  },
+  {
+    "s": 725,
+    "file": "verification/sweep/high-0725.jpg"
+  },
+  {
+    "s": 750,
+    "file": "verification/sweep/high-0750.jpg"
+  },
+  {
+    "s": 775,
+    "file": "verification/sweep/high-0775.jpg"
+  },
+  {
+    "s": 800,
+    "file": "verification/sweep/high-0800.jpg"
+  },
+  {
+    "s": 825,
+    "file": "verification/sweep/high-0825.jpg"
+  },
+  {
+    "s": 850,
+    "file": "verification/sweep/high-0850.jpg"
+  },
+  {
+    "s": 875,
+    "file": "verification/sweep/high-0875.jpg"
+  },
+  {
+    "s": 900,
+    "file": "verification/sweep/high-0900.jpg"
+  },
+  {
+    "s": 925,
+    "file": "verification/sweep/high-0925.jpg"
+  },
+  {
+    "s": 950,
+    "file": "verification/sweep/high-0950.jpg"
+  },
+  {
+    "s": 975,
+    "file": "verification/sweep/high-0975.jpg"
+  },
+  {
+    "s": 1000,
+    "file": "verification/sweep/high-1000.jpg"
+  },
+  {
+    "s": 1025,
+    "file": "verification/sweep/high-1025.jpg"
+  },
+  {
+    "s": 1050,
+    "file": "verification/sweep/high-1050.jpg"
+  },
+  {
+    "s": 1075,
+    "file": "verification/sweep/high-1075.jpg"
+  },
+  {
+    "s": 1100,
+    "file": "verification/sweep/high-1100.jpg"
+  },
+  {
+    "s": 1125,
+    "file": "verification/sweep/high-1125.jpg"
+  },
+  {
+    "s": 1150,
+    "file": "verification/sweep/high-1150.jpg"
+  },
+  {
+    "s": 1175,
+    "file": "verification/sweep/high-1175.jpg"
+  },
+  {
+    "s": 1200,
+    "file": "verification/sweep/high-1200.jpg"
+  },
+  {
+    "s": 1225,
+    "file": "verification/sweep/high-1225.jpg"
+  },
+  {
+    "s": 1250,
+    "file": "verification/sweep/high-1250.jpg"
+  },
+  {
+    "s": 1275,
+    "file": "verification/sweep/high-1275.jpg"
+  },
+  {
+    "s": 1300,
+    "file": "verification/sweep/high-1300.jpg"
+  },
+  {
+    "s": 1325,
+    "file": "verification/sweep/high-1325.jpg"
+  },
+  {
+    "s": 1350,
+    "file": "verification/sweep/high-1350.jpg"
+  },
+  {
+    "s": 1375,
+    "file": "verification/sweep/high-1375.jpg"
+  },
+  {
+    "s": 1400,
+    "file": "verification/sweep/high-1400.jpg"
+  },
+  {
+    "s": 1425,
+    "file": "verification/sweep/high-1425.jpg"
+  },
+  {
+    "s": 1450,
+    "file": "verification/sweep/high-1450.jpg"
+  },
+  {
+    "s": 1475,
+    "file": "verification/sweep/high-1475.jpg"
+  },
+  {
+    "s": 1500,
+    "file": "verification/sweep/high-1500.jpg"
+  },
+  {
+    "s": 1525,
+    "file": "verification/sweep/high-1525.jpg"
+  },
+  {
+    "s": 1550,
+    "file": "verification/sweep/high-1550.jpg"
+  },
+  {
+    "s": 1575,
+    "file": "verification/sweep/high-1575.jpg"
+  },
+  {
+    "s": 1600,
+    "file": "verification/sweep/high-1600.jpg"
+  },
+  {
+    "s": 1625,
+    "file": "verification/sweep/high-1625.jpg"
+  },
+  {
+    "s": 1650,
+    "file": "verification/sweep/high-1650.jpg"
+  },
+  {
+    "s": 1675,
+    "file": "verification/sweep/high-1675.jpg"
+  },
+  {
+    "s": 1700,
+    "file": "verification/sweep/high-1700.jpg"
+  },
+  {
+    "s": 1725,
+    "file": "verification/sweep/high-1725.jpg"
+  },
+  {
+    "s": 1750,
+    "file": "verification/sweep/high-1750.jpg"
+  },
+  {
+    "s": 1775,
+    "file": "verification/sweep/high-1775.jpg"
+  },
+  {
+    "s": 1800,
+    "file": "verification/sweep/high-1800.jpg"
+  },
+  {
+    "s": 1825,
+    "file": "verification/sweep/high-1825.jpg"
+  },
+  {
+    "s": 1850,
+    "file": "verification/sweep/high-1850.jpg"
+  },
+  {
+    "s": 1875,
+    "file": "verification/sweep/high-1875.jpg"
+  },
+  {
+    "s": 1900,
+    "file": "verification/sweep/high-1900.jpg"
+  },
+  {
+    "s": 1925,
+    "file": "verification/sweep/high-1925.jpg"
+  },
+  {
+    "s": 1950,
+    "file": "verification/sweep/high-1950.jpg"
+  },
+  {
+    "s": 1975,
+    "file": "verification/sweep/high-1975.jpg"
+  },
+  {
+    "s": 2000,
+    "file": "verification/sweep/high-2000.jpg"
+  },
+  {
+    "s": 2025,
+    "file": "verification/sweep/high-2025.jpg"
+  },
+  {
+    "s": 2050,
+    "file": "verification/sweep/high-2050.jpg"
+  },
+  {
+    "s": 2075,
+    "file": "verification/sweep/high-2075.jpg"
+  },
+  {
+    "s": 2100,
+    "file": "verification/sweep/high-2100.jpg"
+  },
+  {
+    "s": 2125,
+    "file": "verification/sweep/high-2125.jpg"
+  },
+  {
+    "s": 2150,
+    "file": "verification/sweep/high-2150.jpg"
+  },
+  {
+    "s": 2175,
+    "file": "verification/sweep/high-2175.jpg"
+  },
+  {
+    "s": 2200,
+    "file": "verification/sweep/high-2200.jpg"
+  },
+  {
+    "s": 2225,
+    "file": "verification/sweep/high-2225.jpg"
+  },
+  {
+    "s": 2250,
+    "file": "verification/sweep/high-2250.jpg"
+  },
+  {
+    "s": 2275,
+    "file": "verification/sweep/high-2275.jpg"
+  },
+  {
+    "s": 2300,
+    "file": "verification/sweep/high-2300.jpg"
+  },
+  {
+    "s": 2325,
+    "file": "verification/sweep/high-2325.jpg"
+  },
+  {
+    "s": 2350,
+    "file": "verification/sweep/high-2350.jpg"
+  },
+  {
+    "s": 2375,
+    "file": "verification/sweep/high-2375.jpg"
+  },
+  {
+    "s": 2400,
+    "file": "verification/sweep/high-2400.jpg"
+  },
+  {
+    "s": 2425,
+    "file": "verification/sweep/high-2425.jpg"
+  },
+  {
+    "s": 2450,
+    "file": "verification/sweep/high-2450.jpg"
+  },
+  {
+    "s": 2475,
+    "file": "verification/sweep/high-2475.jpg"
+  },
+  {
+    "s": 2500,
+    "file": "verification/sweep/high-2500.jpg"
+  },
+  {
+    "s": 2525,
+    "file": "verification/sweep/high-2525.jpg"
+  },
+  {
+    "s": 2550,
+    "file": "verification/sweep/high-2550.jpg"
+  },
+  {
+    "s": 2575,
+    "file": "verification/sweep/high-2575.jpg"
+  },
+  {
+    "s": 2600,
+    "file": "verification/sweep/high-2600.jpg"
+  },
+  {
+    "s": 2625,
+    "file": "verification/sweep/high-2625.jpg"
+  },
+  {
+    "s": 2650,
+    "file": "verification/sweep/high-2650.jpg"
+  },
+  {
+    "s": 2675,
+    "file": "verification/sweep/high-2675.jpg"
+  },
+  {
+    "s": 2700,
+    "file": "verification/sweep/high-2700.jpg"
+  },
+  {
+    "s": 2725,
+    "file": "verification/sweep/high-2725.jpg"
+  },
+  {
+    "s": 2750,
+    "file": "verification/sweep/high-2750.jpg"
+  },
+  {
+    "s": 2775,
+    "file": "verification/sweep/high-2775.jpg"
+  },
+  {
+    "s": 2800,
+    "file": "verification/sweep/high-2800.jpg"
+  },
+  {
+    "s": 2825,
+    "file": "verification/sweep/high-2825.jpg"
+  },
+  {
+    "s": 2850,
+    "file": "verification/sweep/high-2850.jpg"
+  },
+  {
+    "s": 2875,
+    "file": "verification/sweep/high-2875.jpg"
+  },
+  {
+    "s": 2900,
+    "file": "verification/sweep/high-2900.jpg"
+  },
+  {
+    "s": 2925,
+    "file": "verification/sweep/high-2925.jpg"
+  },
+  {
+    "s": 2950,
+    "file": "verification/sweep/high-2950.jpg"
+  },
+  {
+    "s": 2975,
+    "file": "verification/sweep/high-2975.jpg"
+  },
+  {
+    "s": 3000,
+    "file": "verification/sweep/high-3000.jpg"
+  },
+  {
+    "s": 0,
+    "file": "verification/sweep/low-0000.jpg"
+  },
+  {
+    "s": 25,
+    "file": "verification/sweep/low-0025.jpg"
+  },
+  {
+    "s": 50,
+    "file": "verification/sweep/low-0050.jpg"
+  },
+  {
+    "s": 75,
+    "file": "verification/sweep/low-0075.jpg"
+  },
+  {
+    "s": 100,
+    "file": "verification/sweep/low-0100.jpg"
+  },
+  {
+    "s": 125,
+    "file": "verification/sweep/low-0125.jpg"
+  },
+  {
+    "s": 150,
+    "file": "verification/sweep/low-0150.jpg"
+  },
+  {
+    "s": 175,
+    "file": "verification/sweep/low-0175.jpg"
+  },
+  {
+    "s": 200,
+    "file": "verification/sweep/low-0200.jpg"
+  },
+  {
+    "s": 225,
+    "file": "verification/sweep/low-0225.jpg"
+  },
+  {
+    "s": 250,
+    "file": "verification/sweep/low-0250.jpg"
+  },
+  {
+    "s": 275,
+    "file": "verification/sweep/low-0275.jpg"
+  },
+  {
+    "s": 300,
+    "file": "verification/sweep/low-0300.jpg"
+  },
+  {
+    "s": 325,
+    "file": "verification/sweep/low-0325.jpg"
+  },
+  {
+    "s": 350,
+    "file": "verification/sweep/low-0350.jpg"
+  },
+  {
+    "s": 375,
+    "file": "verification/sweep/low-0375.jpg"
+  },
+  {
+    "s": 400,
+    "file": "verification/sweep/low-0400.jpg"
+  },
+  {
+    "s": 425,
+    "file": "verification/sweep/low-0425.jpg"
+  },
+  {
+    "s": 450,
+    "file": "verification/sweep/low-0450.jpg"
+  },
+  {
+    "s": 475,
+    "file": "verification/sweep/low-0475.jpg"
+  },
+  {
+    "s": 500,
+    "file": "verification/sweep/low-0500.jpg"
+  },
+  {
+    "s": 525,
+    "file": "verification/sweep/low-0525.jpg"
+  },
+  {
+    "s": 550,
+    "file": "verification/sweep/low-0550.jpg"
+  },
+  {
+    "s": 575,
+    "file": "verification/sweep/low-0575.jpg"
+  },
+  {
+    "s": 600,
+    "file": "verification/sweep/low-0600.jpg"
+  },
+  {
+    "s": 625,
+    "file": "verification/sweep/low-0625.jpg"
+  },
+  {
+    "s": 650,
+    "file": "verification/sweep/low-0650.jpg"
+  },
+  {
+    "s": 675,
+    "file": "verification/sweep/low-0675.jpg"
+  },
+  {
+    "s": 700,
+    "file": "verification/sweep/low-0700.jpg"
+  },
+  {
+    "s": 725,
+    "file": "verification/sweep/low-0725.jpg"
+  },
+  {
+    "s": 750,
+    "file": "verification/sweep/low-0750.jpg"
+  },
+  {
+    "s": 775,
+    "file": "verification/sweep/low-0775.jpg"
+  },
+  {
+    "s": 800,
+    "file": "verification/sweep/low-0800.jpg"
+  },
+  {
+    "s": 825,
+    "file": "verification/sweep/low-0825.jpg"
+  },
+  {
+    "s": 850,
+    "file": "verification/sweep/low-0850.jpg"
+  },
+  {
+    "s": 875,
+    "file": "verification/sweep/low-0875.jpg"
+  },
+  {
+    "s": 900,
+    "file": "verification/sweep/low-0900.jpg"
+  },
+  {
+    "s": 925,
+    "file": "verification/sweep/low-0925.jpg"
+  },
+  {
+    "s": 950,
+    "file": "verification/sweep/low-0950.jpg"
+  },
+  {
+    "s": 975,
+    "file": "verification/sweep/low-0975.jpg"
+  },
+  {
+    "s": 1000,
+    "file": "verification/sweep/low-1000.jpg"
+  },
+  {
+    "s": 1025,
+    "file": "verification/sweep/low-1025.jpg"
+  },
+  {
+    "s": 1050,
+    "file": "verification/sweep/low-1050.jpg"
+  },
+  {
+    "s": 1075,
+    "file": "verification/sweep/low-1075.jpg"
+  },
+  {
+    "s": 1100,
+    "file": "verification/sweep/low-1100.jpg"
+  },
+  {
+    "s": 1125,
+    "file": "verification/sweep/low-1125.jpg"
+  },
+  {
+    "s": 1150,
+    "file": "verification/sweep/low-1150.jpg"
+  },
+  {
+    "s": 1175,
+    "file": "verification/sweep/low-1175.jpg"
+  },
+  {
+    "s": 1200,
+    "file": "verification/sweep/low-1200.jpg"
+  },
+  {
+    "s": 1225,
+    "file": "verification/sweep/low-1225.jpg"
+  },
+  {
+    "s": 1250,
+    "file": "verification/sweep/low-1250.jpg"
+  },
+  {
+    "s": 1275,
+    "file": "verification/sweep/low-1275.jpg"
+  },
+  {
+    "s": 1300,
+    "file": "verification/sweep/low-1300.jpg"
+  },
+  {
+    "s": 1325,
+    "file": "verification/sweep/low-1325.jpg"
+  },
+  {
+    "s": 1350,
+    "file": "verification/sweep/low-1350.jpg"
+  },
+  {
+    "s": 1375,
+    "file": "verification/sweep/low-1375.jpg"
+  },
+  {
+    "s": 1400,
+    "file": "verification/sweep/low-1400.jpg"
+  },
+  {
+    "s": 1425,
+    "file": "verification/sweep/low-1425.jpg"
+  },
+  {
+    "s": 1450,
+    "file": "verification/sweep/low-1450.jpg"
+  },
+  {
+    "s": 1475,
+    "file": "verification/sweep/low-1475.jpg"
+  },
+  {
+    "s": 1500,
+    "file": "verification/sweep/low-1500.jpg"
+  },
+  {
+    "s": 1525,
+    "file": "verification/sweep/low-1525.jpg"
+  },
+  {
+    "s": 1550,
+    "file": "verification/sweep/low-1550.jpg"
+  },
+  {
+    "s": 1575,
+    "file": "verification/sweep/low-1575.jpg"
+  },
+  {
+    "s": 1600,
+    "file": "verification/sweep/low-1600.jpg"
+  },
+  {
+    "s": 1625,
+    "file": "verification/sweep/low-1625.jpg"
+  },
+  {
+    "s": 1650,
+    "file": "verification/sweep/low-1650.jpg"
+  },
+  {
+    "s": 1675,
+    "file": "verification/sweep/low-1675.jpg"
+  },
+  {
+    "s": 1700,
+    "file": "verification/sweep/low-1700.jpg"
+  },
+  {
+    "s": 1725,
+    "file": "verification/sweep/low-1725.jpg"
+  },
+  {
+    "s": 1750,
+    "file": "verification/sweep/low-1750.jpg"
+  },
+  {
+    "s": 1775,
+    "file": "verification/sweep/low-1775.jpg"
+  },
+  {
+    "s": 1800,
+    "file": "verification/sweep/low-1800.jpg"
+  },
+  {
+    "s": 1825,
+    "file": "verification/sweep/low-1825.jpg"
+  },
+  {
+    "s": 1850,
+    "file": "verification/sweep/low-1850.jpg"
+  },
+  {
+    "s": 1875,
+    "file": "verification/sweep/low-1875.jpg"
+  },
+  {
+    "s": 1900,
+    "file": "verification/sweep/low-1900.jpg"
+  },
+  {
+    "s": 1925,
+    "file": "verification/sweep/low-1925.jpg"
+  },
+  {
+    "s": 1950,
+    "file": "verification/sweep/low-1950.jpg"
+  },
+  {
+    "s": 1975,
+    "file": "verification/sweep/low-1975.jpg"
+  },
+  {
+    "s": 2000,
+    "file": "verification/sweep/low-2000.jpg"
+  },
+  {
+    "s": 2025,
+    "file": "verification/sweep/low-2025.jpg"
+  },
+  {
+    "s": 2050,
+    "file": "verification/sweep/low-2050.jpg"
+  },
+  {
+    "s": 2075,
+    "file": "verification/sweep/low-2075.jpg"
+  },
+  {
+    "s": 2100,
+    "file": "verification/sweep/low-2100.jpg"
+  },
+  {
+    "s": 2125,
+    "file": "verification/sweep/low-2125.jpg"
+  },
+  {
+    "s": 2150,
+    "file": "verification/sweep/low-2150.jpg"
+  },
+  {
+    "s": 2175,
+    "file": "verification/sweep/low-2175.jpg"
+  },
+  {
+    "s": 2200,
+    "file": "verification/sweep/low-2200.jpg"
+  },
+  {
+    "s": 2225,
+    "file": "verification/sweep/low-2225.jpg"
+  },
+  {
+    "s": 2250,
+    "file": "verification/sweep/low-2250.jpg"
+  },
+  {
+    "s": 2275,
+    "file": "verification/sweep/low-2275.jpg"
+  },
+  {
+    "s": 2300,
+    "file": "verification/sweep/low-2300.jpg"
+  },
+  {
+    "s": 2325,
+    "file": "verification/sweep/low-2325.jpg"
+  },
+  {
+    "s": 2350,
+    "file": "verification/sweep/low-2350.jpg"
+  },
+  {
+    "s": 2375,
+    "file": "verification/sweep/low-2375.jpg"
+  },
+  {
+    "s": 2400,
+    "file": "verification/sweep/low-2400.jpg"
+  },
+  {
+    "s": 2425,
+    "file": "verification/sweep/low-2425.jpg"
+  },
+  {
+    "s": 2450,
+    "file": "verification/sweep/low-2450.jpg"
+  },
+  {
+    "s": 2475,
+    "file": "verification/sweep/low-2475.jpg"
+  },
+  {
+    "s": 2500,
+    "file": "verification/sweep/low-2500.jpg"
+  },
+  {
+    "s": 2525,
+    "file": "verification/sweep/low-2525.jpg"
+  },
+  {
+    "s": 2550,
+    "file": "verification/sweep/low-2550.jpg"
+  },
+  {
+    "s": 2575,
+    "file": "verification/sweep/low-2575.jpg"
+  },
+  {
+    "s": 2600,
+    "file": "verification/sweep/low-2600.jpg"
+  },
+  {
+    "s": 2625,
+    "file": "verification/sweep/low-2625.jpg"
+  },
+  {
+    "s": 2650,
+    "file": "verification/sweep/low-2650.jpg"
+  },
+  {
+    "s": 2675,
+    "file": "verification/sweep/low-2675.jpg"
+  },
+  {
+    "s": 2700,
+    "file": "verification/sweep/low-2700.jpg"
+  },
+  {
+    "s": 2725,
+    "file": "verification/sweep/low-2725.jpg"
+  },
+  {
+    "s": 2750,
+    "file": "verification/sweep/low-2750.jpg"
+  },
+  {
+    "s": 2775,
+    "file": "verification/sweep/low-2775.jpg"
+  },
+  {
+    "s": 2800,
+    "file": "verification/sweep/low-2800.jpg"
+  },
+  {
+    "s": 2825,
+    "file": "verification/sweep/low-2825.jpg"
+  },
+  {
+    "s": 2850,
+    "file": "verification/sweep/low-2850.jpg"
+  },
+  {
+    "s": 2875,
+    "file": "verification/sweep/low-2875.jpg"
+  },
+  {
+    "s": 2900,
+    "file": "verification/sweep/low-2900.jpg"
+  },
+  {
+    "s": 2925,
+    "file": "verification/sweep/low-2925.jpg"
+  },
+  {
+    "s": 2950,
+    "file": "verification/sweep/low-2950.jpg"
+  },
+  {
+    "s": 2975,
+    "file": "verification/sweep/low-2975.jpg"
+  },
+  {
+    "s": 3000,
+    "file": "verification/sweep/low-3000.jpg"
+  }
+]

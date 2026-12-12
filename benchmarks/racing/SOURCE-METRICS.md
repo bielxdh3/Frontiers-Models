@@ -17,6 +17,7 @@ This comparison excludes V2.6 legacy runs and Kimi K3.1 Pro, for which source-li
 | Sonnet 5.5 | **144,734** | **1,186,637** | 2,085 |
 | Fable 5.2 (V3.4.1) | **14,256** | **96,628** | 487 |
 | Fable 5.2 (V4.0) | **3,699** | **80,506** | 604 |
+| GPT-6.3 Astra MAX (V4.0) | **6,754** | **11,093** | 526 |
 | Gemini 4 Hydrogen | **11,833** | **16,235** | 319 |
 | GPT-6.2 Sol (V3.5) | **5,439** | **11,000** | 553 |
 | Gemini 4 Neon (V3.5) | **12,973** | **19,169** | 319 |
@@ -40,6 +41,7 @@ Esta comparação exclui as execuções V2.6 legadas e Kimi K3.1 Pro, cujas mét
 | Sonnet 5.5 | **144.734** | **1.186.637** | 2.085 |
 | Fable 5.2 (V3.4.1) | **14.256** | **96.628** | 487 |
 | Fable 5.2 (V4.0) | **3.699** | **80.506** | 604 |
+| GPT-6.3 Astra MAX (V4.0) | **6.754** | **11.093** | 526 |
 | Gemini 4 Hydrogen | **11.833** | **16.235** | 319 |
 | GPT-6.2 Sol (V3.5) | **5.439** | **11.000** | 553 |
 | Gemini 4 Neon (V3.5) | **12.973** | **19.169** | 319 |

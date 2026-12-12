@@ -1,0 +1,425 @@
+{
+  "keys": {
+    "KeyD": {
+      "speed": 24.03314563821241,
+      "charge": 1,
+      "yaw": 0.30830319322313926,
+      "lane": 1.7134559404517253
+    },
+    "KeyA": {
+      "speed": 24.033145638212414,
+      "charge": 1,
+      "yaw": -0.30830319322313926,
+      "lane": -1.7134559404517251
+    },
+    "none": {
+      "speed": 24.033139486420527,
+      "charge": 1,
+      "yaw": 0,
+      "lane": 0
+    },
+    "ShiftLeft": {
+      "speed": 24.727120690942716,
+      "charge": 0.8703999999999983,
+      "yaw": 0,
+      "lane": 0
+    }
+  },
+  "cut": {
+    "laps": 0,
+    "invalid": 1
+  },
+  "audio": {
+    "peakDB": -4.292665589503197,
+    "seconds": 112.17866666666667,
+    "bytes": 118883248,
+    "voices": 22,
+    "loops": 22,
+    "maxVoices": 25,
+    "events": {
+      "nitro": 0.28800000000000026,
+      "gear shift": 1.3600000000000003,
+      "impact": 2.5600000000000005,
+      "AI pass-by": 12.48,
+      "tire slip": 23.488,
+      "bridge": 79.248
+    },
+    "bands": 6
+  },
+  "race3": {
+    "mode": "results",
+    "inside": false,
+    "cfg": {
+      "model": 0,
+      "color": 0,
+      "distance": 0,
+      "laps": 3,
+      "difficulty": 1,
+      "night": 0,
+      "quality": 1,
+      "master": 0.82,
+      "sfx": 0.94,
+      "music": 0.37
+    },
+    "cameraErrors": [],
+    "audit": {
+      "frames": 10965,
+      "minGround": 1.1120131453160815,
+      "turns": 2
+    },
+    "audio": {
+      "voices": 23,
+      "loops": 22,
+      "maxVoices": 25,
+      "events": {
+        "nitro": 0.28800000000000026,
+        "gear shift": 1.3600000000000003,
+        "impact": 2.5600000000000005,
+        "AI pass-by": 12.48,
+        "tire slip": 23.488,
+        "bridge": 79.248
+      },
+      "bands": 6
+    },
+    "time": 320.9999999998724,
+    "boost": true,
+    "peakOff": 0.14166666666666666,
+    "impacts": 2,
+    "peakSlip": 0.03880344768193313,
+    "passes": [
+      {
+        "at": 9.200000000000118,
+        "passer": 2,
+        "passed": 1
+      },
+      {
+        "at": 12.199999999999948,
+        "passer": 4,
+        "passed": 3
+      },
+      {
+        "at": 12.474999999999932,
+        "passer": 0,
+        "passed": 5
+      },
+      {
+        "at": 22.08333333333272,
+        "passer": 4,
+        "passed": 1
+      },
+      {
+        "at": 22.22499999999938,
+        "passer": 0,
+        "passed": 3
+      },
+      {
+        "at": 25.43333333333253,
+        "passer": 0,
+        "passed": 1
+      },
+      {
+        "at": 39.29999999999841,
+        "passer": 5,
+        "passed": 3
+      },
+      {
+        "at": 41.26666666666497,
+        "passer": 5,
+        "passed": 1
+      },
+      {
+        "at": 47.61666666666461,
+        "passer": 0,
+        "passed": 4
+      },
+      {
+        "at": 52.22499999999768,
+        "passer": 3,
+        "passed": 1
+      },
+      {
+        "at": 54.58333333333088,
+        "passer": 5,
+        "passed": 4
+      },
+      {
+        "at": 56.02499999999746,
+        "passer": 0,
+        "passed": 2
+      },
+      {
+        "at": 67.04166666666609,
+        "passer": 3,
+        "passed": 4
+      },
+      {
+        "at": 79.14166666667572,
+        "passer": 5,
+        "passed": 2
+      },
+      {
+        "at": 107.53333333336498,
+        "passer": 3,
+        "passed": 2
+      }
+    ],
+    "vehicles": [
+      {
+        "id": 0,
+        "lap": 3,
+        "s": 9010.637031505186,
+        "invalid": 0,
+        "finish": 320.9999999998724,
+        "best": 104.81666666657134,
+        "resets": []
+      },
+      {
+        "id": 1,
+        "lap": 2,
+        "s": 8001.354153566024,
+        "invalid": 0,
+        "finish": 0,
+        "best": 119.79166666656884,
+        "resets": []
+      },
+      {
+        "id": 2,
+        "lap": 2,
+        "s": 8388.139992385919,
+        "invalid": 0,
+        "finish": 0,
+        "best": 114.05833333324946,
+        "resets": []
+      },
+      {
+        "id": 3,
+        "lap": 2,
+        "s": 8582.898943559165,
+        "invalid": 0,
+        "finish": 0,
+        "best": 110.2999999999203,
+        "resets": []
+      },
+      {
+        "id": 4,
+        "lap": 2,
+        "s": 8243.230798597517,
+        "invalid": 0,
+        "finish": 0,
+        "best": 115.98333333324408,
+        "resets": []
+      },
+      {
+        "id": 5,
+        "lap": 2,
+        "s": 8751.782491973832,
+        "invalid": 0,
+        "finish": 0,
+        "best": 108.05833333325877,
+        "resets": []
+      }
+    ]
+  },
+  "night": {
+    "night": 1,
+    "headlights": 6,
+    "lamps": 6
+  },
+  "race6": {
+    "mode": "results",
+    "inside": false,
+    "cfg": {
+      "model": 0,
+      "color": 0,
+      "distance": 1,
+      "laps": 6,
+      "difficulty": 1,
+      "night": 1,
+      "quality": 1,
+      "master": 0.82,
+      "sfx": 0.94,
+      "music": 0.37
+    },
+    "cameraErrors": [],
+    "audit": {
+      "frames": 10986,
+      "minGround": 1.1120131453160815,
+      "turns": 2
+    },
+    "audio": {
+      "voices": 23,
+      "loops": 22,
+      "maxVoices": 28,
+      "events": {
+        "nitro": 0.28800000000000026,
+        "gear shift": 1.3600000000000003,
+        "impact": 2.5600000000000005,
+        "AI pass-by": 12.48,
+        "tire slip": 23.488,
+        "bridge": 79.248
+      },
+      "bands": 6
+    },
+    "time": 635.8833333329194,
+    "boost": true,
+    "peakOff": 0.14166666666666666,
+    "impacts": 0,
+    "peakSlip": 0.038782398174470156,
+    "passes": [
+      {
+        "at": 9.200000000000118,
+        "passer": 2,
+        "passed": 1
+      },
+      {
+        "at": 14.458333333333153,
+        "passer": 4,
+        "passed": 3
+      },
+      {
+        "at": 14.824999999999799,
+        "passer": 0,
+        "passed": 5
+      },
+      {
+        "at": 22.616666666666024,
+        "passer": 4,
+        "passed": 1
+      },
+      {
+        "at": 22.72499999999935,
+        "passer": 0,
+        "passed": 3
+      },
+      {
+        "at": 39.84999999999838,
+        "passer": 0,
+        "passed": 1
+      },
+      {
+        "at": 39.87499999999838,
+        "passer": 5,
+        "passed": 3
+      },
+      {
+        "at": 41.77499999999827,
+        "passer": 5,
+        "passed": 1
+      },
+      {
+        "at": 48.87499999999787,
+        "passer": 0,
+        "passed": 4
+      },
+      {
+        "at": 53.349999999997614,
+        "passer": 3,
+        "passed": 1
+      },
+      {
+        "at": 54.64166666666421,
+        "passer": 5,
+        "passed": 4
+      },
+      {
+        "at": 62.4249999999971,
+        "passer": 0,
+        "passed": 2
+      },
+      {
+        "at": 66.89166666666597,
+        "passer": 3,
+        "passed": 4
+      },
+      {
+        "at": 79.90000000000965,
+        "passer": 5,
+        "passed": 2
+      },
+      {
+        "at": 108.16666666669882,
+        "passer": 3,
+        "passed": 2
+      }
+    ],
+    "vehicles": [
+      {
+        "id": 0,
+        "lap": 6,
+        "s": 18021.182288284494,
+        "invalid": 0,
+        "finish": 635.8833333329194,
+        "best": 104.81666666657134,
+        "resets": []
+      },
+      {
+        "id": 1,
+        "lap": 5,
+        "s": 15887.956218363064,
+        "invalid": 0,
+        "finish": 0,
+        "best": 119.78333333322439,
+        "resets": []
+      },
+      {
+        "id": 2,
+        "lap": 5,
+        "s": 16673.06839961818,
+        "invalid": 0,
+        "finish": 0,
+        "best": 114.0583333332296,
+        "resets": []
+      },
+      {
+        "id": 3,
+        "lap": 5,
+        "s": 17154.007968001544,
+        "invalid": 0,
+        "finish": 0,
+        "best": 110.29166666656636,
+        "resets": []
+      },
+      {
+        "id": 4,
+        "lap": 5,
+        "s": 16386.925568258965,
+        "invalid": 0,
+        "finish": 0,
+        "best": 115.98333333322785,
+        "resets": []
+      },
+      {
+        "id": 5,
+        "lap": 5,
+        "s": 17500.573465935155,
+        "invalid": 0,
+        "finish": 0,
+        "best": 108.04999999990179,
+        "resets": []
+      }
+    ]
+  },
+  "cycles": [
+    {
+      "heap": 24398160,
+      "voices": 22,
+      "loops": 22
+    },
+    {
+      "heap": 24442772,
+      "voices": 22,
+      "loops": 22
+    },
+    {
+      "heap": 24486704,
+      "voices": 22,
+      "loops": 22
+    },
+    {
+      "heap": 24504652,
+      "voices": 22,
+      "loops": 22
+    }
+  ],
+  "browserErrors": []
+}
