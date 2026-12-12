@@ -55,8 +55,8 @@ V4.0 é o padrão; execuções anteriores indicam a versão.
 | ☀️ **GPT-6.1 Sol** | [Abrir GPT-6.1 Sol](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código: GPT-6.1 Sol](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Abrir Grok 4.7](https://orbitarium-grok-4.7.biel.dev.br) | [Código: Grok 4.7](./benchmarks/solar-system/runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
-| ◆ **Fable 5.2** | — | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
-| ✦ **GPT-6.3 Astra MAX** | — | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
+| ◆ **Fable 5.2** | [Abrir Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
+| ✦ **GPT-6.3 Astra MAX** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
 
 ## Como se organiza
 
