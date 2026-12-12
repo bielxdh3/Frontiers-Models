@@ -13,13 +13,15 @@ const run = id => {
   assert.ok(found,id);
   return found;
 };
-const active = ['gpt-6.1-sol-source','gpt-6-astra-max-frontier-v2','grok-4.7-solar-source','fable-5.1-frontier-v2','gemini-4-argon-source','fable-5.2-source','gpt-6.3-astra-max-source'];
+const active = ['gpt-6.1-sol-source','grok-4.7-solar-source','gemini-4-argon-source','fable-5.2-source','gpt-6.3-astra-max-source'];
 const historical = [
   ['gpt-5.6-sun-max-original','GPT-5.6 Sol V1','Historical','Histórico'],
   ['gpt-5.6-sun-max-frontier-v2','GPT-5.6 Sol V2','Outdated','Desatualizado'],
   ['gpt-5.6-luna-max-orbitario','GPT-5.6 Luna','Non-frontier','Não frontier'],
   ['grok-4.6-frontier-v2','Grok 4.6','Outdated','Desatualizado'],
   ['gemini-3.8-flash-high-frontier-v2','Gemini 3.8 Flash','Non-frontier','Não frontier'],
+  ['gpt-6-astra-max-frontier-v2','GPT-6 Astra','Outdated','Desatualizado'],
+  ['fable-5.1-frontier-v2','Fable 5.1','Outdated','Desatualizado'],
 ];
 function table(content,title){
   const part=content.split(title)[1];
@@ -43,7 +45,7 @@ for (const [file,pt,isBench] of [
       ?(pt?'## 🗂️ Outros projetos':'## 🗂️ Other projects')
       :(pt?'## 🗂️ Outros projetos do Orbitarium':'## 🗂️ Other Orbitarium projects');
     const rows=table(content,heading);
-    assert.equal(rows.length,5);
+    assert.equal(rows.length,7);
     for(let i=0;i<rows.length;i++){
       const [id,name,en,br]=historical[i],r=run(id),row=rows[i];
       assert.equal(row.length,4,name);
@@ -65,10 +67,10 @@ for (const [file,pt,isBench] of [
     }
     assert.doesNotMatch(content,/https:\/\/github\.com\/|source commit|SHA-256\s+[a-f0-9]{64}|33\/34|unverified exact prompt|não está verificada/);
   });
-  if(isBench) test(file+': all seven current projects use uniform local source and site links',()=>{
+  if(isBench) test(file+': all five current projects use uniform local source and site links',()=>{
     const rows=table(read(file),pt?'## 🌟 Projetos atuais':'## 🌟 Current projects');
-    assert.equal(rows.length,7);
-    for(let i=0;i<7;i++){
+    assert.equal(rows.length,5);
+    for(let i=0;i<5;i++){
       const r=run(active[i]),row=rows[i];
       assert.equal(row.length,6);
       assert.ok(row[0].includes('**'+r.model+'**'));

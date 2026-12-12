@@ -1,22 +1,20 @@
-# Racing-bench V3.4 / V3.4.1 / V3.5 / V4.0
+# Racing-bench V4.0
 
 **Benchmark 002 — especificação atual**
 
 ## Prompt e execução atual
 
-O pacote atual é o [prompt V4.0](./prompts/racing-v4/racing-v4.md), com [14 referências](./prompts/racing-v4/refs/). Os prompts anteriores permanecem intactos.
+O pacote atual é o [prompt V4.0](./prompts/racing-v4/racing-v4.md), com [14 referências](./prompts/racing-v4/refs/). Os prompts anteriores permanecem intactos. Modelos atuais sem versão indicada usam V4.0.
 
 | Modelo atual | Jogar | Código-fonte | Tokens | Tempo |
 | --- | --- | --- | ---: | ---: |
-| ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
-| ♬ **Opus 5.5** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./runs/opus-5.5-v3.4/source/) | — | — |
-| ✧ **Fable 5.2 (V4.0)** | — | [Fable 5.2 (V4.0)](./runs/fable-5.2-v4/source/) | ~58,32 M | 3h 42min (decorrido) |
-| ⬡ **Gemini 4 Hydrogen** | [Jogar](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./runs/gemini-4-hydrogen-v3.4/source/) | — | — |
+| ♬ **Opus 5.5 (V3.4)** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./runs/opus-5.5-v3.4/source/) | — | — |
+| ✧ **Fable 5.2** | — | [Fable 5.2](./runs/fable-5.2-v4/source/) | ~58,32 M | 3h 42min (decorrido) |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Jogar](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./runs/gpt-6.2-sol-v3.5/source/) | 5,75%\* | 1h 22min |
 | ◈ **Gemini 4 Neon (V3.5)** | [Jogar](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./runs/gemini-4-neon-v3.5/source/) | ~33,08 M | 3h 03min 19s |
-| ◆ **Kimi K3.1 Pro (V4.0)** | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./runs/kimi-k3.1-pro-v4/source/) | ~117,75 M | 25h 14min (API) |
-| ✦ **GPT-6.3 Astra Persistent (V4.0)** | — | [GPT-6.3 Astra Persistent (V4.0)](./runs/gpt-6.3-astra-persistent-v4/source/) | ~70,16 M | 8h 15min (decorrido) |
-| ✦ **GPT-6.3 Astra MAX (V4.0)** | — | [GPT-6.3 Astra MAX (V4.0)](./runs/gpt-6.3-astra-max-v4/source/) | ~12,77 M | 43min 39s (decorrido) |
+| ◆ **Kimi K3.1 Pro** | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./runs/kimi-k3.1-pro-v4/source/) | ~117,75 M | 25h 14min (API) |
+| ✦ **GPT-6.3 Astra Persistent** | — | [GPT-6.3 Astra Persistent](./runs/gpt-6.3-astra-persistent-v4/source/) | ~70,16 M | 8h 15min (decorrido) |
+| ✦ **GPT-6.3 Astra MAX** | — | [GPT-6.3 Astra MAX](./runs/gpt-6.3-astra-max-v4/source/) | ~12,77 M | 43min 39s (decorrido) |
 
 *As métricas aparecem apenas quando registradas; totais de tokens incluem cache quando indicado. — = não registrado. [Métricas e limitações](./EXECUTION-METRICS.md).*
 
@@ -31,6 +29,7 @@ O pacote atual é o [prompt V4.0](./prompts/racing-v4/racing-v4.md), com [14 ref
 | Modelo | Site anterior | Código-fonte | Tokens | Tempo |
 | --- | --- | --- | ---: | ---: |
 | ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
+| ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
 
 ## Histórico arquivado — Racing V2.6
 
@@ -51,3 +50,4 @@ Para reproduzir a V2.6, forneça **OS DOIS** documentos: o [prompt original](./p
 | ✦ **GPT-6 Astra** | Não frontier | [Jogar](https://racing-gpt-6-astra.biel.dev.br/) | [GPT-6 Astra](./runs/gpt-6-astra-v3.4/source/) |
 | ☀️ **GPT-6.1 Sol** | Não frontier | [Jogar](https://racing-gpt-6.1-sol.biel.dev.br/) | [GPT-6.1 Sol](./runs/gpt-6.1-sol-v3.4/source/) |
 | ◈ **Gemini 4 Argon** | Não frontier | [Jogar](https://racing-gemini-4-argon.biel.dev.br/) | [Gemini 4 Argon](./runs/gemini-4-argon-v3.4/source/) |
+| ⬡ **Gemini 4 Hydrogen (V3.4)** | Não frontier | [Jogar](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./runs/gemini-4-hydrogen-v3.4/source/) |

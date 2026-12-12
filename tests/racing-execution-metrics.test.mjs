@@ -112,7 +112,7 @@ test('Fable V4 deduplicated session usage and elapsed time stay distinct', () =>
   assert.equal(m.turn_duration_seconds, 6588.845);
   assert.equal(m.active_minutes_estimate, null);
   for (const p of ['README.md','README-PT-BR.md','benchmarks/racing/README.md','benchmarks/racing/README-PT-BR.md']) {
-    const row = read(p).split('\n').find(l=>l.startsWith('|') && l.includes('**Fable 5.2 (V4.0)**'));
+    const row = read(p).split('\n').find(l=>l.startsWith('|') && l.includes('**Fable 5.2**'));
     assert.match(row, /58[.,]32.*3h 42/);
   }
 });

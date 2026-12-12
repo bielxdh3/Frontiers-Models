@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — coleção de benchmarks independentes Racing e Orbitarium com 16 execuções em destaque (9 Racing e 7 Orbitarium)" width="100%" />
+<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — coleção de benchmarks independentes Racing e Orbitarium com 12 execuções em destaque (7 Racing e 5 Orbitarium)" width="100%" />
 
 <br/>
 
 [![Benchmark](https://img.shields.io/badge/benchmark-frontier%20models-7C3AED?style=flat)](./benchmarks)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2-2563EB?style=flat)](./docs/REPOSITORY-ARCHITECTURE.md)
-[![Execuções atuais](https://img.shields.io/badge/execu%C3%A7%C3%B5es%20atuais-16-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
+[![Execuções atuais](https://img.shields.io/badge/execu%C3%A7%C3%B5es%20atuais-12-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
 
 # Frontier Models
 
@@ -22,19 +22,19 @@
 
 ## ⚔️ Execuções atuais por benchmark
 
-### Racing-bench V3.4 / V3.4.1 / V3.5 / V4.0 — versão atual, focada na corrida
+### Racing-bench V4.0 — versão atual, focada na corrida
+
+V4.0 é o padrão; execuções anteriores indicam a versão.
 
 | Modelo atual | Jogar | Código-fonte | Tokens | Tempo |
 | --- | --- | --- | ---: | ---: |
-| ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
-| ♬ **Opus 5.5** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./benchmarks/racing/runs/opus-5.5-v3.4/source/) | — | — |
-| ✧ **Fable 5.2 (V4.0)** | — | [Fable 5.2 (V4.0)](./benchmarks/racing/runs/fable-5.2-v4/source/) | ~58,32 M | 3h 42min (decorrido) |
-| ⬡ **Gemini 4 Hydrogen** | [Jogar](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./benchmarks/racing/runs/gemini-4-hydrogen-v3.4/source/) | — | — |
+| ♬ **Opus 5.5 (V3.4)** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./benchmarks/racing/runs/opus-5.5-v3.4/source/) | — | — |
+| ✧ **Fable 5.2** | — | [Fable 5.2](./benchmarks/racing/runs/fable-5.2-v4/source/) | ~58,32 M | 3h 42min (decorrido) |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Jogar](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/) | 5,75%\* | 1h 22min |
 | ◈ **Gemini 4 Neon (V3.5)** | [Jogar](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./benchmarks/racing/runs/gemini-4-neon-v3.5/source/) | ~33,08 M | 3h 03min 19s |
-| ◆ **Kimi K3.1 Pro (V4.0)** | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) | ~117,75 M | 25h 14min (API) |
-| ✦ **GPT-6.3 Astra Persistent (V4.0)** | — | [GPT-6.3 Astra Persistent (V4.0)](./benchmarks/racing/runs/gpt-6.3-astra-persistent-v4/source/) | ~70,16 M | 8h 15min (decorrido) |
-| ✦ **GPT-6.3 Astra MAX (V4.0)** | — | [GPT-6.3 Astra MAX (V4.0)](./benchmarks/racing/runs/gpt-6.3-astra-max-v4/source/) | ~12,77 M | 43min 39s (decorrido) |
+| ◆ **Kimi K3.1 Pro** | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) | ~117,75 M | 25h 14min (API) |
+| ✦ **GPT-6.3 Astra Persistent** | — | [GPT-6.3 Astra Persistent](./benchmarks/racing/runs/gpt-6.3-astra-persistent-v4/source/) | ~70,16 M | 8h 15min (decorrido) |
+| ✦ **GPT-6.3 Astra MAX** | — | [GPT-6.3 Astra MAX](./benchmarks/racing/runs/gpt-6.3-astra-max-v4/source/) | ~12,77 M | 43min 39s (decorrido) |
 
 *As métricas aparecem apenas quando registradas; totais de tokens incluem cache quando indicado. — = não registrado. [Métricas e limitações](./benchmarks/racing/EXECUTION-METRICS.md).*
 
@@ -48,8 +48,6 @@
 
 **Entradas V3.4:** [Prompt](./benchmarks/racing/prompts/racing-v3.4/racing-v3.4.md) · [14 imagens](./benchmarks/racing/prompts/racing-v3.4/refs/) · [Anexo operacional](./benchmarks/racing/EXECUTION-ADDENDUM.md).
 
-**Entrada do Fable 5.2:** [V4.0](./benchmarks/racing/prompts/racing-v4/racing-v4.md).
-
 **Arquivo Racing V2.6:** [Execuções históricas e código](./benchmarks/racing/README-PT-BR.md).
 
 ### Orbitarium-bench — referências atuais
@@ -57,9 +55,7 @@
 | Modelo | Projeto ao vivo | Código-fonte | Tokens | Tempo | Custo estimado |
 | --- | --- | --- | ---: | ---: | ---: |
 | ☀️ **GPT-6.1 Sol** | [Abrir GPT-6.1 Sol](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código: GPT-6.1 Sol](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) | — | — | — |
-| ✦ **GPT-6 Astra** | [Abrir GPT-6 Astra](https://orbitarium-gpt-6-astra.biel.dev.br) | [Código: GPT-6 Astra](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Abrir Grok 4.7](https://orbitarium-grok-4.7.biel.dev.br) | [Código: Grok 4.7](./benchmarks/solar-system/runs/grok-4.7/source/) | — | — | — |
-| ◆ **Fable 5.1** | [Abrir Fable 5.1](https://fable-solar-system.vercel.app) | [Código: Fable 5.1](./benchmarks/solar-system/runs/fable/frontier-v2/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | — | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
 | ✦ **GPT-6.3 Astra MAX** | — | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
@@ -67,16 +63,19 @@
 ## Como se organiza
 
 ```text
-FRONTIER MODELS                         2 benchmarks · 16 execuções atuais
+FRONTIER MODELS                         2 benchmarks · 12 execuções atuais
 │
-├── RACING-BENCH (V3.4 / V3.4.1 / V3.5 / V4.0)                 9 execuções atuais
+├── RACING-BENCH (V4.0 padrão)                 7 execuções atuais
 │   ├── entradas    racing-v4/ · 14 referências visuais
-│   ├── atuais      GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V4.0) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0) · GPT-6.3 Astra Persistent (V4.0) · GPT-6.3 Astra MAX (V4.0)
-│   └── histórico   Fable 5.2 V3.4.1 substituído · execuções V2.6 + prompts anteriores
+│   ├── atuais      Opus 5.5 (V3.4) · Fable 5.2 · GPT-6.2 Sol (V3.5)
+│   │               Gemini 4 Neon (V3.5) · Kimi K3.1 Pro
+│   │               GPT-6.3 Astra Persistent · GPT-6.3 Astra MAX
+│   └── histórico   substituídos / não frontier · legado V2.6 + prompts anteriores
 │
-├── ORBITARIUM-BENCH (Frontier V2)      7 referências atuais
+├── ORBITARIUM-BENCH (Frontier V2)      5 referências atuais
 │   ├── entradas    frontier-v2.md
-│   ├── atuais      Sol · Astra · Grok · Fable 5.1 · Argon · Fable 5.2 · GPT-6.3 Astra MAX
+│   ├── atuais      GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon
+│   │               Fable 5.2 · GPT-6.3 Astra MAX
 │   └── histórico   execuções antigas e não frontier
 │
 └── ORGANIZAÇÃO DO ACERVO (por benchmark)
@@ -93,6 +92,7 @@ Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as 
 | Modelo | Site anterior | Código-fonte | Tokens | Tempo |
 | --- | --- | --- | ---: | ---: |
 | ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./benchmarks/racing/runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
+| ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
 
 ## 🗂️ Racing não frontier
 
@@ -103,6 +103,7 @@ Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as 
 | ✦ **GPT-6 Astra** | Não frontier | [Jogar](https://racing-gpt-6-astra.biel.dev.br/) | [GPT-6 Astra](./benchmarks/racing/runs/gpt-6-astra-v3.4/source/) |
 | ☀️ **GPT-6.1 Sol** | Não frontier | [Jogar](https://racing-gpt-6.1-sol.biel.dev.br/) | [GPT-6.1 Sol](./benchmarks/racing/runs/gpt-6.1-sol-v3.4/source/) |
 | ◈ **Gemini 4 Argon** | Não frontier | [Jogar](https://racing-gemini-4-argon.biel.dev.br/) | [Gemini 4 Argon](./benchmarks/racing/runs/gemini-4-argon-v3.4/source/) |
+| ⬡ **Gemini 4 Hydrogen (V3.4)** | Não frontier | [Jogar](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./benchmarks/racing/runs/gemini-4-hydrogen-v3.4/source/) |
 
 ## 🗂️ Outros projetos do Orbitarium
 
@@ -115,6 +116,8 @@ Execuções anteriores e referências fora da arena atual.
 | 🌙 **GPT-5.6 Luna** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/RUN-PROVENANCE.md) |
 | 𝕏 **Grok 4.6** | Desatualizado | [Abrir](https://grok-4-6-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/grok-4.6/frontier-v2/) |
 | ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/GEMINI-3.8-FLASH-PROVENANCE.md) |
+| ✦ **GPT-6 Astra** | Desatualizado | [Abrir](https://orbitarium-gpt-6-astra.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) |
+| ◆ **Fable 5.1** | Desatualizado | [Abrir](https://fable-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/fable/frontier-v2/) |
 
 ## O que é Frontier Models?
 
@@ -128,7 +131,7 @@ PROMPT → EXECUÇÃO DO MODELO → SNAPSHOT / FONTE FIXADA → EVIDÊNCIAS → 
 
 ## Benchmark 002 — Racing-bench
 
-[Prompt Racing V3.4](./benchmarks/racing/prompts/racing-v3.4/racing-v3.4.md) · [14 referências visuais](./benchmarks/racing/prompts/racing-v3.4/refs/) · [Projetos e código](./benchmarks/racing/README-PT-BR.md).
+[Prompt Racing V4.0](./benchmarks/racing/prompts/racing-v4/racing-v4.md) · [14 referências visuais](./benchmarks/racing/prompts/racing-v4/refs/) · [Projetos e código](./benchmarks/racing/README-PT-BR.md).
 
 Prompts anteriores: [V3.3](./benchmarks/racing/prompts/racing-v3.3.md), [V3.2](./benchmarks/racing/prompts/racing-v3.2.md), [V3.1](./benchmarks/racing/prompts/racing-v3.1.md) e [V2.6](./benchmarks/racing/prompts/racing-v2.6.md).
 

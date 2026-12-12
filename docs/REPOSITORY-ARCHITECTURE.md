@@ -49,7 +49,8 @@ Frontiers-Models/
       │  ├─ racing-v3.1.md  (historical, frozen)
       │  ├─ racing-v3.2.md  (historical, frozen; premium UI/UX)
       │  ├─ racing-v3.3.md  (historical, frozen; coastal city and beach art)
-      │  ├─ racing-v3.4/     (current prompt + 14 visual references)
+      │  ├─ racing-v3.4/     (historical prompt + 14 visual references)
+      │  ├─ racing-v4/       (current prompt + 14 visual references)
       │  ├─ racing-v3.1-attach.md
       │  ├─ racing-v3.2-attach.md
       │  └─ racing-v3.3-attach.md  (historical operational note)
@@ -93,7 +94,7 @@ Frontiers-Models/
           │  ├─ SOURCE-PROVENANCE.md
           │  ├─ SOURCE-FILES.json
           │  └─ source/
-          └─ gemini-4-hydrogen-v3.4/ (current; 319-file snapshot)
+          └─ gemini-4-hydrogen-v3.4/ (non-frontier; 319-file snapshot)
              ├─ SOURCE-PROVENANCE.md
              ├─ SOURCE-FILES.json
              └─ source/
@@ -105,7 +106,7 @@ A vendored run folder contains a self-contained copy of model-produced files fro
 
 ## Current references and history
 
-The Orbitarium-bench current arena contains GPT-6.1 Sol, GPT-6 Astra, Grok 4.7, Fable 5.1, Gemini 4 Argon, Fable 5.2 and GPT-6.3 Astra MAX. Historical and non-frontier runs remain discoverable. GPT-5.6 Sol V1 uses a different prompt and is kept outside the current reference hero.
+The Orbitarium-bench current arena contains GPT-6.1 Sol, Grok 4.7, Gemini 4 Argon, Fable 5.2 and GPT-6.3 Astra MAX. GPT-6 Astra and Fable 5.1 are outdated archived references. Historical and non-frontier runs remain discoverable. GPT-5.6 Sol V1 uses a different prompt and is kept outside the current reference hero.
 
 ## Provenance and future benchmarks
 
@@ -113,7 +114,7 @@ The Orbitarium-bench current arena contains GPT-6.1 Sol, GPT-6 Astra, Grok 4.7, 
 
 Add new benchmark directories under `benchmarks/`. Each should preserve its exact input, original output or pinned source, and verifiable provenance.
 
-Racing-bench V3.5 is the current input package, with 14 required visual references and six current Racing runs. The V3.4 race-first archive remains pinned: archived non-frontier **GPT-6.1 Sol (V3.4)** ([source](../benchmarks/racing/runs/gpt-6.1-sol-v3.4/source/), [owner-provided site](https://racing-gpt-6.1-sol.biel.dev.br/)), and the archived non-frontier **GPT-6 Astra (V3.4)** ([source archive](../benchmarks/racing/runs/gpt-6-astra-v3.4/source/), [owner-provided game URL](https://racing-gpt-6-astra.biel.dev.br/), HTTP 404 on 2026-11-05), and **Opus 5.5 (V3.4)** ([source archive](../benchmarks/racing/runs/opus-5.5-v3.4/source/), [owner-provided game URL](https://racing-opus-5.5.biel.dev.br/), HTTP 404 on 2026-11-05). Gemini's 188 Git-tracked files, Sol's 104 files, and Astra's 1,183 files and Opus 5.5's 2,100 files are archived separately with SHA-256 checksums at pinned commits (Gemini's external LFS video is not bundled). Opus 5.5's upstream report says its automated tests passed and 134.9 FPS High on RTX 3070 Ti, but the RTX 3060 and integrated-GPU targets were not measured. Astra's upstream report says 33/34 checks passed but the overall benchmark failed the High preset FPS target and visual gates P2–P4 were not demonstrated. Current-run membership does not imply benchmark acceptance. GPT-6.2 Astra (V3.4.1) is separately archived with 2,394 tracked files and owner-reported quota usage. The Gemini site responded HTTP 200 on 2026-11-02; gameplay was not independently verified. V3.3 is a preserved frozen historical specification with complete premium UI/UX (G12), high-quality coastal-city and beach environmental art (G13), 10 dedicated W01–W10 world-art inspections, and 38+ screenshot requirements. V3.2 and V3.1 prompts and attachments remain intact for archival reproduction. The three prior V2.6 projects are legacy/archived with retired public-game links omitted from the index; their exact source trees, SHA-256 manifests and Git-history bundles remain unchanged. The Orbitarium/Solar System archive and its existing paths remain unchanged.
+Racing-bench V4.0 is the current input package, with 14 required visual references and seven current Racing runs. GPT-6.2 Astra V3.4.1 is superseded; Gemini 4 Hydrogen V3.4 is non-frontier. The V3.4 race-first archive remains pinned: archived non-frontier **GPT-6.1 Sol (V3.4)** ([source](../benchmarks/racing/runs/gpt-6.1-sol-v3.4/source/), [owner-provided site](https://racing-gpt-6.1-sol.biel.dev.br/)), and the archived non-frontier **GPT-6 Astra (V3.4)** ([source archive](../benchmarks/racing/runs/gpt-6-astra-v3.4/source/), [owner-provided game URL](https://racing-gpt-6-astra.biel.dev.br/), HTTP 404 on 2026-11-05), and **Opus 5.5 (V3.4)** ([source archive](../benchmarks/racing/runs/opus-5.5-v3.4/source/), [owner-provided game URL](https://racing-opus-5.5.biel.dev.br/), HTTP 404 on 2026-11-05). Gemini's 188 Git-tracked files, Sol's 104 files, and Astra's 1,183 files and Opus 5.5's 2,100 files are archived separately with SHA-256 checksums at pinned commits (Gemini's external LFS video is not bundled). Opus 5.5's upstream report says its automated tests passed and 134.9 FPS High on RTX 3070 Ti, but the RTX 3060 and integrated-GPU targets were not measured. Astra's upstream report says 33/34 checks passed but the overall benchmark failed the High preset FPS target and visual gates P2–P4 were not demonstrated. Current-run membership does not imply benchmark acceptance. GPT-6.2 Astra (V3.4.1) is separately archived with 2,394 tracked files and owner-reported quota usage. The Gemini site responded HTTP 200 on 2026-11-02; gameplay was not independently verified. V3.3 is a preserved frozen historical specification with complete premium UI/UX (G12), high-quality coastal-city and beach environmental art (G13), 10 dedicated W01–W10 world-art inspections, and 38+ screenshot requirements. V3.2 and V3.1 prompts and attachments remain intact for archival reproduction. The three prior V2.6 projects are legacy/archived with retired public-game links omitted from the index; their exact source trees, SHA-256 manifests and Git-history bundles remain unchanged. The Orbitarium/Solar System archive and its existing paths remain unchanged.
 
 Gemini 4 Argon Racing V3.4 is non-frontier: [play](https://racing-gemini-4-argon.biel.dev.br/), [complete local source](../benchmarks/racing/runs/gemini-4-argon-v3.4/source/), [SHA-256 provenance](../benchmarks/racing/runs/gemini-4-argon-v3.4/SOURCE-PROVENANCE.md). The original source repository URL is intentionally not referenced. This run adds 450 Git-tracked blobs while its original prompt delivery and gameplay acceptance remain unverified. The [version-independent operational companion](../benchmarks/racing/EXECUTION-ADDENDUM.md) consists solely of the three owner-provided paragraphs; no copy of its former contents is retained.
 
@@ -121,6 +122,6 @@ Sonnet 5.5 is the fifth current Racing V3.4 entry, distinct from Opus 5.5. [Play
 
 The [Gemini 3.8 Flash Racing V3.4 snapshot](../benchmarks/racing/runs/gemini-3.8-v3.4/source/) is now classified as **Non-frontier**, not a current Racing run. The original archived source, SHA-256 manifest, provenance, prompt association, and [live game URL](https://racing-gemini-3.8-flash.biel.dev.br/) are retained unchanged; only the current-arena membership and discovery classification changed.
 
-Gemini 4 Hydrogen is the sixth current Racing V3.4 run: [source](../benchmarks/racing/runs/gemini-4-hydrogen-v3.4/source/), [SHA-256 manifest](../benchmarks/racing/runs/gemini-4-hydrogen-v3.4/SOURCE-FILES.json), and [provenance](../benchmarks/racing/runs/gemini-4-hydrogen-v3.4/SOURCE-PROVENANCE.md). All 319 tracked files (379,164,707 bytes), including local assets and verification media, are preserved exactly at pinned commit dd66f11572. No owner-designated live-game URL or independent acceptance verification is claimed.
+Gemini 4 Hydrogen is an archived non-frontier Racing V3.4 run: [source](../benchmarks/racing/runs/gemini-4-hydrogen-v3.4/source/), [SHA-256 manifest](../benchmarks/racing/runs/gemini-4-hydrogen-v3.4/SOURCE-FILES.json), and [provenance](../benchmarks/racing/runs/gemini-4-hydrogen-v3.4/SOURCE-PROVENANCE.md). All 319 tracked files (379,164,707 bytes), including local assets and verification media, are preserved exactly at pinned commit dd66f11572. No owner-designated live-game URL or independent acceptance verification is claimed.
 
 GPT-6.2 Sol and Gemini 4 Neon are separate V3.5 runs with 553 and 319 tracked files respectively. Owner-provided game URLs: [Sol](https://racing-gpt-6.2-sol.biel.dev.br/) and [Neon](https://racing-gemini-4-neon.biel.dev.br/); reachability has not been independently verified. Execution resource measurements are recorded in the Racing execution metrics. Earlier run associations and Orbitarium remain unchanged.

@@ -38,7 +38,11 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
       assert.ok(!registry.current_arena.includes(run.id));
       assert.equal(run.display_status, 'superseded-archived-source-site-owner-provided');
       assert.equal(run.source_repository, null);
-      assert.equal(run.source_file_count, 487);
+      assert.equal(run.source_file_count, run.id === 'gpt-astra-6.2-v3.4.1' ? 2394 : 487);
+      if (run.id === 'gpt-astra-6.2-v3.4.1') {
+        assert.equal(run.live_url, 'https://racing-gpt-6.2-astra.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
+      }
       assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       assert.ok(run.manifest && run.provenance);
     } else if (registry.non_frontier_runs.includes(run.id)) {
@@ -63,6 +67,15 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.site_url,run.live_url);
         assert.equal(run.source_file_count,run.id==='gpt-6.1-sol-v3.4'?104:450);
         assert.equal(run.archival_status,'complete-tracked-git-snapshot-no-history-bundle');
+      } else if (run.id === 'gemini-4-hydrogen-v3.4') {
+        assert.equal(run.model, 'Gemini 4 Hydrogen');
+        assert.equal(run.live_url, 'https://racing-gemini-4-hydrogen.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
+        assert.equal(run.source_repository, null);
+        assert.equal(run.source_commit, 'dd66f1157269126af067faacef0e7f1725d3c7d6');
+        assert.equal(run.source_file_count, 319);
+        assert.equal(run.source_bytes, 379164707);
+        assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       } else {
         assert.equal(run.id, 'sonnet-5.5-v3.4');
         assert.equal(run.display_status, 'non-frontier-archived-source-site-owner-provided');
@@ -97,7 +110,7 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle');
       } else if (run.id === 'fable-5.2-v4') {
         assert.equal(run.model, 'Fable 5.2');
-        assert.equal(run.display_label, 'Fable 5.2 (V4.0)');
+        assert.equal(run.display_label, 'Fable 5.2');
         assert.equal(run.source_repository, null);
         assert.equal(run.source_commit, '1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2');
         assert.equal(run.source_tree, '662105ef13b8471d2b768b2899a46031f7a3a531');
@@ -108,15 +121,6 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.reported_verification.checks_passed, 77);
         assert.equal(run.reported_verification.checks_total, 77);
         assert.equal(run.reported_verification.independent_reproduction, false);
-        assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
-      } else if (run.id === 'gemini-4-hydrogen-v3.4') {
-        assert.equal(run.model, 'Gemini 4 Hydrogen');
-        assert.equal(run.live_url, 'https://racing-gemini-4-hydrogen.biel.dev.br/');
-        assert.equal(run.site_url, run.live_url);
-        assert.equal(run.source_repository, null);
-        assert.equal(run.source_commit, 'dd66f1157269126af067faacef0e7f1725d3c7d6');
-        assert.equal(run.source_file_count, 319);
-        assert.equal(run.source_bytes, 379164707);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       } else if (['gpt-6.2-sol-v3.5','gemini-4-neon-v3.5'].includes(run.id)) {
         const url=run.id==='gpt-6.2-sol-v3.5'?'https://racing-gpt-6.2-sol.biel.dev.br/':'https://racing-gemini-4-neon.biel.dev.br/';
@@ -255,7 +259,7 @@ test('Racing V3.4 prompt and 14 reference assets are present and pinned', () => 
   const refDir=resolve(root,'benchmarks/racing',p.reference_directory);
   assert.ok(existsSync(refDir));
   assert.equal(readdirSync(refDir).filter(x=>x.endsWith('.jpg')).length,14);
-  assert.deepEqual(registry.current_arena,['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v4', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
+  assert.deepEqual(registry.current_arena,['opus-5.5-v3.4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
 });
 
 test('Racing V3.4.1 candidate pins continuous urban/forest density without rewriting V3.4', () => {

@@ -20,41 +20,19 @@ const racingRuns = racing.current_arena.map(id => {
   return run;
 });
 const currentRunCount = racingRuns.length + orbitRuns.length;
-if (orbitRuns.length !== 7 || new Set(orbitRuns.map(run => run.id)).size !== 7 ||
-    !orbitRuns.some(run => run.model === 'Gemini 4 Argon') ||
-    orbitRuns.some(run => run.model === 'Gemini 3.8 Flash') ||
-    racingRuns.length !== 9 ||
-    racingRuns[0].id !== 'gpt-astra-6.2-v3.4.1' ||
-    racingRuns[0].live_url !== 'https://racing-gpt-6.2-astra.biel.dev.br/' ||
-    racingRuns[0].site_url !== 'https://racing-gpt-6.2-astra.biel.dev.br/' ||
-    racingRuns[1].id !== 'opus-5.5-v3.4' ||
-    racingRuns[1].live_url !== 'https://racing-opus-5.5.biel.dev.br/' ||
-    racingRuns[1].site_url !== 'https://racing-opus-5.5.biel.dev.br/' ||
-    racingRuns[2].id !== 'fable-5.2-v4' ||
-    racingRuns[2].display_label !== 'Fable 5.2 (V4.0)' ||
-    racingRuns[2].live_url !== null ||
-    racingRuns[2].site_url !== null ||
-    racingRuns[3].id !== 'gemini-4-hydrogen-v3.4' ||
-    racingRuns[3].live_url !== 'https://racing-gemini-4-hydrogen.biel.dev.br/' ||
-    racingRuns[3].site_url !== 'https://racing-gemini-4-hydrogen.biel.dev.br/' ||
-    racingRuns[4].id !== 'gpt-6.2-sol-v3.5' ||
-    racingRuns[5].id !== 'gemini-4-neon-v3.5' ||
-    racingRuns[6].id !== 'kimi-k3.1-pro-v4' ||
-    racingRuns[7].id !== 'gpt-6.3-astra-persistent-v4' ||
-    racingRuns[8].id !== 'gpt-6.3-astra-max-v4' ||
-    racing.non_frontier_runs?.length !== 5 ||
-    racing.non_frontier_runs[0] !== 'gemini-3.8-v3.4' ||
-    racing.non_frontier_runs[1] !== 'sonnet-5.5-v3.4' ||
-    racing.non_frontier_runs[2] !== 'gpt-6-astra-v3.4' ||
-    racing.non_frontier_runs[3] !== 'gpt-6.1-sol-v3.4' ||
-    racing.non_frontier_runs[4] !== 'gemini-4-argon-v3.4' ||
-    racingRuns.some(run => racing.non_frontier_runs.includes(run.id)) ||
+const expectedRacing = ['opus-5.5-v3.4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'];
+const expectedOrbitarium = ['gpt-6.1-sol-source', 'grok-4.7-solar-source', 'gemini-4-argon-source', 'fable-5.2-source', 'gpt-6.3-astra-max-source'];
+if (JSON.stringify(racing.current_arena) !== JSON.stringify(expectedRacing) ||
+    JSON.stringify(orbitarium.current_arena) !== JSON.stringify(expectedOrbitarium) ||
     racing.current_prompt !== 'racing-v4' ||
-    racing.legacy_runs.length !== 3 || racing.legacy_runs.some(id => racing.current_arena.includes(id)) ||
-    orbitRuns.some(run => ['fable-5.2-source', 'gpt-6.3-astra-max-source'].includes(run.id) ? (run.live_url !== null && !run.live_url?.startsWith('https://')) : !run.live_url?.startsWith('https://')) ||
+    racing.legacy_runs.length !== 3 ||
     racingRuns.some(run => !run.display_status.startsWith('current-') ||
+      [...racing.legacy_runs, ...racing.superseded_runs, ...racing.non_frontier_runs].includes(run.id) ||
+      (run.live_url !== null && !run.live_url?.startsWith('https://')) ||
+      run.live_url !== run.site_url) ||
+    orbitRuns.some(run => orbitarium.non_frontier_or_outdated.includes(run.id) ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')))) {
-  throw new Error('Hero expects nine current Racing sources and seven current Orbitarium references; supplied game URLs must be valid');
+  throw new Error('Hero expects seven current Racing runs and five current Orbitarium references');
 }
 
 const escape = value => String(value).replaceAll('&', '&amp;')
@@ -65,19 +43,19 @@ function badge({ run, x, y, width, accent, benchmark }) {
     <rect x="${x}" y="${y}" width="${width}" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="${x + 1}" y="${y + 1}" width="4" height="54" rx="2" fill="${accent}"/>
     <circle cx="${x + 20}" cy="${y + 28}" r="4" fill="${accent}"/>
-    <text x="${x + 36}" y="${y + 34}" font-size="${run.model.length > 21 ? 13 : width < 200 ? 14 : 18}" font-weight="650" fill="#eef6ff">${escape(run.model)}</text>
+    <text x="${x + 36}" y="${y + 34}" font-size="${(run.display_label || run.model).length > 21 ? 13 : width < 200 ? 14 : 18}" font-weight="650" fill="#eef6ff">${escape(run.display_label || run.model)}</text>
   </g>`;
 }
 
 const racingBadges = racingRuns.map((run, i) => {
   const row = i < 3 ? 0 : i < 6 ? 1 : 2;
   const col = row === 0 ? i : row === 1 ? i - 3 : i - 6;
-  return badge({ run, x: 650 + col * 239, y: [153, 211, 269][row], width: 225,
+  return badge({ run, x: row === 2 ? 889 : 650 + col * 239, y: [153, 211, 269][row], width: 225,
     accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff', '#c8b6ff', '#ffcf91'][i], benchmark: 'racing' });
 }).join('\n    ');
 const orbitBadges = orbitRuns.map((run, i) =>
-  badge({ run, x: i < 4 ? 630 + i * 186 : 723 + (i - 4) * 186, y: i < 4 ? 455 : 517,
-    width: 172, accent: ['#facc6b', '#aaa7ff', '#d2a2ff', '#72dfbd', '#83caff', '#f4a1ed', '#ffcf91'][i], benchmark: 'orbitarium' })
+  badge({ run, x: i < 3 ? 650 + i * 239 : 769.5 + (i - 3) * 239, y: i < 3 ? 455 : 517,
+    width: 225, accent: ['#facc6b', '#aaa7ff', '#d2a2ff', '#72dfbd', '#83caff', '#f4a1ed', '#ffcf91'][i], benchmark: 'orbitarium' })
 ).join('\n    ');
 
 const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 650" role="img" aria-labelledby="title desc">

@@ -31,7 +31,7 @@ test('Astra Persistent usage distinguishes cache, reasoning, elapsed time and qu
  assert.equal(m.quota_readings.net_consumption_percent,null);
  for(const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']){
   const s=readFileSync(p,'utf8');
-  const row=s.split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra Persistent (V4.0)**'));
+  const row=s.split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra Persistent**'));
   assert.match(row,/70[.,]16.*8h 15/);
   assert.ok(row.includes(id+'/source/'));
  }

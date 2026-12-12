@@ -9,7 +9,7 @@ const git=(...args)=>execFileSync('git',args,{encoding:'utf8'});
 test('Fable 5.2 Orbitarium preserves the exact 1,479-file source and prior Fable run',()=>{
  const r=catalog.runs.find(r=>r.id===id);
  assert.ok(r && catalog.current_arena.includes(id));
- assert.ok(catalog.current_arena.includes('fable-5.1-frontier-v2'));
+ assert.ok(catalog.non_frontier_or_outdated.includes('fable-5.1-frontier-v2') && !catalog.current_arena.includes('fable-5.1-frontier-v2'));
  assert.equal(r.prompt,null);
  assert.equal(r.live_url,null);
  const m=JSON.parse(readFileSync(base+r.manifest,'utf8'));

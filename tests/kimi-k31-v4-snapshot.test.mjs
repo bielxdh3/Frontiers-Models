@@ -14,7 +14,7 @@ test('Kimi K3.1 Pro V4 is a current frontier Racing run with exact archived tree
   assert.ok(registry.current_arena.includes(run.id));
   assert.equal(registry.current_prompt, 'racing-v4');
   assert.equal(run.model, 'Kimi K3.1 Pro');
-  assert.equal(run.display_label, 'Kimi K3.1 Pro (V4.0)');
+  assert.equal(run.display_label, 'Kimi K3.1 Pro');
   assert.equal(run.source_repository, null);
   assert.equal(run.source_commit, '9bf6c93c9ad6bd1b3819dc408ffcba5b43674561');
   assert.equal(run.source_tree, '0d707e213d401f307f3c1bae15bd68a61ed1e123');
@@ -44,7 +44,7 @@ test('showcase links the archived Kimi source and owner-provided live site', () 
   assert.equal(run.execution_integrity, 'owner-reported-compromised');
   for (const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']) {
     const s = readFileSync(p,'utf8');
-    const row = s.split('\n').find(l => l.startsWith('|') && l.includes('**Kimi K3.1 Pro (V4.0)**'));
+    const row = s.split('\n').find(l => l.startsWith('|') && l.includes('**Kimi K3.1 Pro**'));
     assert.ok(row, p);
     assert.match(row, /kimi-k3\.1-pro-v4\/source\//);
     assert.ok(row.includes('](' + run.live_url + ')'), p);

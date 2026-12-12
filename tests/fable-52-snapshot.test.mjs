@@ -34,13 +34,13 @@ test('Fable 5.2 V4.0 is current and V3.4.1 remains archived as superseded', () =
   assert.ok(v4, 'V4.0 registry entry exists');
   assert.ok(v341, 'V3.4.1 registry entry remains');
   assert.deepEqual(registry.current_arena, [
-    'gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v4',
-    'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5',
+    'opus-5.5-v3.4', 'fable-5.2-v4',
+    'gpt-6.2-sol-v3.5',
     'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'
   ]);
-  assert.deepEqual(registry.superseded_runs, ['fable-5.2-v3.4.1']);
+  assert.deepEqual(registry.superseded_runs, ['fable-5.2-v3.4.1', 'gpt-astra-6.2-v3.4.1']);
   assert.ok(!registry.current_arena.includes(v341.id));
-  assert.equal(v4.display_label, 'Fable 5.2 (V4.0)');
+  assert.equal(v4.display_label, 'Fable 5.2');
   assert.equal(v4.source_repository, null);
   assert.equal(v4.source_branch, 'main');
   assert.equal(v4.source_commit, '1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2');
@@ -114,7 +114,7 @@ test('catalog, READMEs and SVG promote V4.0 and keep V3.4.1 only as superseded',
     const current = content.slice(start, end);
     const currentSource = file.startsWith('benchmarks/racing/') ? './runs/fable-5.2-v4/source/' : './benchmarks/racing/runs/fable-5.2-v4/source/';
     const oldSource = file.startsWith('benchmarks/racing/') ? './runs/fable-5.2-v3.4.1/source/' : './benchmarks/racing/runs/fable-5.2-v3.4.1/source/';
-    assert.ok(current.includes('[Fable 5.2 (V4.0)](' + currentSource + ')'), file + ': V4.0 current link');
+    assert.ok(current.includes('[Fable 5.2](' + currentSource + ')'), file + ': V4.0 current link');
     assert.ok(!current.includes('Fable 5.2 (V3.4.1)'), file + ': old version not current');
     const supersededHeading = file.endsWith('README-PT-BR.md') ? '## Racing substitu' : '## Superseded Racing';
     const supersededStart = content.indexOf(supersededHeading);

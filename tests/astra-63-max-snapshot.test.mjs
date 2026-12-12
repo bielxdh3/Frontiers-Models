@@ -39,7 +39,7 @@ test('Astra MAX exact consumption and quota observations remain distinct',()=>{
  assert.equal(m.quota_readings.weekly_delta_percentage_points,4);
  assert.equal(m.last_call.input+m.last_call.output,m.last_call.total);
  for(const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']){
-  const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra MAX (V4.0)**'));
+  const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra MAX**'));
   assert.match(row,/12[.,]77.*43m/);
   assert.ok(row.includes(id+'/source/'));
  }

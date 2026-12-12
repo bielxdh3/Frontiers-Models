@@ -39,7 +39,7 @@ test('legacy archive paths and exact prompt integrity remain unchanged', () => {
 test('Racing current section excludes Gemini 3.8 while its archive remains discoverable', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
-    const first = s.indexOf('### Racing-bench V3.4');
+    const first = s.indexOf('### Racing-bench V4.0');
     const second = s.indexOf('### Orbitarium-bench — ');
     assert.ok(first >= 0 && first < second);
     const section = s.slice(first, second);
@@ -60,12 +60,12 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
     assert.doesNotMatch(section, /HTTP 404|Source — archived here|Código — arquivado aqui|Source — gemini-3\.8/);
     assert.doesNotMatch(section, /33\/34/, 'QA annotations belong in run reports, not README');
     assert.doesNotMatch(section, /https:\/\/racing-gemini-3\.8-flash-old\.biel/);
-    for (const name of ['GPT-6.2 Sol', 'GPT-6.2 Astra', 'Opus 5.5', 'Fable 5.2 (V4.0)']) assert.ok(section.includes(name));
+    for (const name of ['GPT-6.2 Sol', 'Opus 5.5', 'Fable 5.2']) assert.ok(section.includes(name));
     assert.ok(s.indexOf('## Benchmark 002 — Racing-bench') < s.indexOf('## Benchmark 001 — Orbitarium-bench'));
   }
 });
 
-test('all five existing Orbitarium sites remain displayed and both new runs have local sources', () => {
+test('all three existing current Orbitarium sites remain displayed and both new runs have local sources', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
     const a = s.indexOf('### Orbitarium-bench — ');

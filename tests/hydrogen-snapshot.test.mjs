@@ -26,7 +26,7 @@ function walk(dir, prefix = '') {
 
 test('Gemini 4 Hydrogen V3.4: complete 319-file, byte-exact upstream source snapshot', () => {
   const run = catalog.runs.find(item => item.id === id);
-  assert.ok(run && catalog.current_arena.includes(id));
+  assert.ok(run && catalog.non_frontier_runs.includes(id) && !catalog.current_arena.includes(id));
   assert.equal(run.model, 'Gemini 4 Hydrogen');
   assert.equal(run.live_url, 'https://racing-gemini-4-hydrogen.biel.dev.br/');
   assert.equal(run.site_url, run.live_url);

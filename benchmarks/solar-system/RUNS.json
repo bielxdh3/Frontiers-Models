@@ -48,12 +48,12 @@
     {
       "id": "gpt-6-astra-max-frontier-v2",
       "model": "GPT-6 Astra",
-      "role": "frontier-run",
+      "role": "outdated-frontier-run",
       "source_commit": "fca2ef51b43dc1c7a91050fca3476dc6fbf7d3f5",
       "prompt": "prompts/frontier-v2.md",
       "target_path": "runs/gpt-6-astra-max/frontier-v2",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://orbitarium-gpt-6-astra.biel.dev.br",
       "notes": "Uses the exact shared Frontier V2 prompt archived and SHA-256 verified in this benchmark.",
       "legacy_source_repository": "bielxdh3/GPT6-ASTRA-MAX-SOLAR-SYSTEM",
@@ -106,12 +106,12 @@
     {
       "id": "fable-5.1-frontier-v2",
       "model": "Fable 5.1",
-      "role": "frontier-run",
+      "role": "outdated-frontier-run",
       "source_commit": "7e079669e41b633057dd3dc9ae2cdeca4a4d17fb",
       "prompt": "prompts/frontier-v2.md",
       "target_path": "runs/fable/frontier-v2",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://fable-solar-system.vercel.app",
       "notes": "Fable 5.1 uses the exact shared Frontier V2 prompt archived and SHA-256 verified in this benchmark.",
       "legacy_source_repository": "JouberthAlves/fable-solar-system",
@@ -274,9 +274,7 @@
   ],
   "current_arena": [
     "gpt-6.1-sol-source",
-    "gpt-6-astra-max-frontier-v2",
     "grok-4.7-solar-source",
-    "fable-5.1-frontier-v2",
     "gemini-4-argon-source",
     "fable-5.2-source",
     "gpt-6.3-astra-max-source"
@@ -287,6 +285,8 @@
     "gpt-5.6-sun-max-frontier-v2",
     "gpt-5.6-luna-max-orbitario",
     "grok-4.6-frontier-v2",
-    "gemini-3.8-flash-high-frontier-v2"
+    "gemini-3.8-flash-high-frontier-v2",
+    "gpt-6-astra-max-frontier-v2",
+    "fable-5.1-frontier-v2"
   ]
 }
