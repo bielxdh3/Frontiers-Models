@@ -46,8 +46,9 @@ test('Fable 5.2 V4.0 is current and V3.4.1 remains archived as superseded', () =
   assert.equal(v4.source_commit, '1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2');
   assert.equal(v4.source_tree, '662105ef13b8471d2b768b2899a46031f7a3a531');
   assert.equal(v4.prompt, 'prompts/racing-v4/racing-v4.md');
-  assert.equal(v4.live_url, null);
-  assert.equal(v4.site_url, null);
+  assert.equal(v4.live_url, 'https://racing-fable-5.2-v4.biel.dev.br/');
+  assert.equal(v4.site_url, v4.live_url);
+  assert.equal(v4.site_status, 'owner-provided-url-reachability-not-independently-verified');
   assert.equal(v4.archive_path, 'runs/fable-5.2-v4/source');
   assert.equal(v4.source_file_count, 604);
   assert.equal(v4.source_bytes, 409522860);
