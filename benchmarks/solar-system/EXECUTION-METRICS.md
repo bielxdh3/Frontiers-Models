@@ -42,6 +42,21 @@ Owner-supplied final cost-state and JSONL summary for Claude Code 2.1.346, sessi
 
 Owner-supplied Codex log summary, session Create solar system observatory, GPT-6.3 Astra MAX. The subsequent Luna XHigh publication task is excluded from the main consumption and duration. Cache and reasoning are included, not counted twice. Quota changes were observed during the Astra execution and may include concurrent sessions; they are not exact isolated charges. No monetary cost or generation TPS inferred.
 
+### GPT-6.3 Astra Persistent
+
+| Measurement | Owner-reported value |
+| --- | ---: |
+| Total tokens | 146,393,913 |
+| Input including cache | 146,079,743 |
+| Uncached input | 1,236,479 |
+| Cache read | 144,843,264 |
+| Cache write | 0 |
+| Output | 314,170 |
+| Execution duration | Not provided |
+| Estimated cost | Not provided |
+
+Owner-reported Astra Persistent token summary. Input including cache equals uncached input plus cache read; total equals input including cache plus output. Duration and monetary cost were not supplied and are not inferred.
+
 ## Português
 
 **Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
@@ -83,3 +98,18 @@ Resumo do cost-state final e JSONL do Claude Code 2.1.346 fornecido pelo mantene
 | Cota equivalente Plus semanal | ~10% |
 
 Resumo dos logs do Codex fornecido pelo mantenedor, sessão Create solar system observatory, GPT-6.3 Astra MAX. A publicação posterior pelo Luna XHigh foi excluída do consumo e da duração principais. Cache e reasoning não são somados novamente. As variações de cota foram observadas durante a execução do Astra e podem incluir sessões simultâneas; não representam cobrança isolada exata. Não se infere custo monetário nem TPS de geração.
+
+### GPT-6.3 Astra Persistent
+
+| Medida | Valor informado pelo mantenedor |
+| --- | ---: |
+| Total de tokens | 146.393.913 |
+| Entrada incluindo cache | 146.079.743 |
+| Entrada sem cache | 1.236.479 |
+| Leitura de cache | 144.843.264 |
+| Gravação de cache | 0 |
+| Saída | 314.170 |
+| Duração da execução | Não informada |
+| Custo estimado | Não informado |
+
+Resumo de tokens do GPT-6.3 Astra Persistent informado pelo mantenedor. A entrada incluindo cache corresponde à entrada sem cache somada à leitura do cache; o total corresponde à entrada incluindo cache somada à saída. A duração e o custo monetário não foram fornecidos e não foram inferidos.

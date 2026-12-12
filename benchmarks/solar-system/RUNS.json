@@ -272,6 +272,39 @@
         "details": "EXECUTION-METRICS.md"
       },
       "site_status": "owner-provided-url-reachability-not-independently-verified"
+    },
+    {
+      "id": "gpt-6.3-astra-persistent-source",
+      "model": "GPT-6.3 Astra Persistent",
+      "role": "frontier-reference",
+      "source_commit": "0c94995ee3cff6adfaee38c4cbd5153ad10e6128",
+      "source_tree": "cf6b3ee37136039b398af5d764f180d847fba2e7",
+      "prompt": null,
+      "target_path": "runs/gpt-6.3-astra-persistent/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": null,
+      "notes": "Application source, existing production build, package files, and automated tests archived. The standalone Observatorio.html export could not be transferred because the GitHub connector closed the response for this 12 MB file; .workspace/, node_modules/, and verification/ are excluded. Exact generating prompt not independently established.",
+      "archive_status": "self-contained",
+      "source_file_count": 218,
+      "source_bytes": 16217168,
+      "manifest": "runs/gpt-6.3-astra-persistent/SOURCE-FILES.json",
+      "provenance": "runs/gpt-6.3-astra-persistent/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "GPT-6.3 Astra Persistent execution only",
+        "source": "owner-supplied token summary",
+        "tokens": {
+          "input_uncached": 1236479,
+          "cache_read": 144843264,
+          "cache_write": 0,
+          "output": 314170,
+          "total": 146393913
+        },
+        "input_total_including_cache": 146079743,
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "no-live-url-provided"
     }
   ],
   "current_arena": [

@@ -1,0 +1,114 @@
+{
+  "callisto": {
+    "source": "https://science.nasa.gov/resource/callisto-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/c/Callisto_1_4821.glb",
+    "width": 2048,
+    "height": 1024,
+    "format": "png"
+  },
+  "ganymede": {
+    "source": "https://science.nasa.gov/resource/ganymede-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/g/Ganymede_1_5268.glb",
+    "width": 2048,
+    "height": 1024,
+    "format": "png"
+  },
+  "io": {
+    "source": "https://science.nasa.gov/resource/io-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/i/Io_1_3643.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  },
+  "titan": {
+    "source": "https://science.nasa.gov/resource/titan-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/Titan_1_5150.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  },
+  "europa": {
+    "source": "https://science.nasa.gov/resource/europa-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/e/Europa_1_3138.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  },
+  "triton": {
+    "source": "https://science.nasa.gov/resource/triton-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/Triton_1_2707.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  },
+  "charon": {
+    "source": "https://science.nasa.gov/resource/charon-3d-model/",
+    "file": "https://science.nasa.gov/wp-content/uploads/2023/09/Charon_1_2.glb",
+    "width": 1264,
+    "height": 632,
+    "format": "png"
+  },
+  "ceres": {
+    "source": "https://science.nasa.gov/resource/ceres-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/c/Ceres_1_1000.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  },
+  "miranda": {
+    "source": "https://science.nasa.gov/resource/miranda-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/m/Miranda_1_472.glb",
+    "width": 1024,
+    "height": 512,
+    "format": "png"
+  },
+  "vesta": {
+    "source": "https://science.nasa.gov/resource/vesta-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/v/Vesta_1_100.glb",
+    "width": 2048,
+    "height": 1024,
+    "format": "png"
+  },
+  "ariel": {
+    "source": "https://science.nasa.gov/resource/ariel-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Ariel_1_1158.glb",
+    "width": 2048,
+    "height": 1024,
+    "format": "png"
+  },
+  "umbriel": {
+    "source": "https://science.nasa.gov/resource/umbriel-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/u/Umbriel_1_1169.glb",
+    "width": 1024,
+    "height": 512,
+    "format": "png"
+  },
+  "titania": {
+    "source": "https://science.nasa.gov/resource/titania-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/Titania_1_1577.glb",
+    "width": 2048,
+    "height": 1024,
+    "format": "png"
+  },
+  "oberon": {
+    "source": "https://science.nasa.gov/resource/oberon-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/o/Oberon_1_1523.glb",
+    "width": 2048,
+    "height": 1024,
+    "format": "png"
+  },
+  "pluto": {
+    "source": "https://science.nasa.gov/resource/pluto-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/l/Pluto_1_2374.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  },
+  "enceladus": {
+    "source": "https://science.nasa.gov/resource/enceladus-3d-model/",
+    "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/e/Enceladus_1_504.glb",
+    "width": 4096,
+    "height": 2048,
+    "format": "png"
+  }
+}

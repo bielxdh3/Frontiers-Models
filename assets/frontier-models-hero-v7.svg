@@ -38,10 +38,10 @@
     <text x="66" y="313" font-size="88" font-weight="800" letter-spacing="-4" fill="#f1f6fd">MODELS</text>
     <rect x="73" y="345" width="108" height="5" rx="2.5" fill="#ffb76b"/>
     <rect x="181" y="345" width="116" height="5" rx="2.5" fill="#85e4eb"/>
-    <g data-role="current-run-count" aria-label="12 featured runs: 7 Racing and 5 Orbitarium">
-      <text x="69" y="448" font-size="68" font-weight="800" letter-spacing="-2" fill="#f1f6fd">12</text>
+    <g data-role="current-run-count" aria-label="13 featured runs: 7 Racing and 6 Orbitarium">
+      <text x="69" y="448" font-size="68" font-weight="800" letter-spacing="-2" fill="#f1f6fd">13</text>
       <text x="188" y="412" font-size="21" font-weight="700" fill="#b7cbe1">FEATURED RUNS</text>
-      <text x="188" y="442" font-size="17" font-weight="600" fill="#85e4eb">7 Racing · 5 Orbitarium</text>
+      <text x="188" y="442" font-size="17" font-weight="600" fill="#85e4eb">7 Racing · 6 Orbitarium</text>
     </g>
     <g data-benchmark="racing">
       <rect x="613" y="51" width="775" height="280" rx="22" fill="url(#race)" stroke="#7d5565" stroke-opacity=".8"/>
