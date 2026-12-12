@@ -19,14 +19,14 @@ test('hero presents two benchmarks and one accurate featured-run total without a
   assert.doesNotMatch(svg, /BENCHMARK 002|BENCHMARK 001|GAMEPLAY ENGINEERING|PRODUCT &amp; SIMULATION|data-role="collection-counts"|HISTORICAL \/ NON-FRONTIER/);
   const featuredRacing = racing.current_arena;
   const count = featuredRacing.length + orbit.current_arena.length;
-  assert.equal(count, 14);
+  assert.equal(count, 15);
   assert.match(svg, /data-role="current-run-count"/);
   assert.match(svg, new RegExp('>' + String(count).padStart(2, '0') + '<\\/text>'));
   assert.match(svg, new RegExp('>' + featuredRacing.length + ' Racing · ' + orbit.current_arena.length + ' Orbitarium<\\/text>'));
   assert.match(svg, /FEATURED RUNS<\/text>/);
-  assert.match(svg, /aria-label="14 featured runs: 9 Racing and 5 Orbitarium"/);
-  assert.match(readFileSync(resolve(root, 'README.md'), 'utf8'), /current%20runs-14-DB2777/);
-  assert.match(readFileSync(resolve(root, 'README-PT-BR.md'), 'utf8'), /atuais-14-DB2777/);
+  assert.match(svg, /aria-label="15 featured runs: 9 Racing and 6 Orbitarium"/);
+  assert.match(readFileSync(resolve(root, 'README.md'), 'utf8'), /current%20runs-15-DB2777/);
+  assert.match(readFileSync(resolve(root, 'README-PT-BR.md'), 'utf8'), /atuais-15-DB2777/);
   assert.match(svg, />FRONTIER<\/text>/);
   assert.match(svg, />MODELS<\/text>/);
   assert.doesNotMatch(svg, /data-role="orbit"|data-role="planet"|data-role="sun"|<ellipse\b/);
@@ -51,9 +51,9 @@ test('Racing first: nine current runs exclude the non-frontier Racing Astra', ()
   assert.match(svg, />Racing-bench<\/text>/);
 });
 
-test('Orbitarium second: all five current references preserved in registry order', () => {
+test('Orbitarium second: all six current references preserved in registry order', () => {
   assert.deepEqual(models('orbitarium'), orbit.current_arena);
-  assert.equal(models('orbitarium').length, 5);
+  assert.equal(models('orbitarium').length, 6);
   assert.ok(models('orbitarium').includes('gemini-4-argon-source'));
   assert.ok(!models('orbitarium').includes('gemini-3.8-flash-high-frontier-v2'));
   for (const id of orbit.current_arena) {
@@ -63,13 +63,13 @@ test('Orbitarium second: all five current references preserved in registry order
   }
 });
 
-test('all fourteen visible run badges stay inside their benchmark panels, without overlap', () => {
+test('all fifteen visible run badges stay inside their benchmark panels, without overlap', () => {
   const racingBadges = [...svg.matchAll(/<g data-role="run" data-benchmark="racing" data-model="[^"]+">\s*<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="56"/g)]
     .map(([, x, y, w]) => ({ x: Number(x), y: Number(y), w: Number(w) }));
   const orbitBadges = [...svg.matchAll(/<g data-role="run" data-benchmark="orbitarium" data-model="[^"]+">\s*<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="56"/g)]
     .map(([, x, y, w]) => ({ x: Number(x), y: Number(y), w: Number(w) }));
   assert.equal(racingBadges.length, 9);
-  assert.equal(orbitBadges.length, 5);
+  assert.equal(orbitBadges.length, 6);
   for (const b of racingBadges) {
     assert.ok(b.x >= 613 && b.x + b.w <= 1388 && b.y >= 51 && b.y + 56 <= 331);
   }
@@ -86,6 +86,12 @@ test('all fourteen visible run badges stay inside their benchmark panels, withou
         'Racing badges must not overlap');
     }
   }
+  for (let i=0;i<orbitBadges.length;i++) {
+    for (let j=i+1;j<orbitBadges.length;j++) {
+      const a=orbitBadges[i],b=orbitBadges[j];
+      assert.ok(a.x+a.w<=b.x || b.x+b.w<=a.x || a.y+56<=b.y || b.y+56<=a.y, 'Orbitarium badges must not overlap');
+    }
+  }
   for (const b of orbitBadges) {
     assert.ok(b.x >= 613 && b.x + b.w <= 1388 && b.y >= 345 && b.y + 56 <= 615);
   }
@@ -98,7 +104,7 @@ test('current-run SVG does not include Orbitarium historical/non-frontier IDs', 
     if (current.has(run.id)) continue;
     assert.ok(!orbitariumIds.includes(run.id), 'non-frontier run in current SVG: ' + run.id);
   }
-  assert.equal(models('orbitarium').length + models('racing').length, 14);
+  assert.equal(models('orbitarium').length + models('racing').length, 15);
 });
 
 test('hero is deterministic, source-driven and free of AI rankings', () => {

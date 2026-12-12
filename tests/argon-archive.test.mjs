@@ -12,7 +12,7 @@ const old = catalog.runs.find(x => x.id === 'gemini-3.8-flash-high-frontier-v2')
 const hero = readFileSync(resolve(root, 'assets/frontier-models-hero-v7.svg'), 'utf8');
 
 test('Gemini 4 Argon replaces Gemini 3.8 in arena but preserves historical record', () => {
-  assert.equal(catalog.current_arena.length, 5);
+  assert.equal(catalog.current_arena.length, 6);
   assert.ok(catalog.current_arena.includes(argon.id));
   assert.ok(!catalog.current_arena.includes(old.id));
   assert.ok(catalog.non_frontier_or_outdated.includes(old.id));
@@ -32,7 +32,7 @@ test('collection SVG shows current Argon but excludes Non-frontier Gemini 3.8', 
   assert.ok(!hero.includes('data-benchmark="racing" data-model="gemini-3.8-v3.4"'));
   assert.ok(hero.includes('data-benchmark="orbitarium" data-model="gemini-4-argon-source"'));
   assert.ok(!hero.includes('data-benchmark="orbitarium" data-model="gemini-3.8-flash-high-frontier-v2"'));
-  assert.equal([...hero.matchAll(/data-role="run" data-benchmark="orbitarium"/g)].length, 5);
+  assert.equal([...hero.matchAll(/data-role="run" data-benchmark="orbitarium"/g)].length, 6);
   assert.equal([...hero.matchAll(/data-role="run" data-benchmark="racing"/g)].length, 9);
   assert.equal(existsSync(resolve(root, 'assets/frontier-v2-scores-v6.svg')), false);
 });

@@ -65,7 +65,7 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
   }
 });
 
-test('all five current Orbitarium sites remain displayed', () => {
+test('all five existing Orbitarium sites remain displayed and Fable 5.2 has local source', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
     const a = s.indexOf('### Orbitarium-bench — ');
@@ -73,7 +73,8 @@ test('all five current Orbitarium sites remain displayed', () => {
     const section = s.slice(a, b);
     for (const id of registry.current_arena) {
       const run = registry.runs.find(r => r.id === id);
-      assert.ok(section.includes('](' + run.live_url + ')'), id);
+      if (id === 'fable-5.2-source' && run.live_url === null) assert.ok(section.includes('**Fable 5.2** | — |'), id);
+      else assert.ok(section.includes('](' + run.live_url + ')'), id);
     }
   }
 });

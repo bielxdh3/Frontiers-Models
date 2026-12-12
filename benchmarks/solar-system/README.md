@@ -12,13 +12,14 @@
 
 ## 🌟 Current projects
 
-| Model | Website | Source / record |
-| --- | --- | --- |
-| ☀️ **GPT-6.1 Sol** | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) |
-| ✦ **GPT-6 Astra** | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./runs/gpt-6-astra-max/frontier-v2/) |
-| 𝕏 **Grok 4.7** | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7/source/) |
-| ◆ **Fable 5.1** | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) |
-| ◈ **Gemini 4 Argon** | [Open](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code](./runs/gemini-4-argon/source/) |
+| Model | Website | Source / record | Tokens | Time | Estimated cost |
+| --- | --- | --- | ---: | ---: | ---: |
+| ☀️ **GPT-6.1 Sol** | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) | — | — | — |
+| ✦ **GPT-6 Astra** | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./runs/gpt-6-astra-max/frontier-v2/) | — | — | — |
+| 𝕏 **Grok 4.7** | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7/source/) | — | — | — |
+| ◆ **Fable 5.1** | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) | — | — | — |
+| ◈ **Gemini 4 Argon** | [Open](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code](./runs/gemini-4-argon/source/) | — | — | — |
+| ◆ **Fable 5.2** | — | [Code](./runs/fable-5.2/source/) | ~91.74M | 7h 10m (session) | $134.32 |
 
 ## 🗂️ Other projects
 

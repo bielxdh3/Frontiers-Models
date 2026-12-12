@@ -160,6 +160,58 @@
       "notes": "Non-frontier reference kept visible outside the main arena. The website was reported deleted by the owner on 2026-11-16; the source repository is pinned, but prompt provenance is not archived in Frontier Models.",
       "legacy_source_repository": "bielxdh3/orbitario-luna",
       "archive_status": "source-repository-pinned"
+    },
+    {
+      "id": "fable-5.2-source",
+      "model": "Fable 5.2",
+      "role": "frontier-reference",
+      "source_commit": "c55968d84043deb7219293a2a1906ab57c671c29",
+      "source_tree": "11b045feddac9af021f2d3cd0ee8af3fd3759a6b",
+      "prompt": null,
+      "target_path": "runs/fable-5.2/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": null,
+      "notes": "Complete byte-exact source snapshot; exact generating prompt not independently established.",
+      "archive_status": "self-contained",
+      "source_file_count": 1479,
+      "source_bytes": 47935500,
+      "manifest": "runs/fable-5.2/SOURCE-FILES.json",
+      "provenance": "runs/fable-5.2/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "Fable 5.2 only for tokens and CLI cost; time and activity are session-wide, including auxiliary model work",
+        "client": "Claude Code 2.1.346",
+        "model_id": "claude-fable-5-2",
+        "reasoning_effort": "max",
+        "session_id": "61bb3f3c-915a-4e42-b40c-d1233ec8e639",
+        "session_title": "Solar System Observatory",
+        "source": "owner-supplied final cost-state and JSONL summary",
+        "tokens": {
+          "input_uncached": 49467,
+          "cache_read": 86660711,
+          "cache_creation": 3526537,
+          "output": 1504240,
+          "total": 91740955
+        },
+        "input_total_including_cache": 90236715,
+        "thinking_tokens_included_in_output": 667849,
+        "cost_usd": "134.32207020",
+        "cost_status": "CLI estimate; not confirmed billing",
+        "session_elapsed_seconds": 25845.358,
+        "prompt_to_last_response_seconds": 24613.217,
+        "api_duration_seconds": 13998.562,
+        "tool_duration_seconds": 1535.268,
+        "model_only_duration_seconds": null,
+        "primary_time_metric": "session_elapsed_seconds",
+        "session_activity": {
+          "automatic_compactions": 9,
+          "lines_added": 13654,
+          "lines_removed": 585,
+          "has_unknown_model_cost": false
+        },
+        "details": "EXECUTION-METRICS.md"
+      }
     }
   ],
   "current_arena": [
@@ -167,7 +219,8 @@
     "gpt-6-astra-max-frontier-v2",
     "grok-4.7-solar-source",
     "fable-5.1-frontier-v2",
-    "gemini-4-argon-source"
+    "gemini-4-argon-source",
+    "fable-5.2-source"
   ],
   "repository_mode": "hybrid-pinned",
   "external_source_dependency": true,

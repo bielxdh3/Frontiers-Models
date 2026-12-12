@@ -20,7 +20,7 @@ const racingRuns = racing.current_arena.map(id => {
   return run;
 });
 const currentRunCount = racingRuns.length + orbitRuns.length;
-if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 ||
+if (orbitRuns.length !== 6 || new Set(orbitRuns.map(run => run.id)).size !== 6 ||
     !orbitRuns.some(run => run.model === 'Gemini 4 Argon') ||
     orbitRuns.some(run => run.model === 'Gemini 3.8 Flash') ||
     racingRuns.length !== 9 ||
@@ -51,10 +51,10 @@ if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 |
     racingRuns.some(run => racing.non_frontier_runs.includes(run.id)) ||
     racing.current_prompt !== 'racing-v4' ||
     racing.legacy_runs.length !== 3 || racing.legacy_runs.some(id => racing.current_arena.includes(id)) ||
-    orbitRuns.some(run => !run.live_url?.startsWith('https://')) ||
+    orbitRuns.some(run => run.id === 'fable-5.2-source' ? (run.live_url !== null && !run.live_url?.startsWith('https://')) : !run.live_url?.startsWith('https://')) ||
     racingRuns.some(run => !run.display_status.startsWith('current-') ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')))) {
-  throw new Error('Hero expects nine current Racing sources and five current Orbitarium references; supplied game URLs must be valid');
+  throw new Error('Hero expects nine current Racing sources and six current Orbitarium references; supplied game URLs must be valid');
 }
 
 const escape = value => String(value).replaceAll('&', '&amp;')
@@ -76,8 +76,8 @@ const racingBadges = racingRuns.map((run, i) => {
     accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff', '#c8b6ff', '#ffcf91'][i], benchmark: 'racing' });
 }).join('\n    ');
 const orbitBadges = orbitRuns.map((run, i) =>
-  badge({ run, x: i < 3 ? 650 + i * 239 : 769.5 + (i - 3) * 239, y: i < 3 ? 455 : 517,
-    width: 225, accent: ['#facc6b', '#aaa7ff', '#d2a2ff', '#72dfbd', '#83caff'][i], benchmark: 'orbitarium' })
+  badge({ run, x: 650 + (i % 3) * 239, y: i < 3 ? 455 : 517,
+    width: 225, accent: ['#facc6b', '#aaa7ff', '#d2a2ff', '#72dfbd', '#83caff', '#f4a1ed'][i], benchmark: 'orbitarium' })
 ).join('\n    ');
 
 const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 650" role="img" aria-labelledby="title desc">
