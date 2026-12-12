@@ -14,17 +14,41 @@ const orbitariumSites = new Map([
   ['gpt-6-astra-max-frontier-v2', 'https://orbitarium-gpt-6-astra.biel.dev.br'],
   ['gpt-6.1-sol-source', 'https://orbitarium-gpt-6.1-sol.biel.dev.br'],
   ['grok-4.7-solar-source', 'https://orbitarium-grok-4.7.biel.dev.br'],
-  ['gemini-4-argon-source', 'https://orbitarium-gemini-4-argon.biel.dev.br']
+  ['gemini-4-argon-source', 'https://orbitarium-gemini-4-argon.biel.dev.br'],
+  ['fable-5.2-source', 'https://orbitarium-fable-5.2.biel.dev.br/'],
+  ['gpt-6.3-astra-max-source', 'https://orbitarium-gpt-6.3-astra-max.biel.dev.br/']
 ]);
 
-test('all five remaining canonical Orbitarium sites retain their original links', () => {
+test('all seven indexed Orbitarium sites retain their owner-provided links', () => {
   for (const [id, url] of orbitariumSites) {
-    assert.equal(orbitarium.find(run => run.id === id)?.live_url, url, id);
+    const run = orbitarium.find(run => run.id === id);
+    assert.equal(run?.live_url, url, id);
+    if (['fable-5.2-source', 'gpt-6.3-astra-max-source'].includes(id)) {
+      assert.equal(run?.site_status, 'owner-provided-url-reachability-not-independently-verified', id);
+    }
   }
   for (const id of ['gpt-5.6-sun-max-original', 'gpt-5.6-luna-max-orbitario', 'gemini-3.8-flash-high-frontier-v2']) {
     const run = orbitarium.find(x => x.id === id);
     assert.equal(run?.live_url, null, id);
     assert.equal(run?.site_status, 'owner-reported-deleted-2026-11-16', id);
+  }
+});
+
+test('new Racing V4 sites are registered and linked from all four homepages', () => {
+  const sites = new Map([
+    ['fable-5.2-v4', 'https://racing-fable-5.2-v4.biel.dev.br/'],
+    ['gpt-6.3-astra-persistent-v4', 'https://racing-gpt-6.3-astra-persistent.biel.dev.br/'],
+    ['gpt-6.3-astra-max-v4', 'https://racing-gpt-6.3-astra-max.biel.dev.br/']
+  ]);
+  for (const [id, url] of sites) {
+    const run = racing.runs.find(run => run.id === id);
+    assert.equal(run?.live_url, url, id);
+    assert.equal(run?.site_url, url, id);
+    assert.equal(run?.site_status, 'owner-provided-url-reachability-not-independently-verified', id);
+    for (const path of ['README.md', 'README-PT-BR.md',
+      'benchmarks/racing/README.md', 'benchmarks/racing/README-PT-BR.md']) {
+      assert.ok(read(path).includes('](' + url + ')'), path + ': ' + id);
+    }
   }
 });
 
@@ -36,8 +60,9 @@ test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provi
   assert.equal(fableV4.display_label, 'Fable 5.2');
   assert.equal(fableV4.source_repository, null);
   assert.equal(fableV4.source_commit, '1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2');
-  assert.equal(fableV4.live_url, null);
-  assert.equal(fableV4.site_url, null);
+  assert.equal(fableV4.live_url, 'https://racing-fable-5.2-v4.biel.dev.br/');
+  assert.equal(fableV4.site_url, fableV4.live_url);
+  assert.equal(fableV4.site_status, 'owner-provided-url-reachability-not-independently-verified');
   const fableV341 = racing.runs.find(run => run.id === 'fable-5.2-v3.4.1');
   assert.equal(fableV341.display_status, 'superseded-archived-source-site-owner-provided');
   assert.ok(!racing.current_arena.includes(fableV341.id));
