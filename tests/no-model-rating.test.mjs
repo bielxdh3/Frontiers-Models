@@ -27,8 +27,8 @@ test('readmes and methodology present runs without scores or rating criteria', (
   }
 });
 
-test('retains the five current references and all historical records', () => {
-  assert.equal(registry.current_arena.length, 5);
+test('retains the six current references and all historical records', () => {
+  assert.equal(registry.current_arena.length, 6);
   assert.ok(registry.runs.length >= 9);
   const ids = new Set(registry.runs.map(run => run.id));
   for (const id of [...registry.current_arena, ...registry.non_frontier_or_outdated]) {

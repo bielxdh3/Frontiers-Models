@@ -57,7 +57,7 @@ if (!argon || !old || argon.model !== 'Gemini 4 Argon' ||
     old.arena_visibility !== 'non-frontier-or-outdated') {
   throw new Error('Argon or historical Gemini 3.8 metadata mismatch');
 }
-if (registry.current_arena.length !== 5 ||
+if (registry.current_arena.length !== 6 ||
     !registry.current_arena.includes(argonId) ||
     registry.current_arena.includes(oldId) ||
     !registry.non_frontier_or_outdated.includes(oldId)) {
@@ -75,4 +75,4 @@ for (const path of ['README.md', 'README-PT-BR.md', 'benchmarks/solar-system/REA
     throw new Error(`Incomplete source links / historical preservation in ${path}`);
   }
 }
-console.log(`PASS: Argon ${files.length}/${files.length} SHA-256, current arena with 5 models, historical Gemini 3.8 retained, prompt unchanged.`);
+console.log(`PASS: Argon ${files.length}/${files.length} SHA-256, current arena with 6 models, historical Gemini 3.8 retained, prompt unchanged.`);

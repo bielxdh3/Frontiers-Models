@@ -2,7 +2,7 @@
 
 ## English
 
-**Quota normalization (GPT-6.3 Astra):** The maintainer reports that these runs used Business with twice the Plus quota capacity at the time (2×). Raw observations are preserved. Plus-equivalent percentages multiply observed deltas by two, not token counts or durations; they are estimates under the reported ratio, not independently verified Plus charges. Window resets prevent net consumption inference. Concurrent usage may affect observed deltas.
+**Quota normalization (GPT-6.3 Astra MAX only):** The maintainer reports that the Astra MAX run used Business with twice the Plus quota capacity at the time (2×). Raw observations are preserved. Plus-equivalent percentages multiply observed deltas by two, not token counts or durations; they are estimates under the reported ratio, not independently verified Plus charges. Window resets prevent net consumption inference. Concurrent usage may affect observed deltas. No plan or capacity normalization was supplied for Astra Persistent; its raw quota readings are recorded separately without normalization.
 
 ### Fable 5.2 (MAX)
 
@@ -52,14 +52,23 @@ Owner-supplied Codex log summary, session Create solar system observatory, GPT-6
 | Cache read | 144,843,264 |
 | Cache write | 0 |
 | Output | 314,170 |
-| Execution duration | Not provided |
+| Model | gpt-6.3-astra |
+| Effort | Persistent |
+| Reasoning (included in output) | 51,893 |
+| First execution | 1h 54m 54.299s |
+| Second execution | 55m 25.039s |
+| Total effective execution duration | 2h 50m 19.338s |
+| Five-hour quota (first execution) | 64% → 100% (+36 pp) |
+| Five-hour quota (second execution) | 0% → 89% (+89 pp) |
+| Weekly quota (first execution) | 20% → 39% (+19 pp) |
+| Weekly quota (second execution) | 39% → 53% (+14 pp) |
 | Estimated cost | Not provided |
 
-Owner-reported Astra Persistent token summary. Input including cache equals uncached input plus cache read; total equals input including cache plus output. Duration and monetary cost were not supplied and are not inferred.
+Owner-supplied final Astra-only summary. Input including cache equals uncached input plus cache read; total equals input including cache plus output. Reasoning is included in output and is not counted twice. Effective duration is the sum of the two executions. Quota readings are raw owner-reported observations; no plan or capacity normalization was supplied. No monetary cost or generation TPS is inferred.
 
 ## Português
 
-**Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
+**Normalização de cotas (somente GPT-6.3 Astra MAX):** O mantenedor informa que a execução Astra MAX utilizou Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas. Nenhum plano ou fator de capacidade foi informado para o Astra Persistent; suas leituras brutas de cota são registradas separadamente, sem normalização.
 
 ### Fable 5.2 (MAX)
 
@@ -109,7 +118,16 @@ Resumo dos logs do Codex fornecido pelo mantenedor, sessão Create solar system 
 | Leitura de cache | 144.843.264 |
 | Gravação de cache | 0 |
 | Saída | 314.170 |
-| Duração da execução | Não informada |
+| Modelo | gpt-6.3-astra |
+| Esforço | Persistent |
+| Reasoning (incluído na saída) | 51.893 |
+| Primeira execução | 1h 54min 54,299s |
+| Segunda execução | 55min 25,039s |
+| Duração efetiva total da execução | 2h 50min 19,338s |
+| Cota de cinco horas (primeira execução) | 64% → 100% (+36 p.p.) |
+| Cota de cinco horas (segunda execução) | 0% → 89% (+89 p.p.) |
+| Cota semanal (primeira execução) | 20% → 39% (+19 p.p.) |
+| Cota semanal (segunda execução) | 39% → 53% (+14 p.p.) |
 | Custo estimado | Não informado |
 
-Resumo de tokens do GPT-6.3 Astra Persistent informado pelo mantenedor. A entrada incluindo cache corresponde à entrada sem cache somada à leitura do cache; o total corresponde à entrada incluindo cache somada à saída. A duração e o custo monetário não foram fornecidos e não foram inferidos.
+Resumo final somente do Astra fornecido pelo mantenedor. A entrada incluindo cache corresponde à entrada sem cache somada à leitura do cache; o total corresponde à entrada incluindo cache somada à saída. O reasoning já está incluído na saída, sem dupla contagem. A duração efetiva é a soma das duas execuções. As cotas são leituras brutas informadas pelo mantenedor; nenhum plano ou fator de capacidade foi informado, portanto não há normalização. Não se infere custo monetário nem TPS de geração.

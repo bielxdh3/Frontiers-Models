@@ -65,7 +65,7 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
   }
 });
 
-test('all three existing current Orbitarium sites remain displayed and both new runs have local sources', () => {
+test('all current Orbitarium references remain displayed; Astra Persistent has a local source and no live URL', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
     const a = s.indexOf('### Orbitarium-bench — ');
@@ -73,8 +73,10 @@ test('all three existing current Orbitarium sites remain displayed and both new 
     const section = s.slice(a, b);
     for (const id of registry.current_arena) {
       const run = registry.runs.find(r => r.id === id);
-      if (['fable-5.2-source', 'gpt-6.3-astra-max-source'].includes(id) && run.live_url === null) assert.ok(section.includes('**'+run.model+'** | — |'), id);
+      if (run.live_url === null) assert.ok(section.includes('**'+run.model+'** | — |'), id);
       else assert.ok(section.includes('](' + run.live_url + ')'), id);
     }
+    assert.match(section, /\*\*GPT-6\.3 Astra Persistent\*\* \| — \|[^\n]*146[.,]39/);
+    assert.match(section, /GPT-6\.3 Astra Persistent[^\n]*2h 50/);
   }
 });

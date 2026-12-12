@@ -284,16 +284,18 @@
       "status": "imported",
       "arena_visibility": "current",
       "live_url": null,
-      "notes": "Application source, existing production build, package files, and automated tests archived. The standalone Observatorio.html export could not be transferred because the GitHub connector closed the response for this 12 MB file; .workspace/, node_modules/, and verification/ are excluded. Exact generating prompt not independently established.",
+      "notes": "Curated byte-exact application snapshot includes source, production build, public assets, scripts, tests, package metadata and standalone Observatorio.html. .workspace/, node_modules/ and verification/ are excluded as local workspace, reproducible dependencies and generated verification artifacts. Exact generating prompt not independently established.",
       "archive_status": "self-contained",
-      "source_file_count": 218,
-      "source_bytes": 16217168,
+      "source_file_count": 219,
+      "source_bytes": 28216459,
       "manifest": "runs/gpt-6.3-astra-persistent/SOURCE-FILES.json",
       "provenance": "runs/gpt-6.3-astra-persistent/SOURCE-PROVENANCE.md",
       "execution_metrics": {
         "status": "owner-reported-not-independently-verified",
-        "scope": "GPT-6.3 Astra Persistent execution only",
-        "source": "owner-supplied token summary",
+        "scope": "GPT-6.3 Astra only; no Luna tokens included.",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "persistent",
+        "source": "owner-supplied final Astra-only token, duration and quota summary",
         "tokens": {
           "input_uncached": 1236479,
           "cache_read": 144843264,
@@ -302,6 +304,43 @@
           "total": 146393913
         },
         "input_total_including_cache": 146079743,
+        "reasoning_tokens_included_in_output": 51893,
+        "first_execution_duration_seconds": 6894.299,
+        "second_execution_duration_seconds": 3325.039,
+        "project_elapsed_seconds": 10219.338,
+        "primary_time_metric": "project_elapsed_seconds",
+        "active_minutes_estimate": null,
+        "quota_readings": {
+          "five_hour": [
+            {
+              "execution": 1,
+              "initial_percent": 64,
+              "final_percent": 100,
+              "delta_percentage_points": 36
+            },
+            {
+              "execution": 2,
+              "initial_percent": 0,
+              "final_percent": 89,
+              "delta_percentage_points": 89
+            }
+          ],
+          "weekly": [
+            {
+              "execution": 1,
+              "initial_percent": 20,
+              "final_percent": 39,
+              "delta_percentage_points": 19
+            },
+            {
+              "execution": 2,
+              "initial_percent": 39,
+              "final_percent": 53,
+              "delta_percentage_points": 14
+            }
+          ],
+          "attribution": "Owner-reported readings during the two Astra-only executions; no plan or capacity normalization was supplied."
+        },
         "details": "EXECUTION-METRICS.md"
       },
       "site_status": "no-live-url-provided"
@@ -312,7 +351,8 @@
     "grok-4.7-solar-source",
     "gemini-4-argon-source",
     "fable-5.2-source",
-    "gpt-6.3-astra-max-source"
+    "gpt-6.3-astra-max-source",
+    "gpt-6.3-astra-persistent-source"
   ],
   "repository_mode": "hybrid-pinned",
   "external_source_dependency": true,

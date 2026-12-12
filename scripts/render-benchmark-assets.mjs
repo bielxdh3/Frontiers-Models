@@ -21,7 +21,7 @@ const racingRuns = racing.current_arena.map(id => {
 });
 const currentRunCount = racingRuns.length + orbitRuns.length;
 const expectedRacing = ['opus-5.5-v3.4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'];
-const expectedOrbitarium = ['gpt-6.1-sol-source', 'grok-4.7-solar-source', 'gemini-4-argon-source', 'fable-5.2-source', 'gpt-6.3-astra-max-source'];
+const expectedOrbitarium = ['gpt-6.1-sol-source', 'grok-4.7-solar-source', 'gemini-4-argon-source', 'fable-5.2-source', 'gpt-6.3-astra-max-source', 'gpt-6.3-astra-persistent-source'];
 if (JSON.stringify(racing.current_arena) !== JSON.stringify(expectedRacing) ||
     JSON.stringify(orbitarium.current_arena) !== JSON.stringify(expectedOrbitarium) ||
     racing.current_prompt !== 'racing-v4' ||
@@ -32,7 +32,7 @@ if (JSON.stringify(racing.current_arena) !== JSON.stringify(expectedRacing) ||
       run.live_url !== run.site_url) ||
     orbitRuns.some(run => orbitarium.non_frontier_or_outdated.includes(run.id) ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')))) {
-  throw new Error('Hero expects seven current Racing runs and five current Orbitarium references');
+  throw new Error('Hero expects seven current Racing runs and six current Orbitarium references');
 }
 
 const escape = value => String(value).replaceAll('&', '&amp;')
@@ -54,7 +54,7 @@ const racingBadges = racingRuns.map((run, i) => {
     accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff', '#c8b6ff', '#ffcf91'][i], benchmark: 'racing' });
 }).join('\n    ');
 const orbitBadges = orbitRuns.map((run, i) =>
-  badge({ run, x: i < 3 ? 650 + i * 239 : 769.5 + (i - 3) * 239, y: i < 3 ? 455 : 517,
+  badge({ run, x: 650 + (i % 3) * 239, y: i < 3 ? 455 : 517,
     width: 225, accent: ['#facc6b', '#aaa7ff', '#d2a2ff', '#72dfbd', '#83caff', '#f4a1ed', '#ffcf91'][i], benchmark: 'orbitarium' })
 ).join('\n    ');
 

@@ -11,7 +11,7 @@
 | **Gemini 4 Argon** | Git `318aa80bb5…` | Current | Archived |
 | **Fable 5.2** | Git `c55968d840…` | Current | Archived |
 | **GPT-6.3 Astra MAX** | Git `5b5adb6635…` | Current | Archived |
-| **GPT-6.3 Astra Persistent** | Git `0c94995ee3…` | Current | Partial snapshot archived |
+| **GPT-6.3 Astra Persistent** | Git `0c94995ee3…` | Current | Archived |
 | **GPT-5.6 Sol V1** | Git `67eb9fc51f…` | Historical | Archived |
 | **GPT-5.6 Sol V2** | Git `93d43ae62f…` | Outdated | Archived |
 | **GPT-6 Astra** | Git `fca2ef51b4…` | Outdated | Archived |
@@ -35,7 +35,7 @@ The exact shared Orbitarium prompt is [`frontier-v2.md`](./prompts/frontier-v2.m
 | **Gemini 4 Argon** | Git `318aa80bb5…` | Atual | Arquivado |
 | **Fable 5.2** | Git `c55968d840…` | Atual | Arquivado |
 | **GPT-6.3 Astra MAX** | Git `5b5adb6635…` | Atual | Arquivado |
-| **GPT-6.3 Astra Persistent** | Git `0c94995ee3…` | Atual | Snapshot parcial arquivado |
+| **GPT-6.3 Astra Persistent** | Git `0c94995ee3…` | Atual | Arquivado |
 | **GPT-5.6 Sol V1** | Git `67eb9fc51f…` | Histórico | Arquivado |
 | **GPT-5.6 Sol V2** | Git `93d43ae62f…` | Desatualizado | Arquivado |
 | **GPT-6 Astra** | Git `fca2ef51b4…` | Desatualizado | Arquivado |

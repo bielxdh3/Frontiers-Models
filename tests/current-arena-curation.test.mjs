@@ -9,7 +9,8 @@ const archivedR=["fable-5.2-v3.4.1", "gpt-astra-6.2-v3.4.1", "gpt-6-astra-v3.4",
 const archivedO=['gpt-6-astra-max-frontier-v2','fable-5.1-frontier-v2'];
 test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
  assert.equal(r.current_arena.length,7);
- assert.equal(o.current_arena.length,5);
+ assert.equal(o.current_arena.length,6);
+ assert.ok(o.current_arena.includes('gpt-6.3-astra-persistent-source'));
  assert.deepEqual(r.superseded_runs,archivedR);
  assert.deepEqual(r.non_frontier_runs,["gemini-3.8-v3.4", "sonnet-5.5-v3.4"]);
  for(const id of archivedR) assert.equal(r.runs.find(x=>x.id===id).role,'outdated-frontier-run');
