@@ -1,0 +1,49 @@
+{
+  "world": {
+    "length": 3456.3573972320555,
+    "edgeStep": 0.0021675247824575194,
+    "bank": 6.1915800966802585,
+    "grade": 0.11009609328779127,
+    "minRadius": 35.98707810286399,
+    "poke": 0,
+    "baseError": 0,
+    "groundTests": 32920,
+    "obstacles": 1976,
+    "buildings": 0,
+    "checkpoints": 55
+  },
+  "cars": [
+    {
+      "model": "Veloce",
+      "triangles": 129546,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -4.898540000000001,
+      "wheelVerticesTested": 218976,
+      "minGap": 0.025310746501025383
+    },
+    {
+      "model": "Rivale",
+      "triangles": 126630,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -4.898540000000001,
+      "wheelVerticesTested": 218976,
+      "minGap": 0.03486193436369017
+    }
+  ]
+}

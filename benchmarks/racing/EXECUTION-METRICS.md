@@ -105,6 +105,25 @@ Source: owner-provided screenshots of the Racing V4 NVIDIA usage and speed repor
 
 Source: owner-provided Claude Code 2.1.346 JSONL summary, session cb6885bb-d823-4093-a15a-04846f0ac918, model claude-fable-5-2, December 11, 2026 (UTC−4). Automatic compactions occurred. The displayed time is project elapsed time, not active time; summed turn durations are distinct. Token totals are deduplicated session counters; the exact delivery cutoff and exclusion of other models have not been independently established. Thinking is not added twice. No TPS or monetary cost is inferred.
 
+### GPT-6.3 Astra Persistent (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Input total | 69,982,173 |
+| Uncached input | 531,805 |
+| Cache read | 69,450,368 |
+| Cache write | 0 |
+| Output | 181,075 |
+| Reasoning (included in output) | 38,727 |
+| Total tokens | 70,163,248 |
+| Usage records | 324 |
+| Elapsed first work to completion | 8h 15m 02.728s |
+| Second work duration | 23m 14.655s |
+| Five-hour quota readings | 25% → 30% |
+| Weekly quota readings | 78% → 15% |
+
+Codex CLI 0.177.1; model gpt-6.3-astra; persistent; context 828,400 tokens. Session 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), owner-supplied JSONL summary. Session created 23:11:02, first work 23:18:34, second work 07:10:22, last completion 07:33:36 (overnight, reported clock times). Elapsed includes gaps; total active time is unknown. Quota windows reset or readings changed; net consumption cannot be inferred. Cache and reasoning are included in input and output. No generation TPS or monetary cost inferred.
+
 ## Português
 
 A partir da **V3.4.1**, registrar tokens e tempo de execução quando houver evidência disponível. São métricas descritivas de recursos, não notas. As execuções utilizam cotas de diferentes assinaturas e clientes, e não uma API tarifada padronizada. Disponibilidade, precisão, contabilização e cache podem variar. Valores ausentes são desconhecidos, não zero. Não inferir custo de API a partir do uso da assinatura.
@@ -211,3 +230,21 @@ Fonte: capturas fornecidas pelo mantenedor dos relatórios de consumo e velocida
 
 Fonte: resumo do JSONL do Claude Code 2.1.346 fornecido pelo mantenedor, sessão cb6885bb-d823-4093-a15a-04846f0ac918, modelo claude-fable-5-2, 11/12/2026 (UTC−4). Houve compactações automáticas. O tempo exibido é o tempo decorrido do projeto, não o tempo ativo; a soma dos turnos é uma medida distinta. Os tokens são contadores deduplicados da sessão; o corte exato na entrega e a exclusão de outros modelos não foram confirmados independentemente. Thinking não é somado novamente. Nenhum TPS ou custo monetário é inferido.
 
+### GPT-6.3 Astra Persistent (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Entrada total | 69.982.173 |
+| Entrada sem cache | 531.805 |
+| Leitura de cache | 69.450.368 |
+| Gravação de cache | 0 |
+| Saída | 181.075 |
+| Reasoning (incluído na saída) | 38.727 |
+| Total de tokens | 70.163.248 |
+| Registros de consumo | 324 |
+| Tempo decorrido | 8h 15min 02,728s |
+| Duração do segundo trabalho | 23min 14,655s |
+| Leituras da cota de cinco horas | 25% → 30% |
+| Leituras da cota semanal | 78% → 15% |
+
+Codex CLI 0.177.1; modelo gpt-6.3-astra; persistent; contexto 828.400 tokens. Sessão 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), resumo JSONL fornecido pelo mantenedor. Criação 23:11:02, primeiro trabalho 23:18:34, segundo trabalho 07:10:22, conclusão 07:33:36 (virada do dia, horários informados). Tempo decorrido inclui pausas; tempo ativo total desconhecido. A cota de cinco horas reiniciou; as leituras não determinam consumo líquido. Cache e reasoning já incluídos na entrada e saída. Não se infere TPS de geração nem custo monetário.

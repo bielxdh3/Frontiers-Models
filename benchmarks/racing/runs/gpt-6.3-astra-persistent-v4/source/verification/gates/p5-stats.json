@@ -1,0 +1,13 @@
+{
+  "length": 3456.3573972320555,
+  "edgeStep": 0.0021675247824575194,
+  "bank": 6.1915800966802585,
+  "grade": 0.11009609328779127,
+  "minRadius": 35.98707810286399,
+  "poke": 0,
+  "baseError": 0,
+  "groundTests": 32920,
+  "obstacles": 10491,
+  "buildings": 237,
+  "checkpoints": 55
+}

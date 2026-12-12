@@ -21,7 +21,7 @@ test('Fable metrics are scoped to the benchmark, with explicit cache and time ac
   assert.deepEqual(m.tokens, {input_uncached:1654, output:1981943, cache_write:4531425, cache_read:469228912, total:475743934});
   const { total, ...parts } = m.tokens;
   assert.equal(total, Object.values(parts).reduce((a,b) => a+b,0));
-  for(const run of registry.runs.filter(r => !['fable-5.2-v3.4.1','fable-5.2-v4','gpt-astra-6.2-v3.4.1','gpt-6.2-sol-v3.5','gemini-4-neon-v3.5','kimi-k3.1-pro-v4'].includes(r.id))) assert.equal(run.execution_metrics, undefined);
+  for(const run of registry.runs.filter(r => !['fable-5.2-v3.4.1','fable-5.2-v4','gpt-astra-6.2-v3.4.1','gpt-6.2-sol-v3.5','gemini-4-neon-v3.5','kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4'].includes(r.id))) assert.equal(run.execution_metrics, undefined);
   assert.match(read('benchmarks/racing/' + m.details), /475,743,934/);
 });
 test('both README languages show Fable execution metrics and unknown prior values', () => {

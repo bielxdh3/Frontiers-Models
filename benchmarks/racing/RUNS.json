@@ -674,6 +674,62 @@
         },
         "details": "EXECUTION-METRICS.md"
       }
+    },
+    {
+      "id": "gpt-6.3-astra-persistent-v4",
+      "model": "GPT-6.3 Astra Persistent",
+      "display_label": "GPT-6.3 Astra Persistent (V4.0)",
+      "live_url": null,
+      "site_url": null,
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "6c8e413fabb8ddc66c4e9fa8b3e3e1647200aa62",
+      "source_tree": "f36496f1e0478754dd5934b79db29cca0971057d",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "Source includes V4 prompt and references; original delivery not independently verified.",
+      "provenance": "runs/gpt-6.3-astra-persistent-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-lfs-pointer-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "current-archived-source",
+      "archive_path": "runs/gpt-6.3-astra-persistent-v4/source",
+      "manifest": "runs/gpt-6.3-astra-persistent-v4/SOURCE-FILES.json",
+      "source_file_count": 2810,
+      "source_bytes": 1099079308,
+      "git_bundle": null,
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "session usage; elapsed includes gaps",
+        "client": "Codex CLI 0.177.1",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "persistent",
+        "context_window_tokens": 828400,
+        "session_id": "01a2683b-8a4e-7da1-873b-8c6d6fa01443",
+        "session_title": "Inspect racing-v4.zip",
+        "source": "owner-supplied JSONL summary",
+        "usage_records": 324,
+        "tokens": {
+          "input_uncached": 531805,
+          "cache_read": 69450368,
+          "cache_write": 0,
+          "output": 181075,
+          "total": 70163248
+        },
+        "input_total_including_cache": 69982173,
+        "reasoning_tokens_included_in_output": 38727,
+        "project_elapsed_seconds": 29702.728,
+        "second_work_duration_seconds": 1394.655,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "quota_readings": {
+          "five_hour_initial_percent": 25,
+          "five_hour_final_percent": 30,
+          "weekly_initial_percent": 78,
+          "weekly_final_percent": 15,
+          "five_hour_window_reset": true,
+          "net_consumption_percent": null
+        },
+        "details": "EXECUTION-METRICS.md"
+      }
     }
   ],
   "current_prompt": "racing-v4",
@@ -689,7 +745,8 @@
     "gemini-4-hydrogen-v3.4",
     "gpt-6.2-sol-v3.5",
     "gemini-4-neon-v3.5",
-    "kimi-k3.1-pro-v4"
+    "kimi-k3.1-pro-v4",
+    "gpt-6.3-astra-persistent-v4"
   ],
   "superseded_runs": [
     "fable-5.2-v3.4.1"

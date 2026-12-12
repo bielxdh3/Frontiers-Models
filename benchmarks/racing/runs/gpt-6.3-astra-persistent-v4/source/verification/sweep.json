@@ -1,0 +1,1670 @@
+[
+  {
+    "path": "sweep/high-0000.jpg",
+    "s": 0,
+    "zone": 1,
+    "height": 3.616722821079587
+  },
+  {
+    "path": "sweep/high-0025.jpg",
+    "s": 25,
+    "zone": 1,
+    "height": 3.6436386221708577
+  },
+  {
+    "path": "sweep/high-0050.jpg",
+    "s": 50,
+    "zone": 1,
+    "height": 3.6723526179644663
+  },
+  {
+    "path": "sweep/high-0075.jpg",
+    "s": 75,
+    "zone": 1,
+    "height": 3.7023508994328953
+  },
+  {
+    "path": "sweep/high-0100.jpg",
+    "s": 100,
+    "zone": 1,
+    "height": 3.733185173769274
+  },
+  {
+    "path": "sweep/high-0125.jpg",
+    "s": 125,
+    "zone": 1,
+    "height": 3.764468935176645
+  },
+  {
+    "path": "sweep/high-0150.jpg",
+    "s": 150,
+    "zone": 1,
+    "height": 3.7958302372256254
+  },
+  {
+    "path": "sweep/high-0175.jpg",
+    "s": 175,
+    "zone": 1,
+    "height": 3.827121557646873
+  },
+  {
+    "path": "sweep/high-0200.jpg",
+    "s": 200,
+    "zone": 1,
+    "height": 3.8593133153333934
+  },
+  {
+    "path": "sweep/high-0225.jpg",
+    "s": 225,
+    "zone": 1,
+    "height": 3.893819776627283
+  },
+  {
+    "path": "sweep/high-0250.jpg",
+    "s": 250,
+    "zone": 1,
+    "height": 3.9321812256004027
+  },
+  {
+    "path": "sweep/high-0275.jpg",
+    "s": 275,
+    "zone": 1,
+    "height": 3.9762270335619947
+  },
+  {
+    "path": "sweep/high-0300.jpg",
+    "s": 300,
+    "zone": 1,
+    "height": 4.0283010044450025
+  },
+  {
+    "path": "sweep/high-0325.jpg",
+    "s": 325,
+    "zone": 1,
+    "height": 4.091663441547831
+  },
+  {
+    "path": "sweep/high-0350.jpg",
+    "s": 350,
+    "zone": 1,
+    "height": 4.171952437700675
+  },
+  {
+    "path": "sweep/high-0375.jpg",
+    "s": 375,
+    "zone": 1,
+    "height": 4.277662596836567
+  },
+  {
+    "path": "sweep/high-0400.jpg",
+    "s": 400,
+    "zone": 1,
+    "height": 4.420886088996652
+  },
+  {
+    "path": "sweep/high-0425.jpg",
+    "s": 425,
+    "zone": 1,
+    "height": 4.619345686995561
+  },
+  {
+    "path": "sweep/high-0450.jpg",
+    "s": 450,
+    "zone": 1,
+    "height": 4.900030302236742
+  },
+  {
+    "path": "sweep/high-0475.jpg",
+    "s": 475,
+    "zone": 1,
+    "height": 5.308562908113557
+  },
+  {
+    "path": "sweep/high-0500.jpg",
+    "s": 500,
+    "zone": 1,
+    "height": 5.906384358271881
+  },
+  {
+    "path": "sweep/high-0525.jpg",
+    "s": 525,
+    "zone": 2,
+    "height": 6.729275626460058
+  },
+  {
+    "path": "sweep/high-0550.jpg",
+    "s": 550,
+    "zone": 2,
+    "height": 7.764903001290786
+  },
+  {
+    "path": "sweep/high-0575.jpg",
+    "s": 575,
+    "zone": 2,
+    "height": 9.007921243686484
+  },
+  {
+    "path": "sweep/high-0600.jpg",
+    "s": 600,
+    "zone": 2,
+    "height": 10.42139934162786
+  },
+  {
+    "path": "sweep/high-0625.jpg",
+    "s": 625,
+    "zone": 2,
+    "height": 11.949331943429412
+  },
+  {
+    "path": "sweep/high-0650.jpg",
+    "s": 650,
+    "zone": 2,
+    "height": 13.545584446577424
+  },
+  {
+    "path": "sweep/high-0675.jpg",
+    "s": 675,
+    "zone": 2,
+    "height": 15.205153806932977
+  },
+  {
+    "path": "sweep/high-0700.jpg",
+    "s": 700,
+    "zone": 2,
+    "height": 16.94907700323239
+  },
+  {
+    "path": "sweep/high-0725.jpg",
+    "s": 725,
+    "zone": 2,
+    "height": 18.813762497387913
+  },
+  {
+    "path": "sweep/high-0750.jpg",
+    "s": 750,
+    "zone": 2,
+    "height": 20.849065208627177
+  },
+  {
+    "path": "sweep/high-0775.jpg",
+    "s": 775,
+    "zone": 2,
+    "height": 23.170304702544968
+  },
+  {
+    "path": "sweep/high-0800.jpg",
+    "s": 800,
+    "zone": 2,
+    "height": 25.831924264406744
+  },
+  {
+    "path": "sweep/high-0825.jpg",
+    "s": 825,
+    "zone": 2,
+    "height": 28.421468497209364
+  },
+  {
+    "path": "sweep/high-0850.jpg",
+    "s": 850,
+    "zone": 2,
+    "height": 30.67084692462084
+  },
+  {
+    "path": "sweep/high-0875.jpg",
+    "s": 875,
+    "zone": 2,
+    "height": 32.63718376698945
+  },
+  {
+    "path": "sweep/high-0900.jpg",
+    "s": 900,
+    "zone": 2,
+    "height": 34.33872064375126
+  },
+  {
+    "path": "sweep/high-0925.jpg",
+    "s": 925,
+    "zone": 2,
+    "height": 35.789039237734045
+  },
+  {
+    "path": "sweep/high-0950.jpg",
+    "s": 950,
+    "zone": 2,
+    "height": 37.08788646637579
+  },
+  {
+    "path": "sweep/high-0975.jpg",
+    "s": 975,
+    "zone": 2,
+    "height": 38.33892452969365
+  },
+  {
+    "path": "sweep/high-1000.jpg",
+    "s": 1000,
+    "zone": 2,
+    "height": 39.62510125073679
+  },
+  {
+    "path": "sweep/high-1025.jpg",
+    "s": 1025,
+    "zone": 2,
+    "height": 40.99293812282938
+  },
+  {
+    "path": "sweep/high-1050.jpg",
+    "s": 1050,
+    "zone": 2,
+    "height": 42.442166719067664
+  },
+  {
+    "path": "sweep/high-1075.jpg",
+    "s": 1075,
+    "zone": 2,
+    "height": 43.96492810513699
+  },
+  {
+    "path": "sweep/high-1100.jpg",
+    "s": 1100,
+    "zone": 2,
+    "height": 45.532785405351476
+  },
+  {
+    "path": "sweep/high-1125.jpg",
+    "s": 1125,
+    "zone": 2,
+    "height": 47.07884661544702
+  },
+  {
+    "path": "sweep/high-1150.jpg",
+    "s": 1150,
+    "zone": 2,
+    "height": 48.59346595473019
+  },
+  {
+    "path": "sweep/high-1175.jpg",
+    "s": 1175,
+    "zone": 2,
+    "height": 50.07958770003874
+  },
+  {
+    "path": "sweep/high-1200.jpg",
+    "s": 1200,
+    "zone": 2,
+    "height": 51.433827138903446
+  },
+  {
+    "path": "sweep/high-1225.jpg",
+    "s": 1225,
+    "zone": 2,
+    "height": 52.55252722132538
+  },
+  {
+    "path": "sweep/high-1250.jpg",
+    "s": 1250,
+    "zone": 2,
+    "height": 53.48893585675492
+  },
+  {
+    "path": "sweep/high-1275.jpg",
+    "s": 1275,
+    "zone": 2,
+    "height": 54.302639672313454
+  },
+  {
+    "path": "sweep/high-1300.jpg",
+    "s": 1300,
+    "zone": 2,
+    "height": 55.02839385491727
+  },
+  {
+    "path": "sweep/high-1325.jpg",
+    "s": 1325,
+    "zone": 2,
+    "height": 55.68228806592942
+  },
+  {
+    "path": "sweep/high-1350.jpg",
+    "s": 1350,
+    "zone": 2,
+    "height": 56.276589244095156
+  },
+  {
+    "path": "sweep/high-1375.jpg",
+    "s": 1375,
+    "zone": 2,
+    "height": 56.82709905171644
+  },
+  {
+    "path": "sweep/high-1400.jpg",
+    "s": 1400,
+    "zone": 2,
+    "height": 57.34717445786922
+  },
+  {
+    "path": "sweep/high-1425.jpg",
+    "s": 1425,
+    "zone": 2,
+    "height": 57.84649761451346
+  },
+  {
+    "path": "sweep/high-1450.jpg",
+    "s": 1450,
+    "zone": 2,
+    "height": 58.326870256481165
+  },
+  {
+    "path": "sweep/high-1475.jpg",
+    "s": 1475,
+    "zone": 2,
+    "height": 58.78006975826857
+  },
+  {
+    "path": "sweep/high-1500.jpg",
+    "s": 1500,
+    "zone": 2,
+    "height": 59.200694413553954
+  },
+  {
+    "path": "sweep/high-1525.jpg",
+    "s": 1525,
+    "zone": 2,
+    "height": 59.58661370120226
+  },
+  {
+    "path": "sweep/high-1550.jpg",
+    "s": 1550,
+    "zone": 3,
+    "height": 59.93620772834466
+  },
+  {
+    "path": "sweep/high-1575.jpg",
+    "s": 1575,
+    "zone": 3,
+    "height": 60.240312581662806
+  },
+  {
+    "path": "sweep/high-1600.jpg",
+    "s": 1600,
+    "zone": 3,
+    "height": 60.47874612674652
+  },
+  {
+    "path": "sweep/high-1625.jpg",
+    "s": 1625,
+    "zone": 3,
+    "height": 60.62738676173647
+  },
+  {
+    "path": "sweep/high-1650.jpg",
+    "s": 1650,
+    "zone": 3,
+    "height": 60.664238478584814
+  },
+  {
+    "path": "sweep/high-1675.jpg",
+    "s": 1675,
+    "zone": 3,
+    "height": 60.58826807764793
+  },
+  {
+    "path": "sweep/high-1700.jpg",
+    "s": 1700,
+    "zone": 3,
+    "height": 60.421769322576665
+  },
+  {
+    "path": "sweep/high-1725.jpg",
+    "s": 1725,
+    "zone": 3,
+    "height": 60.18195342384318
+  },
+  {
+    "path": "sweep/high-1750.jpg",
+    "s": 1750,
+    "zone": 3,
+    "height": 59.89139884181727
+  },
+  {
+    "path": "sweep/high-1775.jpg",
+    "s": 1775,
+    "zone": 3,
+    "height": 59.56869764726313
+  },
+  {
+    "path": "sweep/high-1800.jpg",
+    "s": 1800,
+    "zone": 3,
+    "height": 59.17178439656079
+  },
+  {
+    "path": "sweep/high-1825.jpg",
+    "s": 1825,
+    "zone": 3,
+    "height": 58.62720408194769
+  },
+  {
+    "path": "sweep/high-1850.jpg",
+    "s": 1850,
+    "zone": 3,
+    "height": 57.94406023135504
+  },
+  {
+    "path": "sweep/high-1875.jpg",
+    "s": 1875,
+    "zone": 3,
+    "height": 57.25243531336922
+  },
+  {
+    "path": "sweep/high-1900.jpg",
+    "s": 1900,
+    "zone": 3,
+    "height": 56.63080885326917
+  },
+  {
+    "path": "sweep/high-1925.jpg",
+    "s": 1925,
+    "zone": 3,
+    "height": 56.122857483404786
+  },
+  {
+    "path": "sweep/high-1950.jpg",
+    "s": 1950,
+    "zone": 3,
+    "height": 55.72943983645828
+  },
+  {
+    "path": "sweep/high-1975.jpg",
+    "s": 1975,
+    "zone": 3,
+    "height": 55.40809425221531
+  },
+  {
+    "path": "sweep/high-2000.jpg",
+    "s": 2000,
+    "zone": 3,
+    "height": 55.11887728553968
+  },
+  {
+    "path": "sweep/high-2025.jpg",
+    "s": 2025,
+    "zone": 3,
+    "height": 54.828189031389044
+  },
+  {
+    "path": "sweep/high-2050.jpg",
+    "s": 2050,
+    "zone": 3,
+    "height": 54.524625895559744
+  },
+  {
+    "path": "sweep/high-2075.jpg",
+    "s": 2075,
+    "zone": 3,
+    "height": 54.19978524012779
+  },
+  {
+    "path": "sweep/high-2100.jpg",
+    "s": 2100,
+    "zone": 3,
+    "height": 53.84031773717583
+  },
+  {
+    "path": "sweep/high-2125.jpg",
+    "s": 2125,
+    "zone": 3,
+    "height": 53.439837853860844
+  },
+  {
+    "path": "sweep/high-2150.jpg",
+    "s": 2150,
+    "zone": 3,
+    "height": 53.00757965600665
+  },
+  {
+    "path": "sweep/high-2175.jpg",
+    "s": 2175,
+    "zone": 3,
+    "height": 52.54321962533469
+  },
+  {
+    "path": "sweep/high-2200.jpg",
+    "s": 2200,
+    "zone": 3,
+    "height": 52.047670027578235
+  },
+  {
+    "path": "sweep/high-2225.jpg",
+    "s": 2225,
+    "zone": 4,
+    "height": 51.54635381173104
+  },
+  {
+    "path": "sweep/high-2250.jpg",
+    "s": 2250,
+    "zone": 4,
+    "height": 51.04402327555018
+  },
+  {
+    "path": "sweep/high-2275.jpg",
+    "s": 2275,
+    "zone": 4,
+    "height": 50.51107721299725
+  },
+  {
+    "path": "sweep/high-2300.jpg",
+    "s": 2300,
+    "zone": 4,
+    "height": 49.907980159073276
+  },
+  {
+    "path": "sweep/high-2325.jpg",
+    "s": 2325,
+    "zone": 4,
+    "height": 49.190510299510436
+  },
+  {
+    "path": "sweep/high-2350.jpg",
+    "s": 2350,
+    "zone": 4,
+    "height": 48.33729044975804
+  },
+  {
+    "path": "sweep/high-2375.jpg",
+    "s": 2375,
+    "zone": 4,
+    "height": 47.345455356516325
+  },
+  {
+    "path": "sweep/high-2400.jpg",
+    "s": 2400,
+    "zone": 4,
+    "height": 46.22161541670198
+  },
+  {
+    "path": "sweep/high-2425.jpg",
+    "s": 2425,
+    "zone": 4,
+    "height": 44.99420960442031
+  },
+  {
+    "path": "sweep/high-2450.jpg",
+    "s": 2450,
+    "zone": 4,
+    "height": 43.72360291550354
+  },
+  {
+    "path": "sweep/high-2475.jpg",
+    "s": 2475,
+    "zone": 4,
+    "height": 42.441005748673845
+  },
+  {
+    "path": "sweep/high-2500.jpg",
+    "s": 2500,
+    "zone": 4,
+    "height": 41.16322251153641
+  },
+  {
+    "path": "sweep/high-2525.jpg",
+    "s": 2525,
+    "zone": 4,
+    "height": 39.927937864209305
+  },
+  {
+    "path": "sweep/high-2550.jpg",
+    "s": 2550,
+    "zone": 4,
+    "height": 38.74483776148772
+  },
+  {
+    "path": "sweep/high-2575.jpg",
+    "s": 2575,
+    "zone": 4,
+    "height": 37.58842280245498
+  },
+  {
+    "path": "sweep/high-2600.jpg",
+    "s": 2600,
+    "zone": 4,
+    "height": 36.43599712661499
+  },
+  {
+    "path": "sweep/high-2625.jpg",
+    "s": 2625,
+    "zone": 4,
+    "height": 35.279485146984996
+  },
+  {
+    "path": "sweep/high-2650.jpg",
+    "s": 2650,
+    "zone": 4,
+    "height": 34.11476620253702
+  },
+  {
+    "path": "sweep/high-2675.jpg",
+    "s": 2675,
+    "zone": 4,
+    "height": 32.930555334861225
+  },
+  {
+    "path": "sweep/high-2700.jpg",
+    "s": 2700,
+    "zone": 4,
+    "height": 31.718297726981568
+  },
+  {
+    "path": "sweep/high-2725.jpg",
+    "s": 2725,
+    "zone": 4,
+    "height": 30.476773606770934
+  },
+  {
+    "path": "sweep/high-2750.jpg",
+    "s": 2750,
+    "zone": 4,
+    "height": 29.219294926272028
+  },
+  {
+    "path": "sweep/high-2775.jpg",
+    "s": 2775,
+    "zone": 4,
+    "height": 27.969058550754283
+  },
+  {
+    "path": "sweep/high-2800.jpg",
+    "s": 2800,
+    "zone": 4,
+    "height": 26.71729681882978
+  },
+  {
+    "path": "sweep/high-2825.jpg",
+    "s": 2825,
+    "zone": 4,
+    "height": 25.435456514889182
+  },
+  {
+    "path": "sweep/high-2850.jpg",
+    "s": 2850,
+    "zone": 4,
+    "height": 24.1231502696865
+  },
+  {
+    "path": "sweep/high-2875.jpg",
+    "s": 2875,
+    "zone": 4,
+    "height": 22.87276484252533
+  },
+  {
+    "path": "sweep/high-2900.jpg",
+    "s": 2900,
+    "zone": 4,
+    "height": 21.714703889876937
+  },
+  {
+    "path": "sweep/high-2925.jpg",
+    "s": 2925,
+    "zone": 4,
+    "height": 20.585537592700568
+  },
+  {
+    "path": "sweep/high-2950.jpg",
+    "s": 2950,
+    "zone": 4,
+    "height": 19.416765191048043
+  },
+  {
+    "path": "sweep/high-2975.jpg",
+    "s": 2975,
+    "zone": 4,
+    "height": 18.16010434886464
+  },
+  {
+    "path": "sweep/high-3000.jpg",
+    "s": 3000,
+    "zone": 4,
+    "height": 16.839516419457993
+  },
+  {
+    "path": "sweep/high-3025.jpg",
+    "s": 3025,
+    "zone": 4,
+    "height": 15.517206800075535
+  },
+  {
+    "path": "sweep/high-3050.jpg",
+    "s": 3050,
+    "zone": 4,
+    "height": 14.229255123612207
+  },
+  {
+    "path": "sweep/high-3075.jpg",
+    "s": 3075,
+    "zone": 4,
+    "height": 12.991141039564663
+  },
+  {
+    "path": "sweep/high-3100.jpg",
+    "s": 3100,
+    "zone": 4,
+    "height": 11.808398802472128
+  },
+  {
+    "path": "sweep/high-3125.jpg",
+    "s": 3125,
+    "zone": 4,
+    "height": 10.679308927570005
+  },
+  {
+    "path": "sweep/high-3150.jpg",
+    "s": 3150,
+    "zone": 4,
+    "height": 9.597230027939062
+  },
+  {
+    "path": "sweep/high-3175.jpg",
+    "s": 3175,
+    "zone": 4,
+    "height": 8.558330339760662
+  },
+  {
+    "path": "sweep/high-3200.jpg",
+    "s": 3200,
+    "zone": 4,
+    "height": 7.562848331617108
+  },
+  {
+    "path": "sweep/high-3225.jpg",
+    "s": 3225,
+    "zone": 4,
+    "height": 6.61719846925874
+  },
+  {
+    "path": "sweep/high-3250.jpg",
+    "s": 3250,
+    "zone": 4,
+    "height": 5.74142657904421
+  },
+  {
+    "path": "sweep/high-3275.jpg",
+    "s": 3275,
+    "zone": 4,
+    "height": 4.977828826631752
+  },
+  {
+    "path": "sweep/high-3300.jpg",
+    "s": 3300,
+    "zone": 4,
+    "height": 4.380105378039335
+  },
+  {
+    "path": "sweep/high-3325.jpg",
+    "s": 3325,
+    "zone": 4,
+    "height": 3.977226881004662
+  },
+  {
+    "path": "sweep/high-3350.jpg",
+    "s": 3350,
+    "zone": 4,
+    "height": 3.747142920901627
+  },
+  {
+    "path": "sweep/high-3375.jpg",
+    "s": 3375,
+    "zone": 4,
+    "height": 3.6341085767025367
+  },
+  {
+    "path": "sweep/high-3400.jpg",
+    "s": 3400,
+    "zone": 1,
+    "height": 3.591830410689681
+  },
+  {
+    "path": "sweep/high-3425.jpg",
+    "s": 3425,
+    "zone": 1,
+    "height": 3.590616540402278
+  },
+  {
+    "path": "sweep/high-3450.jpg",
+    "s": 3450,
+    "zone": 1,
+    "height": 3.6102686826701693
+  },
+  {
+    "path": "sweep/low-0000.jpg",
+    "s": 0,
+    "zone": 1,
+    "height": 3.616722821079587
+  },
+  {
+    "path": "sweep/low-0025.jpg",
+    "s": 25,
+    "zone": 1,
+    "height": 3.6436386221708577
+  },
+  {
+    "path": "sweep/low-0050.jpg",
+    "s": 50,
+    "zone": 1,
+    "height": 3.6723526179644663
+  },
+  {
+    "path": "sweep/low-0075.jpg",
+    "s": 75,
+    "zone": 1,
+    "height": 3.7023508994328953
+  },
+  {
+    "path": "sweep/low-0100.jpg",
+    "s": 100,
+    "zone": 1,
+    "height": 3.733185173769274
+  },
+  {
+    "path": "sweep/low-0125.jpg",
+    "s": 125,
+    "zone": 1,
+    "height": 3.764468935176645
+  },
+  {
+    "path": "sweep/low-0150.jpg",
+    "s": 150,
+    "zone": 1,
+    "height": 3.7958302372256254
+  },
+  {
+    "path": "sweep/low-0175.jpg",
+    "s": 175,
+    "zone": 1,
+    "height": 3.827121557646873
+  },
+  {
+    "path": "sweep/low-0200.jpg",
+    "s": 200,
+    "zone": 1,
+    "height": 3.8593133153333934
+  },
+  {
+    "path": "sweep/low-0225.jpg",
+    "s": 225,
+    "zone": 1,
+    "height": 3.893819776627283
+  },
+  {
+    "path": "sweep/low-0250.jpg",
+    "s": 250,
+    "zone": 1,
+    "height": 3.9321812256004027
+  },
+  {
+    "path": "sweep/low-0275.jpg",
+    "s": 275,
+    "zone": 1,
+    "height": 3.9762270335619947
+  },
+  {
+    "path": "sweep/low-0300.jpg",
+    "s": 300,
+    "zone": 1,
+    "height": 4.0283010044450025
+  },
+  {
+    "path": "sweep/low-0325.jpg",
+    "s": 325,
+    "zone": 1,
+    "height": 4.091663441547831
+  },
+  {
+    "path": "sweep/low-0350.jpg",
+    "s": 350,
+    "zone": 1,
+    "height": 4.171952437700675
+  },
+  {
+    "path": "sweep/low-0375.jpg",
+    "s": 375,
+    "zone": 1,
+    "height": 4.277662596836567
+  },
+  {
+    "path": "sweep/low-0400.jpg",
+    "s": 400,
+    "zone": 1,
+    "height": 4.420886088996652
+  },
+  {
+    "path": "sweep/low-0425.jpg",
+    "s": 425,
+    "zone": 1,
+    "height": 4.619345686995561
+  },
+  {
+    "path": "sweep/low-0450.jpg",
+    "s": 450,
+    "zone": 1,
+    "height": 4.900030302236742
+  },
+  {
+    "path": "sweep/low-0475.jpg",
+    "s": 475,
+    "zone": 1,
+    "height": 5.308562908113557
+  },
+  {
+    "path": "sweep/low-0500.jpg",
+    "s": 500,
+    "zone": 1,
+    "height": 5.906384358271881
+  },
+  {
+    "path": "sweep/low-0525.jpg",
+    "s": 525,
+    "zone": 2,
+    "height": 6.729275626460058
+  },
+  {
+    "path": "sweep/low-0550.jpg",
+    "s": 550,
+    "zone": 2,
+    "height": 7.764903001290786
+  },
+  {
+    "path": "sweep/low-0575.jpg",
+    "s": 575,
+    "zone": 2,
+    "height": 9.007921243686484
+  },
+  {
+    "path": "sweep/low-0600.jpg",
+    "s": 600,
+    "zone": 2,
+    "height": 10.42139934162786
+  },
+  {
+    "path": "sweep/low-0625.jpg",
+    "s": 625,
+    "zone": 2,
+    "height": 11.949331943429412
+  },
+  {
+    "path": "sweep/low-0650.jpg",
+    "s": 650,
+    "zone": 2,
+    "height": 13.545584446577424
+  },
+  {
+    "path": "sweep/low-0675.jpg",
+    "s": 675,
+    "zone": 2,
+    "height": 15.205153806932977
+  },
+  {
+    "path": "sweep/low-0700.jpg",
+    "s": 700,
+    "zone": 2,
+    "height": 16.94907700323239
+  },
+  {
+    "path": "sweep/low-0725.jpg",
+    "s": 725,
+    "zone": 2,
+    "height": 18.813762497387913
+  },
+  {
+    "path": "sweep/low-0750.jpg",
+    "s": 750,
+    "zone": 2,
+    "height": 20.849065208627177
+  },
+  {
+    "path": "sweep/low-0775.jpg",
+    "s": 775,
+    "zone": 2,
+    "height": 23.170304702544968
+  },
+  {
+    "path": "sweep/low-0800.jpg",
+    "s": 800,
+    "zone": 2,
+    "height": 25.831924264406744
+  },
+  {
+    "path": "sweep/low-0825.jpg",
+    "s": 825,
+    "zone": 2,
+    "height": 28.421468497209364
+  },
+  {
+    "path": "sweep/low-0850.jpg",
+    "s": 850,
+    "zone": 2,
+    "height": 30.67084692462084
+  },
+  {
+    "path": "sweep/low-0875.jpg",
+    "s": 875,
+    "zone": 2,
+    "height": 32.63718376698945
+  },
+  {
+    "path": "sweep/low-0900.jpg",
+    "s": 900,
+    "zone": 2,
+    "height": 34.33872064375126
+  },
+  {
+    "path": "sweep/low-0925.jpg",
+    "s": 925,
+    "zone": 2,
+    "height": 35.789039237734045
+  },
+  {
+    "path": "sweep/low-0950.jpg",
+    "s": 950,
+    "zone": 2,
+    "height": 37.08788646637579
+  },
+  {
+    "path": "sweep/low-0975.jpg",
+    "s": 975,
+    "zone": 2,
+    "height": 38.33892452969365
+  },
+  {
+    "path": "sweep/low-1000.jpg",
+    "s": 1000,
+    "zone": 2,
+    "height": 39.62510125073679
+  },
+  {
+    "path": "sweep/low-1025.jpg",
+    "s": 1025,
+    "zone": 2,
+    "height": 40.99293812282938
+  },
+  {
+    "path": "sweep/low-1050.jpg",
+    "s": 1050,
+    "zone": 2,
+    "height": 42.442166719067664
+  },
+  {
+    "path": "sweep/low-1075.jpg",
+    "s": 1075,
+    "zone": 2,
+    "height": 43.96492810513699
+  },
+  {
+    "path": "sweep/low-1100.jpg",
+    "s": 1100,
+    "zone": 2,
+    "height": 45.532785405351476
+  },
+  {
+    "path": "sweep/low-1125.jpg",
+    "s": 1125,
+    "zone": 2,
+    "height": 47.07884661544702
+  },
+  {
+    "path": "sweep/low-1150.jpg",
+    "s": 1150,
+    "zone": 2,
+    "height": 48.59346595473019
+  },
+  {
+    "path": "sweep/low-1175.jpg",
+    "s": 1175,
+    "zone": 2,
+    "height": 50.07958770003874
+  },
+  {
+    "path": "sweep/low-1200.jpg",
+    "s": 1200,
+    "zone": 2,
+    "height": 51.433827138903446
+  },
+  {
+    "path": "sweep/low-1225.jpg",
+    "s": 1225,
+    "zone": 2,
+    "height": 52.55252722132538
+  },
+  {
+    "path": "sweep/low-1250.jpg",
+    "s": 1250,
+    "zone": 2,
+    "height": 53.48893585675492
+  },
+  {
+    "path": "sweep/low-1275.jpg",
+    "s": 1275,
+    "zone": 2,
+    "height": 54.302639672313454
+  },
+  {
+    "path": "sweep/low-1300.jpg",
+    "s": 1300,
+    "zone": 2,
+    "height": 55.02839385491727
+  },
+  {
+    "path": "sweep/low-1325.jpg",
+    "s": 1325,
+    "zone": 2,
+    "height": 55.68228806592942
+  },
+  {
+    "path": "sweep/low-1350.jpg",
+    "s": 1350,
+    "zone": 2,
+    "height": 56.276589244095156
+  },
+  {
+    "path": "sweep/low-1375.jpg",
+    "s": 1375,
+    "zone": 2,
+    "height": 56.82709905171644
+  },
+  {
+    "path": "sweep/low-1400.jpg",
+    "s": 1400,
+    "zone": 2,
+    "height": 57.34717445786922
+  },
+  {
+    "path": "sweep/low-1425.jpg",
+    "s": 1425,
+    "zone": 2,
+    "height": 57.84649761451346
+  },
+  {
+    "path": "sweep/low-1450.jpg",
+    "s": 1450,
+    "zone": 2,
+    "height": 58.326870256481165
+  },
+  {
+    "path": "sweep/low-1475.jpg",
+    "s": 1475,
+    "zone": 2,
+    "height": 58.78006975826857
+  },
+  {
+    "path": "sweep/low-1500.jpg",
+    "s": 1500,
+    "zone": 2,
+    "height": 59.200694413553954
+  },
+  {
+    "path": "sweep/low-1525.jpg",
+    "s": 1525,
+    "zone": 2,
+    "height": 59.58661370120226
+  },
+  {
+    "path": "sweep/low-1550.jpg",
+    "s": 1550,
+    "zone": 3,
+    "height": 59.93620772834466
+  },
+  {
+    "path": "sweep/low-1575.jpg",
+    "s": 1575,
+    "zone": 3,
+    "height": 60.240312581662806
+  },
+  {
+    "path": "sweep/low-1600.jpg",
+    "s": 1600,
+    "zone": 3,
+    "height": 60.47874612674652
+  },
+  {
+    "path": "sweep/low-1625.jpg",
+    "s": 1625,
+    "zone": 3,
+    "height": 60.62738676173647
+  },
+  {
+    "path": "sweep/low-1650.jpg",
+    "s": 1650,
+    "zone": 3,
+    "height": 60.664238478584814
+  },
+  {
+    "path": "sweep/low-1675.jpg",
+    "s": 1675,
+    "zone": 3,
+    "height": 60.58826807764793
+  },
+  {
+    "path": "sweep/low-1700.jpg",
+    "s": 1700,
+    "zone": 3,
+    "height": 60.421769322576665
+  },
+  {
+    "path": "sweep/low-1725.jpg",
+    "s": 1725,
+    "zone": 3,
+    "height": 60.18195342384318
+  },
+  {
+    "path": "sweep/low-1750.jpg",
+    "s": 1750,
+    "zone": 3,
+    "height": 59.89139884181727
+  },
+  {
+    "path": "sweep/low-1775.jpg",
+    "s": 1775,
+    "zone": 3,
+    "height": 59.56869764726313
+  },
+  {
+    "path": "sweep/low-1800.jpg",
+    "s": 1800,
+    "zone": 3,
+    "height": 59.17178439656079
+  },
+  {
+    "path": "sweep/low-1825.jpg",
+    "s": 1825,
+    "zone": 3,
+    "height": 58.62720408194769
+  },
+  {
+    "path": "sweep/low-1850.jpg",
+    "s": 1850,
+    "zone": 3,
+    "height": 57.94406023135504
+  },
+  {
+    "path": "sweep/low-1875.jpg",
+    "s": 1875,
+    "zone": 3,
+    "height": 57.25243531336922
+  },
+  {
+    "path": "sweep/low-1900.jpg",
+    "s": 1900,
+    "zone": 3,
+    "height": 56.63080885326917
+  },
+  {
+    "path": "sweep/low-1925.jpg",
+    "s": 1925,
+    "zone": 3,
+    "height": 56.122857483404786
+  },
+  {
+    "path": "sweep/low-1950.jpg",
+    "s": 1950,
+    "zone": 3,
+    "height": 55.72943983645828
+  },
+  {
+    "path": "sweep/low-1975.jpg",
+    "s": 1975,
+    "zone": 3,
+    "height": 55.40809425221531
+  },
+  {
+    "path": "sweep/low-2000.jpg",
+    "s": 2000,
+    "zone": 3,
+    "height": 55.11887728553968
+  },
+  {
+    "path": "sweep/low-2025.jpg",
+    "s": 2025,
+    "zone": 3,
+    "height": 54.828189031389044
+  },
+  {
+    "path": "sweep/low-2050.jpg",
+    "s": 2050,
+    "zone": 3,
+    "height": 54.524625895559744
+  },
+  {
+    "path": "sweep/low-2075.jpg",
+    "s": 2075,
+    "zone": 3,
+    "height": 54.19978524012779
+  },
+  {
+    "path": "sweep/low-2100.jpg",
+    "s": 2100,
+    "zone": 3,
+    "height": 53.84031773717583
+  },
+  {
+    "path": "sweep/low-2125.jpg",
+    "s": 2125,
+    "zone": 3,
+    "height": 53.439837853860844
+  },
+  {
+    "path": "sweep/low-2150.jpg",
+    "s": 2150,
+    "zone": 3,
+    "height": 53.00757965600665
+  },
+  {
+    "path": "sweep/low-2175.jpg",
+    "s": 2175,
+    "zone": 3,
+    "height": 52.54321962533469
+  },
+  {
+    "path": "sweep/low-2200.jpg",
+    "s": 2200,
+    "zone": 3,
+    "height": 52.047670027578235
+  },
+  {
+    "path": "sweep/low-2225.jpg",
+    "s": 2225,
+    "zone": 4,
+    "height": 51.54635381173104
+  },
+  {
+    "path": "sweep/low-2250.jpg",
+    "s": 2250,
+    "zone": 4,
+    "height": 51.04402327555018
+  },
+  {
+    "path": "sweep/low-2275.jpg",
+    "s": 2275,
+    "zone": 4,
+    "height": 50.51107721299725
+  },
+  {
+    "path": "sweep/low-2300.jpg",
+    "s": 2300,
+    "zone": 4,
+    "height": 49.907980159073276
+  },
+  {
+    "path": "sweep/low-2325.jpg",
+    "s": 2325,
+    "zone": 4,
+    "height": 49.190510299510436
+  },
+  {
+    "path": "sweep/low-2350.jpg",
+    "s": 2350,
+    "zone": 4,
+    "height": 48.33729044975804
+  },
+  {
+    "path": "sweep/low-2375.jpg",
+    "s": 2375,
+    "zone": 4,
+    "height": 47.345455356516325
+  },
+  {
+    "path": "sweep/low-2400.jpg",
+    "s": 2400,
+    "zone": 4,
+    "height": 46.22161541670198
+  },
+  {
+    "path": "sweep/low-2425.jpg",
+    "s": 2425,
+    "zone": 4,
+    "height": 44.99420960442031
+  },
+  {
+    "path": "sweep/low-2450.jpg",
+    "s": 2450,
+    "zone": 4,
+    "height": 43.72360291550354
+  },
+  {
+    "path": "sweep/low-2475.jpg",
+    "s": 2475,
+    "zone": 4,
+    "height": 42.441005748673845
+  },
+  {
+    "path": "sweep/low-2500.jpg",
+    "s": 2500,
+    "zone": 4,
+    "height": 41.16322251153641
+  },
+  {
+    "path": "sweep/low-2525.jpg",
+    "s": 2525,
+    "zone": 4,
+    "height": 39.927937864209305
+  },
+  {
+    "path": "sweep/low-2550.jpg",
+    "s": 2550,
+    "zone": 4,
+    "height": 38.74483776148772
+  },
+  {
+    "path": "sweep/low-2575.jpg",
+    "s": 2575,
+    "zone": 4,
+    "height": 37.58842280245498
+  },
+  {
+    "path": "sweep/low-2600.jpg",
+    "s": 2600,
+    "zone": 4,
+    "height": 36.43599712661499
+  },
+  {
+    "path": "sweep/low-2625.jpg",
+    "s": 2625,
+    "zone": 4,
+    "height": 35.279485146984996
+  },
+  {
+    "path": "sweep/low-2650.jpg",
+    "s": 2650,
+    "zone": 4,
+    "height": 34.11476620253702
+  },
+  {
+    "path": "sweep/low-2675.jpg",
+    "s": 2675,
+    "zone": 4,
+    "height": 32.930555334861225
+  },
+  {
+    "path": "sweep/low-2700.jpg",
+    "s": 2700,
+    "zone": 4,
+    "height": 31.718297726981568
+  },
+  {
+    "path": "sweep/low-2725.jpg",
+    "s": 2725,
+    "zone": 4,
+    "height": 30.476773606770934
+  },
+  {
+    "path": "sweep/low-2750.jpg",
+    "s": 2750,
+    "zone": 4,
+    "height": 29.219294926272028
+  },
+  {
+    "path": "sweep/low-2775.jpg",
+    "s": 2775,
+    "zone": 4,
+    "height": 27.969058550754283
+  },
+  {
+    "path": "sweep/low-2800.jpg",
+    "s": 2800,
+    "zone": 4,
+    "height": 26.71729681882978
+  },
+  {
+    "path": "sweep/low-2825.jpg",
+    "s": 2825,
+    "zone": 4,
+    "height": 25.435456514889182
+  },
+  {
+    "path": "sweep/low-2850.jpg",
+    "s": 2850,
+    "zone": 4,
+    "height": 24.1231502696865
+  },
+  {
+    "path": "sweep/low-2875.jpg",
+    "s": 2875,
+    "zone": 4,
+    "height": 22.87276484252533
+  },
+  {
+    "path": "sweep/low-2900.jpg",
+    "s": 2900,
+    "zone": 4,
+    "height": 21.714703889876937
+  },
+  {
+    "path": "sweep/low-2925.jpg",
+    "s": 2925,
+    "zone": 4,
+    "height": 20.585537592700568
+  },
+  {
+    "path": "sweep/low-2950.jpg",
+    "s": 2950,
+    "zone": 4,
+    "height": 19.416765191048043
+  },
+  {
+    "path": "sweep/low-2975.jpg",
+    "s": 2975,
+    "zone": 4,
+    "height": 18.16010434886464
+  },
+  {
+    "path": "sweep/low-3000.jpg",
+    "s": 3000,
+    "zone": 4,
+    "height": 16.839516419457993
+  },
+  {
+    "path": "sweep/low-3025.jpg",
+    "s": 3025,
+    "zone": 4,
+    "height": 15.517206800075535
+  },
+  {
+    "path": "sweep/low-3050.jpg",
+    "s": 3050,
+    "zone": 4,
+    "height": 14.229255123612207
+  },
+  {
+    "path": "sweep/low-3075.jpg",
+    "s": 3075,
+    "zone": 4,
+    "height": 12.991141039564663
+  },
+  {
+    "path": "sweep/low-3100.jpg",
+    "s": 3100,
+    "zone": 4,
+    "height": 11.808398802472128
+  },
+  {
+    "path": "sweep/low-3125.jpg",
+    "s": 3125,
+    "zone": 4,
+    "height": 10.679308927570005
+  },
+  {
+    "path": "sweep/low-3150.jpg",
+    "s": 3150,
+    "zone": 4,
+    "height": 9.597230027939062
+  },
+  {
+    "path": "sweep/low-3175.jpg",
+    "s": 3175,
+    "zone": 4,
+    "height": 8.558330339760662
+  },
+  {
+    "path": "sweep/low-3200.jpg",
+    "s": 3200,
+    "zone": 4,
+    "height": 7.562848331617108
+  },
+  {
+    "path": "sweep/low-3225.jpg",
+    "s": 3225,
+    "zone": 4,
+    "height": 6.61719846925874
+  },
+  {
+    "path": "sweep/low-3250.jpg",
+    "s": 3250,
+    "zone": 4,
+    "height": 5.74142657904421
+  },
+  {
+    "path": "sweep/low-3275.jpg",
+    "s": 3275,
+    "zone": 4,
+    "height": 4.977828826631752
+  },
+  {
+    "path": "sweep/low-3300.jpg",
+    "s": 3300,
+    "zone": 4,
+    "height": 4.380105378039335
+  },
+  {
+    "path": "sweep/low-3325.jpg",
+    "s": 3325,
+    "zone": 4,
+    "height": 3.977226881004662
+  },
+  {
+    "path": "sweep/low-3350.jpg",
+    "s": 3350,
+    "zone": 4,
+    "height": 3.747142920901627
+  },
+  {
+    "path": "sweep/low-3375.jpg",
+    "s": 3375,
+    "zone": 4,
+    "height": 3.6341085767025367
+  },
+  {
+    "path": "sweep/low-3400.jpg",
+    "s": 3400,
+    "zone": 1,
+    "height": 3.591830410689681
+  },
+  {
+    "path": "sweep/low-3425.jpg",
+    "s": 3425,
+    "zone": 1,
+    "height": 3.590616540402278
+  },
+  {
+    "path": "sweep/low-3450.jpg",
+    "s": 3450,
+    "zone": 1,
+    "height": 3.6102686826701693
+  }
+]

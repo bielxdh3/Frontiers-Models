@@ -15,6 +15,7 @@ The current package is the [V4.0 prompt](./prompts/racing-v4/racing-v4.md) with 
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Play racing](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./runs/gpt-6.2-sol-v3.5/source/) | 5.75%\* | 1h 22m |
 | ◈ **Gemini 4 Neon (V3.5)** | [Play racing](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./runs/gemini-4-neon-v3.5/source/) | ~33.08M | 3h 03m 19s |
 | ◆ **Kimi K3.1 Pro (V4.0)** | [Play racing](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./runs/kimi-k3.1-pro-v4/source/) | ~117.75M | 25h 14m (API) |
+| ✦ **GPT-6.3 Astra Persistent (V4.0)** | — | [GPT-6.3 Astra Persistent (V4.0)](./runs/gpt-6.3-astra-persistent-v4/source/) | ~70.16M | 8h 15m (elapsed) |
 
 *Metrics appear only when recorded; token totals include cache where stated. — = not recorded. [Metrics and limitations](./EXECUTION-METRICS.md).*
 

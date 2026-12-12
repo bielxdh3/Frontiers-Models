@@ -23,23 +23,24 @@ const currentRunCount = racingRuns.length + orbitRuns.length;
 if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 ||
     !orbitRuns.some(run => run.model === 'Gemini 4 Argon') ||
     orbitRuns.some(run => run.model === 'Gemini 3.8 Flash') ||
-    racingRuns.length !== 7 ||
+    racingRuns.length !== 8 ||
     racingRuns[0].id !== 'gpt-astra-6.2-v3.4.1' ||
     racingRuns[0].live_url !== 'https://racing-gpt-6.2-astra.biel.dev.br/' ||
     racingRuns[0].site_url !== 'https://racing-gpt-6.2-astra.biel.dev.br/' ||
     racingRuns[1].id !== 'opus-5.5-v3.4' ||
     racingRuns[1].live_url !== 'https://racing-opus-5.5.biel.dev.br/' ||
     racingRuns[1].site_url !== 'https://racing-opus-5.5.biel.dev.br/' ||
-    racingRuns[2].id !== 'fable-5.2-v3.4.1' ||
-    racingRuns[2].display_label !== 'Fable 5.2 (V3.4.1)' ||
-    racingRuns[2].live_url !== 'https://racing-fable-5.2.biel.dev.br/' ||
-    racingRuns[2].site_url !== 'https://racing-fable-5.2.biel.dev.br/' ||
+    racingRuns[2].id !== 'fable-5.2-v4' ||
+    racingRuns[2].display_label !== 'Fable 5.2 (V4.0)' ||
+    racingRuns[2].live_url !== null ||
+    racingRuns[2].site_url !== null ||
     racingRuns[3].id !== 'gemini-4-hydrogen-v3.4' ||
     racingRuns[3].live_url !== 'https://racing-gemini-4-hydrogen.biel.dev.br/' ||
     racingRuns[3].site_url !== 'https://racing-gemini-4-hydrogen.biel.dev.br/' ||
     racingRuns[4].id !== 'gpt-6.2-sol-v3.5' ||
     racingRuns[5].id !== 'gemini-4-neon-v3.5' ||
     racingRuns[6].id !== 'kimi-k3.1-pro-v4' ||
+    racingRuns[7].id !== 'gpt-6.3-astra-persistent-v4' ||
     racing.non_frontier_runs?.length !== 5 ||
     racing.non_frontier_runs[0] !== 'gemini-3.8-v3.4' ||
     racing.non_frontier_runs[1] !== 'sonnet-5.5-v3.4' ||
@@ -52,7 +53,7 @@ if (orbitRuns.length !== 5 || new Set(orbitRuns.map(run => run.id)).size !== 5 |
     orbitRuns.some(run => !run.live_url?.startsWith('https://')) ||
     racingRuns.some(run => !run.display_status.startsWith('current-') ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')))) {
-  throw new Error('Hero expects seven current Racing sources and five current Orbitarium references; supplied game URLs must be valid');
+  throw new Error('Hero expects eight current Racing sources and five current Orbitarium references; supplied game URLs must be valid');
 }
 
 const escape = value => String(value).replaceAll('&', '&amp;')
@@ -63,15 +64,15 @@ function badge({ run, x, y, width, accent, benchmark }) {
     <rect x="${x}" y="${y}" width="${width}" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="${x + 1}" y="${y + 1}" width="4" height="54" rx="2" fill="${accent}"/>
     <circle cx="${x + 20}" cy="${y + 28}" r="4" fill="${accent}"/>
-    <text x="${x + 36}" y="${y + 34}" font-size="${width < 200 ? 16 : 18}" font-weight="650" fill="#eef6ff">${escape(run.model)}</text>
+    <text x="${x + 36}" y="${y + 34}" font-size="${run.model.length > 21 ? 13 : width < 200 ? 16 : 18}" font-weight="650" fill="#eef6ff">${escape(run.model)}</text>
   </g>`;
 }
 
 const racingBadges = racingRuns.map((run, i) => {
-  const row = i < 3 ? 0 : i < 5 ? 1 : 2;
-  const col = row === 0 ? i : row === 1 ? i - 3 : i - 5;
-  return badge({ run, x: row === 0 ? 650 + col * 239 : 769.5 + col * 239, y: [153, 211, 269][row], width: 225,
-    accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff'][i], benchmark: 'racing' });
+  const row = i < 3 ? 0 : i < 6 ? 1 : 2;
+  const col = row === 0 ? i : row === 1 ? i - 3 : i - 6;
+  return badge({ run, x: row < 2 ? 650 + col * 239 : 769.5 + col * 239, y: [153, 211, 269][row], width: 225,
+    accent: ['#b5b2ff', '#ff99cc', '#f4a1ed', '#78dad1', '#facc6b', '#a2f7b6', '#9ec5ff', '#c8b6ff'][i], benchmark: 'racing' });
 }).join('\n    ');
 const orbitBadges = orbitRuns.map((run, i) =>
   badge({ run, x: i < 3 ? 650 + i * 239 : 769.5 + (i - 3) * 239, y: i < 3 ? 455 : 517,

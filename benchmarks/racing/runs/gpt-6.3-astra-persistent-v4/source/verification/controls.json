@@ -1,0 +1,98 @@
+{
+  "steering": {
+    "d": {
+      "lateral": 2.1035300997593667,
+      "clockwise": 0.5096023930481266,
+      "wheel": -4.52647158479127,
+      "speed": 16.777480991488062,
+      "amount": 1,
+      "boost": 0,
+      "resets": []
+    },
+    "a": {
+      "lateral": -2.1009257140447204,
+      "clockwise": -0.5093920470399169,
+      "wheel": 4.526572899311451,
+      "speed": 16.77665416728628,
+      "amount": 1,
+      "boost": 0,
+      "resets": []
+    },
+    "ArrowRight": {
+      "lateral": 2.1035300997593667,
+      "clockwise": 0.5096023930481266,
+      "wheel": -4.52647158479127,
+      "speed": 16.777480991488062,
+      "amount": 1,
+      "boost": 0,
+      "resets": []
+    },
+    "ArrowLeft": {
+      "lateral": -2.1009257140447204,
+      "clockwise": -0.5093920470399169,
+      "wheel": 4.526572899311451,
+      "speed": 16.77665416728628,
+      "amount": 1,
+      "boost": 0,
+      "resets": []
+    },
+    "Control": {
+      "lateral": 0.000949168155093971,
+      "clockwise": 0.0000233343167899136,
+      "wheel": 0,
+      "speed": 18.720060030324657,
+      "amount": 1,
+      "boost": 0,
+      "resets": []
+    },
+    "ShiftLeft": {
+      "lateral": 0.0009540891038545135,
+      "clockwise": 0.00002337566713350725,
+      "wheel": 0,
+      "speed": 19.305559776484703,
+      "amount": 0.8590000000000035,
+      "boost": 0.9999966279847659,
+      "resets": []
+    },
+    "ShiftRight": {
+      "lateral": 0.0009540891038545135,
+      "clockwise": 0.00002337566713350725,
+      "wheel": 0,
+      "speed": 19.305559776484703,
+      "amount": 0.8590000000000035,
+      "boost": 0.9999966279847659,
+      "resets": []
+    }
+  },
+  "antiCut": {
+    "cut": {
+      "laps": 0,
+      "next": 55,
+      "missed": true
+    },
+    "legal": 1
+  },
+  "pad": {
+    "right": {
+      "throttle": 1,
+      "brake": 0,
+      "boost": true,
+      "axis": 0.7734994337485844
+    },
+    "left": {
+      "throttle": 0,
+      "brake": 1,
+      "boost": true,
+      "axis": -0.7734994337485844
+    },
+    "rb": {
+      "throttle": 0,
+      "brake": 0,
+      "boost": true,
+      "axis": 0
+    },
+    "inside": true,
+    "paused": "pause",
+    "resumed": "race"
+  }
+}

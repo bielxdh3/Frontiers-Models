@@ -30,7 +30,7 @@ test('all five remaining canonical Orbitarium sites retain their original links'
 
 test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provided URLs', () => {
   assert.equal(racing.current_prompt, 'racing-v4');
-  assert.deepEqual(racing.current_arena, ['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v4', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4']);
+  assert.deepEqual(racing.current_arena, ['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v4', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4']);
   assert.deepEqual(racing.superseded_runs, ['fable-5.2-v3.4.1']);
   const fableV4 = racing.runs.find(run => run.id === 'fable-5.2-v4');
   assert.equal(fableV4.display_label, 'Fable 5.2 (V4.0)');
