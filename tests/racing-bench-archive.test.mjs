@@ -100,16 +100,18 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
       } else if (run.id === 'gpt-6.3-astra-max-v4') {
         assert.equal(run.model, 'GPT-6.3 Astra MAX');
         assert.equal(run.source_repository, null);
-        assert.equal(run.live_url, null);
-        assert.equal(run.site_url, null);
+        assert.equal(run.live_url, 'https://racing-gpt-6.3-astra-max.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
+        assert.equal(run.site_status, 'owner-provided-url-reachability-not-independently-verified');
         assert.equal(run.source_file_count, 526);
         assert.equal(run.source_bytes, 354703540);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle');
       } else if (run.id === 'gpt-6.3-astra-persistent-v4') {
         assert.equal(run.model, 'GPT-6.3 Astra Persistent');
         assert.equal(run.source_repository, null);
-        assert.equal(run.live_url, null);
-        assert.equal(run.site_url, null);
+        assert.equal(run.live_url, 'https://racing-gpt-6.3-astra-persistent.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
+        assert.equal(run.site_status, 'owner-provided-url-reachability-not-independently-verified');
         assert.equal(run.source_file_count, 2810);
         assert.equal(run.source_bytes, 1099079308);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle');
@@ -119,8 +121,9 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.source_repository, null);
         assert.equal(run.source_commit, '1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2');
         assert.equal(run.source_tree, '662105ef13b8471d2b768b2899a46031f7a3a531');
-        assert.equal(run.live_url, null);
-        assert.equal(run.site_url, null);
+        assert.equal(run.live_url, 'https://racing-fable-5.2-v4.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
+        assert.equal(run.site_status, 'owner-provided-url-reachability-not-independently-verified');
         assert.equal(run.source_file_count, 604);
         assert.equal(run.source_bytes, 409522860);
         assert.equal(run.reported_verification.checks_passed, 77);
