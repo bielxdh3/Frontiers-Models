@@ -12,7 +12,8 @@ test('Astra MAX Orbitarium preserves exact source and all earlier current refere
  assert.ok(catalog.current_arena.includes('fable-5.2-source'));
  assert.ok(catalog.non_frontier_or_outdated.includes('gpt-6-astra-max-frontier-v2') && !catalog.current_arena.includes('gpt-6-astra-max-frontier-v2'));
  assert.equal(r.prompt,null);
- assert.equal(r.live_url,null);
+ assert.equal(r.live_url,'https://orbitarium-gpt-6.3-astra-max.biel.dev.br/');
+ assert.equal(r.site_status,'owner-provided-url-reachability-not-independently-verified');
  const m=JSON.parse(readFileSync(base+r.manifest,'utf8'));
  assert.equal(m.file_count,175);
  assert.equal(m.files.length,175);
