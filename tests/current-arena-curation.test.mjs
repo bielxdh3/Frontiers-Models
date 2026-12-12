@@ -27,9 +27,11 @@ test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
 });
 test('all Racing showcase labels omit the default V4 suffix and identify earlier versions',()=>{
  for(const p of ['README.md','README-PT-BR.md',R+'README.md',R+'README-PT-BR.md']){
-  const s=read(p);
+  const s=read(p).replace(/\r\n/g,'\n');
   const start=s.indexOf(p.includes('PT-BR')?'| Modelo atual |':'| Current model |');
-  const current=s.slice(start,s.indexOf('\n\n',start));
+  const end=s.indexOf('\n\n',start);
+  assert.ok(start>=0 && end>start,p+': current table exists');
+  const current=s.slice(start,end);
   assert.doesNotMatch(current,/\(V4\.0\)|GPT-6\.2 Astra|Gemini 4 Hydrogen/);
   assert.match(current,/\*\*Opus 5\.5 \(V3\.4\)\*\*/);
   assert.match(current,/\*\*GPT-6\.2 Sol \(V3\.5\)\*\*/);
