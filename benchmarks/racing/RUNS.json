@@ -367,8 +367,8 @@
       "git_bundle": null,
       "reported_verification": {
         "source": "original-readme-self-report",
-        "high_preset_average_fps": 60.0,
-        "low_preset_average_fps": 60.0,
+        "high_preset_average_fps": 60,
+        "low_preset_average_fps": 60,
         "hardware": "rtx-3070-ti-1080p",
         "full_benchmark_acceptance": "not-independently-verified"
       },
@@ -460,8 +460,8 @@
       "id": "fable-5.2-v4",
       "model": "Fable 5.2",
       "display_label": "Fable 5.2",
-      "live_url": null,
-      "site_url": null,
+      "live_url": "https://racing-fable-5.2-v4.biel.dev.br/",
+      "site_url": "https://racing-fable-5.2-v4.biel.dev.br/",
       "source_repository": null,
       "source_branch": "main",
       "source_commit": "1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2",
@@ -512,7 +512,8 @@
         "active_minutes_estimate": null,
         "primary_time_metric": "project_elapsed_seconds",
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     },
     {
       "id": "gemini-4-hydrogen-v3.4",
@@ -683,8 +684,8 @@
       "id": "gpt-6.3-astra-persistent-v4",
       "model": "GPT-6.3 Astra Persistent",
       "display_label": "GPT-6.3 Astra Persistent",
-      "live_url": null,
-      "site_url": null,
+      "live_url": "https://racing-gpt-6.3-astra-persistent.biel.dev.br/",
+      "site_url": "https://racing-gpt-6.3-astra-persistent.biel.dev.br/",
       "source_repository": null,
       "source_branch": "main",
       "source_commit": "6c8e413fabb8ddc66c4e9fa8b3e3e1647200aa62",
@@ -742,14 +743,15 @@
           "net_consumption_percent": null
         },
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     },
     {
       "id": "gpt-6.3-astra-max-v4",
       "model": "GPT-6.3 Astra MAX",
       "display_label": "GPT-6.3 Astra MAX",
-      "live_url": null,
-      "site_url": null,
+      "live_url": "https://racing-gpt-6.3-astra-max.biel.dev.br/",
+      "site_url": "https://racing-gpt-6.3-astra-max.biel.dev.br/",
       "source_repository": null,
       "source_branch": "main",
       "source_commit": "6aafc5be06c01e25bf8f2ef5c44ec3c0785bc4af",
@@ -822,7 +824,8 @@
           "total": 177142
         },
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     }
   ],
   "current_prompt": "racing-v4",
