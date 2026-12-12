@@ -43,7 +43,7 @@ function badge({ run, x, y, width, accent, benchmark }) {
     <rect x="${x}" y="${y}" width="${width}" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="${x + 1}" y="${y + 1}" width="4" height="54" rx="2" fill="${accent}"/>
     <circle cx="${x + 20}" cy="${y + 28}" r="4" fill="${accent}"/>
-    <text x="${x + 36}" y="${y + 34}" font-size="${(run.display_label || run.model).length > 21 ? 13 : width < 200 ? 14 : 18}" font-weight="650" fill="#eef6ff">${escape(run.display_label || run.model)}</text>
+    <text x="${x + 36}" y="${y + 34}" font-size="${run.model.length > 21 ? 13 : width < 200 ? 14 : 18}" font-weight="650" fill="#eef6ff">${escape(run.model)}</text>
   </g>`;
 }
 

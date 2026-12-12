@@ -43,7 +43,7 @@ test('Racing first: seven current runs exclude the outdated Racing Astra', () =>
     const run = entries.find(run => run.id === id);
     assert.ok(run);
     assert.ok(run.display_status.startsWith('current-'));
-    assert.match(svg, new RegExp('>' + (run.display_label || run.model).replace(/[.*+?^$()|[\]{}]/g, '\\$&') + '<'));
+    assert.match(svg, new RegExp('>' + run.model.replace(/[.*+?^$()|[\]{}]/g, '\\$&') + '<'));
   }
   for (const id of [...racing.legacy_runs, ...racing.superseded_runs, ...racing.non_frontier_runs]) assert.ok(!models('racing').includes(id));
   assert.ok(svg.indexOf('<g data-benchmark="racing">') < svg.indexOf('<g data-benchmark="orbitarium">'));
