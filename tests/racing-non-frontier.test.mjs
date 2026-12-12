@@ -12,7 +12,7 @@ const source = 'gemini-3.8-v3.4';
 const site = null;
 
 test('Gemini 3.8 Flash V3.4 moves to Non-frontier, without deleting its archived source', () => {
-  assert.deepEqual(runs.non_frontier_runs, [source, 'sonnet-5.5-v3.4', 'gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4', 'gemini-4-hydrogen-v3.4']);
+  assert.deepEqual(runs.non_frontier_runs, [source, 'sonnet-5.5-v3.4']);
   assert.ok(!runs.current_arena.includes(source));
   assert.ok(!runs.current_arena.includes('sonnet-5.5-v3.4'));
   assert.equal(runs.current_arena.length, 7);
@@ -56,7 +56,7 @@ test('both languages place the V3.4 Gemini only below the current Racing listing
     const sectionStart=content.lastIndexOf(otherHeading);
     assert.ok(sectionStart>end,file+' Non-frontier section follows active table');
     const nonfrontier=content.slice(sectionStart).split(/\n\n## /)[0];
-    const supersededHeading=pt?'Racing substitu':'Superseded Racing';
+    const supersededHeading=pt?'Racing desatualizado / arquivado':'Outdated / Archived Racing';
     const supersededStart=content.indexOf('## '+supersededHeading);
     assert.ok(supersededStart>end,file+' superseded section follows current table');
     const superseded=content.slice(supersededStart).split(/\n\n## /)[0];
@@ -67,11 +67,12 @@ test('both languages place the V3.4 Gemini only below the current Racing listing
     assert.ok(!current.includes('gpt-6-astra-v3.4/source/'));
     for (const id of ['gpt-6.1-sol-v3.4','gemini-4-argon-v3.4']) {
       assert.ok(!current.includes(id+'/source/'),file);
-      assert.ok(nonfrontier.includes(id+'/source/'),file);
+      assert.ok(superseded.includes(id+'/source/'),file);
+      assert.ok(!nonfrontier.includes(id+'/source/'),file);
     }
-    const astraRow=nonfrontier.split('\n').find(line => line.includes('**GPT-6 Astra**'));
+    const astraRow=superseded.split('\n').find(line => line.includes('**GPT-6 Astra (V3.4)**'));
     assert.ok(astraRow && astraRow.includes('gpt-6-astra-v3.4/source/'), file);
-    assert.ok(astraRow.includes(pt ? ' | Não frontier | ' : ' | Non-frontier | '), file);
+    assert.ok(!nonfrontier.includes('gpt-6-astra-v3.4/source/'), file);
     const sonnetRow=nonfrontier.split('\n').find(line => line.includes('**Sonnet 5.5**'));
     assert.ok(sonnetRow, file + ' Sonnet must be in the same table');
     assert.ok(sonnetRow.includes(pt ? ' | Não frontier | ' : ' | Non-frontier | '));

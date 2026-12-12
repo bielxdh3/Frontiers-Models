@@ -32,7 +32,7 @@ function displayName(run) {
 function classification(run, isRacing, pt) {
   if (isRacing) {
     if (racing.non_frontier_runs.includes(run.id)) return 'Non-frontier';
-    if (racing.superseded_runs.includes(run.id)) return pt ? 'Substituída' : 'Superseded';
+    if (racing.superseded_runs.includes(run.id)) return pt ? 'Desatualizado' : 'Outdated';
     return racing.current_arena.includes(run.id) ? (pt ? 'Atual' : 'Current') : (pt ? 'Legado' : 'Legacy');
   }
   if (currentOrbit.has(run.id)) return pt ? 'Atual' : 'Current';

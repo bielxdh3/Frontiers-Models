@@ -5,13 +5,14 @@ import {execFileSync} from 'node:child_process';
 const read=p=>readFileSync(p,'utf8');
 const R='benchmarks/racing/', O='benchmarks/solar-system/';
 const r=JSON.parse(read(R+'RUNS.json')),o=JSON.parse(read(O+'RUNS.json'));
-const archivedR=['gpt-astra-6.2-v3.4.1','gemini-4-hydrogen-v3.4'];
+const archivedR=["fable-5.2-v3.4.1", "gpt-astra-6.2-v3.4.1", "gpt-6-astra-v3.4", "gpt-6.1-sol-v3.4", "gemini-4-argon-v3.4", "gemini-4-hydrogen-v3.4"];
 const archivedO=['gpt-6-astra-max-frontier-v2','fable-5.1-frontier-v2'];
 test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
  assert.equal(r.current_arena.length,7);
  assert.equal(o.current_arena.length,5);
- assert.ok(r.superseded_runs.includes(archivedR[0]));
- assert.ok(r.non_frontier_runs.includes(archivedR[1]));
+ assert.deepEqual(r.superseded_runs,archivedR);
+ assert.deepEqual(r.non_frontier_runs,["gemini-3.8-v3.4", "sonnet-5.5-v3.4"]);
+ for(const id of archivedR) assert.equal(r.runs.find(x=>x.id===id).role,'outdated-frontier-run');
  for(const [catalog,base,ids] of [[r,R,archivedR],[o,O,archivedO]]){
   for(const id of ids){
    assert.ok(!catalog.current_arena.includes(id));
@@ -36,5 +37,20 @@ test('all Racing showcase labels omit the default V4 suffix and identify earlier
   assert.match(current,/\*\*Fable 5\.2\*\*/);
   assert.match(s,/\*\*GPT-6\.2 Astra \(V3\.4\.1\)\*\*/);
   assert.match(s,/\*\*Gemini 4 Hydrogen \(V3\.4\)\*\*/);
+ }
+});
+
+test('all six outdated frontier runs share one archived section in both languages',()=>{
+ for(const p of ['README.md','README-PT-BR.md',R+'README.md',R+'README-PT-BR.md']){
+  const s=read(p), pt=p.includes('PT-BR');
+  const archived=s.split(pt?'## Racing desatualizado / arquivado':'## Outdated / Archived Racing')[1]?.split('\n## ')[0];
+  const nonfrontier=s.split(pt?'Racing não frontier':'Non-frontier Racing')[1]?.split('\n## ')[0];
+  assert.ok(archived && nonfrontier,p);
+  for(const id of archivedR){
+   assert.ok(archived.includes(id+'/source/'),p+': '+id);
+   assert.ok(!nonfrontier.includes(id+'/source/'),p+': '+id);
+  }
+  assert.equal(archived.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,6);
+  assert.equal(nonfrontier.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,2);
  }
 });

@@ -8,7 +8,7 @@
 - Git commits are used when source Git metadata exists;
 - cryptographic source-archive hashes are used when it does not;
 - a source repository may be commit-pinned while its vendored snapshot is still pending;
-- historical and superseded runs remain preserved without cluttering the current arena; superseded IDs are indexed separately.
+- historical and outdated frontier runs remain preserved without cluttering the current arena; outdated Racing IDs are indexed in the existing superseded_runs group, separate from non-frontier runs.
 
 Original project outputs stay byte-preserved. Source-provenance statements and verification notes belong in benchmark/run-specific metadata and reports, never a showcase README. New benchmark imports link to the archived Frontiers copy, not to a repository that may be deleted.
 

@@ -34,7 +34,9 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
       assert.equal(run.display_status, 'legacy-archived');
       assert.ok(run.manifest);
       assert.ok(run.git_bundle);
-    } else if (registry.superseded_runs.includes(run.id)) {
+    } else if (['fable-5.2-v3.4.1', 'gpt-astra-6.2-v3.4.1'].includes(run.id)) {
+      assert.ok(registry.superseded_runs.includes(run.id));
+      assert.equal(run.role,'outdated-frontier-run');
       assert.ok(!registry.current_arena.includes(run.id));
       assert.equal(run.display_status, 'superseded-archived-source-site-owner-provided');
       assert.equal(run.source_repository, null);
@@ -45,8 +47,10 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
       }
       assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       assert.ok(run.manifest && run.provenance);
-    } else if (registry.non_frontier_runs.includes(run.id)) {
-      assert.equal(run.role, 'non-frontier-run');
+    } else if ([...registry.non_frontier_runs, ...registry.superseded_runs].includes(run.id)) {
+      const outdated = ['gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4', 'gemini-4-hydrogen-v3.4'].includes(run.id);
+      assert.equal(registry.superseded_runs.includes(run.id),outdated);
+      assert.equal(run.role, outdated ? 'outdated-frontier-run' : 'non-frontier-run');
       assert.ok(!registry.current_arena.includes(run.id));
       assert.ok(run.manifest && run.provenance);
       if (run.id === 'gemini-3.8-v3.4') {
@@ -56,19 +60,20 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.match(run.site_status, /owner-reported-deleted-2026-11-16/);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle');
       } else if (run.id === 'gpt-6-astra-v3.4') {
-        assert.equal(run.display_status, 'non-frontier-archived-source-site-owner-provided');
+        assert.equal(run.display_status, 'superseded-archived-source-site-owner-provided');
         assert.equal(run.source_file_count, 1183);
         assert.equal(run.site_url, run.live_url);
         assert.equal(run.live_url, 'https://racing-gpt-6-astra.biel.dev.br/', 'owner-provided Astra game URL');
         assert.match(run.site_status, /http-404-on-2026-11-05/);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       } else if (['gpt-6.1-sol-v3.4','gemini-4-argon-v3.4'].includes(run.id)) {
-        assert.equal(run.display_status,'non-frontier-archived-source-site-owner-provided');
+        assert.equal(run.display_status,'superseded-archived-source-site-owner-provided');
         assert.equal(run.site_url,run.live_url);
         assert.equal(run.source_file_count,run.id==='gpt-6.1-sol-v3.4'?104:450);
         assert.equal(run.archival_status,'complete-tracked-git-snapshot-no-history-bundle');
       } else if (run.id === 'gemini-4-hydrogen-v3.4') {
         assert.equal(run.model, 'Gemini 4 Hydrogen');
+        assert.equal(run.display_status,'superseded-archived-source-site-owner-provided');
         assert.equal(run.live_url, 'https://racing-gemini-4-hydrogen.biel.dev.br/');
         assert.equal(run.site_url, run.live_url);
         assert.equal(run.source_repository, null);

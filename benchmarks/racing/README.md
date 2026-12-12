@@ -22,12 +22,16 @@ The current package is the [V4.0 prompt](./prompts/racing-v4/racing-v4.md) with 
 
 [V4.0 prompt](./prompts/racing-v4/racing-v4.md) · [V3.4.1 candidate prompt](./prompts/racing-v3.4/racing-v3.4.1.md) · [V3.4 baseline prompt](./prompts/racing-v3.4/racing-v3.4.md) · [Operational addendum](./EXECUTION-ADDENDUM.md) · [Source code metrics](./SOURCE-METRICS.md) · [Run provenance](./RUN-PROVENANCE.md) · [Earlier prompts](./prompts/README.md).
 
-## Superseded Racing
+## Outdated / Archived Racing
 
 | Model | Previous site | Source code | Tokens | Time |
 | --- | --- | --- | ---: | ---: |
 | ✧ **Fable 5.2 (V3.4.1)** | [Play racing](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./runs/fable-5.2-v3.4.1/source/) | ~475.74M | ~11h |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Play racing](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5h 02m\* |
+| ✦ **GPT-6 Astra (V3.4)** | [Play racing](https://racing-gpt-6-astra.biel.dev.br/) | [GPT-6 Astra](./runs/gpt-6-astra-v3.4/source/) | — | — |
+| ☀️ **GPT-6.1 Sol (V3.4)** | [Play racing](https://racing-gpt-6.1-sol.biel.dev.br/) | [GPT-6.1 Sol](./runs/gpt-6.1-sol-v3.4/source/) | — | — |
+| ◈ **Gemini 4 Argon (V3.4)** | [Play racing](https://racing-gemini-4-argon.biel.dev.br/) | [Gemini 4 Argon](./runs/gemini-4-argon-v3.4/source/) | — | — |
+| ⬡ **Gemini 4 Hydrogen (V3.4)** | [Play racing](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./runs/gemini-4-hydrogen-v3.4/source/) | — | — |
 
 \* GPT-6.2 Astra: ~21% of the Plus weekly quota (owner-reported; no token count). 5h 02m is the observed elapsed interval, not verified active time. Report: 21.55% of the weekly quota for the chat, with 98% model share attributed to Astra; approximate.
 
@@ -47,7 +51,3 @@ For historical V2.6 reproduction, the [original prompt](./prompts/racing-v2.6.md
 | --- | --- | --- | --- |
 | ◈ **Gemini 3.8 Flash** | Non-frontier | Deleted | [Code](./runs/gemini-3.8-v3.4/source/) |
 | ✧ **Sonnet 5.5** | Non-frontier | [Play racing](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./runs/sonnet-5.5-v3.4/source/) |
-| ✦ **GPT-6 Astra** | Non-frontier | [Play racing](https://racing-gpt-6-astra.biel.dev.br/) | [GPT-6 Astra](./runs/gpt-6-astra-v3.4/source/) |
-| ☀️ **GPT-6.1 Sol** | Non-frontier | [Play racing](https://racing-gpt-6.1-sol.biel.dev.br/) | [GPT-6.1 Sol](./runs/gpt-6.1-sol-v3.4/source/) |
-| ◈ **Gemini 4 Argon** | Non-frontier | [Play racing](https://racing-gemini-4-argon.biel.dev.br/) | [Gemini 4 Argon](./runs/gemini-4-argon-v3.4/source/) |
-| ⬡ **Gemini 4 Hydrogen (V3.4)** | Non-frontier | [Play racing](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./runs/gemini-4-hydrogen-v3.4/source/) |

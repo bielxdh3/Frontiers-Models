@@ -33,9 +33,9 @@ test('hero presents two benchmarks and one accurate featured-run total without a
   assert.doesNotMatch(renderer, /orbitSpecs|orbitRings|orbitCenter/);
 });
 
-test('Racing first: seven current runs exclude the non-frontier Racing Astra', () => {
+test('Racing first: seven current runs exclude the outdated Racing Astra', () => {
   assert.deepEqual(models('racing'), racing.current_arena);
-  assert.ok(racing.non_frontier_runs.includes('gpt-6-astra-v3.4'));
+  assert.ok(racing.superseded_runs.includes('gpt-6-astra-v3.4'));
   assert.ok(!racing.current_arena.includes('gpt-6-astra-v3.4'));
   assert.deepEqual(models('racing'), ['opus-5.5-v3.4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
   const entries = racing.runs;
@@ -45,7 +45,7 @@ test('Racing first: seven current runs exclude the non-frontier Racing Astra', (
     assert.ok(run.display_status.startsWith('current-'));
     assert.match(svg, new RegExp('>' + (run.display_label || run.model).replace(/[.*+?^$()|[\]{}]/g, '\\$&') + '<'));
   }
-  for (const id of [...racing.legacy_runs, ...racing.non_frontier_runs]) assert.ok(!models('racing').includes(id));
+  for (const id of [...racing.legacy_runs, ...racing.superseded_runs, ...racing.non_frontier_runs]) assert.ok(!models('racing').includes(id));
   assert.ok(svg.indexOf('<g data-benchmark="racing">') < svg.indexOf('<g data-benchmark="orbitarium">'));
   assert.match(svg, /FEATURED RUNS/);
   assert.match(svg, />Racing-bench<\/text>/);

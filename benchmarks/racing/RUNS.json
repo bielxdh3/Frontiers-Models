@@ -229,13 +229,13 @@
       "provenance": "runs/gpt-6.1-sol-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gpt-6.1-sol-v3.4/source",
       "manifest": "runs/gpt-6.1-sol-v3.4/SOURCE-FILES.json",
       "source_file_count": 104,
       "source_bytes": 142958723,
       "git_bundle": null,
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "gpt-6-astra-v3.4",
@@ -252,7 +252,7 @@
       "provenance": "runs/gpt-6-astra-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gpt-6-astra-v3.4/source",
       "manifest": "runs/gpt-6-astra-v3.4/SOURCE-FILES.json",
       "source_file_count": 1183,
@@ -265,7 +265,7 @@
         "high_preset_fps_requirement": "failed",
         "visual_gates_p2_p4": "not-demonstrated"
       },
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "gpt-astra-6.2-v3.4.1",
@@ -311,7 +311,8 @@
         "quota_is_approximate": true,
         "quota_reported_chat_weekly_percent": 21.55,
         "quota_reported_astra_model_share_percent": 98
-      }
+      },
+      "role": "outdated-frontier-run"
     },
     {
       "id": "opus-5.5-v3.4",
@@ -358,7 +359,7 @@
       "provenance": "runs/gemini-4-argon-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gemini-4-argon-v3.4/source",
       "manifest": "runs/gemini-4-argon-v3.4/SOURCE-FILES.json",
       "source_file_count": 450,
@@ -371,7 +372,7 @@
         "hardware": "rtx-3070-ti-1080p",
         "full_benchmark_acceptance": "not-independently-verified"
       },
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "sonnet-5.5-v3.4",
@@ -452,7 +453,8 @@
         },
         "details": "EXECUTION-METRICS.md",
         "primary_time_metric": "active_minutes_estimate"
-      }
+      },
+      "role": "outdated-frontier-run"
     },
     {
       "id": "fable-5.2-v4",
@@ -527,7 +529,7 @@
       "provenance": "runs/gemini-4-hydrogen-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gemini-4-hydrogen-v3.4/source",
       "manifest": "runs/gemini-4-hydrogen-v3.4/SOURCE-FILES.json",
       "source_file_count": 319,
@@ -540,7 +542,7 @@
         "hardware": "rtx-3070-ti-1080p-vsync-60hz",
         "full_benchmark_acceptance": "not-independently-verified"
       },
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "gpt-6.2-sol-v3.5",
@@ -840,14 +842,14 @@
   ],
   "superseded_runs": [
     "fable-5.2-v3.4.1",
-    "gpt-astra-6.2-v3.4.1"
-  ],
-  "non_frontier_runs": [
-    "gemini-3.8-v3.4",
-    "sonnet-5.5-v3.4",
+    "gpt-astra-6.2-v3.4.1",
     "gpt-6-astra-v3.4",
     "gpt-6.1-sol-v3.4",
     "gemini-4-argon-v3.4",
     "gemini-4-hydrogen-v3.4"
+  ],
+  "non_frontier_runs": [
+    "gemini-3.8-v3.4",
+    "sonnet-5.5-v3.4"
   ]
 }
