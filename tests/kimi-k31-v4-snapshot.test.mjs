@@ -29,8 +29,9 @@ test('Kimi K3.1 Pro V4 is a current frontier Racing run with exact archived tree
 test('Racing V4 prompt and 14 references are pinned', () => {
   const p = registry.prompts['racing-v4'];
   const raw = readFileSync(base + p.path);
-  assert.equal(raw.length, 45194);
-  assert.equal(createHash('sha256').update(raw).digest('hex'), 'f4385b4bd8d7ed53f218afcc7f8fd6164dd710827219e6d94962b907b7ca9c8c');
+  const canonical = Buffer.from(raw.toString('utf8').replace(/\r\n/g, '\n'), 'utf8');
+  assert.equal(canonical.length, 45194);
+  assert.equal(createHash('sha256').update(canonical).digest('hex'), 'f4385b4bd8d7ed53f218afcc7f8fd6164dd710827219e6d94962b907b7ca9c8c');
   assert.equal(p.reference_images, 14);
   assert.equal(git('ls-tree','-r','HEAD',base + p.reference_directory).split('\n').filter(Boolean).length,14);
 });

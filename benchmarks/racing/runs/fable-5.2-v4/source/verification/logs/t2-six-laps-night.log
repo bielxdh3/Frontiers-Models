@@ -1,0 +1,4 @@
+PASS 6-lap race completed {"laps":[109.95,108.5,108.525,107.158,107.175,107.2],"pos":3}
+PASS night race boots cleanly {"mode":"night","spotLights":7,"spotsOn":7,"playerSpots":2,"lampPosts":143,"lampEmissive":7,"poolActive":4,"state":"race","errors":0}
+PASS headlights active (real SpotLights) {"spotLights":7,"on":7}
+PASS streetlamps lit (emissive lanterns + pooled lights) {"lamps":143,"emissive":7,"pooledLightsOn":4}

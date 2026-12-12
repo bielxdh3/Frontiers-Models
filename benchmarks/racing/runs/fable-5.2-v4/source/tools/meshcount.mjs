@@ -1,0 +1,10 @@
+import { chromium } from 'playwright'; import { startServer } from './serve.mjs';
+const server = await startServer(5196).catch(() => null); const browser = await chromium.launch({ args: ['--use-angle=d3d11', '--ignore-gpu-blocklist', '--enable-gpu'] });
+const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+await page.goto(`http://localhost:5196/index.html`); await page.waitForFunction(() => window.__game && window.__game.ready, null, { timeout: 120000 });
+await page.evaluate(async () => { const G = __game.G; G.timeScale = 6; await G.startRace({ sel: { car: 'gt', livery: 0, laps: 3, difficulty: 'normal', mode: 'golden' }, autopilot: true, skipIntro: true }); });
+await page.waitForFunction(() => __game.lapPos() > 2000, null, { timeout: 120000, polling: 100 }); await page.evaluate(() => { __game.G.timeScale = 1; }); await page.waitForTimeout(800);
+const r = await page.evaluate(() => { const G = __game.G, cam = G.gfx.camera; const fr = new (Object.getPrototypeOf(G.gfx.csm.mainFrustum ? cam : cam).constructor)(); const by = {}; const add = (k, f, v) => { (by[k] ||= { n: 0, cast: 0, tris: 0 }); by[k].n++; if (f) by[k].cast++; by[k].tris += v; };
+  G.gfx.scene.traverseVisible(o => { if (!(o.isMesh || o.isPoints)) return; let vis = true; for (let p = o; p; p = p.parent) if (!p.visible) vis = false; if (!vis) return; const g = o.geometry; const tr = ((g.index ? g.index.count : g.attributes.position.count) / 3) * (o.isInstancedMesh ? o.count : 1); const nm = (o.name || o.material.name || 'anon'); const mats = Array.isArray(o.material) ? o.material.length : 1; const key = nm.startsWith('inst:') ? 'inst:' + nm.slice(5).replace(/\d+$/, '') : nm.replace(/[\d_:-]+.*$/, ''); add(key, o.castShadow, tr); if (mats > 1) by[key].multi = (by[key].multi || 0) + mats; });
+  return { calls: G.gfx.renderer.info.render.calls, by: Object.entries(by).sort((a, b) => b[1].n - a[1].n).slice(0, 40).map(([k, v]) => `${k}:${v.n}/${v.cast}c/${Math.round(v.tris / 1000)}k${v.multi ? '/m' + v.multi : ''}`) }; });
+console.log(JSON.stringify(r)); await browser.close(); if (server) server.close();

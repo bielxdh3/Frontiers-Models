@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const read = p => readFileSync(p, 'utf8');
+const read = p => readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
 const registry = JSON.parse(read('benchmarks/racing/RUNS.json'));
 test('Fable metrics are scoped to the benchmark, with explicit cache and time accounting', () => {
   const run = registry.runs.find(r => r.id === 'fable-5.2-v3.4.1');
@@ -21,7 +21,7 @@ test('Fable metrics are scoped to the benchmark, with explicit cache and time ac
   assert.deepEqual(m.tokens, {input_uncached:1654, output:1981943, cache_write:4531425, cache_read:469228912, total:475743934});
   const { total, ...parts } = m.tokens;
   assert.equal(total, Object.values(parts).reduce((a,b) => a+b,0));
-  for(const run of registry.runs.filter(r => !['fable-5.2-v3.4.1','gpt-astra-6.2-v3.4.1','gpt-6.2-sol-v3.5','gemini-4-neon-v3.5','kimi-k3.1-pro-v4'].includes(r.id))) assert.equal(run.execution_metrics, undefined);
+  for(const run of registry.runs.filter(r => !['fable-5.2-v3.4.1','fable-5.2-v4','gpt-astra-6.2-v3.4.1','gpt-6.2-sol-v3.5','gemini-4-neon-v3.5','kimi-k3.1-pro-v4'].includes(r.id))) assert.equal(run.execution_metrics, undefined);
   assert.match(read('benchmarks/racing/' + m.details), /475,743,934/);
 });
 test('both README languages show Fable execution metrics and unknown prior values', () => {
@@ -100,3 +100,19 @@ test('V3.5 resource metrics preserve confirmed quota and transcript totals',()=>
   assert.match(details,/117,745,637/);
   assert.match(details,/117\.745\.637/);
  });
+
+test('Fable V4 deduplicated session usage and elapsed time stay distinct', () => {
+  const m = registry.runs.find(r => r.id === 'fable-5.2-v4').execution_metrics;
+  const {total, ...parts} = m.tokens;
+  assert.equal(total, 58323811);
+  assert.equal(Object.values(parts).reduce((a,b)=>a+b,0), total);
+  assert.equal(m.thinking_tokens_included_in_output, 166644);
+  assert.equal(m.project_elapsed_seconds, 13333.623);
+  assert.equal(m.session_elapsed_seconds, 15831.418);
+  assert.equal(m.turn_duration_seconds, 6588.845);
+  assert.equal(m.active_minutes_estimate, null);
+  for (const p of ['README.md','README-PT-BR.md','benchmarks/racing/README.md','benchmarks/racing/README-PT-BR.md']) {
+    const row = read(p).split('\n').find(l=>l.startsWith('|') && l.includes('**Fable 5.2 (V4.0)**'));
+    assert.match(row, /58[.,]32.*3h 42/);
+  }
+});

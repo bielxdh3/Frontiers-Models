@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
-const read = p => readFileSync(resolve(root,p),'utf8');
+const read = p => readFileSync(resolve(root,p),'utf8').replace(/\r\n/g, '\n');
 const runs = JSON.parse(read('benchmarks/racing/RUNS.json'));
 const source = 'gemini-3.8-v3.4';
 const site = null;
@@ -18,7 +18,7 @@ test('Gemini 3.8 Flash V3.4 moves to Non-frontier, without deleting its archived
   assert.equal(runs.current_arena.length, 7);
   assert.deepEqual(runs.current_arena, [
     'gpt-astra-6.2-v3.4.1','opus-5.5-v3.4',
-    'fable-5.2-v3.4.1','gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4'
+    'fable-5.2-v4','gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4'
   ]);
   const gemini = runs.runs.find(r => r.id === source);
   assert.equal(gemini.role, 'non-frontier-run');
@@ -51,13 +51,19 @@ test('both languages place the V3.4 Gemini only below the current Racing listing
     for (const [symbol, model] of [
       ['\u2726', 'GPT-6.2 Astra (V3.4.1)'],
       ['\u266c', 'Opus 5.5'],
-      ['\u2727', 'Fable 5.2 (V3.4.1)'], ['\u2b21', 'Gemini 4 Hydrogen'], ['\u2600\ufe0f', 'GPT-6.2 Sol (V3.5)'], ['\u25c8','Gemini 4 Neon (V3.5)'], ['\u25c6','Kimi K3.1 Pro (V4.0)'],
+      ['\u2727', 'Fable 5.2 (V4.0)'], ['\u2b21', 'Gemini 4 Hydrogen'], ['\u2600\ufe0f', 'GPT-6.2 Sol (V3.5)'], ['\u25c8','Gemini 4 Neon (V3.5)'], ['\u25c6','Kimi K3.1 Pro (V4.0)'],
     ]) assert.ok(current.includes(symbol + ' **' + model + '**'), file + ': ' + model);
     const otherHeading=pt?'Racing não frontier':'Non-frontier Racing';
     const sectionStart=content.lastIndexOf(otherHeading);
     assert.ok(sectionStart>end,file+' Non-frontier section follows active table');
     const nonfrontier=content.slice(sectionStart).split(/\n\n## /)[0];
-    assert.doesNotMatch(content, /## (?:Superseded Racing|Racing substitu)/);
+    const supersededHeading=pt?'Racing substitu':'Superseded Racing';
+    const supersededStart=content.indexOf('## '+supersededHeading);
+    assert.ok(supersededStart>end,file+' superseded section follows current table');
+    const superseded=content.slice(supersededStart).split(/\n\n## /)[0];
+    assert.ok(superseded.includes('Fable 5.2 (V3.4.1)'));
+    assert.ok(superseded.includes('fable-5.2-v3.4.1/source/'));
+    assert.ok(!superseded.includes('Fable 5.2 (V4.0)'));
     assert.ok(!current.includes('Sonnet 5.5'));
     assert.ok(!current.includes('gpt-6-astra-v3.4/source/'));
     for (const id of ['gpt-6.1-sol-v3.4','gemini-4-argon-v3.4']) {

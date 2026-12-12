@@ -18,18 +18,21 @@ const expectedOrbit = [
 const expectedRacing = [
   ...racing.legacy_runs.map(id => racing.runs.find(run => run.id === id)),
   ...racing.current_arena.map(id => racing.runs.find(run => run.id === id)),
+  ...racing.superseded_runs.map(id => racing.runs.find(run => run.id === id)),
   ...racing.non_frontier_runs.map(id => racing.runs.find(run => run.id === id)),
 ];
 
 function displayName(run) {
   if (run.id === 'gpt-5.6-sun-max-original') return 'GPT-5.6 Sol V1';
   if (run.id === 'gpt-5.6-sun-max-frontier-v2') return 'GPT-5.6 Sol V2';
+  if (['fable-5.2-v3.4.1', 'fable-5.2-v4'].includes(run.id)) return run.display_label;
   return run.model;
 }
 
 function classification(run, isRacing, pt) {
   if (isRacing) {
     if (racing.non_frontier_runs.includes(run.id)) return 'Non-frontier';
+    if (racing.superseded_runs.includes(run.id)) return pt ? 'Substituída' : 'Superseded';
     return racing.current_arena.includes(run.id) ? (pt ? 'Atual' : 'Current') : (pt ? 'Legado' : 'Legacy');
   }
   if (currentOrbit.has(run.id)) return pt ? 'Atual' : 'Current';

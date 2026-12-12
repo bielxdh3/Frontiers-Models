@@ -107,7 +107,7 @@ The Orbitarium-bench current arena contains GPT-6.1 Sol, GPT-6 Astra, Grok 4.7, 
 
 ## Provenance and future benchmarks
 
-`RUNS.json` records source commit or archive hash, model, prompt reference, local path, archival state, display grouping and live URL. Prompts and snapshots are not rewritten when presentation changes.
+`RUNS.json` records source commit or archive hash, model, prompt reference, local path, archival state, display grouping (current, superseded, historical, or non-frontier), and live URL. Prompts and snapshots are not rewritten when presentation changes.
 
 Add new benchmark directories under `benchmarks/`. Each should preserve its exact input, original output or pinned source, and verifiable provenance.
 

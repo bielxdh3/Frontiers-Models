@@ -1,0 +1,25 @@
+captured s2-grid-3-4.png
+captured s8-disputa.png
+captured s3-praia-espuma.png
+captured s4-falesia-mirante.png
+captured s15-cockpit.png
+captured s9-close-pista.png
+captured s5-vila-rua.png
+captured s11-escala.png
+captured s12-mapa.png
+s12: aerial camera at 1750 m; atmospheric fog density scaled x0.12 for this shot only so the layout is readable (declared)
+captured s7-ponte-ou-tunel.png
+captured s6-bosque-luz.png
+captured s1-reta-orla.png
+captured s13-night-coast.png
+captured s14-night-village.png
+captured s10-baixa-vila.png pipeline {"quality":"low","mode":"golden","csmCascades":2,"csmShadowMapSize":1024,"csmFar":140,"ao":"N8AO","aoHalfRes":true,"toneMapping":"AgX","msaaSamples":0,"smaa":true,"postProcessing":"EffectComposer(postprocessing)","bloom":true,"godRays":false,"motionBlur":false,"renderScale":0.75,"anisotropy":0,"hdri":"assets/hdri/qwantani_sunset_puresky.hdr","sunElevationDeg":9.167324722093172}
+compare s1.png vs 01-golden-hour-palmeiras.jpg, 02-costa-praia-falesia.jpg
+compare s2.png vs 11-carro-pintura-vidro-rodas.jpg
+compare s3.png vs 02-costa-praia-falesia.jpg, 04-agua-margem-pedras.jpg
+compare s4.png vs 02-costa-praia-falesia.jpg
+compare s5.png vs 05-vila-igreja-densidade.jpg, 06-vila-pedra-disputa.jpg, 07-vila-paredes-velocidade.jpg
+compare s6.png vs 08-vegetacao-densa.jpg, 10-luz-rasante-floresta.jpg
+compare s7.png vs 14-ponte-terreno.jpg
+compare s8.png vs 09-vegetacao-curva-disputa.jpg, 13-pelotao-ia-lado-a-lado.jpg
+PASS 15 mandatory screenshots captured at 1920x1080 15

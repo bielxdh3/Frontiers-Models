@@ -8,7 +8,8 @@ const registry=JSON.parse(readFileSync(base+'RUNS.json','utf8'));
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
 test('V3.5 exact prompt and 14 original reference blobs are pinned',()=>{
  const p=registry.prompts['racing-v3.5'];
- const b=readFileSync(base+p.path);
+ const raw=readFileSync(base+p.path);
+ const b=Buffer.from(raw.toString('utf8').replace(/\r\n/g,'\n'),'utf8');
  assert.equal(registry.current_prompt,'racing-v4');
  assert.equal(b.length,45194);
  assert.equal(createHash('sha256').update(b).digest('hex'),'feb07b3f3bde403633e4b24cb2b2106a9aa24423d4af5f80f3f16cf9326dc874');

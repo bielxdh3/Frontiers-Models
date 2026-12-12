@@ -64,7 +64,7 @@
     <circle cx="909" cy="181" r="4" fill="#ff99cc"/>
     <text x="925" y="187" font-size="18" font-weight="650" fill="#eef6ff">Opus 5.5</text>
   </g>
-    <g data-role="run" data-benchmark="racing" data-model="fable-5.2-v3.4.1">
+    <g data-role="run" data-benchmark="racing" data-model="fable-5.2-v4">
     <rect x="1128" y="153" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="1129" y="154" width="4" height="54" rx="2" fill="#f4a1ed"/>
     <circle cx="1148" cy="181" r="4" fill="#f4a1ed"/>

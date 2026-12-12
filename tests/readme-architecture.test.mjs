@@ -34,7 +34,7 @@ for (const [path, arenaHeading, title, archivedHeading, labels] of [
     assert.ok(racing > 0 && orbitarium > racing && archive > orbitarium,
       'two benchmark branches followed by shared archive conventions');
     for (const required of [
-      '2 benchmarks', ...labels.slice(0, 2), 'GPT-6.2 Sol', 'GPT-6.2 Astra', 'Opus 5.5', 'Gemini 4 Neon', 'Fable 5.2 (V3.4.1)', 'Gemini 4 Hydrogen', 'Kimi K3.1 Pro',
+      '2 benchmarks', ...labels.slice(0, 2), 'GPT-6.2 Sol', 'GPT-6.2 Astra', 'Opus 5.5', 'Gemini 4 Neon', 'Fable 5.2 (V4.0)', 'Gemini 4 Hydrogen', 'Kimi K3.1 Pro',
       'V2.6', 'frontier-v2.md', 'racing-v4/', '14', 'RUNS.json', 'prompts/',
       'runs/', 'SHA-256',
     ]) {

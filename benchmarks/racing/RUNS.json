@@ -418,7 +418,7 @@
       "provenance": "runs/fable-5.2-v3.4.1/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "current-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/fable-5.2-v3.4.1/source",
       "manifest": "runs/fable-5.2-v3.4.1/SOURCE-FILES.json",
       "source_file_count": 487,
@@ -451,6 +451,64 @@
         },
         "details": "EXECUTION-METRICS.md",
         "primary_time_metric": "active_minutes_estimate"
+      }
+    },
+    {
+      "id": "fable-5.2-v4",
+      "model": "Fable 5.2",
+      "display_label": "Fable 5.2 (V4.0)",
+      "live_url": null,
+      "site_url": null,
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2",
+      "source_tree": "662105ef13b8471d2b768b2899a46031f7a3a531",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "The V4.0 prompt and 14 reference images match the separately archived input set by Git blob SHA-1.",
+      "provenance": "runs/fable-5.2-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "current-archived-source",
+      "archive_path": "runs/fable-5.2-v4/source",
+      "manifest": "runs/fable-5.2-v4/SOURCE-FILES.json",
+      "source_file_count": 604,
+      "source_bytes": 409522860,
+      "git_bundle": null,
+      "reported_verification": {
+        "status": "source-reported-77-of-77-automated-checks-with-declared-deviations",
+        "checks_passed": 77,
+        "checks_total": 77,
+        "independent_reproduction": false,
+        "report": "runs/fable-5.2-v4/source/verification/REPORT.md"
+      },
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "deduplicated-session-usage; model-only and delivery cutoff not independently established",
+        "client": "Claude Code 2.1.346",
+        "model_id": "claude-fable-5-2",
+        "source": "owner-supplied local JSONL summary",
+        "session_id": "cb6885bb-d823-4093-a15a-04846f0ac918",
+        "date_local": "2026-12-11",
+        "utc_offset": "-04:00",
+        "model_calls": 255,
+        "assistant_message_records": 548,
+        "automatic_compaction": true,
+        "tokens": {
+          "input_uncached": 518,
+          "cache_write": 1209598,
+          "cache_read": 56579051,
+          "output": 534644,
+          "total": 58323811
+        },
+        "thinking_tokens_included_in_output": 166644,
+        "input_total_including_cache": 57789167,
+        "project_elapsed_seconds": 13333.623,
+        "session_elapsed_seconds": 15831.418,
+        "turn_duration_seconds": 6588.845,
+        "turn_duration_events": 6,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "details": "EXECUTION-METRICS.md"
       }
     },
     {
@@ -627,11 +685,14 @@
   "current_arena": [
     "gpt-astra-6.2-v3.4.1",
     "opus-5.5-v3.4",
-    "fable-5.2-v3.4.1",
+    "fable-5.2-v4",
     "gemini-4-hydrogen-v3.4",
     "gpt-6.2-sol-v3.5",
     "gemini-4-neon-v3.5",
     "kimi-k3.1-pro-v4"
+  ],
+  "superseded_runs": [
+    "fable-5.2-v3.4.1"
   ],
   "non_frontier_runs": [
     "gemini-3.8-v3.4",

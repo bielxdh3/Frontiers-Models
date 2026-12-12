@@ -86,6 +86,25 @@ Verified against the local Antigravity transcript.jsonl, inclusive steps 0-481 (
 
 Source: owner-provided screenshots of the Racing V4 NVIDIA usage and speed reports. The speed calculation includes only Kimi responses, excludes other models and intervals between requests, and excludes 35 responses with invalid timing data. The speed subset is not an additional token total. The displayed API request time is neither total benchmark active time nor wall-clock duration across the several days. No independent raw-log audit was performed. See [execution integrity and conditions](./runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md).
 
+### Fable 5.2 (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Project elapsed time (first prompt to delivery) | 3h 42m 13.623s |
+| Full session elapsed time | 4h 23m 51.418s |
+| Sum of 6 turn_duration events | 1h 49m 48.845s |
+| Uncached input | 518 |
+| Cache creation | 1,209,598 |
+| Cache read | 56,579,051 |
+| Output | 534,644 |
+| Thinking (included in output) | 166,644 |
+| Input including cache | 57,789,167 |
+| **Total tokens including cache** | **58,323,811** |
+| Unique API response IDs | 255 |
+| Assistant message records before deduplication | 548 |
+
+Source: owner-provided Claude Code 2.1.346 JSONL summary, session cb6885bb-d823-4093-a15a-04846f0ac918, model claude-fable-5-2, December 11, 2026 (UTC−4). Automatic compactions occurred. The displayed time is project elapsed time, not active time; summed turn durations are distinct. Token totals are deduplicated session counters; the exact delivery cutoff and exclusion of other models have not been independently established. Thinking is not added twice. No TPS or monetary cost is inferred.
+
 ## Português
 
 A partir da **V3.4.1**, registrar tokens e tempo de execução quando houver evidência disponível. São métricas descritivas de recursos, não notas. As execuções utilizam cotas de diferentes assinaturas e clientes, e não uma API tarifada padronizada. Disponibilidade, precisão, contabilização e cache podem variar. Valores ausentes são desconhecidos, não zero. Não inferir custo de API a partir do uso da assinatura.
@@ -172,3 +191,23 @@ Conferido no transcript.jsonl local do Antigravity, passos 0-481 inclusive (482 
 | TPS mediano de geração | 19,36 TPS |
 
 Fonte: capturas fornecidas pelo mantenedor dos relatórios de consumo e velocidade do Racing V4 na NVIDIA. O cálculo de velocidade considera apenas respostas do Kimi, excluindo outros modelos, intervalos entre requisições e 35 respostas sem dados válidos de velocidade. O subconjunto não deve ser somado ao total de tokens. O tempo de API exibido não equivale ao tempo ativo total do benchmark nem ao tempo de relógio dos vários dias de execução. Sem auditoria independente dos registros brutos. Consulte as [condições e integridade da execução](./runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md).
+
+### Fable 5.2 (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Tempo decorrido do projeto (primeiro prompt até conclusão) | 3h 42min 13,623s |
+| Tempo decorrido da sessão completa | 4h 23min 51,418s |
+| Soma de 6 eventos turn_duration | 1h 49min 48,845s |
+| Entrada sem cache | 518 |
+| Criação de cache | 1.209.598 |
+| Leitura de cache | 56.579.051 |
+| Saída | 534.644 |
+| Thinking (incluído na saída) | 166.644 |
+| Entrada incluindo cache | 57.789.167 |
+| **Total de tokens incluindo cache** | **58.323.811** |
+| IDs únicos de respostas da API | 255 |
+| Registros assistant antes da deduplicação | 548 |
+
+Fonte: resumo do JSONL do Claude Code 2.1.346 fornecido pelo mantenedor, sessão cb6885bb-d823-4093-a15a-04846f0ac918, modelo claude-fable-5-2, 11/12/2026 (UTC−4). Houve compactações automáticas. O tempo exibido é o tempo decorrido do projeto, não o tempo ativo; a soma dos turnos é uma medida distinta. Os tokens são contadores deduplicados da sessão; o corte exato na entrega e a exclusão de outros modelos não foram confirmados independentemente. Thinking não é somado novamente. Nenhum TPS ou custo monetário é inferido.
+

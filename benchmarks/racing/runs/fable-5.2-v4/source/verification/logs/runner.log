@@ -1,0 +1,4 @@
+ERROR TypeError: Cannot read properties of undefined (reading 'filter')
+    at check (file:///D:/5.2/tools/verify.mjs:14:113)
+    at perf (file:///D:/5.2/tools/verify.mjs:191:91)
+    at async file:///D:/5.2/tools/verify.mjs:228:93

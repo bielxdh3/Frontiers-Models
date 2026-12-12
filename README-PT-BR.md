@@ -28,13 +28,13 @@
 | --- | --- | --- | ---: | ---: |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
 | ♬ **Opus 5.5** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./benchmarks/racing/runs/opus-5.5-v3.4/source/) | — | — |
-| ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./benchmarks/racing/runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
+| ✧ **Fable 5.2 (V4.0)** | — | [Fable 5.2 (V4.0)](./benchmarks/racing/runs/fable-5.2-v4/source/) | ~58,32 M | 3h 42min (decorrido) |
 | ⬡ **Gemini 4 Hydrogen** | [Jogar](https://racing-gemini-4-hydrogen.biel.dev.br/) | [Gemini 4 Hydrogen](./benchmarks/racing/runs/gemini-4-hydrogen-v3.4/source/) | — | — |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Jogar](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/) | 5,75%\* | 1h 22min |
 | ◈ **Gemini 4 Neon (V3.5)** | [Jogar](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./benchmarks/racing/runs/gemini-4-neon-v3.5/source/) | ~33,08 M | 3h 03min 19s |
 | ◆ **Kimi K3.1 Pro (V4.0)** | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro (V4.0)](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) | ~117,75 M | 25h 14min (API) |
 
-*Desde a V3.4.1: tokens totais (incluindo cache) e tempo ativo estimado de execução, quando disponíveis. — = não registrado. [Métricas e limitações](./benchmarks/racing/EXECUTION-METRICS.md).*
+*As métricas aparecem apenas quando registradas; totais de tokens incluem cache quando indicado. — = não registrado. [Métricas e limitações](./benchmarks/racing/EXECUTION-METRICS.md).*
 
 \* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
 
@@ -46,7 +46,7 @@
 
 **Entradas V3.4:** [Prompt](./benchmarks/racing/prompts/racing-v3.4/racing-v3.4.md) · [14 imagens](./benchmarks/racing/prompts/racing-v3.4/refs/) · [Anexo operacional](./benchmarks/racing/EXECUTION-ADDENDUM.md).
 
-**Entrada do Fable 5.2:** [V3.4.1](./benchmarks/racing/prompts/racing-v3.4/racing-v3.4.1.md).
+**Entrada do Fable 5.2:** [V4.0](./benchmarks/racing/prompts/racing-v4/racing-v4.md).
 
 **Arquivo Racing V2.6:** [Execuções históricas e código](./benchmarks/racing/README-PT-BR.md).
 
@@ -67,8 +67,8 @@ FRONTIER MODELS                         2 benchmarks · 12 execuções atuais
 │
 ├── RACING-BENCH (V3.4 / V3.4.1 / V3.5 / V4.0)                 7 execuções atuais
 │   ├── entradas    racing-v4/ · 14 referências visuais
-│   ├── atuais      GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V3.4.1) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0)
-│   └── histórico   execuções V2.6 + prompts anteriores
+│   ├── atuais      GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V4.0) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0)
+│   └── histórico   Fable 5.2 V3.4.1 substituído · execuções V2.6 + prompts anteriores
 │
 ├── ORBITARIUM-BENCH (Frontier V2)      5 referências atuais
 │   ├── entradas    frontier-v2.md
@@ -76,13 +76,19 @@ FRONTIER MODELS                         2 benchmarks · 12 execuções atuais
 │   └── histórico   execuções antigas e não frontier
 │
 └── ORGANIZAÇÃO DO ACERVO (por benchmark)
-    ├── RUNS.json   índice atual / histórico + links
+    ├── RUNS.json   índice atual / substituído / histórico + links
     ├── prompts/    entradas originais
     ├── runs/       snapshots de código ou fontes fixadas
     └── proveniência commits · manifests SHA-256 · status dos prompts
 ```
 
 Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as pastas dos benchmarks.
+
+## Racing substituído
+
+| Modelo | Site anterior | Código-fonte | Tokens | Tempo |
+| --- | --- | --- | ---: | ---: |
+| ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./benchmarks/racing/runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
 
 ## 🗂️ Racing não frontier
 

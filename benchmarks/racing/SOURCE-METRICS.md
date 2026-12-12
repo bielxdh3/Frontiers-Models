@@ -2,7 +2,9 @@
 
 ## English
 
-### Source-line comparison (pinned V3.4 / V3.4.1 / V3.5 archives)
+### Source-line comparison (selected pinned V3.4 / V3.4.1 / V3.5 / V4.0 archives)
+
+This comparison excludes V2.6 legacy runs and Kimi K3.1 Pro, for which source-line metrics are not published here.
 
 | Model | Own code: physical lines | Code including vendored/generated files | Git-tracked files |
 | --- | ---: | ---: | ---: |
@@ -14,6 +16,7 @@
 | Gemini 4 Argon | **14,128** | **171,500** | 450 |
 | Sonnet 5.5 | **144,734** | **1,186,637** | 2,085 |
 | Fable 5.2 (V3.4.1) | **14,256** | **96,628** | 487 |
+| Fable 5.2 (V4.0) | **3,699** | **80,506** | 604 |
 | Gemini 4 Hydrogen | **11,833** | **16,235** | 319 |
 | GPT-6.2 Sol (V3.5) | **5,439** | **11,000** | 553 |
 | Gemini 4 Neon (V3.5) | **12,973** | **19,169** | 319 |
@@ -22,7 +25,9 @@ Counted from the **pinned Git blobs**, reproducibly with `python scripts/count-r
 
 ## Português
 
-### Comparação das linhas de código (arquivos V3.4 / V3.4.1 / V3.5 fixados)
+### Comparação das linhas de código (arquivos V3.4 / V3.4.1 / V3.5 / V4.0 selecionados)
+
+Esta comparação exclui as execuções V2.6 legadas e Kimi K3.1 Pro, cujas métricas de linhas não são publicadas aqui.
 
 | Modelo | Código próprio: linhas físicas | Código incluindo dependências/gerados | Arquivos rastreados pelo Git |
 | --- | ---: | ---: | ---: |
@@ -34,6 +39,7 @@ Counted from the **pinned Git blobs**, reproducibly with `python scripts/count-r
 | Gemini 4 Argon | **14.128** | **171.500** | 450 |
 | Sonnet 5.5 | **144.734** | **1.186.637** | 2.085 |
 | Fable 5.2 (V3.4.1) | **14.256** | **96.628** | 487 |
+| Fable 5.2 (V4.0) | **3.699** | **80.506** | 604 |
 | Gemini 4 Hydrogen | **11.833** | **16.235** | 319 |
 | GPT-6.2 Sol (V3.5) | **5.439** | **11.000** | 553 |
 | Gemini 4 Neon (V3.5) | **12.973** | **19.169** | 319 |

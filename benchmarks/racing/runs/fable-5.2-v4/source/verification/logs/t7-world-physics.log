@@ -1,0 +1,17 @@
+ok   terrain poke-through above asphalt (m) = -0.0661 limit <= 0.02 {"samples":75809,"at":{"i":2407,"lat":-5}}
+ok   gap between road edge and terrain (m) = 0.1214 limit <= 0.15 {"at":{"i":2407,"side":0}}
+ok   min clearance of rigid obstacles from the asphalt edge (m) = 3 limit >= 3 {"colliders":2481,"violations":0,"worst":{"kind":"chevron","x":-419.9,"z":-71.6}}
+ok   max height of an object base above the ground (m) = 0.08 limit <= 0.3 {"objects":6994,"at":{"kind":"fountain","x":-31.9,"z":-431.7}}
+ok   overlapping building footprints = 0 limit 0 {"buildings":221}
+ok   max bank (deg) = 5.0781 limit <= 12 
+ok   max grade = 0.0883 limit <= 0.14 
+ok   min corner radius (m) = 29.1048 limit >= 25 {"at":1327}
+ok   lap length (m) = 3477.0624 limit 2500..3500 
+ok   Z2 elevation gain (m) = 45.4825 limit >= 40 
+ok   checkpoints off the track = 0 limit 0 {"checkpoints":32}
+ok   AI line samples outside the asphalt = 0 limit 0 
+ok   grid slots off the road = 0 limit 0 
+PASS validateWorld() reports 0 errors 13 checks
+PASS zero under-terrain / tunnelling / out-of-world resets across full races none in 3-lap, 6-lap and night runs (6 cars each)
+PASS chase + cockpit cameras never under terrain or inside a collider {"framesChecked":13006,"byMode":{"chase":12829,"cockpit":177},"belowGround":0,"insideCollider":0,"worst":null}
+lap times (s): {"flyingLapMin":101.883,"flyingLapMax":112.133,"playerFirstLap":104.892}

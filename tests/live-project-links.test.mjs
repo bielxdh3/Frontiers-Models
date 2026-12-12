@@ -30,7 +30,17 @@ test('all five remaining canonical Orbitarium sites retain their original links'
 
 test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provided URLs', () => {
   assert.equal(racing.current_prompt, 'racing-v4');
-  assert.deepEqual(racing.current_arena, ['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v3.4.1', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4']);
+  assert.deepEqual(racing.current_arena, ['gpt-astra-6.2-v3.4.1', 'opus-5.5-v3.4', 'fable-5.2-v4', 'gemini-4-hydrogen-v3.4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4']);
+  assert.deepEqual(racing.superseded_runs, ['fable-5.2-v3.4.1']);
+  const fableV4 = racing.runs.find(run => run.id === 'fable-5.2-v4');
+  assert.equal(fableV4.display_label, 'Fable 5.2 (V4.0)');
+  assert.equal(fableV4.source_repository, null);
+  assert.equal(fableV4.source_commit, '1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2');
+  assert.equal(fableV4.live_url, null);
+  assert.equal(fableV4.site_url, null);
+  const fableV341 = racing.runs.find(run => run.id === 'fable-5.2-v3.4.1');
+  assert.equal(fableV341.display_status, 'superseded-archived-source-site-owner-provided');
+  assert.ok(!racing.current_arena.includes(fableV341.id));
   assert.deepEqual(racing.legacy_runs, ['gpt-6.1-sol', 'gemini-3.8-flash', 'gpt-6-astra']);
   assert.deepEqual(racing.non_frontier_runs, ['gemini-3.8-v3.4', 'sonnet-5.5-v3.4', 'gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4']);
   const current = racing.runs.find(run => run.id === 'gemini-3.8-v3.4');
