@@ -20,6 +20,7 @@
 | ◆ **Fable 5.1** | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Open](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code](./runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | — | [Code](./runs/fable-5.2/source/) | ~91.74M | 7h 10m (session) | $134.32 |
+| ✦ **GPT-6.3 Astra MAX** | — | [Code](./runs/gpt-6.3-astra-max/source/) | ~28.41M | 58m 56s | — |
 
 ## 🗂️ Other projects
 

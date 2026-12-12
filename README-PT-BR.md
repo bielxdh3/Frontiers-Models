@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — coleção de benchmarks independentes Racing e Orbitarium com 15 execuções em destaque (9 Racing e 6 Orbitarium)" width="100%" />
+<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — coleção de benchmarks independentes Racing e Orbitarium com 16 execuções em destaque (9 Racing e 7 Orbitarium)" width="100%" />
 
 <br/>
 
 [![Benchmark](https://img.shields.io/badge/benchmark-frontier%20models-7C3AED?style=flat)](./benchmarks)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2-2563EB?style=flat)](./docs/REPOSITORY-ARCHITECTURE.md)
-[![Execuções atuais](https://img.shields.io/badge/execu%C3%A7%C3%B5es%20atuais-15-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
+[![Execuções atuais](https://img.shields.io/badge/execu%C3%A7%C3%B5es%20atuais-16-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
 
 # Frontier Models
 
@@ -62,20 +62,21 @@
 | ◆ **Fable 5.1** | [Abrir Fable 5.1](https://fable-solar-system.vercel.app) | [Código: Fable 5.1](./benchmarks/solar-system/runs/fable/frontier-v2/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | — | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
+| ✦ **GPT-6.3 Astra MAX** | — | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
 
 ## Como se organiza
 
 ```text
-FRONTIER MODELS                         2 benchmarks · 15 execuções atuais
+FRONTIER MODELS                         2 benchmarks · 16 execuções atuais
 │
 ├── RACING-BENCH (V3.4 / V3.4.1 / V3.5 / V4.0)                 9 execuções atuais
 │   ├── entradas    racing-v4/ · 14 referências visuais
 │   ├── atuais      GPT-6.2 Astra (V3.4.1) · Opus 5.5 · Fable 5.2 (V4.0) · Gemini 4 Hydrogen · GPT-6.2 Sol (V3.5) · Gemini 4 Neon (V3.5) · Kimi K3.1 Pro (V4.0) · GPT-6.3 Astra Persistent (V4.0) · GPT-6.3 Astra MAX (V4.0)
 │   └── histórico   Fable 5.2 V3.4.1 substituído · execuções V2.6 + prompts anteriores
 │
-├── ORBITARIUM-BENCH (Frontier V2)      6 referências atuais
+├── ORBITARIUM-BENCH (Frontier V2)      7 referências atuais
 │   ├── entradas    frontier-v2.md
-│   ├── atuais      Sol · Astra · Grok · Fable 5.1 · Argon · Fable 5.2
+│   ├── atuais      Sol · Astra · Grok · Fable 5.1 · Argon · Fable 5.2 · GPT-6.3 Astra MAX
 │   └── histórico   execuções antigas e não frontier
 │
 └── ORGANIZAÇÃO DO ACERVO (por benchmark)

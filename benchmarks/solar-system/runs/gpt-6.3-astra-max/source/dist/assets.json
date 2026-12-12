@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-12",
+  "assets": [
+    {
+      "id": "sun",
+      "body": "sun",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_sun.jpg",
+      "files": [
+        "maps/sun-sm.webp",
+        "maps/sun.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB illustration driving an emissive shader",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "mercury",
+      "body": "mercury",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg",
+      "files": [
+        "maps/mercury-sm.webp",
+        "maps/mercury.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "venus",
+      "body": "venus",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+      "files": [
+        "maps/venus-sm.webp",
+        "maps/venus.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB atmosphere, no surface view",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "earth",
+      "body": "earth",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+      "files": [
+        "maps/earth-sm.webp",
+        "maps/earth.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "mars",
+      "body": "mars",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_mars.jpg",
+      "files": [
+        "maps/mars-sm.webp",
+        "maps/mars.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "jupiter",
+      "body": "jupiter",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg",
+      "files": [
+        "maps/jupiter-sm.webp",
+        "maps/jupiter.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "saturn",
+      "body": "saturn",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+      "files": [
+        "maps/saturn-sm.webp",
+        "maps/saturn.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "uranus",
+      "body": "uranus",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+      "files": [
+        "maps/uranus-sm.webp",
+        "maps/uranus.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "neptune",
+      "body": "neptune",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+      "files": [
+        "maps/neptune-sm.webp",
+        "maps/neptune.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "moon",
+      "body": "moon",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_moon.jpg",
+      "files": [
+        "maps/moon-sm.webp",
+        "maps/moon.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "sRGB interpreted colour map. Neither calibrated nor time resolved.",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "seeded CanvasTexture for this body"
+    },
+    {
+      "id": "clouds",
+      "body": "earth",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg",
+      "files": [
+        "maps/clouds-sm.webp",
+        "maps/clouds.webp"
+      ],
+      "sizes": [
+        "256x128",
+        "2048x1024"
+      ],
+      "role": "Linear cloud mask, illustrative drift",
+      "attribution": "Solar System Scope, https://www.solarsystemscope.com/textures/",
+      "reuse": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · resized, converted to WebP and shaded",
+      "fallback": "omit cloud layer"
+    },
+    {
+      "id": "sky",
+      "file": "sky.webp",
+      "size": "2560x1600",
+      "role": "sRGB synthetic backdrop",
+      "attribution": "Original seeded point and noise field generated with work/sky.mjs",
+      "reuse": "Created in this project",
+      "fallback": "flat blue-black background"
+    },
+    {
+      "id": "procedural",
+      "body": [
+        "pluto",
+        "ceres",
+        "eris",
+        "haumea",
+        "makemake",
+        "vesta",
+        "comet",
+        "phobos",
+        "deimos",
+        "io",
+        "europa",
+        "ganymede",
+        "callisto",
+        "titan",
+        "enceladus",
+        "miranda",
+        "ariel",
+        "umbriel",
+        "titania",
+        "oberon",
+        "triton",
+        "charon"
+      ],
+      "size": "512x256",
+      "role": "sRGB illustration, generated from seed at startup",
+      "attribution": "Original CanvasTexture maps, src/materials.js",
+      "reuse": "Created in this project",
+      "fallback": "flat schematic catalog markers"
+    },
+    {
+      "id": "rings",
+      "body": [
+        "saturn",
+        "uranus"
+      ],
+      "size": "2048x1",
+      "role": "sRGB radial bands and alpha, schematic radii",
+      "attribution": "Original annular shaders in src/materials.js",
+      "reuse": "Created in this project",
+      "fallback": "catalog diagram when WebGL is unavailable"
+    },
+    {
+      "id": "logo",
+      "file": "mark.svg",
+      "size": "vector",
+      "role": "identity",
+      "attribution": "Original SVG for the observatory",
+      "reuse": "Created in this project",
+      "fallback": "text title"
+    },
+    {
+      "id": "fonts",
+      "role": "Variable Manrope and Space Grotesk from Fontsource",
+      "reuse": "SIL OFL 1.1, see public/licenses",
+      "fallback": "system-ui"
+    },
+    {
+      "id": "icons",
+      "role": "Interface symbols, vector",
+      "attribution": "Lucide contributors and Feather authors",
+      "reuse": "ISC / MIT, see public/licenses",
+      "fallback": "named controls"
+    }
+  ]
+}

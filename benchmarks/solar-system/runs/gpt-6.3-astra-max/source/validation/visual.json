@@ -1,0 +1,87 @@
+{
+  "sizes": [
+    [
+      360,
+      740,
+      360,
+      []
+    ],
+    [
+      390,
+      844,
+      390,
+      []
+    ],
+    [
+      768,
+      1024,
+      768,
+      []
+    ],
+    [
+      1024,
+      720,
+      1024,
+      []
+    ],
+    [
+      1440,
+      900,
+      1440,
+      []
+    ],
+    [
+      844,
+      390,
+      844,
+      []
+    ]
+  ],
+  "scene": [
+    [
+      "Sol",
+      "Sol"
+    ],
+    [
+      "Mercúrio",
+      "Mercúrio"
+    ],
+    [
+      "Vênus",
+      "Vênus"
+    ],
+    [
+      "Terra",
+      "Terra"
+    ],
+    [
+      "Marte",
+      "Marte"
+    ],
+    [
+      "Júpiter",
+      "Júpiter"
+    ],
+    [
+      "Saturno",
+      "Saturno"
+    ],
+    [
+      "Urano",
+      "Urano"
+    ],
+    [
+      "Netuno",
+      "Netuno"
+    ]
+  ],
+  "drag": true,
+  "touch": "Sol",
+  "fallback": "3D indisponível · diagrama simplificado",
+  "fallbackCompare": 3,
+  "videoFallback": "PNG\n\nVídeo indisponível",
+  "asset": "Mapa indisponível. Alternativa ilustrativa ativa. Veja Configurações.",
+  "loss": 1,
+  "restored": true,
+  "errors": []
+}

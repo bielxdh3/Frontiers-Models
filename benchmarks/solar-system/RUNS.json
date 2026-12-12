@@ -212,6 +212,55 @@
         },
         "details": "EXECUTION-METRICS.md"
       }
+    },
+    {
+      "id": "gpt-6.3-astra-max-source",
+      "model": "GPT-6.3 Astra MAX",
+      "role": "frontier-reference",
+      "source_commit": "5b5adb6635378cb3d73a97eb0a34cc5925cc300e",
+      "source_tree": "2c1d581cf8e45dc09a4a9c50132b987b62f3162d",
+      "prompt": null,
+      "target_path": "runs/gpt-6.3-astra-max/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": null,
+      "notes": "Complete byte-exact source snapshot; exact generating prompt not independently established.",
+      "archive_status": "self-contained",
+      "source_file_count": 175,
+      "source_bytes": 26496718,
+      "manifest": "runs/gpt-6.3-astra-max/SOURCE-FILES.json",
+      "provenance": "runs/gpt-6.3-astra-max/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "Astra MAX main execution only; later Luna XHigh publication excluded; quota observations may include concurrent sessions",
+        "client": "Codex CLI",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "session_title": "Create solar system observatory",
+        "source": "owner-supplied local Codex log summary",
+        "tokens": {
+          "input_uncached": 127695,
+          "cache_read": 28176256,
+          "cache_write": 0,
+          "output": 105148,
+          "total": 28409099
+        },
+        "input_total_including_cache": 28303951,
+        "reasoning_tokens_included_in_output": 8800,
+        "project_elapsed_seconds": 3536.838,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "quota_readings": {
+          "five_hour_initial_percent": 32,
+          "five_hour_final_percent": 64,
+          "five_hour_delta_percentage_points": 32,
+          "weekly_initial_percent": 15,
+          "weekly_final_percent": 20,
+          "weekly_delta_percentage_points": 5,
+          "attribution": "observed during Astra execution; concurrent sessions may contribute"
+        },
+        "details": "EXECUTION-METRICS.md"
+      }
     }
   ],
   "current_arena": [
@@ -220,7 +269,8 @@
     "grok-4.7-solar-source",
     "fable-5.1-frontier-v2",
     "gemini-4-argon-source",
-    "fable-5.2-source"
+    "fable-5.2-source",
+    "gpt-6.3-astra-max-source"
   ],
   "repository_mode": "hybrid-pinned",
   "external_source_dependency": true,

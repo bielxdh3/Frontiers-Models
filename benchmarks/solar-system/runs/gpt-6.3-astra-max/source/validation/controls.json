@@ -1,0 +1,38 @@
+{
+  "out": [
+    [
+      "time",
+      false,
+      "Expected values to be strictly equal:\n\n3600 !== 1\n"
+    ],
+    [
+      "navigation",
+      false,
+      "Expected values to be strictly equal:\n\n'sun' !== 'mercury'\n"
+    ],
+    [
+      "catalog",
+      false,
+      "Expected values to be strictly equal:\n\n'sun' !== 'mercury'\n"
+    ],
+    [
+      "lab",
+      true
+    ],
+    [
+      "learn",
+      false,
+      "Expected values to be strictly equal:\n\n'sun' !== 'saturn'\n"
+    ],
+    [
+      "layers",
+      true
+    ],
+    [
+      "share",
+      false,
+      "page.evaluate: Error: unavailable mute undefined\n    at eval (eval at evaluate (:290:30), <anonymous>:1:180)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  ],
+  "errors": []
+}

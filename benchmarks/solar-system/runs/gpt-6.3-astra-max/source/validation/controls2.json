@@ -1,0 +1,26 @@
+{
+  "out": [
+    [
+      "time",
+      true
+    ],
+    [
+      "navigation",
+      false,
+      "page.evaluate: Error: unavailable labels undefined\n    at eval (eval at evaluate (:290:30), <anonymous>:1:180)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    [
+      "catalog",
+      true
+    ],
+    [
+      "learn",
+      true
+    ],
+    [
+      "share",
+      true
+    ]
+  ],
+  "errors": []
+}

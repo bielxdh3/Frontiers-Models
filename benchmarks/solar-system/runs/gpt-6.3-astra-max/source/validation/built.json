@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "input": true,
+  "selectors": true,
+  "highRes": [
+    2880,
+    1800
+  ],
+  "offline": {
+    "cached": 43,
+    "online": false
+  },
+  "edgeCases": {
+    "unnamed": 0
+  }
+}
