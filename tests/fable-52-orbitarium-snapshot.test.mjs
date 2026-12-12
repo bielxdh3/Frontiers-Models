@@ -11,7 +11,8 @@ test('Fable 5.2 Orbitarium preserves the exact 1,479-file source and prior Fable
  assert.ok(r && catalog.current_arena.includes(id));
  assert.ok(catalog.non_frontier_or_outdated.includes('fable-5.1-frontier-v2') && !catalog.current_arena.includes('fable-5.1-frontier-v2'));
  assert.equal(r.prompt,null);
- assert.equal(r.live_url,null);
+ assert.equal(r.live_url,'https://orbitarium-fable-5.2.biel.dev.br/');
+ assert.equal(r.site_status,'owner-provided-url-reachability-not-independently-verified');
  const m=JSON.parse(readFileSync(base+r.manifest,'utf8'));
  assert.equal(m.file_count,1479);
  assert.equal(m.files.length,1479);
