@@ -2,6 +2,8 @@
 
 ## English
 
+**Quota normalization (GPT-6.3 Astra):** The maintainer reports that these runs used Business with twice the Plus quota capacity at the time (2×). Raw observations are preserved. Plus-equivalent percentages multiply observed deltas by two, not token counts or durations; they are estimates under the reported ratio, not independently verified Plus charges. Window resets prevent net consumption inference. Concurrent usage may affect observed deltas.
+
 Starting with **V3.4.1**, record token usage and execution time when evidence is available. These are descriptive resource measurements, not scores. Runs use different subscription plans and clients rather than a uniform metered API. Availability, precision, accounting and cache behavior can differ. Missing values are unknown, never zero. Do not infer API spend from subscription usage.
 
 - Scope: target model's benchmark execution, from start to delivery. Exclude unrelated runs, post-delivery conversation, and usage attributed to other models from the target-model totals. If those components cannot be separated, report the limitation rather than claiming a precise total.
@@ -119,8 +121,10 @@ Source: owner-provided Claude Code 2.1.346 JSONL summary, session cb6885bb-d823-
 | Usage records | 324 |
 | Elapsed first work to completion | 8h 15m 02.728s |
 | Second work duration | 23m 14.655s |
-| Five-hour quota readings | 25% → 30% |
-| Weekly quota readings | 78% → 15% |
+| Business five-hour quota readings | 25% → 30% |
+| Business weekly quota readings | 78% → 15% |
+| Plus-equivalent five-hour quota | Unknown (window reset) |
+| Plus-equivalent weekly quota | Unknown (window reset or changed readings) |
 
 Codex CLI 0.177.1; model gpt-6.3-astra; persistent; context 828,400 tokens. Session 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), owner-supplied JSONL summary. Session created 23:11:02, first work 23:18:34, second work 07:10:22, last completion 07:33:36 (overnight, reported clock times). Elapsed includes gaps; total active time is unknown. Quota windows reset or readings changed; net consumption cannot be inferred. Cache and reasoning are included in input and output. No generation TPS or monetary cost inferred.
 
@@ -137,12 +141,16 @@ Codex CLI 0.177.1; model gpt-6.3-astra; persistent; context 828,400 tokens. Sess
 | Reasoning (included in output) | 7,510 |
 | Usage records | 117 |
 | Session elapsed time | 43m 39.184s |
-| Five-hour quota readings (300 min) | 0% → 25% (+25 pp) |
-| Weekly quota readings (10,080 min) | 74% → 78% (+4 pp) |
+| Business five-hour quota readings (300 min) | 0% → 25% (+25 pp) |
+| Business weekly quota readings (10,080 min) | 74% → 78% (+4 pp) |
+| Plus-equivalent five-hour quota | ~50% |
+| Plus-equivalent weekly quota | ~8% |
 
 Owner-supplied Codex CLI 0.177.1 JSONL summary, session 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); model gpt-6.3-astra, effort max, context 828,400 tokens. December 11, 2026 (reported UTC−4), start 20:07:43.343, completion 20:51:22.527; quota readings 20:08:27.834 and 20:51:20.885. Last call: input 176,040 (including cache 175,872), output 1,102 (including reasoning 141), total 177,142. Cache and reasoning are included, not added twice. Quotas are integer percentages; no pre-first-call snapshot or exact quota-unit conversion. Elapsed is not independently established active time. No monetary cost or generation TPS inferred.
 
 ## Português
+
+**Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
 
 A partir da **V3.4.1**, registrar tokens e tempo de execução quando houver evidência disponível. São métricas descritivas de recursos, não notas. As execuções utilizam cotas de diferentes assinaturas e clientes, e não uma API tarifada padronizada. Disponibilidade, precisão, contabilização e cache podem variar. Valores ausentes são desconhecidos, não zero. Não inferir custo de API a partir do uso da assinatura.
 
@@ -262,8 +270,10 @@ Fonte: resumo do JSONL do Claude Code 2.1.346 fornecido pelo mantenedor, sessão
 | Registros de consumo | 324 |
 | Tempo decorrido | 8h 15min 02,728s |
 | Duração do segundo trabalho | 23min 14,655s |
-| Leituras da cota de cinco horas | 25% → 30% |
-| Leituras da cota semanal | 78% → 15% |
+| Leituras da cota Business de cinco horas | 25% → 30% |
+| Leituras da cota Business semanal | 78% → 15% |
+| Cota equivalente Plus de cinco horas | Desconhecida (reinício da janela) |
+| Cota equivalente Plus semanal | Desconhecida (reinício ou mudança das leituras) |
 
 Codex CLI 0.177.1; modelo gpt-6.3-astra; persistent; contexto 828.400 tokens. Sessão 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), resumo JSONL fornecido pelo mantenedor. Criação 23:11:02, primeiro trabalho 23:18:34, segundo trabalho 07:10:22, conclusão 07:33:36 (virada do dia, horários informados). Tempo decorrido inclui pausas; tempo ativo total desconhecido. A cota de cinco horas reiniciou; as leituras não determinam consumo líquido. Cache e reasoning já incluídos na entrada e saída. Não se infere TPS de geração nem custo monetário.
 
@@ -280,7 +290,9 @@ Codex CLI 0.177.1; modelo gpt-6.3-astra; persistent; contexto 828.400 tokens. Se
 | Reasoning (incluído na saída) | 7.510 |
 | Registros de consumo | 117 |
 | Tempo decorrido | 43min 39,184s |
-| Leituras da cota de cinco horas (300 min) | 0% → 25% (+25 p.p.) |
-| Leituras da cota semanal (10.080 min) | 74% → 78% (+4 p.p.) |
+| Leituras da cota Business de cinco horas (300 min) | 0% → 25% (+25 p.p.) |
+| Leituras da cota Business semanal (10.080 min) | 74% → 78% (+4 p.p.) |
+| Cota equivalente Plus de cinco horas | ~50% |
+| Cota equivalente Plus semanal | ~8% |
 
 Resumo JSONL do Codex CLI 0.177.1 fornecido pelo mantenedor, sessão 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); modelo gpt-6.3-astra, esforço max, contexto 828.400 tokens. 11/12/2026 (UTC−4 informado), início 20:07:43.343, conclusão 20:51:22.527; leituras da cota 20:08:27.834 e 20:51:20.885. Última chamada: entrada 176.040 (inclui cache 175.872), saída 1.102 (inclui reasoning 141), total 177.142. Cache e reasoning não são somados novamente. Cotas em percentuais inteiros; sem leitura imediatamente anterior à primeira chamada ou conversão exata em unidades. Tempo decorrido não equivale a tempo ativo confirmado. Não se infere custo monetário nem TPS de geração.

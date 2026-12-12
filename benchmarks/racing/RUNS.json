@@ -720,6 +720,15 @@
         "second_work_duration_seconds": 1394.655,
         "active_minutes_estimate": null,
         "primary_time_metric": "project_elapsed_seconds",
+        "quota_plan": "Business",
+        "quota_normalization": {
+          "reference_plan": "Plus",
+          "business_to_plus_capacity_ratio": 2,
+          "status": "owner-reported-capacity-ratio-not-independently-verified",
+          "five_hour_equivalent_percent": null,
+          "weekly_equivalent_percent": null,
+          "meaning": "Equivalent share of one Plus quota window from observed Business delta; not an isolated charge or direct Plus measurement"
+        },
         "quota_readings": {
           "five_hour_initial_percent": 25,
           "five_hour_final_percent": 30,
@@ -779,6 +788,15 @@
         "project_elapsed_seconds": 2619.184,
         "active_minutes_estimate": null,
         "primary_time_metric": "project_elapsed_seconds",
+        "quota_plan": "Business",
+        "quota_normalization": {
+          "reference_plan": "Plus",
+          "business_to_plus_capacity_ratio": 2,
+          "status": "owner-reported-capacity-ratio-not-independently-verified",
+          "five_hour_equivalent_percent": 50,
+          "weekly_equivalent_percent": 8,
+          "meaning": "Equivalent share of one Plus quota window from observed Business delta; not an isolated charge or direct Plus measurement"
+        },
         "quota_readings": {
           "first_local": "20:08:27.834",
           "last_local": "20:51:20.885",

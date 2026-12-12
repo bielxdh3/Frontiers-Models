@@ -250,6 +250,15 @@
         "project_elapsed_seconds": 3536.838,
         "active_minutes_estimate": null,
         "primary_time_metric": "project_elapsed_seconds",
+        "quota_plan": "Business",
+        "quota_normalization": {
+          "reference_plan": "Plus",
+          "business_to_plus_capacity_ratio": 2,
+          "status": "owner-reported-capacity-ratio-not-independently-verified",
+          "five_hour_equivalent_percent": 64,
+          "weekly_equivalent_percent": 10,
+          "meaning": "Equivalent share of one Plus quota window from observed Business delta; not an isolated charge or direct Plus measurement"
+        },
         "quota_readings": {
           "five_hour_initial_percent": 32,
           "five_hour_final_percent": 64,

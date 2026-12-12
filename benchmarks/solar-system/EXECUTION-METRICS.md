@@ -2,6 +2,8 @@
 
 ## English
 
+**Quota normalization (GPT-6.3 Astra):** The maintainer reports that these runs used Business with twice the Plus quota capacity at the time (2×). Raw observations are preserved. Plus-equivalent percentages multiply observed deltas by two, not token counts or durations; they are estimates under the reported ratio, not independently verified Plus charges. Window resets prevent net consumption inference. Concurrent usage may affect observed deltas.
+
 ### Fable 5.2 (MAX)
 
 | Measurement | Owner-reported value |
@@ -33,12 +35,16 @@ Owner-supplied final cost-state and JSONL summary for Claude Code 2.1.346, sessi
 | Output | 105,148 |
 | Reasoning (included in output) | 8,800 |
 | Main execution duration | 58m 56.838s |
-| Five-hour quota readings | 32% → 64% (+32 pp) |
-| Weekly quota readings | 15% → 20% (+5 pp) |
+| Business five-hour quota readings | 32% → 64% (+32 pp) |
+| Business weekly quota readings | 15% → 20% (+5 pp) |
+| Plus-equivalent five-hour quota | ~64% |
+| Plus-equivalent weekly quota | ~10% |
 
 Owner-supplied Codex log summary, session Create solar system observatory, GPT-6.3 Astra MAX. The subsequent Luna XHigh publication task is excluded from the main consumption and duration. Cache and reasoning are included, not counted twice. Quota changes were observed during the Astra execution and may include concurrent sessions; they are not exact isolated charges. No monetary cost or generation TPS inferred.
 
 ## Português
+
+**Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
 
 ### Fable 5.2 (MAX)
 
@@ -71,7 +77,9 @@ Resumo do cost-state final e JSONL do Claude Code 2.1.346 fornecido pelo mantene
 | Saída | 105.148 |
 | Reasoning (incluído na saída) | 8.800 |
 | Duração da execução principal | 58min 56,838s |
-| Leituras da cota de cinco horas | 32% → 64% (+32 p.p.) |
-| Leituras da cota semanal | 15% → 20% (+5 p.p.) |
+| Leituras da cota Business de cinco horas | 32% → 64% (+32 p.p.) |
+| Leituras da cota Business semanal | 15% → 20% (+5 p.p.) |
+| Cota equivalente Plus de cinco horas | ~64% |
+| Cota equivalente Plus semanal | ~10% |
 
 Resumo dos logs do Codex fornecido pelo mantenedor, sessão Create solar system observatory, GPT-6.3 Astra MAX. A publicação posterior pelo Luna XHigh foi excluída do consumo e da duração principais. Cache e reasoning não são somados novamente. As variações de cota foram observadas durante a execução do Astra e podem incluir sessões simultâneas; não representam cobrança isolada exata. Não se infere custo monetário nem TPS de geração.
