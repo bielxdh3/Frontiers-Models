@@ -17,8 +17,8 @@
 | ☀️ **GPT-6.1 Sol** | [Abrir](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código](./runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Abrir](https://orbitarium-grok-4.7.biel.dev.br) | [Código](./runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código](./runs/gemini-4-argon/source/) | — | — | — |
-| ◆ **Fable 5.2** | [Abrir Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Código](./runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
-| ✦ **GPT-6.3 Astra MAX** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
+| ◆ **Fable 5.2** | [Abrir](https://orbitarium-fable-5.2.biel.dev.br/) | [Código](./runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
+| ✦ **GPT-6.3 Astra MAX** | [Abrir](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
 
 ## 🗂️ Outros projetos
 
