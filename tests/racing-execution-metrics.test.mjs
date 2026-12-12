@@ -34,7 +34,7 @@ test('both README languages show Fable execution metrics and unknown prior value
     assert.match(s, /\| (?:Time|Tempo) \|/);
     assert.doesNotMatch(row, /15\s*h\s*33/);
     assert.match(s, /EXECUTION-METRICS\.md/);
-    const other=s.split('\n').find(l=>l.startsWith('|') && l.includes('**Opus 5.5**') && l.includes('opus-5.5-v3.4/source/'));
+    const other=s.split('\n').find(l=>l.startsWith('|') && l.includes('**Opus 5.5 (V3.4)**') && l.includes('opus-5.5-v3.4/source/'));
     assert.match(other, /\| — \| — \|$/);
   }
 });

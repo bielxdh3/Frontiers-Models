@@ -35,7 +35,7 @@ test('Fable-only metrics exclude Haiku usage and cost but label session-wide tim
  assert.equal(m.model_only_duration_seconds,null);
  assert.equal(m.reasoning_effort,'max');
  for(const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']){
-  const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**Fable 5.2**'));
+  const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**Fable 5.2**')&&l.includes('runs/fable-5.2/source/'));
   assert.match(row,/91[.,]74.*7h 10m.*134[.,]32/);
   assert.ok(row.includes('runs/fable-5.2/source/'));
   assert.match(row,/\((session|sessão)\)/);

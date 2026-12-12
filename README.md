@@ -38,8 +38,6 @@ V4.0 is the default; earlier runs carry their version.
 
 *Metrics appear only when recorded; token totals include cache where stated. — = not recorded. [Metrics and limitations](./benchmarks/racing/EXECUTION-METRICS.md).*
 
-\* GPT-6.2 Astra: ~21% of the Plus weekly quota.
-
 \* GPT-6.2 Sol: 5.75% of the weekly quota, as confirmed by the maintainer; token count and plan unspecified. Sol: reported duration; Neon: transcript-verified total execution time, not isolated active time.
 
 **V3.5 inputs:** [Prompt](./benchmarks/racing/prompts/racing-v3.5/racing-v3.5.md) · [14 reference images](./benchmarks/racing/prompts/racing-v3.5/refs/).
@@ -93,6 +91,8 @@ Browse [repository architecture](./docs/REPOSITORY-ARCHITECTURE.md) and the benc
 | --- | --- | --- | ---: | ---: |
 | ✧ **Fable 5.2 (V3.4.1)** | [Play racing](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./benchmarks/racing/runs/fable-5.2-v3.4.1/source/) | ~475.74M | ~11h |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Play racing](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | ~5h |
+
+\* GPT-6.2 Astra: ~21% of the Plus weekly quota.
 
 ## 🗂️ Non-frontier Racing
 

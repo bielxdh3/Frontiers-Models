@@ -38,8 +38,6 @@ V4.0 é o padrão; execuções anteriores indicam a versão.
 
 *As métricas aparecem apenas quando registradas; totais de tokens incluem cache quando indicado. — = não registrado. [Métricas e limitações](./benchmarks/racing/EXECUTION-METRICS.md).*
 
-\* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
-
 \* GPT-6.2 Sol: 5,75% da cota semanal, confirmado pelo mantenedor; contagem de tokens e plano não informados. Sol: duração informada; Neon: tempo total conferido pelo transcript, não tempo ativo isolado.
 
 **Entradas V3.5:** [Prompt](./benchmarks/racing/prompts/racing-v3.5/racing-v3.5.md) · [14 referências](./benchmarks/racing/prompts/racing-v3.5/refs/).
@@ -93,6 +91,8 @@ Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as 
 | --- | --- | --- | ---: | ---: |
 | ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./benchmarks/racing/runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
+
+\* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
 
 ## 🗂️ Racing não frontier
 

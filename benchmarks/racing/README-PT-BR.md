@@ -18,8 +18,6 @@ O pacote atual é o [prompt V4.0](./prompts/racing-v4/racing-v4.md), com [14 ref
 
 *As métricas aparecem apenas quando registradas; totais de tokens incluem cache quando indicado. — = não registrado. [Métricas e limitações](./EXECUTION-METRICS.md).*
 
-\* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
-
 \* GPT-6.2 Sol: 5,75% da cota semanal, confirmado pelo mantenedor; contagem de tokens e plano não informados. Sol: duração informada; Neon: tempo total conferido pelo transcript, não tempo ativo isolado.
 
 [Prompt V4.0](./prompts/racing-v4/racing-v4.md) · [Prompt candidato V3.4.1](./prompts/racing-v3.4/racing-v3.4.1.md) · [Prompt-base V3.4](./prompts/racing-v3.4/racing-v3.4.md) · [Anexo operacional](./EXECUTION-ADDENDUM.md) · [Métricas de código](./SOURCE-METRICS.md) · [Registros e proveniência](./RUN-PROVENANCE.md) · [Prompts anteriores](./prompts/README.md).
@@ -30,6 +28,8 @@ O pacote atual é o [prompt V4.0](./prompts/racing-v4/racing-v4.md), com [14 ref
 | --- | --- | --- | ---: | ---: |
 | ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
+
+\* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
 
 ## Histórico arquivado — Racing V2.6
 
