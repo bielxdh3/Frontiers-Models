@@ -1,0 +1,127 @@
+{
+  "version": "141.0.7390.37",
+  "samples": [
+    {
+      "name": "overview",
+      "fps": 33,
+      "medianMs": 33,
+      "p95Ms": 33,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 4,
+      "nodes": 640,
+      "jsEventListeners": 87
+    },
+    {
+      "name": "earth",
+      "fps": 29.2,
+      "medianMs": 33,
+      "p95Ms": 50,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 2,
+      "nodes": 450,
+      "jsEventListeners": 23
+    },
+    {
+      "name": "saturn",
+      "fps": 26.7,
+      "medianMs": 33,
+      "p95Ms": 50,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 2,
+      "nodes": 1565,
+      "jsEventListeners": 23
+    },
+    {
+      "name": "jovian moons",
+      "fps": 33.8,
+      "medianMs": 33,
+      "p95Ms": 34,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 2,
+      "nodes": 2546,
+      "jsEventListeners": 23
+    },
+    {
+      "name": "comparison",
+      "fps": 60.3,
+      "medianMs": 17,
+      "p95Ms": 17,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 2,
+      "nodes": 770,
+      "jsEventListeners": 23
+    },
+    {
+      "name": "experiment",
+      "fps": 24.3,
+      "medianMs": 50,
+      "p95Ms": 50,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 2,
+      "nodes": 2117,
+      "jsEventListeners": 23
+    },
+    {
+      "name": "high rate",
+      "fps": 32.5,
+      "medianMs": 33,
+      "p95Ms": 33,
+      "resolution": [
+        1280,
+        800
+      ],
+      "documents": 2,
+      "nodes": 330,
+      "jsEventListeners": 23
+    }
+  ],
+  "errors": [],
+  "context": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "bytes": 5575509,
+    "assets": 2163056,
+    "cores": 16
+  },
+  "clickHandlerMs": 15.900000005960464,
+  "before": {
+    "documents": 2,
+    "nodes": 326,
+    "jsEventListeners": 23,
+    "heap": 8393920
+  },
+  "after": {
+    "documents": 2,
+    "nodes": 399,
+    "jsEventListeners": 49,
+    "heap": 9342356
+  },
+  "warm": {
+    "documents": 2,
+    "nodes": 363,
+    "jsEventListeners": 49,
+    "heap": 9284904
+  },
+  "visibility": [
+    true,
+    true,
+    true
+  ]
+}

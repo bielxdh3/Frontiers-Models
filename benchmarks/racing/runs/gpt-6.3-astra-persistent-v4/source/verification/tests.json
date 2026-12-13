@@ -1,0 +1,74 @@
+{
+  "start": "2026-12-12T11:27:15.008Z",
+  "updated": "2026-12-12T11:31:51.938Z",
+  "gameSha256": "66726a442ec70d9dfb2dded387b8e9f2ba69736c523b5bac965410a55b9d41cf",
+  "trackSha256": "a08b3aeec46b9740f27cd8ad90a9711deffe0b23116408c6ffddeb7455a40389",
+  "checks": [
+    {
+      "label": "Static build, local assets and 400 MB budget",
+      "pass": true,
+      "seconds": 0.20178930000000003
+    },
+    {
+      "label": "Shared road geometry, turning radius, both models and boosted barrier contact",
+      "pass": true,
+      "seconds": 1.0753222
+    },
+    {
+      "label": "Chromium startup and shader preparation",
+      "pass": true,
+      "seconds": 36.2292382
+    },
+    {
+      "label": "World validation and grid location",
+      "pass": true,
+      "seconds": 0.11446919999999955
+    },
+    {
+      "label": "Three laps, cockpit, nitro, race again, six laps at night and post-limiter bus",
+      "pass": true,
+      "seconds": 142.15909390000002
+    },
+    {
+      "label": "Full-lap VP8 video, Opus track and PCM sample peak",
+      "pass": true,
+      "seconds": 17.095959899999986
+    },
+    {
+      "label": "Keyboard and standard-layout controller mapping, steering, boost and anti-cut",
+      "pass": true,
+      "seconds": 3.2259840000000257
+    },
+    {
+      "label": "Three pause, restart and menu cycles with heap and voice checks",
+      "pass": true,
+      "seconds": 17.243751300000003
+    },
+    {
+      "label": "Reproducible 1080p shots, reference sheets and live scene audit",
+      "pass": true,
+      "seconds": 22.967897499999992
+    },
+    {
+      "label": "Village frame times with all five opponents",
+      "pass": true,
+      "seconds": 26.70276610000001
+    },
+    {
+      "label": "High and Low sweep at 25 m intervals",
+      "pass": true,
+      "seconds": 8.934549500000022
+    },
+    {
+      "label": "No remote game requests or browser errors",
+      "pass": true,
+      "seconds": 0.0007511999999987893
+    },
+    {
+      "label": "Evidence completeness and current build identity",
+      "pass": true,
+      "seconds": 0.006980800000019371
+    }
+  ],
+  "errors": []
+}

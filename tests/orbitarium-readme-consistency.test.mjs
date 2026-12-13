@@ -13,13 +13,15 @@ const run = id => {
   assert.ok(found,id);
   return found;
 };
-const active = ['gpt-6.1-sol-source','gpt-6-astra-max-frontier-v2','grok-4.7-solar-source','fable-5.1-frontier-v2','gemini-4-argon-source'];
+const active = ['gpt-6.1-sol-source','grok-4.7-solar-source','gemini-4-argon-source','fable-5.2-source','gpt-6.3-astra-max-source','gpt-6.3-astra-persistent-source'];
 const historical = [
   ['gpt-5.6-sun-max-original','GPT-5.6 Sol V1','Historical','Histórico'],
   ['gpt-5.6-sun-max-frontier-v2','GPT-5.6 Sol V2','Outdated','Desatualizado'],
   ['gpt-5.6-luna-max-orbitario','GPT-5.6 Luna','Non-frontier','Não frontier'],
   ['grok-4.6-frontier-v2','Grok 4.6','Outdated','Desatualizado'],
   ['gemini-3.8-flash-high-frontier-v2','Gemini 3.8 Flash','Non-frontier','Não frontier'],
+  ['gpt-6-astra-max-frontier-v2','GPT-6 Astra','Outdated','Desatualizado'],
+  ['fable-5.1-frontier-v2','Fable 5.1','Outdated','Desatualizado'],
 ];
 function table(content,title){
   const part=content.split(title)[1];
@@ -43,7 +45,7 @@ for (const [file,pt,isBench] of [
       ?(pt?'## 🗂️ Outros projetos':'## 🗂️ Other projects')
       :(pt?'## 🗂️ Outros projetos do Orbitarium':'## 🗂️ Other Orbitarium projects');
     const rows=table(content,heading);
-    assert.equal(rows.length,5);
+    assert.equal(rows.length,7);
     for(let i=0;i<rows.length;i++){
       const [id,name,en,br]=historical[i],r=run(id),row=rows[i];
       assert.equal(row.length,4,name);
@@ -65,16 +67,21 @@ for (const [file,pt,isBench] of [
     }
     assert.doesNotMatch(content,/https:\/\/github\.com\/|source commit|SHA-256\s+[a-f0-9]{64}|33\/34|unverified exact prompt|não está verificada/);
   });
-  if(isBench) test(file+': all five current projects use uniform local source and site links',()=>{
+  if(isBench) test(file+': all six current projects use uniform local source and site links',()=>{
     const rows=table(read(file),pt?'## 🌟 Projetos atuais':'## 🌟 Current projects');
-    assert.equal(rows.length,5);
-    for(let i=0;i<5;i++){
+    assert.equal(rows.length,6);
+    for(let i=0;i<6;i++){
       const r=run(active[i]),row=rows[i];
-      assert.equal(row.length,3);
+      assert.equal(row.length,6);
       assert.ok(row[0].includes('**'+r.model+'**'));
-      assert.equal(row[1],'['+(pt?'Abrir':'Open')+']('+r.live_url+')');
+      assert.equal(row[1],r.live_url?'['+(pt?'Abrir':'Open')+']('+r.live_url+')':'—');
       assert.equal(row[2],'['+(pt?'Código':'Code')+'](./'+r.target_path+'/)');
       assert.ok(tracked('benchmarks/solar-system/'+r.target_path));
+      if (r.id === 'gpt-6.3-astra-persistent-source') {
+        assert.match(row[3], /146[.,]39/);
+        assert.match(row[4], /2h 50/);
+        assert.equal(row[5], '—');
+      } else if (!['fable-5.2-source','gpt-6.3-astra-max-source'].includes(r.id)) assert.deepEqual(row.slice(3), ['—','—','—']);
     }
   });
 }

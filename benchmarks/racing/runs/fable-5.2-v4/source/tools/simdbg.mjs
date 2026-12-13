@@ -1,0 +1,5 @@
+import fs from 'node:fs'; import { buildTrack } from '../src/track.js'; import { buildHeightfield, makeGround } from '../src/heightfield.js'; import { Race } from '../src/race.js'; import { DT } from '../src/vehicle.js';
+const T = buildTrack(JSON.parse(fs.readFileSync('track.json', 'utf8'))); const H = buildHeightfield(T); const world = { T, H, groundAt: makeGround(T, H) };
+const race = new Race(world, { laps: 1, difficulty: process.argv[2] || 'normal', autopilot: true }); race.start(); let steps = 0; const t1 = +(process.argv[3] || 22);
+while (race.time < t1 + 4) { race.step(DT, {}); steps++; if (steps % 60 === 0 && race.time > 4 + 8) { console.log(race.time.toFixed(1) + ' ' + race.entries.map(e => { const c = e.car; const i = Math.max(0, c.hint | 0); return `${e.name.slice(0, 4)} i${i} lat${c.lat.toFixed(1)}/L${race.line.lat[i].toFixed(1)}/hw${T.hw[i].toFixed(1)} v${(c.speed * 3.6).toFixed(0)}${c.onRoad ? '' : '*'}`; }).join(' | ')); } }
+for (const e of race.entries) console.log(e.name, e.car.events.map(r => r.reason + '@' + r.t.toFixed(1)).join(','));

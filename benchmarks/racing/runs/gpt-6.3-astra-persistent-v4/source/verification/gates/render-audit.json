@@ -1,0 +1,1983 @@
+{
+  "world": {
+    "length": 3456.3573972320555,
+    "edgeStep": 0.0021675247824575194,
+    "bank": 6.1915800966802585,
+    "grade": 0.11009609328779127,
+    "minRadius": 35.98707810286399,
+    "poke": 0,
+    "baseError": 0,
+    "groundTests": 32920,
+    "obstacles": 10491,
+    "buildings": 237,
+    "checkpoints": 55
+  },
+  "renderer": {
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.0.0 Safari/537.36",
+    "cpuThreads": 16,
+    "objects": 2462,
+    "meshes": 2242,
+    "drawn": 1001,
+    "uniqueGeometry": 1284,
+    "invalid": [],
+    "fleetTrianglesInGraph": 8202171,
+    "render": {
+      "frame": 236,
+      "calls": 1133,
+      "triangles": 2954709,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 1259,
+      "textures": 93
+    },
+    "programs": 251
+  },
+  "cars": [
+    {
+      "model": "Veloce",
+      "triangles": 129546,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -0.17929038265135483
+    },
+    {
+      "model": "Rivale",
+      "triangles": 126430,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -0.2080936821908537
+    },
+    {
+      "model": "Veloce",
+      "triangles": 130046,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -0.2412019268723436
+    },
+    {
+      "model": "Rivale",
+      "triangles": 126130,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -0.2881482963550356
+    },
+    {
+      "model": "Veloce",
+      "triangles": 129746,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -0.16583377106992955
+    },
+    {
+      "model": "Rivale",
+      "triangles": 126430,
+      "materials": 22,
+      "interiorMeshes": 22,
+      "wheelHubs": [
+        "Hub FL",
+        "Hub FR",
+        "Hub RL",
+        "Hub RR"
+      ],
+      "steeringNode": "Steering wheel",
+      "steeringRotation": -0.16760779299794176
+    }
+  ],
+  "track": {
+    "length": 3456.3573972320555,
+    "zones": [
+      0,
+      516.2576507318872,
+      1542.3342461627258,
+      2202.3421377364125
+    ],
+    "climb": 53.416619781821744,
+    "bridge": 74,
+    "props": {
+      "1": 1128,
+      "2": 671,
+      "3": 481,
+      "4": 887
+    },
+    "checkpointCount": 55
+  },
+  "lighting": {
+    "spotlights": [
+      {
+        "name": "Projector 0",
+        "intensity": 1546,
+        "isSpot": true
+      },
+      {
+        "name": "Projector 1",
+        "intensity": 1546,
+        "isSpot": true
+      },
+      {
+        "name": "Projector 2",
+        "intensity": 1010,
+        "isSpot": true
+      },
+      {
+        "name": "Projector 3",
+        "intensity": 1010,
+        "isSpot": true
+      },
+      {
+        "name": "Projector 4",
+        "intensity": 1010,
+        "isSpot": true
+      },
+      {
+        "name": "Projector 5",
+        "intensity": 1010,
+        "isSpot": true
+      },
+      {
+        "name": "Projector 6",
+        "intensity": 1010,
+        "isSpot": true
+      }
+    ],
+    "streetlamps": 49,
+    "clampedEnv": [
+      {
+        "hdr": "cape_hill",
+        "w": 4096,
+        "h": 2048
+      },
+      {
+        "hdr": "moonlit_golf",
+        "w": 4096,
+        "h": 2048
+      }
+    ]
+  },
+  "high": {
+    "active": true,
+    "compiled": [
+      "tone",
+      "csm",
+      "cliff",
+      "waves",
+      "wind",
+      "translucency",
+      "ao",
+      "blur",
+      "bloom"
+    ],
+    "renderSteps": [
+      "SSAO",
+      "Diffuse glow",
+      "Filmic resolve"
+    ],
+    "ssaoResolution": [
+      960,
+      540
+    ],
+    "target": [
+      1920,
+      1080
+    ],
+    "samples": 4,
+    "filter": 2,
+    "csm": [
+      {
+        "active": true,
+        "size": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "active": true,
+        "size": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "active": true,
+        "size": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "splits": [
+      20,
+      80,
+      250
+    ],
+    "toneMapping": 4,
+    "roadAnisotropy": 16,
+    "depth": true,
+    "normalProjection": true
+  },
+  "village": {
+    "units": 237,
+    "types": {
+      "Campanile": 1,
+      "Osteria": 44,
+      "Bottega": 47,
+      "Palazzo": 42,
+      "Villa": 40,
+      "Loggia": 36,
+      "Casa": 27
+    },
+    "tiers": {
+      "0": 82,
+      "1": 77,
+      "2": 78
+    },
+    "tower": "unit-0",
+    "square": 1758.3342461627258
+  },
+  "flora": {
+    "Date palm": {
+      "count": 140,
+      "z4": 30,
+      "stratum": "canopy",
+      "alpha": {
+        "name": "assets/maps/Foliage008-o.jpg",
+        "path": "/assets/maps/Foliage008-o.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Date palm"
+    },
+    "Lentisk": {
+      "count": 7361,
+      "z4": 4725,
+      "stratum": "shrub",
+      "alpha": {
+        "name": "assets/maps/Spray-o.jpg",
+        "path": "/assets/maps/Spray-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Lentisk"
+    },
+    "Beach grass": {
+      "count": 17840,
+      "z4": 11448,
+      "stratum": "cover",
+      "alpha": {
+        "name": "assets/maps/DuneGrass-o.jpg",
+        "path": "/assets/maps/DuneGrass-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Marram"
+    },
+    "Olive": {
+      "count": 414,
+      "z4": 286,
+      "stratum": "canopy",
+      "alpha": {
+        "name": "assets/maps/Spray-o.jpg",
+        "path": "/assets/maps/Spray-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Olive silver"
+    },
+    "Cypress": {
+      "count": 363,
+      "z4": 192,
+      "stratum": "canopy",
+      "alpha": {
+        "name": "assets/maps/Needles-o.jpg",
+        "path": "/assets/maps/Needles-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Cypress sprays"
+    },
+    "Stone pine": {
+      "count": 562,
+      "z4": 511,
+      "stratum": "canopy",
+      "alpha": {
+        "name": "assets/maps/Needles-o.jpg",
+        "path": "/assets/maps/Needles-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Umbrella pine"
+    },
+    "Aleppo pine": {
+      "count": 334,
+      "z4": 329,
+      "stratum": "canopy",
+      "alpha": {
+        "name": "assets/maps/Spray-o.jpg",
+        "path": "/assets/maps/Spray-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "material": "Canopy"
+    }
+  },
+  "materials": [
+    {
+      "name": "Stratified terrain",
+      "albedo": {
+        "name": "assets/maps/soil-c.jpg",
+        "path": "/assets/maps/soil-c.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/soil-n.jpg",
+        "path": "/assets/maps/soil-n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/soil-a.jpg",
+        "path": "/assets/maps/soil-a.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "soil"
+    },
+    {
+      "name": "Asphalt and markings",
+      "albedo": {
+        "name": "assets/maps/road-c.jpg",
+        "path": "/assets/maps/road-c.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/road-n.jpg",
+        "path": "/assets/maps/road-n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/road-a.jpg",
+        "path": "/assets/maps/road-a.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "road"
+    },
+    {
+      "name": "Salt-eroded limestone",
+      "albedo": {
+        "name": "assets/maps/limestone-c.jpg",
+        "path": "/assets/maps/limestone-c.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/limestone-n.jpg",
+        "path": "/assets/maps/limestone-n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/limestone-a.jpg",
+        "path": "/assets/maps/limestone-a.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "limestone"
+    },
+    {
+      "name": "Limestone header",
+      "albedo": {
+        "name": "assets/maps/curb-c.jpg",
+        "path": "/assets/maps/curb-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/curb-n.jpg",
+        "path": "/assets/maps/curb-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/curb-a.jpg",
+        "path": "/assets/maps/curb-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "curb"
+    },
+    {
+      "name": "Enamel teal",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Galvanized steel",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Vermilion",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Ivory print",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Rubber cap",
+      "albedo": {
+        "name": "assets/maps/rubber-c.jpg",
+        "path": "/assets/maps/rubber-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/rubber-n.jpg",
+        "path": "/assets/maps/rubber-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/rubber-a.jpg",
+        "path": "/assets/maps/rubber-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "rubber"
+    },
+    {
+      "name": "Coastal masonry",
+      "albedo": {
+        "name": "assets/maps/stone-c.jpg",
+        "path": "/assets/maps/stone-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/stone-n.jpg",
+        "path": "/assets/maps/stone-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/stone-a.jpg",
+        "path": "/assets/maps/stone-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "stone"
+    },
+    {
+      "name": "Untreated timber",
+      "albedo": {
+        "name": "assets/maps/planks-c.jpg",
+        "path": "/assets/maps/planks-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/planks-n.jpg",
+        "path": "/assets/maps/planks-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/planks-a.jpg",
+        "path": "/assets/maps/planks-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "planks"
+    },
+    {
+      "name": "Palm fibres",
+      "albedo": {
+        "name": "assets/maps/palm-c.jpg",
+        "path": "/assets/maps/palm-c.jpg",
+        "width": 1024,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/palm-n.jpg",
+        "path": "/assets/maps/palm-n.jpg",
+        "width": 1024,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/palm-a.jpg",
+        "path": "/assets/maps/palm-a.jpg",
+        "width": 1024,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "palm"
+    },
+    {
+      "name": "Date palm",
+      "albedo": {
+        "name": "assets/maps/Foliage008-c.jpg",
+        "path": "/assets/maps/Foliage008-c.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/Foliage008-n.jpg",
+        "path": "/assets/maps/Foliage008-n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/Foliage008-a.jpg",
+        "path": "/assets/maps/Foliage008-a.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/Foliage008-o.jpg",
+        "path": "/assets/maps/Foliage008-o.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "Foliage008"
+    },
+    {
+      "name": "Lentisk",
+      "albedo": {
+        "name": "assets/maps/Spray-c.jpg",
+        "path": "/assets/maps/Spray-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/Spray-n.jpg",
+        "path": "/assets/maps/Spray-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/Spray-a.jpg",
+        "path": "/assets/maps/Spray-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/Spray-o.jpg",
+        "path": "/assets/maps/Spray-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "Spray"
+    },
+    {
+      "name": "Marram",
+      "albedo": {
+        "name": "assets/maps/DuneGrass-c.jpg",
+        "path": "/assets/maps/DuneGrass-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/DuneGrass-n.jpg",
+        "path": "/assets/maps/DuneGrass-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/DuneGrass-a.jpg",
+        "path": "/assets/maps/DuneGrass-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/DuneGrass-o.jpg",
+        "path": "/assets/maps/DuneGrass-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "DuneGrass"
+    },
+    {
+      "name": "Maritime bark",
+      "albedo": {
+        "name": "assets/maps/pine-c.jpg",
+        "path": "/assets/maps/pine-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/pine-n.jpg",
+        "path": "/assets/maps/pine-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/pine-a.jpg",
+        "path": "/assets/maps/pine-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "pine"
+    },
+    {
+      "name": "Olive silver",
+      "albedo": {
+        "name": "assets/maps/Spray-c.jpg",
+        "path": "/assets/maps/Spray-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/Spray-n.jpg",
+        "path": "/assets/maps/Spray-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/Spray-a.jpg",
+        "path": "/assets/maps/Spray-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/Spray-o.jpg",
+        "path": "/assets/maps/Spray-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "Spray"
+    },
+    {
+      "name": "Cypress sprays",
+      "albedo": {
+        "name": "assets/maps/Needles-c.jpg",
+        "path": "/assets/maps/Needles-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/Needles-n.jpg",
+        "path": "/assets/maps/Needles-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/Needles-a.jpg",
+        "path": "/assets/maps/Needles-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/Needles-o.jpg",
+        "path": "/assets/maps/Needles-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "Needles"
+    },
+    {
+      "name": "Umbrella pine",
+      "albedo": {
+        "name": "assets/maps/Needles-c.jpg",
+        "path": "/assets/maps/Needles-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/Needles-n.jpg",
+        "path": "/assets/maps/Needles-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/Needles-a.jpg",
+        "path": "/assets/maps/Needles-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/Needles-o.jpg",
+        "path": "/assets/maps/Needles-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "Needles"
+    },
+    {
+      "name": "Canopy",
+      "albedo": {
+        "name": "assets/maps/Spray-c.jpg",
+        "path": "/assets/maps/Spray-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/Spray-n.jpg",
+        "path": "/assets/maps/Spray-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/Spray-a.jpg",
+        "path": "/assets/maps/Spray-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": {
+        "name": "assets/maps/Spray-o.jpg",
+        "path": "/assets/maps/Spray-o.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "source": "Spray"
+    },
+    {
+      "name": "Cliff scree",
+      "albedo": {
+        "name": "assets/maps/limestone-c.jpg",
+        "path": "/assets/maps/limestone-c.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/limestone-n.jpg",
+        "path": "/assets/maps/limestone-n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/limestone-a.jpg",
+        "path": "/assets/maps/limestone-a.jpg",
+        "width": 2048,
+        "height": 2048,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "limestone"
+    },
+    {
+      "name": "Adriatic bridge blue",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Coursed stone",
+      "albedo": {
+        "name": "assets/maps/facade-c.jpg",
+        "path": "/assets/maps/facade-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/facade-n.jpg",
+        "path": "/assets/maps/facade-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/facade-a.jpg",
+        "path": "/assets/maps/facade-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "facade"
+    },
+    {
+      "name": "Limewash",
+      "albedo": {
+        "name": "assets/maps/stucco-c.jpg",
+        "path": "/assets/maps/stucco-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/stucco-n.jpg",
+        "path": "/assets/maps/stucco-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/stucco-a.jpg",
+        "path": "/assets/maps/stucco-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "stucco"
+    },
+    {
+      "name": "Window surrounds",
+      "albedo": {
+        "name": "assets/maps/curb-c.jpg",
+        "path": "/assets/maps/curb-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/curb-n.jpg",
+        "path": "/assets/maps/curb-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/curb-a.jpg",
+        "path": "/assets/maps/curb-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "curb"
+    },
+    {
+      "name": "Shutters",
+      "albedo": {
+        "name": "assets/maps/planks-c.jpg",
+        "path": "/assets/maps/planks-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/planks-n.jpg",
+        "path": "/assets/maps/planks-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/planks-a.jpg",
+        "path": "/assets/maps/planks-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "planks"
+    },
+    {
+      "name": "Barrel tiles",
+      "albedo": {
+        "name": "assets/maps/roof-c.jpg",
+        "path": "/assets/maps/roof-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/roof-n.jpg",
+        "path": "/assets/maps/roof-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/roof-a.jpg",
+        "path": "/assets/maps/roof-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "roof"
+    },
+    {
+      "name": "Amber rooms",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Setts",
+      "albedo": {
+        "name": "assets/maps/cobble-c.jpg",
+        "path": "/assets/maps/cobble-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/cobble-n.jpg",
+        "path": "/assets/maps/cobble-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/cobble-a.jpg",
+        "path": "/assets/maps/cobble-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "cobble"
+    },
+    {
+      "name": "Sea blue fabric",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Fired clay",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Nappa",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Anodized trim",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Graphite",
+      "albedo": {
+        "name": "assets/maps/alloy-c.jpg",
+        "path": "/assets/maps/alloy-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/alloy-n.jpg",
+        "path": "/assets/maps/alloy-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/alloy-a.jpg",
+        "path": "/assets/maps/alloy-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "alloy"
+    },
+    {
+      "name": "ABS",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Polished forged alloy",
+      "albedo": {
+        "name": "assets/maps/alloy-c.jpg",
+        "path": "/assets/maps/alloy-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/alloy-n.jpg",
+        "path": "/assets/maps/alloy-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/alloy-a.jpg",
+        "path": "/assets/maps/alloy-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "alloy"
+    },
+    {
+      "name": "Race stripe",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Mirror",
+      "albedo": {
+        "name": "assets/maps/alloy-c.jpg",
+        "path": "/assets/maps/alloy-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/alloy-n.jpg",
+        "path": "/assets/maps/alloy-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/alloy-a.jpg",
+        "path": "/assets/maps/alloy-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "alloy"
+    },
+    {
+      "name": "Piping",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Projector",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Enamel Mandarino",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Rubber reveal",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Radial rubber",
+      "albedo": {
+        "name": "assets/maps/rubber-c.jpg",
+        "path": "/assets/maps/rubber-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/rubber-n.jpg",
+        "path": "/assets/maps/rubber-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/rubber-a.jpg",
+        "path": "/assets/maps/rubber-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "rubber"
+    },
+    {
+      "name": "Carbon ceramic",
+      "albedo": {
+        "name": "assets/maps/alloy-c.jpg",
+        "path": "/assets/maps/alloy-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/alloy-n.jpg",
+        "path": "/assets/maps/alloy-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/alloy-a.jpg",
+        "path": "/assets/maps/alloy-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "alloy"
+    },
+    {
+      "name": "Ceramic orange",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Enamel Porcellana",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Enamel Laguna",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Enamel Scarlatto",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Enamel Pineta",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    },
+    {
+      "name": "Enamel Limone",
+      "albedo": {
+        "name": "assets/maps/hide-c.jpg",
+        "path": "/assets/maps/hide-c.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "normal": {
+        "name": "assets/maps/hide-n.jpg",
+        "path": "/assets/maps/hide-n.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "rough": {
+        "name": "assets/maps/hide-a.jpg",
+        "path": "/assets/maps/hide-a.jpg",
+        "width": 1024,
+        "height": 1024,
+        "anisotropy": 16,
+        "file": true
+      },
+      "alpha": null,
+      "source": "hide"
+    }
+  ],
+  "emissions": [
+    "Luminaire",
+    "Gantry letters",
+    "Reflective amber",
+    "Running light",
+    "Signal",
+    "Instrument OLED",
+    "Headlight",
+    "Tail",
+    "Stop",
+    "Reverse"
+  ],
+  "audio": {
+    "rate": 48000,
+    "active": 29,
+    "peakVoices": 33,
+    "buses": [
+      "player",
+      "ai",
+      "sfx",
+      "ambience",
+      "ui",
+      "music"
+    ],
+    "loops": 28,
+    "ai": 5,
+    "bands": [
+      {
+        "name": "idle",
+        "mode": "load",
+        "length": 3.5262291666666665,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "sportIdle",
+        "mode": "load",
+        "length": 2.6191875,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "low",
+        "mode": "load",
+        "length": 1.7867291666666667,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "cruise",
+        "mode": "load",
+        "length": 3.7529166666666667,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "mid",
+        "mode": "load",
+        "length": 4.413333333333333,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "load",
+        "mode": "load",
+        "length": 2.0465833333333334,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "red",
+        "mode": "load",
+        "length": 1.2465833333333334,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "idleOff",
+        "mode": "off",
+        "length": 3.1159166666666667,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "rollOff",
+        "mode": "off",
+        "length": 3.3482708333333333,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "highOff",
+        "mode": "off",
+        "length": 2.8240625,
+        "loop": true,
+        "buffer": true
+      },
+      {
+        "name": "sportOff",
+        "mode": "off",
+        "length": 2.5175,
+        "loop": true,
+        "buffer": true
+      }
+    ],
+    "events": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "start": "2026-12-12T11:21:56.557Z",
+  "updated": "2026-12-12T11:26:22.310Z",
+  "gameSha256": "5893459b7fa2601f5406869eb7abea6242ea58ae36f2169aadba51fab30623af",
+  "trackSha256": "a08b3aeec46b9740f27cd8ad90a9711deffe0b23116408c6ffddeb7455a40389",
+  "checks": [
+    {
+      "label": "Static build, local assets and 400 MB budget",
+      "pass": true,
+      "seconds": 0.4404561
+    },
+    {
+      "label": "Shared road geometry, turning radius, both models and boosted barrier contact",
+      "pass": true,
+      "seconds": 1.0938683999999999
+    },
+    {
+      "label": "Chromium startup and shader preparation",
+      "pass": true,
+      "seconds": 49.7124699
+    },
+    {
+      "label": "World validation and grid location",
+      "pass": true,
+      "seconds": 0.11044219999999769
+    },
+    {
+      "label": "Three laps, cockpit, nitro, race again, six laps at night and post-limiter bus",
+      "pass": true,
+      "seconds": 133.42013660000003
+    },
+    {
+      "label": "Full-lap VP8 video, Opus track and PCM sample peak",
+      "pass": true,
+      "seconds": 6.896347399999999
+    },
+    {
+      "label": "Keyboard and standard-layout controller mapping, steering, boost and anti-cut",
+      "pass": true,
+      "seconds": 3.501856200000009
+    },
+    {
+      "label": "Three pause, restart and menu cycles with heap and voice checks",
+      "pass": true,
+      "seconds": 10.943180299999979
+    },
+    {
+      "label": "Reproducible 1080p shots, reference sheets and live scene audit",
+      "pass": true,
+      "seconds": 23.009089099999983
+    },
+    {
+      "label": "Village frame times with all five opponents",
+      "pass": true,
+      "seconds": 26.37636719999998
+    },
+    {
+      "label": "High and Low sweep at 25 m intervals",
+      "pass": true,
+      "seconds": 9.674513500000002
+    },
+    {
+      "label": "No remote game requests or browser errors",
+      "pass": true,
+      "seconds": 0.0009787999999825842
+    },
+    {
+      "label": "Evidence completeness and current build identity",
+      "pass": false,
+      "seconds": 0.009587999999988824
+    }
+  ],
+  "errors": [
+    "Evidence completeness and current build identity — ENOENT: no such file or directory, stat 'D:\\6.3-persistent\\verification\\tests.json'"
+  ]
+}

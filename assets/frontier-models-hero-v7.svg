@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 650" role="img" aria-labelledby="title desc">
   <title id="title">Frontier Models — Racing and Orbitarium benchmark collection</title>
-  <desc id="desc">12 featured runs across two benchmarks: 7 Racing (GPT-6.2 Astra, Opus 5.5, Fable 5.2, Gemini 4 Hydrogen, GPT-6.2 Sol, Gemini 4 Neon, Kimi K3.1 Pro) and 5 Orbitarium (GPT-6.1 Sol, GPT-6 Astra, Grok 4.7, Fable 5.1, Gemini 4 Argon).</desc>
+  <desc id="desc">13 featured runs across two benchmarks: 7 Racing (Opus 5.5, Fable 5.2, GPT-6.2 Sol, Gemini 4 Neon, Kimi K3.1 Pro, GPT-6.3 Astra Persistent, GPT-6.3 Astra MAX) and 6 Orbitarium (GPT-6.1 Sol, Grok 4.7, Gemini 4 Argon, Fable 5.2, GPT-6.3 Astra MAX, GPT-6.3 Astra Persistent).</desc>
   <defs>
     <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#080f1d"/>
@@ -38,10 +38,10 @@
     <text x="66" y="313" font-size="88" font-weight="800" letter-spacing="-4" fill="#f1f6fd">MODELS</text>
     <rect x="73" y="345" width="108" height="5" rx="2.5" fill="#ffb76b"/>
     <rect x="181" y="345" width="116" height="5" rx="2.5" fill="#85e4eb"/>
-    <g data-role="current-run-count" aria-label="12 featured runs: 7 Racing and 5 Orbitarium">
-      <text x="69" y="448" font-size="68" font-weight="800" letter-spacing="-2" fill="#f1f6fd">12</text>
+    <g data-role="current-run-count" aria-label="13 featured runs: 7 Racing and 6 Orbitarium">
+      <text x="69" y="448" font-size="68" font-weight="800" letter-spacing="-2" fill="#f1f6fd">13</text>
       <text x="188" y="412" font-size="21" font-weight="700" fill="#b7cbe1">FEATURED RUNS</text>
-      <text x="188" y="442" font-size="17" font-weight="600" fill="#85e4eb">7 Racing · 5 Orbitarium</text>
+      <text x="188" y="442" font-size="17" font-weight="600" fill="#85e4eb">7 Racing · 6 Orbitarium</text>
     </g>
     <g data-benchmark="racing">
       <rect x="613" y="51" width="775" height="280" rx="22" fill="url(#race)" stroke="#7d5565" stroke-opacity=".8"/>
@@ -52,47 +52,47 @@
         <path d="M1000 143l29 -25 40 19 22 -17 46 19 32 -20 65 25 46 -20 46 20" stroke-width="1.4"/>
       </g>
       <text x="649" y="137" font-size="38" font-weight="800" fill="#fff5ed">Racing-bench</text>
-      <g data-role="run" data-benchmark="racing" data-model="gpt-astra-6.2-v3.4.1">
+      <g data-role="run" data-benchmark="racing" data-model="opus-5.5-v3.4">
     <rect x="650" y="153" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="651" y="154" width="4" height="54" rx="2" fill="#b5b2ff"/>
     <circle cx="670" cy="181" r="4" fill="#b5b2ff"/>
-    <text x="686" y="187" font-size="18" font-weight="650" fill="#eef6ff">GPT-6.2 Astra</text>
+    <text x="686" y="187" font-size="18" font-weight="650" fill="#eef6ff">Opus 5.5</text>
   </g>
-    <g data-role="run" data-benchmark="racing" data-model="opus-5.5-v3.4">
+    <g data-role="run" data-benchmark="racing" data-model="fable-5.2-v4">
     <rect x="889" y="153" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="890" y="154" width="4" height="54" rx="2" fill="#ff99cc"/>
     <circle cx="909" cy="181" r="4" fill="#ff99cc"/>
-    <text x="925" y="187" font-size="18" font-weight="650" fill="#eef6ff">Opus 5.5</text>
+    <text x="925" y="187" font-size="18" font-weight="650" fill="#eef6ff">Fable 5.2</text>
   </g>
-    <g data-role="run" data-benchmark="racing" data-model="fable-5.2-v3.4.1">
+    <g data-role="run" data-benchmark="racing" data-model="gpt-6.2-sol-v3.5">
     <rect x="1128" y="153" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="1129" y="154" width="4" height="54" rx="2" fill="#f4a1ed"/>
     <circle cx="1148" cy="181" r="4" fill="#f4a1ed"/>
-    <text x="1164" y="187" font-size="18" font-weight="650" fill="#eef6ff">Fable 5.2</text>
-  </g>
-    <g data-role="run" data-benchmark="racing" data-model="gemini-4-hydrogen-v3.4">
-    <rect x="769.5" y="211" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
-    <rect x="770.5" y="212" width="4" height="54" rx="2" fill="#78dad1"/>
-    <circle cx="789.5" cy="239" r="4" fill="#78dad1"/>
-    <text x="805.5" y="245" font-size="18" font-weight="650" fill="#eef6ff">Gemini 4 Hydrogen</text>
-  </g>
-    <g data-role="run" data-benchmark="racing" data-model="gpt-6.2-sol-v3.5">
-    <rect x="1008.5" y="211" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
-    <rect x="1009.5" y="212" width="4" height="54" rx="2" fill="#facc6b"/>
-    <circle cx="1028.5" cy="239" r="4" fill="#facc6b"/>
-    <text x="1044.5" y="245" font-size="18" font-weight="650" fill="#eef6ff">GPT-6.2 Sol</text>
+    <text x="1164" y="187" font-size="18" font-weight="650" fill="#eef6ff">GPT-6.2 Sol</text>
   </g>
     <g data-role="run" data-benchmark="racing" data-model="gemini-4-neon-v3.5">
-    <rect x="769.5" y="269" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
-    <rect x="770.5" y="270" width="4" height="54" rx="2" fill="#a2f7b6"/>
-    <circle cx="789.5" cy="297" r="4" fill="#a2f7b6"/>
-    <text x="805.5" y="303" font-size="18" font-weight="650" fill="#eef6ff">Gemini 4 Neon</text>
+    <rect x="650" y="211" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="651" y="212" width="4" height="54" rx="2" fill="#78dad1"/>
+    <circle cx="670" cy="239" r="4" fill="#78dad1"/>
+    <text x="686" y="245" font-size="18" font-weight="650" fill="#eef6ff">Gemini 4 Neon</text>
   </g>
     <g data-role="run" data-benchmark="racing" data-model="kimi-k3.1-pro-v4">
-    <rect x="1008.5" y="269" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
-    <rect x="1009.5" y="270" width="4" height="54" rx="2" fill="#9ec5ff"/>
-    <circle cx="1028.5" cy="297" r="4" fill="#9ec5ff"/>
-    <text x="1044.5" y="303" font-size="18" font-weight="650" fill="#eef6ff">Kimi K3.1 Pro</text>
+    <rect x="889" y="211" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="890" y="212" width="4" height="54" rx="2" fill="#facc6b"/>
+    <circle cx="909" cy="239" r="4" fill="#facc6b"/>
+    <text x="925" y="245" font-size="18" font-weight="650" fill="#eef6ff">Kimi K3.1 Pro</text>
+  </g>
+    <g data-role="run" data-benchmark="racing" data-model="gpt-6.3-astra-persistent-v4">
+    <rect x="1128" y="211" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="1129" y="212" width="4" height="54" rx="2" fill="#a2f7b6"/>
+    <circle cx="1148" cy="239" r="4" fill="#a2f7b6"/>
+    <text x="1164" y="245" font-size="13" font-weight="650" fill="#eef6ff">GPT-6.3 Astra Persistent</text>
+  </g>
+    <g data-role="run" data-benchmark="racing" data-model="gpt-6.3-astra-max-v4">
+    <rect x="889" y="269" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="890" y="270" width="4" height="54" rx="2" fill="#9ec5ff"/>
+    <circle cx="909" cy="297" r="4" fill="#9ec5ff"/>
+    <text x="925" y="303" font-size="18" font-weight="650" fill="#eef6ff">GPT-6.3 Astra MAX</text>
   </g>
     </g>
     <g data-benchmark="orbitarium">
@@ -113,29 +113,35 @@
     <circle cx="670" cy="483" r="4" fill="#facc6b"/>
     <text x="686" y="489" font-size="18" font-weight="650" fill="#eef6ff">GPT-6.1 Sol</text>
   </g>
-    <g data-role="run" data-benchmark="orbitarium" data-model="gpt-6-astra-max-frontier-v2">
+    <g data-role="run" data-benchmark="orbitarium" data-model="grok-4.7-solar-source">
     <rect x="889" y="455" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="890" y="456" width="4" height="54" rx="2" fill="#aaa7ff"/>
     <circle cx="909" cy="483" r="4" fill="#aaa7ff"/>
-    <text x="925" y="489" font-size="18" font-weight="650" fill="#eef6ff">GPT-6 Astra</text>
+    <text x="925" y="489" font-size="18" font-weight="650" fill="#eef6ff">Grok 4.7</text>
   </g>
-    <g data-role="run" data-benchmark="orbitarium" data-model="grok-4.7-solar-source">
+    <g data-role="run" data-benchmark="orbitarium" data-model="gemini-4-argon-source">
     <rect x="1128" y="455" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
     <rect x="1129" y="456" width="4" height="54" rx="2" fill="#d2a2ff"/>
     <circle cx="1148" cy="483" r="4" fill="#d2a2ff"/>
-    <text x="1164" y="489" font-size="18" font-weight="650" fill="#eef6ff">Grok 4.7</text>
+    <text x="1164" y="489" font-size="18" font-weight="650" fill="#eef6ff">Gemini 4 Argon</text>
   </g>
-    <g data-role="run" data-benchmark="orbitarium" data-model="fable-5.1-frontier-v2">
-    <rect x="769.5" y="517" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
-    <rect x="770.5" y="518" width="4" height="54" rx="2" fill="#72dfbd"/>
-    <circle cx="789.5" cy="545" r="4" fill="#72dfbd"/>
-    <text x="805.5" y="551" font-size="18" font-weight="650" fill="#eef6ff">Fable 5.1</text>
+    <g data-role="run" data-benchmark="orbitarium" data-model="fable-5.2-source">
+    <rect x="650" y="517" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="651" y="518" width="4" height="54" rx="2" fill="#72dfbd"/>
+    <circle cx="670" cy="545" r="4" fill="#72dfbd"/>
+    <text x="686" y="551" font-size="18" font-weight="650" fill="#eef6ff">Fable 5.2</text>
   </g>
-    <g data-role="run" data-benchmark="orbitarium" data-model="gemini-4-argon-source">
-    <rect x="1008.5" y="517" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
-    <rect x="1009.5" y="518" width="4" height="54" rx="2" fill="#83caff"/>
-    <circle cx="1028.5" cy="545" r="4" fill="#83caff"/>
-    <text x="1044.5" y="551" font-size="18" font-weight="650" fill="#eef6ff">Gemini 4 Argon</text>
+    <g data-role="run" data-benchmark="orbitarium" data-model="gpt-6.3-astra-max-source">
+    <rect x="889" y="517" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="890" y="518" width="4" height="54" rx="2" fill="#83caff"/>
+    <circle cx="909" cy="545" r="4" fill="#83caff"/>
+    <text x="925" y="551" font-size="18" font-weight="650" fill="#eef6ff">GPT-6.3 Astra MAX</text>
+  </g>
+    <g data-role="run" data-benchmark="orbitarium" data-model="gpt-6.3-astra-persistent-source">
+    <rect x="1128" y="517" width="225" height="56" rx="11" fill="#0e2034" stroke="#25415d"/>
+    <rect x="1129" y="518" width="4" height="54" rx="2" fill="#f4a1ed"/>
+    <circle cx="1148" cy="545" r="4" fill="#f4a1ed"/>
+    <text x="1164" y="551" font-size="13" font-weight="650" fill="#eef6ff">GPT-6.3 Astra Persistent</text>
   </g>
     </g>
   </g>

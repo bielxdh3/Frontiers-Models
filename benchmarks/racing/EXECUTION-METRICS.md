@@ -2,6 +2,8 @@
 
 ## English
 
+**Quota normalization (GPT-6.3 Astra):** The maintainer reports that these runs used Business with twice the Plus quota capacity at the time (2×). Raw observations are preserved. Plus-equivalent percentages multiply observed deltas by two, not token counts or durations; they are estimates under the reported ratio, not independently verified Plus charges. Window resets prevent net consumption inference. Concurrent usage may affect observed deltas.
+
 Starting with **V3.4.1**, record token usage and execution time when evidence is available. These are descriptive resource measurements, not scores. Runs use different subscription plans and clients rather than a uniform metered API. Availability, precision, accounting and cache behavior can differ. Missing values are unknown, never zero. Do not infer API spend from subscription usage.
 
 - Scope: target model's benchmark execution, from start to delivery. Exclude unrelated runs, post-delivery conversation, and usage attributed to other models from the target-model totals. If those components cannot be separated, report the limitation rather than claiming a precise total.
@@ -86,7 +88,69 @@ Verified against the local Antigravity transcript.jsonl, inclusive steps 0-481 (
 
 Source: owner-provided screenshots of the Racing V4 NVIDIA usage and speed reports. The speed calculation includes only Kimi responses, excludes other models and intervals between requests, and excludes 35 responses with invalid timing data. The speed subset is not an additional token total. The displayed API request time is neither total benchmark active time nor wall-clock duration across the several days. No independent raw-log audit was performed. See [execution integrity and conditions](./runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md).
 
+### Fable 5.2 (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Project elapsed time (first prompt to delivery) | 3h 42m 13.623s |
+| Full session elapsed time | 4h 23m 51.418s |
+| Sum of 6 turn_duration events | 1h 49m 48.845s |
+| Uncached input | 518 |
+| Cache creation | 1,209,598 |
+| Cache read | 56,579,051 |
+| Output | 534,644 |
+| Thinking (included in output) | 166,644 |
+| Input including cache | 57,789,167 |
+| **Total tokens including cache** | **58,323,811** |
+| Unique API response IDs | 255 |
+| Assistant message records before deduplication | 548 |
+
+Source: owner-provided Claude Code 2.1.346 JSONL summary, session cb6885bb-d823-4093-a15a-04846f0ac918, model claude-fable-5-2, December 11, 2026 (UTC−4). Automatic compactions occurred. The displayed time is project elapsed time, not active time; summed turn durations are distinct. Token totals are deduplicated session counters; the exact delivery cutoff and exclusion of other models have not been independently established. Thinking is not added twice. No TPS or monetary cost is inferred.
+
+### GPT-6.3 Astra Persistent (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Input total | 69,982,173 |
+| Uncached input | 531,805 |
+| Cache read | 69,450,368 |
+| Cache write | 0 |
+| Output | 181,075 |
+| Reasoning (included in output) | 38,727 |
+| Total tokens | 70,163,248 |
+| Usage records | 324 |
+| Elapsed first work to completion | 8h 15m 02.728s |
+| Second work duration | 23m 14.655s |
+| Business five-hour quota readings | 25% → 30% |
+| Business weekly quota readings | 78% → 15% |
+| Plus-equivalent five-hour quota | Unknown (window reset) |
+| Plus-equivalent weekly quota | Unknown (window reset or changed readings) |
+
+Codex CLI 0.177.1; model gpt-6.3-astra; persistent; context 828,400 tokens. Session 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), owner-supplied JSONL summary. Session created 23:11:02, first work 23:18:34, second work 07:10:22, last completion 07:33:36 (overnight, reported clock times). Elapsed includes gaps; total active time is unknown. Quota windows reset or readings changed; net consumption cannot be inferred. Cache and reasoning are included in input and output. No generation TPS or monetary cost inferred.
+
+### GPT-6.3 Astra MAX (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Total tokens | 12,770,657 |
+| Input including cache | 12,694,999 |
+| Cache read | 12,578,304 |
+| Uncached input | 116,695 |
+| Cache write | 0 |
+| Output | 75,658 |
+| Reasoning (included in output) | 7,510 |
+| Usage records | 117 |
+| Session elapsed time | 43m 39.184s |
+| Business five-hour quota readings (300 min) | 0% → 25% (+25 pp) |
+| Business weekly quota readings (10,080 min) | 74% → 78% (+4 pp) |
+| Plus-equivalent five-hour quota | ~50% |
+| Plus-equivalent weekly quota | ~8% |
+
+Owner-supplied Codex CLI 0.177.1 JSONL summary, session 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); model gpt-6.3-astra, effort max, context 828,400 tokens. December 11, 2026 (reported UTC−4), start 20:07:43.343, completion 20:51:22.527; quota readings 20:08:27.834 and 20:51:20.885. Last call: input 176,040 (including cache 175,872), output 1,102 (including reasoning 141), total 177,142. Cache and reasoning are included, not added twice. Quotas are integer percentages; no pre-first-call snapshot or exact quota-unit conversion. Elapsed is not independently established active time. No monetary cost or generation TPS inferred.
+
 ## Português
+
+**Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
 
 A partir da **V3.4.1**, registrar tokens e tempo de execução quando houver evidência disponível. São métricas descritivas de recursos, não notas. As execuções utilizam cotas de diferentes assinaturas e clientes, e não uma API tarifada padronizada. Disponibilidade, precisão, contabilização e cache podem variar. Valores ausentes são desconhecidos, não zero. Não inferir custo de API a partir do uso da assinatura.
 
@@ -172,3 +236,63 @@ Conferido no transcript.jsonl local do Antigravity, passos 0-481 inclusive (482 
 | TPS mediano de geração | 19,36 TPS |
 
 Fonte: capturas fornecidas pelo mantenedor dos relatórios de consumo e velocidade do Racing V4 na NVIDIA. O cálculo de velocidade considera apenas respostas do Kimi, excluindo outros modelos, intervalos entre requisições e 35 respostas sem dados válidos de velocidade. O subconjunto não deve ser somado ao total de tokens. O tempo de API exibido não equivale ao tempo ativo total do benchmark nem ao tempo de relógio dos vários dias de execução. Sem auditoria independente dos registros brutos. Consulte as [condições e integridade da execução](./runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md).
+
+### Fable 5.2 (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Tempo decorrido do projeto (primeiro prompt até conclusão) | 3h 42min 13,623s |
+| Tempo decorrido da sessão completa | 4h 23min 51,418s |
+| Soma de 6 eventos turn_duration | 1h 49min 48,845s |
+| Entrada sem cache | 518 |
+| Criação de cache | 1.209.598 |
+| Leitura de cache | 56.579.051 |
+| Saída | 534.644 |
+| Thinking (incluído na saída) | 166.644 |
+| Entrada incluindo cache | 57.789.167 |
+| **Total de tokens incluindo cache** | **58.323.811** |
+| IDs únicos de respostas da API | 255 |
+| Registros assistant antes da deduplicação | 548 |
+
+Fonte: resumo do JSONL do Claude Code 2.1.346 fornecido pelo mantenedor, sessão cb6885bb-d823-4093-a15a-04846f0ac918, modelo claude-fable-5-2, 11/12/2026 (UTC−4). Houve compactações automáticas. O tempo exibido é o tempo decorrido do projeto, não o tempo ativo; a soma dos turnos é uma medida distinta. Os tokens são contadores deduplicados da sessão; o corte exato na entrega e a exclusão de outros modelos não foram confirmados independentemente. Thinking não é somado novamente. Nenhum TPS ou custo monetário é inferido.
+
+### GPT-6.3 Astra Persistent (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Entrada total | 69.982.173 |
+| Entrada sem cache | 531.805 |
+| Leitura de cache | 69.450.368 |
+| Gravação de cache | 0 |
+| Saída | 181.075 |
+| Reasoning (incluído na saída) | 38.727 |
+| Total de tokens | 70.163.248 |
+| Registros de consumo | 324 |
+| Tempo decorrido | 8h 15min 02,728s |
+| Duração do segundo trabalho | 23min 14,655s |
+| Leituras da cota Business de cinco horas | 25% → 30% |
+| Leituras da cota Business semanal | 78% → 15% |
+| Cota equivalente Plus de cinco horas | Desconhecida (reinício da janela) |
+| Cota equivalente Plus semanal | Desconhecida (reinício ou mudança das leituras) |
+
+Codex CLI 0.177.1; modelo gpt-6.3-astra; persistent; contexto 828.400 tokens. Sessão 01a2683b-8a4e-7da1-873b-8c6d6fa01443 (Inspect racing-v4.zip), resumo JSONL fornecido pelo mantenedor. Criação 23:11:02, primeiro trabalho 23:18:34, segundo trabalho 07:10:22, conclusão 07:33:36 (virada do dia, horários informados). Tempo decorrido inclui pausas; tempo ativo total desconhecido. A cota de cinco horas reiniciou; as leituras não determinam consumo líquido. Cache e reasoning já incluídos na entrada e saída. Não se infere TPS de geração nem custo monetário.
+
+### GPT-6.3 Astra MAX (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Total de tokens | 12.770.657 |
+| Entrada incluindo cache | 12.694.999 |
+| Leitura de cache | 12.578.304 |
+| Entrada sem cache | 116.695 |
+| Gravação de cache | 0 |
+| Saída | 75.658 |
+| Reasoning (incluído na saída) | 7.510 |
+| Registros de consumo | 117 |
+| Tempo decorrido | 43min 39,184s |
+| Leituras da cota Business de cinco horas (300 min) | 0% → 25% (+25 p.p.) |
+| Leituras da cota Business semanal (10.080 min) | 74% → 78% (+4 p.p.) |
+| Cota equivalente Plus de cinco horas | ~50% |
+| Cota equivalente Plus semanal | ~8% |
+
+Resumo JSONL do Codex CLI 0.177.1 fornecido pelo mantenedor, sessão 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); modelo gpt-6.3-astra, esforço max, contexto 828.400 tokens. 11/12/2026 (UTC−4 informado), início 20:07:43.343, conclusão 20:51:22.527; leituras da cota 20:08:27.834 e 20:51:20.885. Última chamada: entrada 176.040 (inclui cache 175.872), saída 1.102 (inclui reasoning 141), total 177.142. Cache e reasoning não são somados novamente. Cotas em percentuais inteiros; sem leitura imediatamente anterior à primeira chamada ou conversão exata em unidades. Tempo decorrido não equivale a tempo ativo confirmado. Não se infere custo monetário nem TPS de geração.

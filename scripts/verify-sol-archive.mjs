@@ -33,8 +33,8 @@ if (!run || run.model !== 'GPT-6.1 Sol' || run.source_commit !== sha ||
     run.target_path !== 'runs/gpt-6.1-sol/source' || run.prompt !== null ||
     run.archive_status !== 'self-contained' || run.arena_visibility !== 'current' ||
     !registry.current_arena.includes(id)) throw new Error('Sol registry metadata mismatch');
-if (registry.current_arena.length !== 5 || new Set(registry.current_arena).size !== 5) {
-  throw new Error('Current arena should contain exactly five distinct references');
+if (registry.current_arena.length !== 6 || new Set(registry.current_arena).size !== 6) {
+  throw new Error('Current arena should contain exactly six distinct references');
 }
 for (const other of registry.runs) {
   if ('reasoning_effort' in other || 'thinking_level' in other) {

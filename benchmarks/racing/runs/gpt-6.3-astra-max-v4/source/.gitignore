@@ -1,0 +1,8 @@
+node_modules/
+
+# Third-party game reference images and composites are not licensed for redistribution.
+brief/racing-v4/refs/
+verification/compare/
+verification/*review*
+verification/targets.png
+verification/review.png

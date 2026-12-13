@@ -1,0 +1,282 @@
+{
+ "engA_0": {
+  "file": "assets/audio/engA_0.wav",
+  "source": "oga_loop_0.wav",
+  "from": 0,
+  "to": 0.604,
+  "kind": "eng",
+  "duration": 0.604,
+  "channels": 1,
+  "f0": 43
+ },
+ "engA_1": {
+  "file": "assets/audio/engA_1.wav",
+  "source": "oga_loop_1_0.wav",
+  "from": 0,
+  "to": 0.517,
+  "kind": "eng",
+  "duration": 0.517,
+  "channels": 1,
+  "f0": 59
+ },
+ "engA_2": {
+  "file": "assets/audio/engA_2.wav",
+  "source": "oga_loop_2_0.wav",
+  "from": 0,
+  "to": 0.493,
+  "kind": "eng",
+  "duration": 0.493,
+  "channels": 1,
+  "f0": 65
+ },
+ "engA_3": {
+  "file": "assets/audio/engA_3.wav",
+  "source": "oga_loop_3_0.wav",
+  "from": 0,
+  "to": 0.473,
+  "kind": "eng",
+  "duration": 0.473,
+  "channels": 1,
+  "f0": 70
+ },
+ "engA_4": {
+  "file": "assets/audio/engA_4.wav",
+  "source": "oga_loop_4_0.wav",
+  "from": 0,
+  "to": 0.47,
+  "kind": "eng",
+  "duration": 0.47,
+  "channels": 1,
+  "f0": 72
+ },
+ "engA_5": {
+  "file": "assets/audio/engA_5.wav",
+  "source": "oga_loop_5_0.wav",
+  "from": 0,
+  "to": 0.381,
+  "kind": "eng",
+  "duration": 0.381,
+  "channels": 1,
+  "f0": 76
+ },
+ "engB_0": {
+  "file": "assets/audio/engB_0.wav",
+  "source": "engB_muscle_idle.mp3",
+  "from": 0,
+  "to": 1.998,
+  "kind": "eng",
+  "duration": 1.998,
+  "channels": 1,
+  "f0": 108
+ },
+ "engB_1": {
+  "file": "assets/audio/engB_1.wav",
+  "source": "engB_muscle_idle2.mp3",
+  "from": 0,
+  "to": 1.645,
+  "kind": "eng",
+  "duration": 1.645,
+  "channels": 1,
+  "f0": 143
+ },
+ "engB_2": {
+  "file": "assets/audio/engB_2.wav",
+  "source": "engB_revving.mp3",
+  "from": 0,
+  "to": 1.302,
+  "kind": "eng",
+  "duration": 1.302,
+  "channels": 1,
+  "f0": 181
+ },
+ "engB_3": {
+  "file": "assets/audio/engB_3.wav",
+  "source": "engB_constant_fast.mp3",
+  "from": 6,
+  "to": 10,
+  "kind": "eng",
+  "duration": 3.853,
+  "channels": 1,
+  "f0": 211
+ },
+ "squeal": {
+  "file": "assets/audio/squeal.wav",
+  "source": "tire_squeal.mp3",
+  "from": 6.05,
+  "to": 7.25,
+  "kind": "loop",
+  "duration": 0.96,
+  "channels": 1
+ },
+ "roll_asphalt": {
+  "file": "assets/audio/roll_asphalt.wav",
+  "source": "road_interior.mp3",
+  "from": 10,
+  "to": 18,
+  "kind": "loop",
+  "duration": 6.8,
+  "channels": 1
+ },
+ "roll_gravel": {
+  "file": "assets/audio/roll_gravel.wav",
+  "source": "gravel_road.mp3",
+  "from": 14,
+  "to": 22,
+  "kind": "loop",
+  "duration": 6.8,
+  "channels": 1
+ },
+ "roll_dirt": {
+  "file": "assets/audio/roll_dirt.wav",
+  "source": "dirt_road.mp3",
+  "from": 2,
+  "to": 10,
+  "kind": "loop",
+  "duration": 6.8,
+  "channels": 1
+ },
+ "wind": {
+  "file": "assets/audio/wind.wav",
+  "source": "wind_car.mp3",
+  "from": 12,
+  "to": 22,
+  "kind": "loop",
+  "duration": 8.8,
+  "channels": 1
+ },
+ "scrape": {
+  "file": "assets/audio/scrape.wav",
+  "source": "scrape_grind.mp3",
+  "from": 3.4,
+  "to": 6.8,
+  "kind": "loop",
+  "duration": 2.72,
+  "channels": 1
+ },
+ "nitro": {
+  "file": "assets/audio/nitro.wav",
+  "source": "flamethrower.mp3",
+  "from": 2,
+  "to": 8,
+  "kind": "loop",
+  "duration": 4.8,
+  "channels": 1
+ },
+ "nitro_start": {
+  "file": "assets/audio/nitro_start.wav",
+  "source": "flamethrower.mp3",
+  "from": 0.75,
+  "to": 2,
+  "kind": "shot",
+  "duration": 1.25,
+  "channels": 1
+ },
+ "pop": {
+  "file": "assets/audio/pop.wav",
+  "source": "antilag_pops.mp3",
+  "from": 1.38,
+  "to": 1.9,
+  "kind": "shot",
+  "duration": 0.52,
+  "channels": 1
+ },
+ "impact_a": {
+  "file": "assets/audio/impact_a.wav",
+  "source": "impact_collision.mp3",
+  "from": 0,
+  "to": 0.904,
+  "kind": "shot",
+  "duration": 0.904,
+  "channels": 1
+ },
+ "impact_b": {
+  "file": "assets/audio/impact_b.wav",
+  "source": "impact_metal.mp3",
+  "from": 0,
+  "to": 1.6,
+  "kind": "shot",
+  "duration": 1.6,
+  "channels": 1
+ },
+ "click": {
+  "file": "assets/audio/click.wav",
+  "source": "ui_click.mp3",
+  "from": 0,
+  "to": 0.337,
+  "kind": "shot",
+  "duration": 0.337,
+  "channels": 1
+ },
+ "amb_ocean": {
+  "file": "assets/audio/amb_ocean.wav",
+  "source": "ocean_waves.mp3",
+  "from": 0.5,
+  "to": 21.5,
+  "kind": "loop",
+  "duration": 19.8,
+  "channels": 1
+ },
+ "amb_gulls": {
+  "file": "assets/audio/amb_gulls.wav",
+  "source": "gulls.mp3",
+  "from": 0.6,
+  "to": 7,
+  "kind": "shot",
+  "duration": 6.4,
+  "channels": 2
+ },
+ "amb_wind": {
+  "file": "assets/audio/amb_wind.wav",
+  "source": "clifftop_wind.mp3",
+  "from": 20,
+  "to": 44,
+  "kind": "loop",
+  "duration": 22.8,
+  "channels": 2
+ },
+ "amb_village": {
+  "file": "assets/audio/amb_village.wav",
+  "source": "village_square.mp3",
+  "from": 1,
+  "to": 25,
+  "kind": "loop",
+  "duration": 22.8,
+  "channels": 2
+ },
+ "amb_bell": {
+  "file": "assets/audio/amb_bell.wav",
+  "source": "church_bell.mp3",
+  "from": 10.9,
+  "to": 16.3,
+  "kind": "shot",
+  "duration": 5.4,
+  "channels": 2
+ },
+ "amb_birds": {
+  "file": "assets/audio/amb_birds.wav",
+  "source": "forest_birds.mp3",
+  "from": 0.5,
+  "to": 24.5,
+  "kind": "loop",
+  "duration": 22.8,
+  "channels": 2
+ },
+ "amb_cicadas": {
+  "file": "assets/audio/amb_cicadas.wav",
+  "source": "cicadas.mp3",
+  "from": 1,
+  "to": 19,
+  "kind": "loop",
+  "duration": 16.8,
+  "channels": 2
+ },
+ "amb_crickets": {
+  "file": "assets/audio/amb_crickets.wav",
+  "source": "crickets.mp3",
+  "from": 0.3,
+  "to": 11.8,
+  "kind": "loop",
+  "duration": 10.3,
+  "channels": 2
+ }
+}

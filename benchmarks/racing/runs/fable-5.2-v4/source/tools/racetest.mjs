@@ -1,0 +1,12 @@
+// Dev helper: run an autopilot race in the browser at timeScale and report. node tools/racetest.mjs [car] [mode] [seconds] [timeScale] [shots]
+import { chromium } from 'playwright'; import { startServer } from './serve.mjs';
+const [car = 'gt', mode = 'golden', secs = '30', ts = '4', shotAt = ''] = process.argv.slice(2); const S = 'E:/Claude/.temp/claude-tmp/claude/s/021037990058/scratchpad';
+const server = await startServer(5199).catch(() => null); const browser = await chromium.launch({ args: ['--use-angle=d3d11', '--ignore-gpu-blocklist', '--enable-gpu', '--autoplay-policy=no-user-gesture-required'] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 } }); page.on('console', m => { if (m.type() === 'error') console.log('[error]', m.text().slice(0, 500)); }); page.on('pageerror', e => console.log('[pageerror]', e.message.slice(0, 600)));
+await page.goto('http://localhost:5199/index.html'); await page.waitForFunction(() => window.__game && (window.__game.ready || window.__game.errors.length), null, { timeout: 120000 });
+console.log('errors:', JSON.stringify(await page.evaluate(() => __game.errors)));
+await page.evaluate(async ([car, mode, ts]) => { const G = __game.G; G.timeScale = +ts; await G.startRace({ sel: { car, livery: 0, laps: 3, difficulty: 'normal', mode }, autopilot: true, skipIntro: true }); }, [car, mode, ts]);
+const t0 = Date.now(); const shots = shotAt ? shotAt.split(',').map(Number) : []; let si = 0;
+while ((Date.now() - t0) / 1000 < +secs) { await page.waitForTimeout(1000); const el = (Date.now() - t0) / 1000; if (si < shots.length && el >= shots[si]) { await page.screenshot({ path: `${S}/r${si + 1}.png` }); si++; } }
+const r = await page.evaluate(() => { const G = __game.G, R = G.race; const P = R.player; return { state: G.state, raceTime: +R.raceTime.toFixed(1), fps: G.perf && G.perf.time ? +(G.perf.frames / G.perf.time).toFixed(1) : null, player: { lap: P.lap, pos: P.position, laps: P.lapTimes.map(x => +x.toFixed(1)), kmh: +(P.car.speed * 3.6).toFixed(0), resets: P.car.resets, events: (P.car.events || []).slice(0, 6) }, others: R.entries.filter(e => !e.isPlayer).map(e => [e.name, e.lap, e.lapTimes.map(x => +x.toFixed(1)).join('/'), (e.car.events || []).length]), log: R.log.slice(0, 8), audio: G.audio && G.audio.describe ? G.audio.describe() : null, fx: G.fx && G.fx.emitted, info: __game.gfx.renderer.info.render, camCollisions: G.rig.collisions }; });
+console.log(JSON.stringify(r, null, 1)); await browser.close(); if (server) server.close();

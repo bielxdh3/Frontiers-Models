@@ -1,0 +1,436 @@
+{
+  "maps": {
+    "sun": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_sun.jpg",
+      "body": "sun",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 375206,
+      "fallback": "structured procedural material"
+    },
+    "mercury": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg",
+      "body": "mercury",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 629486,
+      "fallback": "structured procedural material"
+    },
+    "venus": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+      "body": "venus",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 69374,
+      "fallback": "structured procedural material"
+    },
+    "earth": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+      "body": "earth",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 224430,
+      "fallback": "structured procedural material"
+    },
+    "clouds": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg",
+      "body": "earth",
+      "role": "cloud mask, scalar",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 694126,
+      "fallback": "omit overlay"
+    },
+    "night": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_nightmap.jpg",
+      "body": "earth",
+      "role": "sRGB emission",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 110904,
+      "fallback": "omit overlay"
+    },
+    "moon": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_moon.jpg",
+      "body": "moon",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 779106,
+      "fallback": "structured procedural material"
+    },
+    "mars": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_mars.jpg",
+      "body": "mars",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 361258,
+      "fallback": "structured procedural material"
+    },
+    "jupiter": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg",
+      "body": "jupiter",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 214284,
+      "fallback": "structured procedural material"
+    },
+    "saturn": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+      "body": "saturn",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 60260,
+      "fallback": "structured procedural material"
+    },
+    "uranus": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+      "body": "uranus",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 11148,
+      "fallback": "structured procedural material"
+    },
+    "neptune": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+      "body": "neptune",
+      "role": "sRGB albedo, adjusted colors",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 26956,
+      "fallback": "structured procedural material"
+    },
+    "rings": {
+      "source": "https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+      "body": "saturn",
+      "role": "sRGB plus opacity",
+      "width": 2048,
+      "height": 125,
+      "bytes": 8330,
+      "fallback": "analytic rings"
+    },
+    "callisto": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "callisto",
+      "source": "https://science.nasa.gov/resource/callisto-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/c/Callisto_1_4821.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        2048,
+        1024
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 296410,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "ganymede": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "ganymede",
+      "source": "https://science.nasa.gov/resource/ganymede-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/g/Ganymede_1_5268.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        2048,
+        1024
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 227990,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "io": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "io",
+      "source": "https://science.nasa.gov/resource/io-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/i/Io_1_3643.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 155700,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "titan": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "titan",
+      "source": "https://science.nasa.gov/resource/titan-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/Titan_1_5150.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 4452,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "europa": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "europa",
+      "source": "https://science.nasa.gov/resource/europa-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/e/Europa_1_3138.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 192864,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "triton": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "triton",
+      "source": "https://science.nasa.gov/resource/triton-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/Triton_1_2707.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 89060,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "charon": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "charon",
+      "source": "https://science.nasa.gov/resource/charon-3d-model/",
+      "file": "https://science.nasa.gov/wp-content/uploads/2023/09/Charon_1_2.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        1264,
+        632
+      ],
+      "width": 1264,
+      "height": 632,
+      "bytes": 29796,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "ceres": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "ceres",
+      "source": "https://science.nasa.gov/resource/ceres-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/c/Ceres_1_1000.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 220366,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "miranda": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "miranda",
+      "source": "https://science.nasa.gov/resource/miranda-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/m/Miranda_1_472.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        1024,
+        512
+      ],
+      "width": 1024,
+      "height": 512,
+      "bytes": 74096,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data. Unobserved gray areas blended with a subdued reflection of the other hemisphere. Illustrative only."
+    },
+    "vesta": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "vesta",
+      "source": "https://science.nasa.gov/resource/vesta-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/v/Vesta_1_100.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        2048,
+        1024
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 340372,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "ariel": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "ariel",
+      "source": "https://science.nasa.gov/resource/ariel-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Ariel_1_1158.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        2048,
+        1024
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 111552,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data. Unobserved gray areas blended with a subdued reflection of the other hemisphere. Illustrative only."
+    },
+    "umbriel": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "umbriel",
+      "source": "https://science.nasa.gov/resource/umbriel-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/u/Umbriel_1_1169.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        1024,
+        512
+      ],
+      "width": 1024,
+      "height": 512,
+      "bytes": 14186,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data. Unobserved gray areas blended with a subdued reflection of the other hemisphere. Illustrative only."
+    },
+    "titania": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "titania",
+      "source": "https://science.nasa.gov/resource/titania-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/Titania_1_1577.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        2048,
+        1024
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 103770,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data. Unobserved gray areas blended with a subdued reflection of the other hemisphere. Illustrative only."
+    },
+    "oberon": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "oberon",
+      "source": "https://science.nasa.gov/resource/oberon-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/o/Oberon_1_1523.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        2048,
+        1024
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 57938,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data. Unobserved gray areas blended with a subdued reflection of the other hemisphere. Illustrative only."
+    },
+    "pluto": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "pluto",
+      "source": "https://science.nasa.gov/resource/pluto-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/p/l/Pluto_1_2374.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 126798,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    },
+    "enceladus": {
+      "author": "NASA Visualization Technology Applications and Development (VTAD)",
+      "body": "enceladus",
+      "source": "https://science.nasa.gov/resource/enceladus-3d-model/",
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/e/Enceladus_1_504.glb",
+      "license": "NASA educational and informational use. Adapted for this independent simulation. No endorsement implied.",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "role": "sRGB base color, educational reconstruction",
+      "sourceResolution": [
+        4096,
+        2048
+      ],
+      "width": 1536,
+      "height": 768,
+      "bytes": 439016,
+      "fallback": "seeded procedural material",
+      "modifications": "Base color extracted from NASA educational model, resized and converted to WebP. Color interpretation and gaps are not survey data."
+    }
+  },
+  "author": "Solar System Scope",
+  "source": "https://www.solarsystemscope.com/textures/",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "modifications": "Converted to WebP. Additional 384 x 192 variants except for the ring profile. Color, contrast and lighting adjustments in shaders. Geography from the Earth day map, night emission only on the dark hemisphere. Illustrative colors, no live imagery.",
+  "generated": "Original seeded star illustration (3584 × 1792), solar noise (256 × 256), illustrative rings on other giants, belt populations and fallback surfaces (512 × 256). Consult each asset record.",
+  "thirdParty": "Inter and Space Grotesk (OFL 1.1), Lucide (ISC and MIT), Three.js and React (MIT). See third-party.txt.",
+  "licenseNote": "Solar System Scope fields above apply only to its own entries. The author, license and source URL on each NASA entry take precedence.",
+  "sky": {
+    "source": "scripts/sky.mjs",
+    "role": "Decorative, seeded, non-astrometric panorama",
+    "assets": [
+      [
+        "sky.webp",
+        3584,
+        1792,
+        "sRGB display"
+      ],
+      [
+        "noise.png",
+        256,
+        256,
+        "scalar fields"
+      ]
+    ],
+    "fallback": "Seeded stars or static solar noise"
+  }
+}

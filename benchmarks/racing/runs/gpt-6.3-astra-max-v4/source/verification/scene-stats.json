@@ -1,0 +1,547 @@
+{
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "world": {
+    "L": 3003.50881520779,
+    "zones": [
+      0,
+      286.39695919451174,
+      1124.4174041374947,
+      1770.7864572099793
+    ],
+    "bridges": [
+      2052.672583112341,
+      2136.643802610851
+    ],
+    "minRadius": 31.955339453519812,
+    "maxBank": 3.9998422858148976,
+    "maxGrade": 0.09673518461146915,
+    "edgeGap": 0,
+    "count": 18124,
+    "errors": []
+  },
+  "liveMeshes": 1304,
+  "materials": [
+    {
+      "name": "road",
+      "map": {
+        "url": "road.jpg",
+        "w": 2048,
+        "h": 2048,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "road-n.jpg",
+        "w": 2048,
+        "h": 2048,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "road-arm.jpg",
+        "w": 2048,
+        "h": 2048,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "dirt",
+      "map": {
+        "url": "dirt.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "dirt-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "dirt-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "sand",
+      "map": {
+        "url": "sand.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "sand-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "sand-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "wood",
+      "map": {
+        "url": "wood.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "wood-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "wood-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "cliff",
+      "map": {
+        "url": "cliff.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "cliff-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "cliff-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "stone",
+      "map": {
+        "url": "stone.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "stone-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "stone-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "curb",
+      "map": {
+        "url": "curb.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "curb-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "curb-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "metal",
+      "map": {
+        "url": "metal.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "metal-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "metal-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "blade",
+      "map": {
+        "url": "blade.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "blade-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "blade-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": {
+        "url": "blade-a.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "anisotropy": 16
+    },
+    {
+      "name": "leaf",
+      "map": {
+        "url": "leaf.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "leaf-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": null,
+      "alpha": {
+        "url": "leaf-a.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "anisotropy": 16
+    },
+    {
+      "name": "bark",
+      "map": {
+        "url": "bark.jpg",
+        "w": 1024,
+        "h": 2048,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "bark-n.jpg",
+        "w": 1024,
+        "h": 2048,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "bark-arm.jpg",
+        "w": 1024,
+        "h": 2048,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "plaster",
+      "map": {
+        "url": "plaster.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "plaster-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "plaster-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "brick",
+      "map": {
+        "url": "brick.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "brick-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "brick-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "roof",
+      "map": {
+        "url": "roof.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "roof-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "roof-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "hide",
+      "map": {
+        "url": "hide.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "hide-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "hide-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    },
+    {
+      "name": "tire",
+      "map": {
+        "url": "tire.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "normal": {
+        "url": "tire-n.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "arm": {
+        "url": "tire-arm.jpg",
+        "w": 1024,
+        "h": 1024,
+        "data": false,
+        "canvas": false
+      },
+      "alpha": null,
+      "anisotropy": 16
+    }
+  ],
+  "cars": [
+    {
+      "name": "Orsa GT",
+      "triangles": 65166,
+      "materials": 17,
+      "hubCount": 4,
+      "cockpit": true,
+      "right": -0.54,
+      "left": 0.54,
+      "previousAngle": 0
+    },
+    {
+      "name": "Vela RS",
+      "triangles": 64786,
+      "materials": 17,
+      "hubCount": 4,
+      "cockpit": true,
+      "right": -0.54,
+      "left": 0.54,
+      "previousAngle": 0
+    }
+  ],
+  "kinds": {
+    "boulder": 957,
+    "wall": 133,
+    "post": 133,
+    "pennant": 13,
+    "grass": 9320,
+    "bush": 4201,
+    "palm": 232,
+    "gantry": 1,
+    "house": 148,
+    "lighthouse": 1,
+    "olive": 186,
+    "rail": 954,
+    "lamp": 60,
+    "bench": 57,
+    "cypress": 592,
+    "pine": 1136
+  },
+  "plantInstances": 15667,
+  "village": {
+    "count": 148,
+    "tiers": 2,
+    "styles": 6
+  },
+  "engine": {
+    "voices": 23,
+    "loops": 22,
+    "maxVoices": 24,
+    "events": {},
+    "bands": 6
+  },
+  "pipeline": {
+    "high": 1,
+    "shadowMaps": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "splits": [
+      0.08,
+      0.32,
+      1
+    ],
+    "shadows": true,
+    "roadAnisotropy": 16,
+    "deviceAnisotropy": 16,
+    "msaa": 4,
+    "maxSamples": 8,
+    "toneMapping": 4,
+    "post": true,
+    "ssao": true,
+    "triplanar": true,
+    "translucency": true,
+    "shaderPrograms": 59,
+    "lights": [
+      "SpotLight",
+      "SpotLight",
+      "SpotLight",
+      "SpotLight",
+      "SpotLight",
+      "SpotLight"
+    ],
+    "environment": "day.hdr"
+  }
+}

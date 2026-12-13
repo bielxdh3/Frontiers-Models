@@ -1,0 +1,2 @@
+PASS teleport-cut from just after the start to 60 m before the line: crossing does not count a lap {"before":{"lap":0,"nextCp":1,"cps":32},"after":{"lap":0,"nextCp":1,"missed":true,"lapTimes":0},"hudWarn":true}
+PASS missed-checkpoint flag raised and shown to the player {"missed":true,"hudWarn":true}

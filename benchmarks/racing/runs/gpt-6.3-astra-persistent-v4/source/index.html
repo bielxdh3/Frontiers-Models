@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101920">
+<title>ALBA STRADA — Cala d’Oro</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="game" aria-label="Live 3D circuit"></canvas>
+<canvas id="instruments" aria-label="Race instruments"></canvas>
+<div id="front"></div>
+<section id="loading" aria-live="polite">
+  <div class="load-brand"><img src="icon.svg" alt=""><div>ALBA<em>STRADA</em></div></div>
+  <div class="loading-row"><span id="phase">Surveying the coast</span><strong id="percent">0%</strong></div>
+  <div class="progress"><i id="progress"></i></div>
+</section>
+<script type="module" src="game.js"></script></body></html>

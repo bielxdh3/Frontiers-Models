@@ -1,0 +1,21 @@
+{
+  "name": "costa-dourada-racing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Racing-bench V4.0 submission: coastal circuit racing game (three.js, no downloaded 3D models)",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "vendor": "node tools/vendor.mjs",
+    "verify": "node tools/verify.mjs",
+    "shots": "node tools/verify.mjs --only=shots"
+  },
+  "dependencies": {
+    "n8ao": "^1.9.4",
+    "postprocessing": "^6.36.7",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

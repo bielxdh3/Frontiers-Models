@@ -1,0 +1,4243 @@
+{
+  "format": "git-blob-byte-exact-v1",
+  "model": "Fable 5.2 (V4.0)",
+  "source_repository": null,
+  "source_branch": "main",
+  "source_commit": "1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2",
+  "source_tree": "662105ef13b8471d2b768b2899a46031f7a3a531",
+  "snapshot_root": "source/",
+  "file_count": 604,
+  "total_bytes": 409522860,
+  "lfs_pointer_paths": [],
+  "repository_bundle": null,
+  "files": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_blob_sha1": "c2658d7d1b31848c3b71960543cb0368e56cd4c7",
+      "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+      "bytes": 14
+    },
+    {
+      "path": "ASSET-LICENSES.md",
+      "mode": "100644",
+      "git_blob_sha1": "b8e32c56001fa528ba9e511aebe20881b90c5693",
+      "sha256": "1e1a41c1a7a6528ada6bc3caae748e4c01cad954ca1742271346f178a542f9bc",
+      "bytes": 4618
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_blob_sha1": "8c8fb93280ae33e8402bd3a8c62c635ac5f18e16",
+      "sha256": "dd28bd04a184b2030917f2119e9d0ec46b1584c5007009efe19c9f4412a69e13",
+      "bytes": 4747
+    },
+    {
+      "path": "_brief/racing-v4/racing-v4.md",
+      "mode": "100644",
+      "git_blob_sha1": "ef77ae74c12ebbcbbc67c2ac7e3d124a556e89ae",
+      "sha256": "f4385b4bd8d7ed53f218afcc7f8fd6164dd710827219e6d94962b907b7ca9c8c",
+      "bytes": 45194
+    },
+    {
+      "path": "_brief/racing-v4/refs/01-golden-hour-palmeiras.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "05cd041a9b6c23ccaa9e2e2ab026b959df3b7423",
+      "sha256": "9e652dc96e8343c4ba1b77a1cc6084fff2698ab65d6ba84d1a8b0ec3c1d5e23b",
+      "bytes": 420250
+    },
+    {
+      "path": "_brief/racing-v4/refs/02-costa-praia-falesia.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f04b5c3eeff29b591aafb6ef13b7dd3a119dc265",
+      "sha256": "b7b44d1b362aa91346659f9aad1fd15155f557ad978cb058bcb49c85ca48e37b",
+      "bytes": 663326
+    },
+    {
+      "path": "_brief/racing-v4/refs/03-areia-dunas-cercas.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "34dd9459fd8f0ac07958eee21ec7d9602a34c355",
+      "sha256": "39294106ca72e48de84c46d29944c736aeb65797451a4a649bf106f26b9546b9",
+      "bytes": 458883
+    },
+    {
+      "path": "_brief/racing-v4/refs/04-agua-margem-pedras.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ac23c4e25c164861fb779544d60c5c3559a91526",
+      "sha256": "cd970863cd136a6d2960409a98cbe73e0d869ee2ad841a63ac991a181b77c292",
+      "bytes": 705077
+    },
+    {
+      "path": "_brief/racing-v4/refs/05-vila-igreja-densidade.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9ded03f7ee8de0b4896471d0f6a70fb7075b34a9",
+      "sha256": "c4ba53a818f821b0775750c3cef9b8b6eba496c71c2cc4575066c79ba284bc8d",
+      "bytes": 814011
+    },
+    {
+      "path": "_brief/racing-v4/refs/06-vila-pedra-disputa.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f79639c77b761bc0672e1c5c90c498ddd55e64dd",
+      "sha256": "bb43bf4da0335717d65241fee85f9b786425418c9cbde7200aa39212689d95f2",
+      "bytes": 724401
+    },
+    {
+      "path": "_brief/racing-v4/refs/07-vila-paredes-velocidade.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0ae46fdf68b3526ca0f601c872f9f257c0e11baf",
+      "sha256": "0e4374935b3bfae97649fa4ea2d13893f39681623631c088e1782c88c0f40056",
+      "bytes": 416253
+    },
+    {
+      "path": "_brief/racing-v4/refs/08-vegetacao-densa.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bbaf84ae60d39eea186d9e22e3e4b8c945e0ed13",
+      "sha256": "26b4f23fe30ab22b35c387ad9030edeb635739abc5980edcc4303dc6c0e7f68b",
+      "bytes": 814447
+    },
+    {
+      "path": "_brief/racing-v4/refs/09-vegetacao-curva-disputa.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9da7a073b34d9f3e53d4f699cc8c475c5ca26031",
+      "sha256": "c770f7521fff80702bf750df50074ccd40f32f9dc1c5eae778734840323b93ce",
+      "bytes": 869093
+    },
+    {
+      "path": "_brief/racing-v4/refs/10-luz-rasante-floresta.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fad7414ddb58b816a334ecb859b36eb7db845c27",
+      "sha256": "3ca2bfcc1ab3a6f983eae047b4e2fdf54f8930a79b1d80e5d469a2e0fe523ab8",
+      "bytes": 765267
+    },
+    {
+      "path": "_brief/racing-v4/refs/11-carro-pintura-vidro-rodas.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "20f921e0bcc997e468b37b6589dccabdd9a41a01",
+      "sha256": "ccd32fcada5ca58cc6130abb6180c95064351ffda582df0e38494d5ccb20c794",
+      "bytes": 542485
+    },
+    {
+      "path": "_brief/racing-v4/refs/12-carro-reflexo-motion-blur.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "267b1237ae7895f5fd7d41e36ae08e55ac24b578",
+      "sha256": "c88c23e44c4640f83e9adb45538ab0351e36ec2d97fe08f068f3f7dee3c31beb",
+      "bytes": 485676
+    },
+    {
+      "path": "_brief/racing-v4/refs/13-pelotao-ia-lado-a-lado.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "81c489ef07bb9d61781e063ee9b992afcf0a2442",
+      "sha256": "ab5527ba7d639cba75c2381ca60569bd49c3a790926f9036db7b94e31c749c75",
+      "bytes": 487227
+    },
+    {
+      "path": "_brief/racing-v4/refs/14-ponte-terreno.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4d85cbb5fcffb1b7bff7275ffa84b722607c9a1b",
+      "sha256": "235d197e31a07283c7663dc256c04d85a864f5deb46e316761f3eb986a3089ac",
+      "bytes": 784169
+    },
+    {
+      "path": "assets/audio/amb_bell.wav",
+      "mode": "100644",
+      "git_blob_sha1": "06f5f43b43ce2c9878f89d99ddd3aadb0ce01af7",
+      "sha256": "33b40d8ae22c824deb595036549675d9fcb084aea128f7e34f6ee3ab4ce932ed",
+      "bytes": 952604
+    },
+    {
+      "path": "assets/audio/amb_birds.wav",
+      "mode": "100644",
+      "git_blob_sha1": "77eb37c575b8939c036affa27cb979be65b150b4",
+      "sha256": "217f0dd200a8f30d74d40bc5b592b3b7b63647aa0c21f843e2911e69f0b35bb9",
+      "bytes": 4021964
+    },
+    {
+      "path": "assets/audio/amb_cicadas.wav",
+      "mode": "100644",
+      "git_blob_sha1": "e3fe0c4624e0cd9c3a5a8db00b62cfb5a686bdc2",
+      "sha256": "1b0d8129ef3fb0e354feb6a9faeeba87f838004a28e69cc0c836e5722d365f84",
+      "bytes": 2963564
+    },
+    {
+      "path": "assets/audio/amb_crickets.wav",
+      "mode": "100644",
+      "git_blob_sha1": "132d544c6c45620b6c82577842ed386047c815ad",
+      "sha256": "5c034800724df45cafc65fca13664f0c0a5efad7202cf1957589ba0a1e31b6eb",
+      "bytes": 1816964
+    },
+    {
+      "path": "assets/audio/amb_gulls.wav",
+      "mode": "100644",
+      "git_blob_sha1": "10c2c2384db9fdc87d0f4696a29560bf9e185fc6",
+      "sha256": "d8be1184604ea2aa9ae357bd8973400fb7a6ff2b5746d8889152a1e97fcd72e4",
+      "bytes": 1129004
+    },
+    {
+      "path": "assets/audio/amb_ocean.wav",
+      "mode": "100644",
+      "git_blob_sha1": "54a1966d8377876e38432428a003a40a7b8637b9",
+      "sha256": "e4fbd343a6065a58c534e50949b1ea866f582757c02f7bb2dcef17cdc62ded11",
+      "bytes": 1746404
+    },
+    {
+      "path": "assets/audio/amb_village.wav",
+      "mode": "100644",
+      "git_blob_sha1": "bc5edc17690f08c5662f4641f05e7e36a6622a93",
+      "sha256": "879147fe22adff842e6e0061b2efe1709a34c5fe19705a772c50db4ff38f60d7",
+      "bytes": 4021964
+    },
+    {
+      "path": "assets/audio/amb_wind.wav",
+      "mode": "100644",
+      "git_blob_sha1": "5b566df1f9eb08efd5935dfd0118470e8b55f234",
+      "sha256": "73fba04b6b10abd02df64ae6d9fbe5df2371b621c436a694266365da437c90c6",
+      "bytes": 4021964
+    },
+    {
+      "path": "assets/audio/click.wav",
+      "mode": "100644",
+      "git_blob_sha1": "5a22bb39e591f685e5bcf246c860b4efaf9c853f",
+      "sha256": "9ead925012be9a4aea3ac27133c215f77f6d61ac13f90e5705c2c23019add7a5",
+      "bytes": 29738
+    },
+    {
+      "path": "assets/audio/engA_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "d18522e2f81faf92144ca4746cf4f61ca284a862",
+      "sha256": "099457982f51db3d6450906c16928b685502b47495e47b00161b1620d4c2045f",
+      "bytes": 53324
+    },
+    {
+      "path": "assets/audio/engA_1.wav",
+      "mode": "100644",
+      "git_blob_sha1": "9075727e1fc10d010bb35ce76d2fb155d804948b",
+      "sha256": "7f3b8f712fdddc2714488c68214b0c1ae9bb8a5da7605f07156dcf6bc5ee6c2d",
+      "bytes": 45668
+    },
+    {
+      "path": "assets/audio/engA_2.wav",
+      "mode": "100644",
+      "git_blob_sha1": "f14eb10a3d45f1392085728db6f50f26413ae457",
+      "sha256": "3db104a18d48c3b50781aed23ab6f4a1eb0be9fbd5a59d9c7689021a798c4a58",
+      "bytes": 43558
+    },
+    {
+      "path": "assets/audio/engA_3.wav",
+      "mode": "100644",
+      "git_blob_sha1": "48866670c5a059a9a1921761119e6597579130b1",
+      "sha256": "9d282a2d9feaaa9e52f0b6ff79645ab9299ba1195dc6dbe8239b725292c7db5a",
+      "bytes": 41736
+    },
+    {
+      "path": "assets/audio/engA_4.wav",
+      "mode": "100644",
+      "git_blob_sha1": "b664862b5c721b7ca1036217068566db0bea2e6a",
+      "sha256": "1148f0ba4d09d2266c35f44c73884f61ed2a237edafb368f304ae7f7c7bdbb7f",
+      "bytes": 41482
+    },
+    {
+      "path": "assets/audio/engA_5.wav",
+      "mode": "100644",
+      "git_blob_sha1": "b50bdd73020a43ea6b15f38996eef099b787410b",
+      "sha256": "ca10110721bd9108dbc399adc0c010c5a807ffd601550a4b5f5ee54686f81132",
+      "bytes": 33614
+    },
+    {
+      "path": "assets/audio/engB_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "698253661d49c1068d6435bfc638af03da1f7a3e",
+      "sha256": "fed0d267f03f6f3c116d114b8da871125f674628dbc449f5912d1504edf80a68",
+      "bytes": 176268
+    },
+    {
+      "path": "assets/audio/engB_1.wav",
+      "mode": "100644",
+      "git_blob_sha1": "6a9508035b2eefeabf62b8548ea884de400b6983",
+      "sha256": "31ca839530a2ff8e83888c3f33381f85adc999d8fe3b72c1ef95603297dcb215",
+      "bytes": 145158
+    },
+    {
+      "path": "assets/audio/engB_2.wav",
+      "mode": "100644",
+      "git_blob_sha1": "17bd5cb234ccad5efcd7915f842d1835eed21c9a",
+      "sha256": "0da5ca26fee3a23bbf9410426c124c4d2d029484c0c1ab94b289f47e175d2211",
+      "bytes": 114838
+    },
+    {
+      "path": "assets/audio/engB_3.wav",
+      "mode": "100644",
+      "git_blob_sha1": "af46412a3ecd3d996bc126d18afa44cc4146f9a5",
+      "sha256": "cb0388b033c1d515900e24abc3648e4c5512df5a3b57470b6949db506f26bef4",
+      "bytes": 339846
+    },
+    {
+      "path": "assets/audio/impact_a.wav",
+      "mode": "100644",
+      "git_blob_sha1": "edc673f7a2eebb432c3a77fb77220d67f9f38b89",
+      "sha256": "e0975a5a84aa287ad2d862681c9ba6d14b24064c548b1a723b91717313bfa809",
+      "bytes": 79806
+    },
+    {
+      "path": "assets/audio/impact_b.wav",
+      "mode": "100644",
+      "git_blob_sha1": "3a8802e61cc2a316861e55b8f1e3401b45dec6f0",
+      "sha256": "9ee5c46eabf4d39b0b9a1a826fad7dd01e217edb1138e8a485e6d05ed79e5db5",
+      "bytes": 141164
+    },
+    {
+      "path": "assets/audio/manifest.json",
+      "mode": "100644",
+      "git_blob_sha1": "19ab03679c3a03908ef1522387254b2f1b5fb104",
+      "sha256": "48028bc51754752cf410defc89ffe8bde05ee9d5bc5b13079bcb622af208b8f3",
+      "bytes": 5217
+    },
+    {
+      "path": "assets/audio/nitro.wav",
+      "mode": "100644",
+      "git_blob_sha1": "cc84e86d2ea930e8f800c044c517662f65b59303",
+      "sha256": "30dd66fcd7dc46a2d10cf44f9cef7ca20f5ce9ec2496ddf52ac5f993fc859754",
+      "bytes": 423404
+    },
+    {
+      "path": "assets/audio/nitro_start.wav",
+      "mode": "100644",
+      "git_blob_sha1": "08f030695053e737aba1af35773ed1c2f31fec28",
+      "sha256": "747b96a10da6b1913bdba8d0d3c5be68c19fb89a47171db45f4a808cc9b11c80",
+      "bytes": 110294
+    },
+    {
+      "path": "assets/audio/pop.wav",
+      "mode": "100644",
+      "git_blob_sha1": "7c96efa1c1af8295a59b413eafb28b27b53581a7",
+      "sha256": "456df7ad11ef17d1229746d6c67f4bee26c000f1d4d695e8c6f02ccb3f494c75",
+      "bytes": 45910
+    },
+    {
+      "path": "assets/audio/roll_asphalt.wav",
+      "mode": "100644",
+      "git_blob_sha1": "d82aaa3a10869bd92b0757c0a5235733d16ca986",
+      "sha256": "72dc2a395e4f19f680cefb7da94e92ed39b0880ebd4a7a490e9a6b69aeb669c8",
+      "bytes": 599804
+    },
+    {
+      "path": "assets/audio/roll_dirt.wav",
+      "mode": "100644",
+      "git_blob_sha1": "8c8c168c9f1290c290555fc09b67d0bd242f695d",
+      "sha256": "8bf6ea068f6490fa1918a17853f86206cd40ab183edff736e6f3c7642cf46880",
+      "bytes": 599804
+    },
+    {
+      "path": "assets/audio/roll_gravel.wav",
+      "mode": "100644",
+      "git_blob_sha1": "2c3f8b485dbe7783dee1e88a7144af2436dbfbe8",
+      "sha256": "cdcc6cb2d8fc3488698dcddc491685aeb37210fbae319854921d09b3f33c51f0",
+      "bytes": 599804
+    },
+    {
+      "path": "assets/audio/scrape.wav",
+      "mode": "100644",
+      "git_blob_sha1": "858ca542e05e1c209c223a87235048eb5719f88e",
+      "sha256": "3b8a147f540ed1e12faf4695eea219d2c9404e753df6fbbe9c0d2a89ecc867b8",
+      "bytes": 239948
+    },
+    {
+      "path": "assets/audio/squeal.wav",
+      "mode": "100644",
+      "git_blob_sha1": "c66da7029be54a180fb82eccb5bb29e3e486fc0a",
+      "sha256": "1297f1c123aab5df7d7430b8f5a4726895c599ca3f7952185cd3d60568a73665",
+      "bytes": 84716
+    },
+    {
+      "path": "assets/audio/wind.wav",
+      "mode": "100644",
+      "git_blob_sha1": "8538022e0c44dc54170376edeb8c8d4e74bc7c72",
+      "sha256": "4bc8d3ceeaa3e71544bd5460fed9a8598a15a3c72f5bf38643beb33d6a0499cd",
+      "bytes": 776204
+    },
+    {
+      "path": "assets/fetch-manifest.json",
+      "mode": "100644",
+      "git_blob_sha1": "7c72be49125d0931d03fa934937c472a0f3217fd",
+      "sha256": "e889cd072db283bef45dbeb997e566699dbf3f2a54bbdbdc0470aa5b5520cfd3",
+      "bytes": 27646
+    },
+    {
+      "path": "assets/foliage/AsphaltDamageSet001/AsphaltDamageSet001_Color.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "51798811ae85a25474eac27700a50dcacfaa39cc",
+      "sha256": "09678456a6ecb6c53fae0730465cf0becfab63d70246fc3fa174ffc640cebf58",
+      "bytes": 2691238
+    },
+    {
+      "path": "assets/foliage/AsphaltDamageSet001/AsphaltDamageSet001_NormalGL.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3946646676d9b4cb4eae404ae6f81d5b949f4201",
+      "sha256": "4d853d0c39aceace4dfbb03b78240e9db587ac63e1b18cec5069eb1974a0af58",
+      "bytes": 3684203
+    },
+    {
+      "path": "assets/foliage/AsphaltDamageSet001/AsphaltDamageSet001_Opacity.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "024958b911c437fbcb78e84d1d5614a2919e4ac6",
+      "sha256": "796b678e0604eb6b1debffce444da99638cd4c0ae8a2c176ce1b089886e74f89",
+      "bytes": 729156
+    },
+    {
+      "path": "assets/foliage/AsphaltDamageSet001/AsphaltDamageSet001_Roughness.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f808e1ca751bd278b1af76bc9dae8cf4bbf939d2",
+      "sha256": "a52649e066161c2548f976dd5ff16559091533b2c6a88354aa0b12e3a2a547ca",
+      "bytes": 1068600
+    },
+    {
+      "path": "assets/foliage/Foliage001/Foliage001_Color.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "110f589f20207bce52a74b329d7f4f0da6e7fd17",
+      "sha256": "1e95514317c34fe70189879e553fd3baa5ca8092a9d33249837ab79f7aa5bd7c",
+      "bytes": 1182906
+    },
+    {
+      "path": "assets/foliage/Foliage001/Foliage001_NormalGL.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "97fc0906634760f6a7b89d2d3d67955b275980bf",
+      "sha256": "c8b69a53385a05dcfe7e3aa9308152e43b9a7643b4d2b68115e6dab116134fa2",
+      "bytes": 3894069
+    },
+    {
+      "path": "assets/foliage/Foliage001/Foliage001_Opacity.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "93ada675569bcb600e5a55dd354c64335fb5beb4",
+      "sha256": "7bb223b929b4f3af27306be1e88b5b3ed5a19590521d7bdd62b6b121f3cecce7",
+      "bytes": 283072
+    },
+    {
+      "path": "assets/foliage/Foliage001/Foliage001_Roughness.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "024c58d8bdd7672474dc1f9782d844182d7f2257",
+      "sha256": "8ed1f36c4f62052ed3124c870a4fd6db9d4b9d2974c220eba182e37e0dcc24e8",
+      "bytes": 1202888
+    },
+    {
+      "path": "assets/foliage/Foliage003/Foliage003_Color.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1a182197683deaf9d1d90a6be3707f2794239dd2",
+      "sha256": "25b63ef081a40a14104b984821e5618cfb2c42058139e9a2e97a75709b29d894",
+      "bytes": 839937
+    },
+    {
+      "path": "assets/foliage/Foliage003/Foliage003_NormalGL.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "75f7aa041e1ab27b03bafbea0208eb8f511bd984",
+      "sha256": "fe535ddd8c70ff17a1079f75b2de3aacccba3b0a5c73b77b9c56b9d25295ed8f",
+      "bytes": 2867355
+    },
+    {
+      "path": "assets/foliage/Foliage003/Foliage003_Opacity.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f681bb9e78c2810c3a34148fb620319bd3540756",
+      "sha256": "e156ce3ef437e1185079d2f30753efb2b655d3d6c46dbddc831b984ab404324d",
+      "bytes": 314832
+    },
+    {
+      "path": "assets/foliage/Foliage003/Foliage003_Roughness.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2696db5d03b622c673e0df634e59750fbc307da2",
+      "sha256": "0100bb67a7288da864f7265a7cb45a7aa4cbeee60f6f2769551b1d78668c0777",
+      "bytes": 915417
+    },
+    {
+      "path": "assets/foliage/LeafSet005/LeafSet005_Color.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "486331c9ba35450eb2a63b8c164311b34d9c4ee9",
+      "sha256": "26d0ea93a7c4dd78e949407267ff1689508af3de71972af8e80eb7fea3e8cd6e",
+      "bytes": 1493215
+    },
+    {
+      "path": "assets/foliage/LeafSet005/LeafSet005_NormalGL.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "30b37909089a1e0c541712e7cd753a027f1512dd",
+      "sha256": "a99c5d5920d1788b1beaa29e12338659d1506a0cf50cfce6fb01ac7b1cd0dd41",
+      "bytes": 2442137
+    },
+    {
+      "path": "assets/foliage/LeafSet005/LeafSet005_Opacity.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "062892128bc7776ff0f4fa722327d16a934984a2",
+      "sha256": "cf4d9d456a97c2a4b8d1b1562ac24082d70107f26536d9e6d0a05fd0bf0235b3",
+      "bytes": 130083
+    },
+    {
+      "path": "assets/foliage/LeafSet005/LeafSet005_Roughness.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "31e2b6adc36cbc9d09ad13d9510ec12f9ad5e126",
+      "sha256": "9384e291b2cc635f68c0cdf6ded43ee84d4ae35ab61d8ea28ba30ec1f11ae80c",
+      "bytes": 721924
+    },
+    {
+      "path": "assets/foliage/LeafSet019/LeafSet019_Color.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5fc3a08c5658c4f9940494eac42304be8bef0b27",
+      "sha256": "fb710279acab55ffc135014857ca24369e63c6224871608def297bd93c392fad",
+      "bytes": 2169615
+    },
+    {
+      "path": "assets/foliage/LeafSet019/LeafSet019_NormalGL.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c37ca6a6eb2ca179f8a555e9bcb8c5e76bcd51f7",
+      "sha256": "f6def3f1c0d51aab88b632db7df7318de213b1b59f4f2239fbce4ca133b3d13b",
+      "bytes": 4713169
+    },
+    {
+      "path": "assets/foliage/LeafSet019/LeafSet019_Opacity.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "16b42d65ee428aad8412215eb31b31bcc89c06a2",
+      "sha256": "1ced7951d7efae9894855f4d551c125ffcf469d14838ed0f31790992b9843f7f",
+      "bytes": 1166841
+    },
+    {
+      "path": "assets/foliage/LeafSet019/LeafSet019_Roughness.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "dd799ca701d4717433b48cb0891c3c58739a00de",
+      "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528",
+      "bytes": 1572704
+    },
+    {
+      "path": "assets/foliage/LeafSet026/LeafSet026_Color.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "18dbab0efe4d45a6e5366104a73c7ca0ec66da5f",
+      "sha256": "8242c19322a2726dd634a1406bf39286f90677eae7c33df3a30dc84a50cb4d80",
+      "bytes": 1061642
+    },
+    {
+      "path": "assets/foliage/LeafSet026/LeafSet026_NormalGL.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b2c614cb8a36c2df364b2ecdb3f09f256e07c65f",
+      "sha256": "95d405509e89229c322b5df583e2c333d9a76c94d6af902f2e1df6086f98b7f2",
+      "bytes": 1291759
+    },
+    {
+      "path": "assets/foliage/LeafSet026/LeafSet026_Opacity.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5c94ad947961761527ff55f5e4923c85a4f3c355",
+      "sha256": "f287f8756611dad32957ab130e62bcceff6bddc43175cfd005672a8c0c0477e2",
+      "bytes": 137771
+    },
+    {
+      "path": "assets/foliage/LeafSet026/LeafSet026_Roughness.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "76764c4bf16cdf43404e3b4f9095fe37daf28fbe",
+      "sha256": "1596c401ae4fa32662d77f3d89b53c02d04d563862e28fbf4761b2af51edec5f",
+      "bytes": 443433
+    },
+    {
+      "path": "assets/foliage/LeafSet026/LeafSet026_Scattering.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "06dbef8521d54c3622bfcaf3573845830379f3e4",
+      "sha256": "caa84b47b8973c369f51cccfad2412ecc3c2f3a4e6e5f39b8aac9524736286f0",
+      "bytes": 1183638
+    },
+    {
+      "path": "assets/hdri/qwantani_moonrise_puresky.hdr",
+      "mode": "100644",
+      "git_blob_sha1": "4776875cf04730bc0a511fe3f5230c4d83aa8652",
+      "sha256": "12d520d2c9bb0a804f2684c2151536c5221dad118fce80915cd280830428d774",
+      "bytes": 19262308
+    },
+    {
+      "path": "assets/hdri/qwantani_sunset_puresky.hdr",
+      "mode": "100644",
+      "git_blob_sha1": "d5fc3482dc381e4cb37468e6d207d98d84bf9beb",
+      "sha256": "10ac5a0327925511e17fb0b6d903899265ffbb2b4a5ebdc9c66abec38778eddb",
+      "bytes": 16890545
+    },
+    {
+      "path": "assets/tex/asphalt_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b00693e6a6dd872a3bd011ff24f4f9b115ff9942",
+      "sha256": "ed70e88640e4ed51cf1c3e57cb20db26983599b20b867c2526439e3a2c849fea",
+      "bytes": 1299186
+    },
+    {
+      "path": "assets/tex/asphalt_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1c999e8944617c8b197afa920202cd29eaa590d7",
+      "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+      "bytes": 3075676
+    },
+    {
+      "path": "assets/tex/asphalt_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "744a9186fa78f838942cd0591f00b16929346e3f",
+      "sha256": "fa22561943288f6fda4f9ef76b3d521179593311e03ca6fd8476f38c06f74ba3",
+      "bytes": 2510402
+    },
+    {
+      "path": "assets/tex/asphalt_04_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "083d986b604eb3fea9fe648ddf2cf08c5c71629a",
+      "sha256": "c302965bb3c3efc151215a797b9996e941d68f1f167c514f15fb008bdcac2479",
+      "bytes": 2548131
+    },
+    {
+      "path": "assets/tex/asphalt_04_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0653d8c980021c2d3d544702b612b830b7c18518",
+      "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+      "bytes": 3999385
+    },
+    {
+      "path": "assets/tex/asphalt_04_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "eb513406dddfe3497882d403e42d32ce576fdfd9",
+      "sha256": "ed2997ec31dbd89ce78d73e02822e7b64322d314a0fdd57bba8f479ef3456327",
+      "bytes": 1785758
+    },
+    {
+      "path": "assets/tex/bark_brown_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b0b70f1653bc7b297880d95c0a9c7de00cb95fa1",
+      "sha256": "6bd86d37b3b9b40cc30a4b661e382ec41fa7463a8b1144ff44708b19fa675af1",
+      "bytes": 232742
+    },
+    {
+      "path": "assets/tex/bark_brown_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e5271a57b780a9dd4c2161248534b7657f45a5dc",
+      "sha256": "920fa0bed0c9d78c1d530e99795113afd532d7db746de440f4a85d7c83ed0f1a",
+      "bytes": 659592
+    },
+    {
+      "path": "assets/tex/bark_brown_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e5f3aed635c137c2a05d716240c17a426ebc6737",
+      "sha256": "0d5e691e8ad8bcd093a3587887fda2a6b4a948b5708a4f256f7919584c6eb857",
+      "bytes": 1015623
+    },
+    {
+      "path": "assets/tex/blue_plaster_weathered_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d4fa849f293728bc190591a79d65c465bec35eb5",
+      "sha256": "1ff5bf684667385c23f6414efbcef9c400dc575c1e90b588a82a1bca4388f0c8",
+      "bytes": 383446
+    },
+    {
+      "path": "assets/tex/blue_plaster_weathered_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "183638816c11fee81176873f14332a9fd7d81674",
+      "sha256": "76a149dc21c5e53db9a61e7d65e9398fbaa217f9e75b4206695e32a05dc1e2d3",
+      "bytes": 710236
+    },
+    {
+      "path": "assets/tex/blue_plaster_weathered_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bc16b80d478136e148c7f9f6bff3ab22b4ebd1e2",
+      "sha256": "f329329b56dfeefee707cf04602148ba799ea4a97f32e3c38edf9f60185471f8",
+      "bytes": 676587
+    },
+    {
+      "path": "assets/tex/clay_plaster_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b95776b7ac599b8cd19ca2fc5c8c5b0aa087187a",
+      "sha256": "f1a6f4c5aa27147b77e9b66a13d96b53814c8b4eb604074e74556ecfa9cabf7e",
+      "bytes": 385592
+    },
+    {
+      "path": "assets/tex/clay_plaster_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "769ad2dbba762087229d0e3889a8bb9a7e5293bb",
+      "sha256": "82e43c68bddebb55a18577ae3cb0d01c02c23f086d342a854ff8a174d9f4fd73",
+      "bytes": 354209
+    },
+    {
+      "path": "assets/tex/clay_plaster_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "17d4110ebfafaeaed9a8da5b8c3ee02108374037",
+      "sha256": "359f814292005ab16be86807678a4a51e8256a87c282ebf5f5333ce18c428fba",
+      "bytes": 784921
+    },
+    {
+      "path": "assets/tex/clay_roof_tiles_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f46b5d512b5a7d24fedc1ff6ad35b37b01c620ab",
+      "sha256": "8e7cb954ebff60591bb19fb950f6e85727793caca16077bc2b42222e050efbb7",
+      "bytes": 2014906
+    },
+    {
+      "path": "assets/tex/clay_roof_tiles_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7a1fd1468a6038581393e8c9b1e48131c0e92b0e",
+      "sha256": "570e1878985993bf81433d785b4fa2d4ab9f6d32447706193089b11ff0851731",
+      "bytes": 3459427
+    },
+    {
+      "path": "assets/tex/clay_roof_tiles_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c25f8f57f99e0da9031810deebe0a6830e094746",
+      "sha256": "1c66093654ebde9d159ee84fabd32db062432928aa5379b7296868a28e8b14ab",
+      "bytes": 1391028
+    },
+    {
+      "path": "assets/tex/coast_sand_01_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b7e88f8c671eceb23eaf6c92e1c3d0ceefacf184",
+      "sha256": "0e1cc154bc6163f1f7f48aa4839876f6cae84b5b53f9ac3c2bf4c54057373e00",
+      "bytes": 2698547
+    },
+    {
+      "path": "assets/tex/coast_sand_01_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c56e00ecb77e77c52cd1d52daa6f186258b3631a",
+      "sha256": "e1c37ea8b4282fda612b0584d864ca4eef2da28c2fa9f3930cad9209414eb979",
+      "bytes": 3552676
+    },
+    {
+      "path": "assets/tex/coast_sand_01_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2838dfd19d5f97bbd0d06c7188b4637039df44ef",
+      "sha256": "534c4c383714e457523783627a8c34400f46532758df0e93bbdcc73896c5b52d",
+      "bytes": 1925418
+    },
+    {
+      "path": "assets/tex/coast_sand_rocks_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4079b461ec5cb82b406a709855a649505221121d",
+      "sha256": "372caa75602902dea9e8def7f44a5772284eabe9633883dc86c3b8d2731c08bf",
+      "bytes": 3324550
+    },
+    {
+      "path": "assets/tex/coast_sand_rocks_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8ee2e113151f99373e0fedb95ba5afca0fcbfc2b",
+      "sha256": "98a8850f24cba18e4c99e46c56f5675f910809ee7f75df3e8587ec9e27088ed6",
+      "bytes": 2905160
+    },
+    {
+      "path": "assets/tex/coast_sand_rocks_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "db892a103fb8b1c128fb826b459bed92ab1b82f3",
+      "sha256": "d8647c3c47a6b5955844385e055b0c50e10f5a896080c178ca032b58f9c28963",
+      "bytes": 2081139
+    },
+    {
+      "path": "assets/tex/cobblestone_floor_04_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cfadf98f3547571102fb2f7d11c81ccae0cccd3c",
+      "sha256": "8b4d4fa4373e37e08d5e6bc624dbb2ac7290cea49289c83c3011c69c4bb8be2d",
+      "bytes": 899913
+    },
+    {
+      "path": "assets/tex/cobblestone_floor_04_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e6c832a319695ada9d81bfff13a9d3bd20a4ad83",
+      "sha256": "82be42e9e666d8da3da306cd47505e0940260389394ff68f74073261577252ac",
+      "bytes": 2261344
+    },
+    {
+      "path": "assets/tex/cobblestone_floor_04_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "988e6c240e64b01178f2734ee09eac017baea092",
+      "sha256": "ca715ba945b31e1f721a3616138aaabbfdd3e450c584f3719380ec692a563cba",
+      "bytes": 1566089
+    },
+    {
+      "path": "assets/tex/concrete_wall_008_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2bc8bcedeb80759505acfda3be71f36695eda2ed",
+      "sha256": "12b8b88bd0a9b303150f45cf0080371d78b7f04744d4ab14030b8958ec7dc2e3",
+      "bytes": 667023
+    },
+    {
+      "path": "assets/tex/concrete_wall_008_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ebd64966a05992dce42991d10f0273d58b2bfcc0",
+      "sha256": "a203166d280d3cfc6a91bbc9ffdae406eb9555b4a4f658cd92619063eb17c147",
+      "bytes": 623051
+    },
+    {
+      "path": "assets/tex/concrete_wall_008_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bb27468b101051a8825b8da501400a36c23d7124",
+      "sha256": "83cd3fa2c7cbf4c81402386065daf8fa6f72e1f1f77e02ccb1eedb28496909ae",
+      "bytes": 511519
+    },
+    {
+      "path": "assets/tex/forest_ground_04_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9178a88985a017604857b837381c95149ca4bf2f",
+      "sha256": "a6086cb5611fabcc3dd4c9ac74bcf6cf8ed5d07e136ebe51255a5a3bea9e42c6",
+      "bytes": 3418726
+    },
+    {
+      "path": "assets/tex/forest_ground_04_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "127974949d7eabd6fa527597908bd84c0bb7d645",
+      "sha256": "24b8aaf4c8547305d80b0e029ec365219ab1b90748d4ca5651bdc9e75bfde5e6",
+      "bytes": 4529321
+    },
+    {
+      "path": "assets/tex/forest_ground_04_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f87ea3b6a737fdd277f4b56079d3b1e682214c3f",
+      "sha256": "12eb8bc2b4a132aee75f87d40bf55308ec4feb82dec9bfd7c93233492a2ee7c0",
+      "bytes": 2352911
+    },
+    {
+      "path": "assets/tex/gravel_floor_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "40d34ef2629efb8385fabcb9297d210257b59022",
+      "sha256": "8c02781ee25054fc83303e45a4bc8e1b1fdf024a4a980dc93e071f27fc3bbe22",
+      "bytes": 4204438
+    },
+    {
+      "path": "assets/tex/gravel_floor_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "987eb6e03d0ee70381354d557171853c1a85dc5e",
+      "sha256": "27c8953655dd2f289106106bb2c2c4845f77152bf1621b3d7091bd43b5083ffc",
+      "bytes": 4698557
+    },
+    {
+      "path": "assets/tex/gravel_floor_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "60a365e56abefc1643238c8fb34ba7f7ba84692e",
+      "sha256": "06fdfdcaaa3415a18dde6f340e83fffea8b9d9ffde8500790c4abba278ec5fab",
+      "bytes": 2811205
+    },
+    {
+      "path": "assets/tex/leather_white_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "396f45b13d4da455003e3eb8b7201b2a073d310b",
+      "sha256": "e5fdcd8010a5a881229ec06fbc116974bdedd36464d20c6bef20ad4d42259542",
+      "bytes": 899257
+    },
+    {
+      "path": "assets/tex/leather_white_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a3f2d3da578337ffa5c0170847c023b485bf94ec",
+      "sha256": "4d916dfe89c9d2b88bf52e0c70c6a9798a5c29c8c2fcb6ba1ab7b7ded9ef3ed5",
+      "bytes": 728363
+    },
+    {
+      "path": "assets/tex/leather_white_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "67e163268382f78f1a7037ea886f573f488f297c",
+      "sha256": "51bdac4b76da70dc54c288cffea4ecaf837ebb6ed9264664bf5c9a1fc79aa074",
+      "bytes": 670610
+    },
+    {
+      "path": "assets/tex/metal_plate_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e481f35b75afb562ac74a53a6f37f8b7495052ad",
+      "sha256": "fc4708b6700a2cc387654b693091dd0ac0cd1797ae803d75c894e62554fbef07",
+      "bytes": 1004043
+    },
+    {
+      "path": "assets/tex/metal_plate_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "dfad91f7d3f1ab24739f2cba390d9c8e2479a530",
+      "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5",
+      "bytes": 692234
+    },
+    {
+      "path": "assets/tex/metal_plate_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5dfd685cccc281f9e296b67173daeca03aa4f306",
+      "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b",
+      "bytes": 770307
+    },
+    {
+      "path": "assets/tex/painted_plaster_wall_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "abdd1f31621a52216e0e08225b03f4aa8bea7c43",
+      "sha256": "2f13ed444e3e8f13087bca0890969d30795ed074bcfb11737d1ad6f5f0b53992",
+      "bytes": 511105
+    },
+    {
+      "path": "assets/tex/painted_plaster_wall_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ccff6e2ba46f0a1996e59c153a8e86006e7174dc",
+      "sha256": "440310f05af089f2c93353167573403cbc3f805948203237b5d26431eeb9e19c",
+      "bytes": 686726
+    },
+    {
+      "path": "assets/tex/painted_plaster_wall_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c397919bba5e8a2e87351120d49d94beeeded0c9",
+      "sha256": "8eb01647d126eb5341e2c325821ad48c8ca11349dbef53447c95422c5d91cc9d",
+      "bytes": 900461
+    },
+    {
+      "path": "assets/tex/palm_tree_bark_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c11b9bdfe889396cc3f4613e58eafcbe5fc03680",
+      "sha256": "382a67953ce3cf3dd1d75de0ff20743b455dce0ffc516a1a1fbdbd74bae6f929",
+      "bytes": 1644244
+    },
+    {
+      "path": "assets/tex/palm_tree_bark_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "90b7e71ba7fbf3864c8113801e8bc691a9becd62",
+      "sha256": "38da1d987ea88af120cedd66ad7d2f26ea3351d23c061e7d22bebc37ed22d9ef",
+      "bytes": 1974940
+    },
+    {
+      "path": "assets/tex/palm_tree_bark_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8126fd96c7d5c0b0bef7336fbb6a8367b7368c96",
+      "sha256": "37fb300d7db0b3c6de701d533c6fdf0ec7a1028f244813eee63c9a63a867257d",
+      "bytes": 1514646
+    },
+    {
+      "path": "assets/tex/pine_bark_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bd936417ab0cce378bf0b49d130986951238d141",
+      "sha256": "1ba20ec25c9f43327d6aa0ea809917854cff553ad7f21fb548e853a5b5ec701a",
+      "bytes": 810100
+    },
+    {
+      "path": "assets/tex/pine_bark_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5c78b623679a02ee503c4f39bb8370217ad7fb63",
+      "sha256": "89ddfbff0388d30caff902ba600cdf75eb1e651ca71ece6594b5a9b27abb47ab",
+      "bytes": 837641
+    },
+    {
+      "path": "assets/tex/pine_bark_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a63c6ed077724e656de550b2178f826963b3f3e9",
+      "sha256": "666e5f175a010f12577687dd8029125bff99110e6a97958afb295b34266437db",
+      "bytes": 1178440
+    },
+    {
+      "path": "assets/tex/plastered_stone_wall_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "dc2c7b7f1420649cd74ea7075a2ff153aa4a0173",
+      "sha256": "27add65291ceecd2f17a82b720054829a8d18b9fb16adebacf5d690982a1585e",
+      "bytes": 713786
+    },
+    {
+      "path": "assets/tex/plastered_stone_wall_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6bf0b73d94e0ac9696b12c3e0556d43b55fc77a5",
+      "sha256": "b86e9a408aac5b493c31a4ec221e5022b0b704d2f51596006f7d6840a6a3300a",
+      "bytes": 680077
+    },
+    {
+      "path": "assets/tex/plastered_stone_wall_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0bff4d59bcd91f3ab4c35c9dd8aa7c43d14795db",
+      "sha256": "c64dc8d1ad382b8832e430e738f099343ed959b7ae7d9390919a497536d1191e",
+      "bytes": 1041406
+    },
+    {
+      "path": "assets/tex/red_plaster_weathered_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "28a410d39dd8e1b4252fb24401ba1cd3a59f614d",
+      "sha256": "4fed44ce160da630bc6f6e7793a264d5375ad4602bf0d87499ee96eb894b3b7d",
+      "bytes": 689993
+    },
+    {
+      "path": "assets/tex/red_plaster_weathered_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a6eada93a2bf206e098a304861e30f2730c54b1c",
+      "sha256": "b49519d865609f137b1796114234183f512d936a51989b74a17a67b47d3bf668",
+      "bytes": 710340
+    },
+    {
+      "path": "assets/tex/red_plaster_weathered_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a0d705ccf43636cc36d7f6455c458828a514eca3",
+      "sha256": "72ee053a5ea8a0e9c9a33bd6d84ab576cb218961c62f97b08804c3e19f824d5f",
+      "bytes": 581562
+    },
+    {
+      "path": "assets/tex/rock_face_03_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c1a746fa973d5bcef3bf229c3acce34369799fa6",
+      "sha256": "1921303981d12bccf72dd29d8a8daf823f1d9bb60400b447c64757203c1e2dad",
+      "bytes": 3215097
+    },
+    {
+      "path": "assets/tex/rock_face_03_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "17b982e3443f3ddc736f58c50ae6292155ce6029",
+      "sha256": "644ee79df7ffbf5f6afc330b64dd3f33794bab8820915fe61ffe0c88ecfd7ece",
+      "bytes": 3814362
+    },
+    {
+      "path": "assets/tex/rock_face_03_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cfc1c202ee8682b6594d46610ed583414623b8a0",
+      "sha256": "1b541a4461c995c54e045e9ed71b7bd9345ecc01b3fdb65fc7047fd22bb276cb",
+      "bytes": 1819696
+    },
+    {
+      "path": "assets/tex/rocky_terrain_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f854a541774ceb67ed93840f0b115837cf8a33a2",
+      "sha256": "8d658c2836ca4b8e436b29cc4b909ac273289f689cd064c459d7e9ae0d554789",
+      "bytes": 1960945
+    },
+    {
+      "path": "assets/tex/rocky_terrain_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9ecda161f5bffdf8d6b895fca54feb6a8781ff53",
+      "sha256": "9b042fe0618ffbc3650592456d7d8d265ba9a1cb5ce802f5f1d86b7ee79508a1",
+      "bytes": 3232826
+    },
+    {
+      "path": "assets/tex/rocky_terrain_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9b9c60beb7aa12e8f42a247fc95ce1bf5183786f",
+      "sha256": "3d93506d3f469c964b8bab5729e164f4315ceef8a52eeab05f327fb67168b912",
+      "bytes": 1583084
+    },
+    {
+      "path": "assets/tex/rough_pine_door_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ded047bc11534b2c558105f5355c62bf51ff4da3",
+      "sha256": "6556499108e94ffc682d63f5018ec0d2eb8d095f448e58dc36bf9177ab0c1b7d",
+      "bytes": 201659
+    },
+    {
+      "path": "assets/tex/rough_pine_door_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "94d1228a85dc1b615c8a9544053c826e306bc674",
+      "sha256": "1a9b6a8a75d299a52fbfdcadeb71dcac8915503cb88fc817ccb2d24dd1086d07",
+      "bytes": 721865
+    },
+    {
+      "path": "assets/tex/rough_pine_door_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "949b65224c3dd5ec19491e2cce2b2413bfb3a001",
+      "sha256": "0ddb4e16752e9dd443918f63d07c8a23c04fd0da2a907f6717b071650e587557",
+      "bytes": 717358
+    },
+    {
+      "path": "assets/tex/rubberized_track_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7022686bfa3d4fa842636c91f08162397d0587f2",
+      "sha256": "24e1cb899e3d2eae462ea3f7da028667bcb1fab3539da158a6e22229834d61e0",
+      "bytes": 814406
+    },
+    {
+      "path": "assets/tex/rubberized_track_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "380b19294e3dedac810523165d1522a28b734e8b",
+      "sha256": "63bbde84facf0ec99d6d4c7a72bcbd2a8fe2dcb910bd65572b600e53e4ac13ea",
+      "bytes": 768955
+    },
+    {
+      "path": "assets/tex/rubberized_track_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e056aa5252efebd30588b6239d4a0417a6500026",
+      "sha256": "116c912290f536d693e47a9b6f071ed840215edd84436612d880ec42f113f133",
+      "bytes": 1162333
+    },
+    {
+      "path": "assets/tex/rusty_metal_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bdb083ccecc7a98461abed67da4ca7477154fc07",
+      "sha256": "2982943ffe3273a65bf788b77fc0c7a4fd8227824386d065d13a8c8c0e07db10",
+      "bytes": 153031
+    },
+    {
+      "path": "assets/tex/rusty_metal_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c50ca87e3a3d07d3580d9b04b35d135caf35b339",
+      "sha256": "adaf094391518b6afe787a123942110aa88ef521c844f970b124420f5ed5d3d9",
+      "bytes": 564932
+    },
+    {
+      "path": "assets/tex/rusty_metal_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "100dbc8e74243426c4c6a4a8fc347b9aeea30fa3",
+      "sha256": "995197a62cac6fbb000e6e6591a3330a3b77ef069c4ac58f505b586b9bdbd97b",
+      "bytes": 403156
+    },
+    {
+      "path": "assets/tex/seaside_rock_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b03e940529d0da97408d2b7192bd4b84d6f56c6a",
+      "sha256": "1ea4852f5c0744839d97e2c20f307e9c48ee791812659ca8a131b6dc189199b7",
+      "bytes": 2590567
+    },
+    {
+      "path": "assets/tex/seaside_rock_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1de51bb8d89dd56724ac099c7cf791d2014d92c8",
+      "sha256": "a0e01ad03110a84046c0e7ee611cd6d20bf11a9001e96dfa6e92ac6b59989d83",
+      "bytes": 3883057
+    },
+    {
+      "path": "assets/tex/seaside_rock_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c175548ad4c3c3012181f0b68953ecbc3fd84817",
+      "sha256": "ca06d4bc2086e3d31cafbaf499870c50c6d77cad8ac16fbe8720605c5340dffb",
+      "bytes": 1843648
+    },
+    {
+      "path": "assets/tex/sparse_grass_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a2ccc13b35d6a8379fd91889c9580a13b41e32af",
+      "sha256": "f498dcdbfd1c29b6c36232fc56e69d467be7d6d1d180d2a294138d9c725d6b66",
+      "bytes": 3835537
+    },
+    {
+      "path": "assets/tex/sparse_grass_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e725899a77cb1e5815acc145a6a97f4d0d132c5b",
+      "sha256": "3b655de96161164bf2324e136b3409ad8417c9f94750bc008e9c93ee507c2fac",
+      "bytes": 3733797
+    },
+    {
+      "path": "assets/tex/sparse_grass_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "06678f44bced886d898dc307e18ede6a59d1a72e",
+      "sha256": "b1676f9b7c15108831392e96fe9dd2041b4d5ba8cdf9a14c5a7c212f5a457bfc",
+      "bytes": 2754500
+    },
+    {
+      "path": "assets/tex/stone_brick_wall_001_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ba3081386ae624b9b231ce45613c07baf0539312",
+      "sha256": "11b3825ef854bbdd9ac3a3be686167c3a491ad903918132ef82933b61bfb9e81",
+      "bytes": 720792
+    },
+    {
+      "path": "assets/tex/stone_brick_wall_001_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bc290b117d20e77e10392c06ed56b48fbc16b40e",
+      "sha256": "2374d49b7de8046226f67ff97eecc4f558ebe3372ec5b854f0211816af87c050",
+      "bytes": 1066112
+    },
+    {
+      "path": "assets/tex/stone_brick_wall_001_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9e960cccc86fe208e5ddd75ffe807fef490e50ef",
+      "sha256": "daa4abd418cc0bf1144c32e588fecbbd5f573e380a125a910f6c67b9725f20ab",
+      "bytes": 1409900
+    },
+    {
+      "path": "assets/tex/stone_tiles_02_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "decdcb6a0a62a2340ecb88671aee0ff78c44ff60",
+      "sha256": "af4417c7125bf49a78d6aa0bed4324d975048d1112f5b801bca7e54cb8e33517",
+      "bytes": 2666895
+    },
+    {
+      "path": "assets/tex/stone_tiles_02_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bbfa2a8adc09da9664a543cc595b12d648b21d49",
+      "sha256": "02e056f5f5fbcbd90212bd4c7b8c1e979a10685a3291b6b25b19eeeb84f7d410",
+      "bytes": 3487320
+    },
+    {
+      "path": "assets/tex/stone_tiles_02_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5ba16d87660bcc8911dc96a0daf34b95b3134693",
+      "sha256": "e04dbabfe57d6440948d4357498cbcbdae089bdd6b151ef7d546a303c46d6d96",
+      "bytes": 1221999
+    },
+    {
+      "path": "assets/tex/stone_wall_04_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "36cd2fb4b4a000e36cf761450c71ed78bc47c2c0",
+      "sha256": "d72c7b496eaf422cee812923fffd4bdca9cbad5d8a1497968000830f20f4a878",
+      "bytes": 2812773
+    },
+    {
+      "path": "assets/tex/stone_wall_04_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fdfd8f9dcfb7c8abc211b93713924a8237c5a576",
+      "sha256": "041e01dad24326dc81df801ac55c97c7f7f46cc007c62f8a957e1143071d4565",
+      "bytes": 3957414
+    },
+    {
+      "path": "assets/tex/stone_wall_04_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5c439e13933426ea5483ae251d5705da98012343",
+      "sha256": "762b13521130ae7d2954ce6211e4e6a77df94e07c26dc975f5bd3c9e9162ad11",
+      "bytes": 2098826
+    },
+    {
+      "path": "assets/tex/weathered_planks_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "77909ff60b4b0dfa665243f02494a244e4fde458",
+      "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+      "bytes": 528272
+    },
+    {
+      "path": "assets/tex/weathered_planks_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9e6b1d53fdd5161ce546b49316014d25de882cf6",
+      "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+      "bytes": 599581
+    },
+    {
+      "path": "assets/tex/weathered_planks_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4cac2051e2c97c423cd92aa0041dec86378bee12",
+      "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+      "bytes": 681552
+    },
+    {
+      "path": "assets/tex/white_rough_plaster_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fe6e0403bbc7900a7e85ec2978d5a5290a58fdb7",
+      "sha256": "76fecb90505f14378ae6230e76d47f0162577acd0cf8ffd2ce68d4eb05c46b4b",
+      "bytes": 161450
+    },
+    {
+      "path": "assets/tex/white_rough_plaster_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "573a10c535bb75ad45a1d58b78adb70c0b7d20ba",
+      "sha256": "8de3dbca955bc3c719863015b6542326d76e2004c5d4a1f60928525a2031a71a",
+      "bytes": 726568
+    },
+    {
+      "path": "assets/tex/white_rough_plaster_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ace816850f23c454be3f50645ca2b6f9d7342d7b",
+      "sha256": "29420864bc82c81d0ca0f23420ddc669ad2ab74b6dd2fb6a2c93db4f315a033d",
+      "bytes": 814762
+    },
+    {
+      "path": "assets/tex/wood_shutter_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bc39cbc1f4534af59829717c60e89bc2f330207d",
+      "sha256": "5042ce8da67ac6cf22a0c60d49ebd85906db45c3d72df9b46d8baa1d01ffe79e",
+      "bytes": 370923
+    },
+    {
+      "path": "assets/tex/wood_shutter_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c163f614c18c037f7aa0d09881bf0fc7432407c3",
+      "sha256": "105782fbf53fe803c8ef781bb441f525b23c571a3bc688d208989d805bfaaeea",
+      "bytes": 718295
+    },
+    {
+      "path": "assets/tex/wood_shutter_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "942b3c50931b3596b5c99a02fb3fe7dd08b9c1dc",
+      "sha256": "b621593f96705004c2c5ce78b59c059d36c77920934b6f7ac26f8824ef4ecdf8",
+      "bytes": 701234
+    },
+    {
+      "path": "assets/tex/worn_plaster_wall_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7cfa3d4a8eb35e25c605ae8536a5fba61471e0cb",
+      "sha256": "e16208925a30c07d17d579c33132e4a8aae2881844cdd1736fc59a00b577b995",
+      "bytes": 404665
+    },
+    {
+      "path": "assets/tex/worn_plaster_wall_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a91fc983d222c9b7999eb69e9631466f0364ae4d",
+      "sha256": "f769bee35504ff713e89e89d2b64c1eb3c373dd184973ac8706310f19fd63efe",
+      "bytes": 750361
+    },
+    {
+      "path": "assets/tex/worn_plaster_wall_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c57c0e5a91fbcd89cf89b52d1f71952900e215ce",
+      "sha256": "5d1dc80a354fc7de3f0ada286176b56d50067c85c9f95140aadf7d5db15adee1",
+      "bytes": 680164
+    },
+    {
+      "path": "assets/tex/yellow_plaster_arm.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "54e3b29c9af954ce8c3f7405f0008cc240e2f2e1",
+      "sha256": "36f50193778527dc668989724250198870ce03de08b8c7d1abfc96f07bea9a3c",
+      "bytes": 113469
+    },
+    {
+      "path": "assets/tex/yellow_plaster_diff.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "51db66e4bf51472b0008623bda2fb08637cfc185",
+      "sha256": "5e67931012314b632569864200881850b67337360059f995e487f94f594c9353",
+      "bytes": 376961
+    },
+    {
+      "path": "assets/tex/yellow_plaster_nor.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8302d8221df487973df4328572639297ea366da5",
+      "sha256": "785d8a69535fbae8c38aa80f086c3963f22fbff014638b122368bd7b0aa491ee",
+      "bytes": 522586
+    },
+    {
+      "path": "css/ui.css",
+      "mode": "100644",
+      "git_blob_sha1": "13a3624d05cbc86bd62b0c1fef337062b086eb35",
+      "sha256": "777720b1a5e2af9ed7c2bf841dee0aa9dfb1332020c1ff408f26170ae00c7750",
+      "bytes": 10335
+    },
+    {
+      "path": "dev-src/audio/antilag_pops.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "de73c949f2517304706e5515c116bee16ac78f12",
+      "sha256": "3e680801c07c56eba0f0adcf546c367c05598db0aaecf4c39dedeebbc5210241",
+      "bytes": 244104
+    },
+    {
+      "path": "dev-src/audio/church_bell.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "5bf5221e6f3af09f278dae4a2b65ca42b2c41635",
+      "sha256": "a15515012b7595351b933834418145e375dbb8a9448acc5dd0f9fc3e2d264237",
+      "bytes": 377961
+    },
+    {
+      "path": "dev-src/audio/cicadas.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "ca3f677ff4f147c664b33ee5f90085d1485bc5e0",
+      "sha256": "8eefc14f6e776923ae65eeeab56a35c84d83583ebdfa6e4b467a0bfe921b2e9b",
+      "bytes": 979968
+    },
+    {
+      "path": "dev-src/audio/clifftop_wind.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "be9e0330f6538f5d1ef3c655f1d071ad867350a1",
+      "sha256": "5f7e9c1b59225f8d86fe5ed9330f58e8073adeb1a71a84d8e0ab7d76d31aad46",
+      "bytes": 3304608
+    },
+    {
+      "path": "dev-src/audio/crickets.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "2a4f3243b2e46465239dcdcd44f551827c2b40e2",
+      "sha256": "bcd7144b2ae24fa55631483b7ccfeb2cd23ebc55f8314230c8ae38af9bf5b7d0",
+      "bytes": 289056
+    },
+    {
+      "path": "dev-src/audio/dirt_road.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "c4c500b6879e5cce74761da357ad2d843a7375d5",
+      "sha256": "3570c5e4cca1975b3c0ec62ae57923f40945193d2cb77322a94b70a08ddb40a8",
+      "bytes": 4242576
+    },
+    {
+      "path": "dev-src/audio/engB_classic_idle.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "c6c54d1759b4a10b2c0b40563489afe4c562f514",
+      "sha256": "dad88d0406d6f454a99ced2ec0d765ab2a72ad711394c848bc9c33ed160ee63e",
+      "bytes": 852384
+    },
+    {
+      "path": "dev-src/audio/engB_constant_fast.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "2d103684d0ddb7eed7307bd269fc867ad134f9ac",
+      "sha256": "9bed1900efc5403f5311396668cd5b135541a8c605128b8d7c00c42d989254a0",
+      "bytes": 652992
+    },
+    {
+      "path": "dev-src/audio/engB_muscle_idle.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "8322e201b4212fa6fa409a187bae5416be4b211b",
+      "sha256": "a1c447e6d1c872c1b408b68a4e2fcbffde7d181ce8f51e8e514a9769d65b4ecb",
+      "bytes": 68062
+    },
+    {
+      "path": "dev-src/audio/engB_muscle_idle2.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "ac2c3f7f0065e38edde65319549e781d9f65da63",
+      "sha256": "3e0a31c8763fd407c4067605e118c947233721ae385273a6c9e11164a13890b5",
+      "bytes": 52296
+    },
+    {
+      "path": "dev-src/audio/engB_revving.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "249210c701313117dbc0319dd1b51173173da0d8",
+      "sha256": "74a5e1f8907318ebe53a33f00cdf4a76b0b3f3d853ead099a5e6d56bf501c9c1",
+      "bytes": 38091
+    },
+    {
+      "path": "dev-src/audio/flamethrower.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "2b98c631eade2f99cfa799dcfe8f2ed0ae17aed0",
+      "sha256": "989b81015c7ab9759c106df548a0db18666b72bc12d37d90fabb0fb0a004959b",
+      "bytes": 306487
+    },
+    {
+      "path": "dev-src/audio/forest_birds.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "c2a0d6efe1cf4af93136b2bf08631eaaef2efb10",
+      "sha256": "1e20e92f29743853c8e6ca1b351a6643be31717db546ee7e9a10330c53a73496",
+      "bytes": 774816
+    },
+    {
+      "path": "dev-src/audio/gravel_road.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "90dfabefb1a59bb84d2f2d02e49ac72d94d56048",
+      "sha256": "fd579b9ecce64dafa8028cea1e16753c5a4af55608f0a0350efa81ce9fa74167",
+      "bytes": 2726928
+    },
+    {
+      "path": "dev-src/audio/gulls.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "358b7b3e200dfdeb8b6056c4f9d150ea8cd017ca",
+      "sha256": "4980dcfb4245dc4bf1a2dd25b726bd7b57c6ccea5b692d815d5b83c240a96a7f",
+      "bytes": 330756
+    },
+    {
+      "path": "dev-src/audio/impact_collision.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "2238228ded32acaa090d916fb3432d5f718a55c6",
+      "sha256": "b66bfff152e98c3ffaf265939bbbcf53255a38a0ca32e29f9e901f65103359b9",
+      "bytes": 22752
+    },
+    {
+      "path": "dev-src/audio/impact_metal.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "46914b700e96dd5b5c461db5489379c0a47be69b",
+      "sha256": "2f5394f64b3d3a659b81929d86bfc1370f76ec9992eed414686880d13bf2da10",
+      "bytes": 52806
+    },
+    {
+      "path": "dev-src/audio/ocean_waves.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "2e11d3f929aa28d8731204ef0c0a9f56a1fcfdd5",
+      "sha256": "68cd94cdf360945f187e59ce583e45f7cd24dbf70e1cefac30b02e23a36035ed",
+      "bytes": 497952
+    },
+    {
+      "path": "dev-src/audio/oga_car_engine_loop_1.ogg",
+      "mode": "100644",
+      "git_blob_sha1": "ab3ca4590d818add2693dcae152692cb07282767",
+      "sha256": "d0f8b89066792ccf23895f6d5bbc7fb1a0363691324b72c921099e57828fec96",
+      "bytes": 23774
+    },
+    {
+      "path": "dev-src/audio/oga_car_engine_loop_2.ogg",
+      "mode": "100644",
+      "git_blob_sha1": "9c8ade136dba22ac8452370c99363a8e31b50116",
+      "sha256": "6f1a08688b1956bbc573d4d4f148d8f41902058dd136310bc648e6f5e24b3775",
+      "bytes": 32263
+    },
+    {
+      "path": "dev-src/audio/oga_loop_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "9bee83cd655dfe70536776e108b9cd1ce27d2662",
+      "sha256": "69d74b106509037ce547429e4c3f9ae906b0fffe88d0bb8b3b5a8b0cfc239048",
+      "bytes": 76332
+    },
+    {
+      "path": "dev-src/audio/oga_loop_1_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "b90bc103f57ce7613d475df31af1fa26b7bfc196",
+      "sha256": "0bc6bf7e1ad33d347ed805b4f2b55d1f79e38f892006f98acbe85a3177ff77a2",
+      "bytes": 58920
+    },
+    {
+      "path": "dev-src/audio/oga_loop_2_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "e2e7dfade416013d4010c8a4f9c5d49f6a60ee52",
+      "sha256": "e26bef6f1804670aba02b6b9a8c5485cf05a6a1e902a5a50c098230ace49967f",
+      "bytes": 60322
+    },
+    {
+      "path": "dev-src/audio/oga_loop_3_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "48345e4b0e579aa097be65cc45f324137e5ebb41",
+      "sha256": "015aee5cd2dec394b28ff0994360c780cfbe29c3cddfb16dba8df81b4a68eea2",
+      "bytes": 54454
+    },
+    {
+      "path": "dev-src/audio/oga_loop_4_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "fa9909ff69107b549145ef8d983839579fe9bd4e",
+      "sha256": "fadf4420104d9273e6cc0a1c4583d863937af382382866251fc2b8dc005f9369",
+      "bytes": 55760
+    },
+    {
+      "path": "dev-src/audio/oga_loop_5_0.wav",
+      "mode": "100644",
+      "git_blob_sha1": "60d961be63cf7b203e01b781cd29b24cbbedb81c",
+      "sha256": "e0c65476764931770e46308dec744a196d8ecf996f8c7675f125805d28609b34",
+      "bytes": 55648
+    },
+    {
+      "path": "dev-src/audio/road_interior.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "72f50a2248e3557c341d08ce00b9f4898589166d",
+      "sha256": "c7e47fd5c97888bb8ae95e79094c6ad37f49156fd8a9fa9bc1c9a8ad4fbcccbc",
+      "bytes": 2024304
+    },
+    {
+      "path": "dev-src/audio/scrape_grind.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "1cea80d19011c66c53ae6fb050ce5d0eb5b2b5c3",
+      "sha256": "bea62d6640f894e5f2f88c4fedd200efd01016bcd7653d670d854dbfe51f008b",
+      "bytes": 196608
+    },
+    {
+      "path": "dev-src/audio/tire_squeal.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "cd4637f9e675be78852d9fd8a2989c94a4614e9b",
+      "sha256": "fd5b6b02d228bf8225e379ec3f8ceb847a568df014d7cf2fc3583b8f3a6c3a40",
+      "bytes": 301056
+    },
+    {
+      "path": "dev-src/audio/ui_click.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "4132209a55d619ee848dda750c2281975c641a52",
+      "sha256": "43fef59aa2e8c25a30022f1ebd66004abdd2d7968e3326fbf53d6baa7ecb4712",
+      "bytes": 10896
+    },
+    {
+      "path": "dev-src/audio/village_square.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "e778931c7082098dec7d5c974ff4cc44d9e346a3",
+      "sha256": "c17b181ab930652a74799822b19c616949af2a6dcbaafc4d3f58e4fb4a9d5df8",
+      "bytes": 893952
+    },
+    {
+      "path": "dev-src/audio/wind_car.mp3",
+      "mode": "100644",
+      "git_blob_sha1": "9bda1dd082b3c85b81da5b9809286cc11d0633e8",
+      "sha256": "b98ea7b76187583fd5ebcb3322ed0531de770175209202ca038d37fd71edf734",
+      "bytes": 2692530
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "git_blob_sha1": "abe069aa42faa3f9f7806fe66e79d368fa82f925",
+      "sha256": "9aa8c3fcb03a7a612aa9460a8ca8992e6d3cf0c23e48066ad02bc90c93a59e94",
+      "bytes": 663
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "git_blob_sha1": "7dd8db5b59cd53ca56e86fde71e404e1b702516d",
+      "sha256": "200e3ff412d0284f38f414345368aabbaded90a689269b140104f2c5fb00091e",
+      "bytes": 2364
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "git_blob_sha1": "4a3826bba9eb89a251e9afea2edbb2f1df21e490",
+      "sha256": "1b2bcc80f8532d037cc02ff2f8c67b210bf7d5a3391488b09219b96b0beb15aa",
+      "bytes": 557
+    },
+    {
+      "path": "src/ai.js",
+      "mode": "100644",
+      "git_blob_sha1": "5256c0101b7128ec68f3ecb2230201e00ec98b8f",
+      "sha256": "15142520b671e3648d64777f96e64a6c92b9e8c786581d8944ed659b7316c1c8",
+      "bytes": 8385
+    },
+    {
+      "path": "src/audio.js",
+      "mode": "100644",
+      "git_blob_sha1": "7d849164ec4843c9f9158da96949ca1db7f93c7a",
+      "sha256": "1229fa5f7eb06f6c3159d0ab7d8e85d808217561ff2b0d4895bc53022fa07f38",
+      "bytes": 21055
+    },
+    {
+      "path": "src/camera.js",
+      "mode": "100644",
+      "git_blob_sha1": "9bae98fea3c0cbae236a23c12abac4f7ca9a42f6",
+      "sha256": "e629d2d74db67c337a7988defe2dfb09e0c9513af6050a0f8abe319467ea2fc0",
+      "bytes": 5599
+    },
+    {
+      "path": "src/car-model.js",
+      "mode": "100644",
+      "git_blob_sha1": "bf4f41b76bf76da5175a872f728920801a97bb96",
+      "sha256": "c2b9c5de51861ad18d0756b8c987e2cdb560ca234d84530341add497481d0545",
+      "bytes": 41869
+    },
+    {
+      "path": "src/carview.js",
+      "mode": "100644",
+      "git_blob_sha1": "b2736783b626c427ad3c102a30c0960d7b005d25",
+      "sha256": "352b04028bcbfde64da80997f5bccd60926e8fc436c423185c8eb03edc34f61d",
+      "bytes": 7920
+    },
+    {
+      "path": "src/flora.js",
+      "mode": "100644",
+      "git_blob_sha1": "8415038864e89d7a63a98ad24e48e072c6312d18",
+      "sha256": "d8b0c814c107546a266632f6e1978b4234433565306750126442e0a36a3e6681",
+      "bytes": 24343
+    },
+    {
+      "path": "src/fx.js",
+      "mode": "100644",
+      "git_blob_sha1": "75c0050696ba6284a229eb6de107e8eb644e0b97",
+      "sha256": "c2922cf3855f108164acdd0f80ae32cc8e82a9c57ed8cb2358d4056240b63a1b",
+      "bytes": 6097
+    },
+    {
+      "path": "src/game.js",
+      "mode": "100644",
+      "git_blob_sha1": "d43dc04616a1c43df40d79ebb1dbfc817126dd56",
+      "sha256": "ed5b98cde903a6b7f80ddb54b50a11f0c517db19396f0d0e0d452d2b1bdcd6a5",
+      "bytes": 13676
+    },
+    {
+      "path": "src/geo.js",
+      "mode": "100644",
+      "git_blob_sha1": "7d57d361020652f1411e115a914e4b4849b72328",
+      "sha256": "6a77ff0d10b027ff794562e7a75caec0b5cf1c2e6beaefa99b9312a61042dffb",
+      "bytes": 9095
+    },
+    {
+      "path": "src/handling-test.js",
+      "mode": "100644",
+      "git_blob_sha1": "d6a01f693fdd50c0ad79d2241ada2c023e9d52a2",
+      "sha256": "c97dc37c37b1652bfcfb21043d7dee842b2c8af694ea7cae62a3fbb13c3abc0d",
+      "bytes": 4370
+    },
+    {
+      "path": "src/heightfield.js",
+      "mode": "100644",
+      "git_blob_sha1": "311cf7cc164f68b94145677e654c461e845f7201",
+      "sha256": "a0226d3c5d2bbfdf50b108850c9f504b58ea4dea5fb30048c6a53a4098c41ba0",
+      "bytes": 9936
+    },
+    {
+      "path": "src/hud.js",
+      "mode": "100644",
+      "git_blob_sha1": "8dc9a6aeb09f24fcfce66a27763af2a26a74140f",
+      "sha256": "0bdf9c8113fa5e68d310c9366371fc930aadbf86c5597560fa5432d97012a1a6",
+      "bytes": 7275
+    },
+    {
+      "path": "src/input.js",
+      "mode": "100644",
+      "git_blob_sha1": "3dc8fbbb84da0f200142a030a0b582dab6faca99",
+      "sha256": "af94eaa535ecf14928bbc4036bed3def19bb838ac99fdc2f3890951b9bf621a7",
+      "bytes": 2800
+    },
+    {
+      "path": "src/main.js",
+      "mode": "100644",
+      "git_blob_sha1": "879eee11f4e6fc0f3f0bb8bbe6c3477519413cf7",
+      "sha256": "11aecb6ff1825dd6fd0bad3b6677b9632f6d8e33285500167102447a6ee37bc8",
+      "bytes": 4328
+    },
+    {
+      "path": "src/materials.js",
+      "mode": "100644",
+      "git_blob_sha1": "bfb33ed9661a57a5f6c0a0b98f2149b8aff4a1f5",
+      "sha256": "f28d7ca014072ba12b55b9e8ad9fb919e2dcffa3a8e6b7b82577f2f0a64ea79e",
+      "bytes": 6072
+    },
+    {
+      "path": "src/props.js",
+      "mode": "100644",
+      "git_blob_sha1": "b37a575370632d5c9df811b6cb66b084e029b3a4",
+      "sha256": "f3b9e247c32e27062b39e073118235513bfc44f130c06a1dd57ed4c040db3d86",
+      "bytes": 31744
+    },
+    {
+      "path": "src/race.js",
+      "mode": "100644",
+      "git_blob_sha1": "f93c76db42a89e82a89886c345a43ec1fbec3237",
+      "sha256": "85983e3b51c89d68ed23f553dd5a4aa22b1444501524e0b0fb32643cd4188d33",
+      "bytes": 7639
+    },
+    {
+      "path": "src/render.js",
+      "mode": "100644",
+      "git_blob_sha1": "50cec364c19fdab077ac4e549031255f7221d98d",
+      "sha256": "c93766f4289047f418327d01ac045c70c623a0fb955c652d7f83c9d9b6bacf7c",
+      "bytes": 13883
+    },
+    {
+      "path": "src/road.js",
+      "mode": "100644",
+      "git_blob_sha1": "95ded8183c3c249c8d848a4d0e82a7506429d77f",
+      "sha256": "b11d008103c06d60b57da113607bcbda04f1ae7a14cdef5ebd9089fa5cde7856",
+      "bytes": 21165
+    },
+    {
+      "path": "src/scatter.js",
+      "mode": "100644",
+      "git_blob_sha1": "44d719c9db23cc874d81eafdf48b635d38cd7a35",
+      "sha256": "85cac3e167e9b0ece6f21f6d94d2c5c15d07d3b07d1a1e528deb240e15addbb9",
+      "bytes": 6486
+    },
+    {
+      "path": "src/stats.js",
+      "mode": "100644",
+      "git_blob_sha1": "97245f16bdf0d3e041f2389070322370351d4691",
+      "sha256": "1eb81e3eab3a3b36d5a7cd14f6bd0b45c35d0142af0a7744c35d850e45f51eba",
+      "bytes": 8087
+    },
+    {
+      "path": "src/terrain.js",
+      "mode": "100644",
+      "git_blob_sha1": "7de488f3544c5ceb37db045b68c833370e409500",
+      "sha256": "85b374a146e798a690129669c5a3d820436b05f72a6b0e33ae92882f2faeb421",
+      "bytes": 8714
+    },
+    {
+      "path": "src/testhooks.js",
+      "mode": "100644",
+      "git_blob_sha1": "34d60b6f1261a356ce538076f3f7213ee8a50c6c",
+      "sha256": "3817570771c56012a21fab77422b83b9bebea424493e553e995033293caacf4c",
+      "bytes": 3794
+    },
+    {
+      "path": "src/track.js",
+      "mode": "100644",
+      "git_blob_sha1": "7717df23314836b70b515c32d75c34021fbf0881",
+      "sha256": "f20b7c0d161629114841a1377bbc86a29112ff37f8ed55b6e434a4dbc81f512a",
+      "bytes": 11635
+    },
+    {
+      "path": "src/ui.js",
+      "mode": "100644",
+      "git_blob_sha1": "3d85312b9f3b0ec58a0cac81a87329d65d1ad22d",
+      "sha256": "4f261e0eaf224e294e796a20abb038878390d95df3487e60f581820ecdcbddc8",
+      "bytes": 8898
+    },
+    {
+      "path": "src/util.js",
+      "mode": "100644",
+      "git_blob_sha1": "825df4e02f0d92a1244435963a772eed5c822ce6",
+      "sha256": "774d41a27a000e2a5ed11428070f28b24c20c95f07104f9aee62b00de8196ee5",
+      "bytes": 2261
+    },
+    {
+      "path": "src/validate.js",
+      "mode": "100644",
+      "git_blob_sha1": "ca7f6cef26615fe0d11193d157fc94086f3e02b0",
+      "sha256": "0983ec3bcae1b12d6782e29ebf46f158a562d4660f15b52ef4523e7bf785d5d3",
+      "bytes": 4748
+    },
+    {
+      "path": "src/vehicle.js",
+      "mode": "100644",
+      "git_blob_sha1": "d32378ba89891cc094f1d8b8bc6b0c8d0c84b4b7",
+      "sha256": "3d98beca9f15debac84a74f6d0f4a1584e23eb59b8c43f5d6b38fc95c4f5ac6a",
+      "bytes": 22649
+    },
+    {
+      "path": "src/village.js",
+      "mode": "100644",
+      "git_blob_sha1": "b0bd8e185d0c3086d2eec1d09c4f5ac5d6b2cc42",
+      "sha256": "1981bf8a146d8cf1462aea9fe2dcc3fee38ee29dce5dc276796cbbe8a1d4a4d4",
+      "bytes": 36326
+    },
+    {
+      "path": "src/world.js",
+      "mode": "100644",
+      "git_blob_sha1": "9dad03bcbab5567a8aad05351b96011ff55e0ae1",
+      "sha256": "d7af1804fdbfaca3e38ac90a6324936ca2e38383052be87a698c3285f45d73f2",
+      "bytes": 2321
+    },
+    {
+      "path": "tools/audio-analyze.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "7598c32b46e606cd39204469465af22d3ddd3a51",
+      "sha256": "37f05dc09bf6c802e34a225b59f421095a227a0cd8f5711ddec58dd75af2c720",
+      "bytes": 1938
+    },
+    {
+      "path": "tools/audio-pitch.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "5e39456b96f6039153102cd8068fa6e43f558dfa",
+      "sha256": "c1d0f17563db96fc5d8274b650b74a7056a94db5e9936ef7bb8103da1527a6c7",
+      "bytes": 1732
+    },
+    {
+      "path": "tools/audio-prep.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "e781f9f258d93da82a7c54dd9bdc515475681ecc",
+      "sha256": "4ca36027e1e7aa1431f855f2559a1f29d0612e4882c18921a13a5d6d6f2b86aa",
+      "bytes": 7177
+    },
+    {
+      "path": "tools/audio-spec.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "5d7f401723c14e12ceb52e7037e1d63983d04729",
+      "sha256": "f820d3e5ccad97ff1b1fc3aef03df8a7f4c612ea678d8de9c3f727fbe1b248cd",
+      "bytes": 1642
+    },
+    {
+      "path": "tools/blank.html",
+      "mode": "100644",
+      "git_blob_sha1": "18ecdcb795c33d6ab7bbb43f647947defca5634d",
+      "sha256": "b0693dc92f76e08bf1485b3dd9b514a2e31dfd6f39422a6b60edb722671dc98f",
+      "bytes": 14
+    },
+    {
+      "path": "tools/fetch-assets.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "e3c391e9db56855c60af6a36c0d2722a7db9774b",
+      "sha256": "548de204a9b4f15439b328158b6c436abae7e7feb306c6c0419bdadcbf84575a",
+      "bytes": 3472
+    },
+    {
+      "path": "tools/frameprobe.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "a549edc9bdfccba4eb77ff277dff376dbf462623",
+      "sha256": "f6a763d6fd35e00fa67bd189b22db3126a025be525791113431078530982a9f8",
+      "bytes": 3286
+    },
+    {
+      "path": "tools/gpucheck.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "4ec09bb49b2a39fb3559b549d0e24a414748c87c",
+      "sha256": "3afed2de9a807ace42f64fabfab83717197efc6f6844ab28a2b0db53f56c2af5",
+      "bytes": 931
+    },
+    {
+      "path": "tools/handling.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "83622d04a12554c8c42ed7317d3e001682fcbee0",
+      "sha256": "c009d63d35b2d82fa6da429ffe6d2f4176164275328a7757d8a1abd8b8880532",
+      "bytes": 125
+    },
+    {
+      "path": "tools/meshcount.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "b15d717908361d7f7ea0f0a61c0962e7f84e1423",
+      "sha256": "bfb94671fcece7ab4adc5c491f94d963f464358bc2c337fe40d391cf378dde05",
+      "bytes": 2120
+    },
+    {
+      "path": "tools/mktrack.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "20d085ed0f6057bc58e1fa2a85bc39ae7444d20c",
+      "sha256": "f11ff6bce8ac75eb737085503dbb7095760bfd389704f683e0def3b95481b102",
+      "bytes": 2837
+    },
+    {
+      "path": "tools/racetest.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "a4daac5780b9c43e6236e74007f2ddfb6c9d6260",
+      "sha256": "b08deee8c90d8abf8bbbb99a1f888054e85d6ef9dffc2405b1de8408f5b84f76",
+      "bytes": 2532
+    },
+    {
+      "path": "tools/serve.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "9c3a79177073d49d3b28009cc5388411f44f59f1",
+      "sha256": "c93fcfa7ef9a0d73f7f1adb50aca053c16cfe761e2e2e0a7f75b69bda09d9180",
+      "bytes": 1681
+    },
+    {
+      "path": "tools/sheet.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "736e870888f410c819e793376efab852401b1a2c",
+      "sha256": "24e8cb1f77797c9d581ae4bda4b7266ce52fecdf3db0c48b75f79c5a9bcc2214",
+      "bytes": 1333
+    },
+    {
+      "path": "tools/shot.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "b965a9f0840cf56756fa2a8490d743eddbba6a19",
+      "sha256": "469719e814c376f2cde01f44256bed29937fc81941e206c09ef1f8c629f8e243",
+      "bytes": 1686
+    },
+    {
+      "path": "tools/sim.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "fbaff25b985a43317cd1181a488f70e5446e0627",
+      "sha256": "8f2eb0ec91374cca8d9efe9d900ba02602077f1597c7a2a1bb8fbf95a8100ab1",
+      "bytes": 1765
+    },
+    {
+      "path": "tools/sim2.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "4cfb71eb36970835a3283381c9313bb5a8a0e2e3",
+      "sha256": "34242721d8fbbb65ac1a142d444e0491277022353fecf59c2ef18dceca4b0e0a",
+      "bytes": 988
+    },
+    {
+      "path": "tools/simdbg.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "a6e44f4d4dc695b36d4d4246cd4d58e5cda16093",
+      "sha256": "466c1b25782d371dc821bd627584ec23d1812dd2958c5a6bc99ae3907268a99b",
+      "bytes": 1071
+    },
+    {
+      "path": "tools/sweep.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "4f72729cdfe995a5b4849f25f2f350c89356fc73",
+      "sha256": "8a9d46e89f85732c6d317d6bd57f344d09f0ddfc8216b35e2d8ab0c0e6f2ce09",
+      "bytes": 1226
+    },
+    {
+      "path": "tools/tinfo.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "afb402dca3f0c5eb373b7ceddf8ccfedac961016",
+      "sha256": "47c41307c845d33281668f9b53201ba22277b8caca6d2d1b97366c0a2649d093",
+      "bytes": 617
+    },
+    {
+      "path": "tools/trackcheck.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "628dcf6b0a4c06a1d38b830b70c96bedc05cbfd6",
+      "sha256": "4446689f3e8bf619dc9b257f62b99fb5ac87a74fa3a39943caf9f11b71650638",
+      "bytes": 938
+    },
+    {
+      "path": "tools/vendor.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "55b05a0af0e2b7ab751fab6c120206865c3aee7a",
+      "sha256": "55744c0addd6155541eaa0e489ccd453255139d88a5064bd01e83fbe57fd09e6",
+      "bytes": 1197
+    },
+    {
+      "path": "tools/verify.mjs",
+      "mode": "100644",
+      "git_blob_sha1": "5bfae349458ff238d7e7b439795dfc921511c18c",
+      "sha256": "329283eb42f2aeb54b625a97e924650c7d0e1fac7f5399bf6f769b48d78d5f3a",
+      "bytes": 45456
+    },
+    {
+      "path": "track.json",
+      "mode": "100644",
+      "git_blob_sha1": "72241e0989d40e26b2ab8f0f3958a5a3a6f053fa",
+      "sha256": "04ec09adb76500fc01f4f0fdfb9e1a988f99978cb05f2ec57a7e4c867db31df6",
+      "bytes": 5482
+    },
+    {
+      "path": "vendor/n8ao/LICENSE",
+      "mode": "100644",
+      "git_blob_sha1": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+      "sha256": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03",
+      "bytes": 7047
+    },
+    {
+      "path": "vendor/n8ao/N8AO.js",
+      "mode": "100644",
+      "git_blob_sha1": "97b01de0935822efc14468b7782613b055903bab",
+      "sha256": "5f3777c6799f37885c203deebf7b95666c94f6cbd0511dd58a42a91562562a6c",
+      "bytes": 202683
+    },
+    {
+      "path": "vendor/postprocessing/LICENSE.md",
+      "mode": "100644",
+      "git_blob_sha1": "0dbaabc8f47bb16b8fd827d2fb9cc953bd26c54d",
+      "sha256": "b7650918449bd5fb011ce30ce0e5bcda27aa9639db1fb3aef8c67c32945237f2",
+      "bytes": 858
+    },
+    {
+      "path": "vendor/postprocessing/index.js",
+      "mode": "100644",
+      "git_blob_sha1": "cee510feb723868e419e56e412f6af7043b3f9da",
+      "sha256": "2f9eb56edeae8da295c776d5e7884e0cabac60a8c47453042453ab95442b3687",
+      "bytes": 634678
+    },
+    {
+      "path": "vendor/three/LICENSE",
+      "mode": "100644",
+      "git_blob_sha1": "d33709fbf00f10b928bae20baf72a5c6da92d03a",
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "bytes": 1081
+    },
+    {
+      "path": "vendor/three/build/three.core.js",
+      "mode": "100644",
+      "git_blob_sha1": "44e9479ab1655ef1fe1b34e3cdb4f45f6e2e7b0c",
+      "sha256": "ad0eb850a183c828dfb01f45b63920fca0e1b56a0fe9c4f7f6532019f9c48987",
+      "bytes": 752926
+    },
+    {
+      "path": "vendor/three/build/three.module.js",
+      "mode": "100644",
+      "git_blob_sha1": "7b7a499ba79e26fa7cb4beaab60f71a4b250be99",
+      "sha256": "c4c0f7bb4cd7c18b1bb04f1c606bbcc58da6430eb7b09b3eb5f2877b87dc115a",
+      "bytes": 573935
+    },
+    {
+      "path": "vendor/three/examples/jsm/csm/CSM.js",
+      "mode": "100644",
+      "git_blob_sha1": "50e2cf026b74c79ef18c07e7badefac1a67fc45b",
+      "sha256": "00fee31a76add3eaae58dd4dcfd8250238aa5159fcaceac84928eb1ee6cee1b5",
+      "bytes": 9303
+    },
+    {
+      "path": "vendor/three/examples/jsm/csm/CSMFrustum.js",
+      "mode": "100644",
+      "git_blob_sha1": "cd5268d0cdd9355a13cb6c298fc9b577b1fd93ce",
+      "sha256": "480f52c5e8fd6770ee70a73dfb9452b581209e0fd3355278bf2ac6c76edb156a",
+      "bytes": 2824
+    },
+    {
+      "path": "vendor/three/examples/jsm/csm/CSMShader.js",
+      "mode": "100644",
+      "git_blob_sha1": "ea9194403d1663187f0ad16c48b7bca9e19522e1",
+      "sha256": "56fcdf2ae6e33368da2fef9e4c3a5c14a83c1b2f5e6973216fab52e0d1a4f755",
+      "bytes": 10726
+    },
+    {
+      "path": "vendor/three/examples/jsm/loaders/RGBELoader.js",
+      "mode": "100644",
+      "git_blob_sha1": "f2ac6e15f25aeccf9ed07a9b3ffd6f115745e912",
+      "sha256": "f0e87d0008d9484d31358b32befd1bf80e4301f77573cc9a7cf7d871cc3f64b4",
+      "bytes": 11377
+    },
+    {
+      "path": "vendor/three/examples/jsm/postprocessing/Pass.js",
+      "mode": "100644",
+      "git_blob_sha1": "a81582d13de21a6b13216959396daf0d6f8dc294",
+      "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92",
+      "bytes": 1706
+    },
+    {
+      "path": "vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "mode": "100644",
+      "git_blob_sha1": "cc3e4ef8ea6f15c52e7cf132b7292632f6dcad10",
+      "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6",
+      "bytes": 31768
+    },
+    {
+      "path": "verification/GATES.md",
+      "mode": "100644",
+      "git_blob_sha1": "3f61f54b72fb78a96b8ec6d858d4c571886d2617",
+      "sha256": "3bccfa2430d2192ab5c35962a99b149137d95c4ee6f225d6b4879d69a082ba55",
+      "bytes": 7335
+    },
+    {
+      "path": "verification/REPORT.md",
+      "mode": "100644",
+      "git_blob_sha1": "229604966c8a18ede25e5f4b0f37bd92f85c9bc3",
+      "sha256": "843e537cfdfebdfc91c7087115f726475c8d0015f597e357d79dc6d881016210",
+      "bytes": 15555
+    },
+    {
+      "path": "verification/audio-volta.wav",
+      "mode": "100644",
+      "git_blob_sha1": "ad52e559a06ecf9a9af72f15609ed665e891510b",
+      "sha256": "950dff546a6558ba88d21bcd9333c7689841cacabd654a1efb319a9d3696422d",
+      "bytes": 22396972
+    },
+    {
+      "path": "verification/compare/s1.png",
+      "mode": "100644",
+      "git_blob_sha1": "d895ab1f4754353935f589c62161152286f88460",
+      "sha256": "42e5942f8bd2ae8c62a016528e4e50cf916466ede7ac5f04adda90de5fc8f4e6",
+      "bytes": 2312751
+    },
+    {
+      "path": "verification/compare/s2.png",
+      "mode": "100644",
+      "git_blob_sha1": "6e296d42fa9a55e59ee5a5d8643a2a814e15f2ab",
+      "sha256": "fd31231abc5e9b458101c82537a43b8fdfb9c70f1b291b4b93a47d496ff5cc9c",
+      "bytes": 1423273
+    },
+    {
+      "path": "verification/compare/s3.png",
+      "mode": "100644",
+      "git_blob_sha1": "bdce2e46bd2f8622838ec821e8b47b28dd5ee97e",
+      "sha256": "7d87e55ec00846b4b53a8d9a0293fe21aa2bf4bd222fd79082ed771c68d1f8df",
+      "bytes": 2440555
+    },
+    {
+      "path": "verification/compare/s4.png",
+      "mode": "100644",
+      "git_blob_sha1": "b1ef31ca75a4003aa0fe7d1f26b0124706580d1b",
+      "sha256": "9b67ac47863e2e8bc25ccee2e1c5eb8b5d61ef05d1760db5ebd27a9d693725fd",
+      "bytes": 1575095
+    },
+    {
+      "path": "verification/compare/s5.png",
+      "mode": "100644",
+      "git_blob_sha1": "1b7377c2731cd32ac9e2810d39abe3c9b32b45be",
+      "sha256": "fedd5f0bec7bf86224f9eafb889fce98f0128ea72bb8f542cf57a4f4c17835ec",
+      "bytes": 3352112
+    },
+    {
+      "path": "verification/compare/s6.png",
+      "mode": "100644",
+      "git_blob_sha1": "4571368258f897f0c56a016b134b750968e07770",
+      "sha256": "2029cb4ddfca5f96df039ead95810aa17b5f037053c5b67b2691d585416895bf",
+      "bytes": 2568546
+    },
+    {
+      "path": "verification/compare/s7.png",
+      "mode": "100644",
+      "git_blob_sha1": "99c6320d802bb124463ab950b9f70696b4771396",
+      "sha256": "ae250a412fa803773ddd01a00734bf58be5d86071ad7c7cb8369386a59971059",
+      "bytes": 1683722
+    },
+    {
+      "path": "verification/compare/s8.png",
+      "mode": "100644",
+      "git_blob_sha1": "0359437a5813f42ad1a72bf9d9a8311373d1b92f",
+      "sha256": "c16d631ece429b6808af75873ab87a45e4afae171487d516e6a4ab2282cbea25",
+      "bytes": 2368716
+    },
+    {
+      "path": "verification/logs/lap-capture.log",
+      "mode": "100644",
+      "git_blob_sha1": "afa26f2108dbb92f20f9f577f081c94f8a477b05",
+      "sha256": "57f21eb64a2294afc4ac648df6c9c1a70976ba8337ab7e8aee73066226865409",
+      "bytes": 3180
+    },
+    {
+      "path": "verification/logs/perf-fps.log",
+      "mode": "100644",
+      "git_blob_sha1": "c6d1d8a6b1a86e67cb1b28c0f55262efe1d18a1c",
+      "sha256": "4fec1a263f2d2aed7c41dd05e195f313374de54f2ee97defe765238901816b44",
+      "bytes": 2407
+    },
+    {
+      "path": "verification/logs/runner.log",
+      "mode": "100644",
+      "git_blob_sha1": "5db3e840a009b14c570544caec1c77b9aee5379d",
+      "sha256": "67917c3737aecf2651ea4c4ad44fb23784cac6f7d1a434a1ea359f0cb5eb1501",
+      "bytes": 231
+    },
+    {
+      "path": "verification/logs/screenshots.log",
+      "mode": "100644",
+      "git_blob_sha1": "1581738b2ae9a15daa755ecca98469e4e2566e46",
+      "sha256": "00bca32675a248419ede7850600584726ca7a5ab21863b7dbf565cccc8801e7c",
+      "bytes": 1512
+    },
+    {
+      "path": "verification/logs/t1-race-journey.log",
+      "mode": "100644",
+      "git_blob_sha1": "d4acc511ce3161aba6ca0c72ce1ee2c07ba7e15e",
+      "sha256": "55e46c9df143b65aea6f5ba8506a8e15f634839f6a5eb8d14376736ea684b1b4",
+      "bytes": 1088
+    },
+    {
+      "path": "verification/logs/t2-six-laps-night.log",
+      "mode": "100644",
+      "git_blob_sha1": "db17f78cf18fc05802f56cd3498fe23a03d2e66b",
+      "sha256": "a1d5c71ae354107fbf0e118cd1c9262c01e836478a5c01e26dcd292c2e22dcb5",
+      "bytes": 420
+    },
+    {
+      "path": "verification/logs/t3-state-memory.log",
+      "mode": "100644",
+      "git_blob_sha1": "8e1c053acd63a676d040d874cbcd372bfcca494d",
+      "sha256": "48846152fc891c8ec4e6a32f2cfb4c06d3cd6589ddf4dacec816ced17a4e712f",
+      "bytes": 2222
+    },
+    {
+      "path": "verification/logs/t4-steering-controls.log",
+      "mode": "100644",
+      "git_blob_sha1": "81f999d6fd80391da2c339a43cbc3d711b1af7f1",
+      "sha256": "89f4065e9674d4d8c46a2e24ac268dd935644cb7b2794c603180c9dbf2e7461a",
+      "bytes": 1851
+    },
+    {
+      "path": "verification/logs/t5-anti-cut.log",
+      "mode": "100644",
+      "git_blob_sha1": "340132208fb70e059d61785cbf7eacb77e1ad968",
+      "sha256": "752dd3c79a54526b5e8cb48ca5a665479bce1440d6abad649eb4899678451271",
+      "bytes": 301
+    },
+    {
+      "path": "verification/logs/t6-ai-competence.log",
+      "mode": "100644",
+      "git_blob_sha1": "a0d30096019d4ccf06fed589831ccdd8f4817dc3",
+      "sha256": "dae3aae5dd034a287fb9cf80addd46c8950768bb64fa013f153183430e0d6054",
+      "bytes": 1237
+    },
+    {
+      "path": "verification/logs/t7-world-physics.log",
+      "mode": "100644",
+      "git_blob_sha1": "987bbcf4671fb76dcbedac83e584f96f9f5d8bfc",
+      "sha256": "9b235be94b196f6ebc57c2fdfbe71736e89566dd8847ae206387d833548e9807",
+      "bytes": 1414
+    },
+    {
+      "path": "verification/logs/t8-scene-audit.log",
+      "mode": "100644",
+      "git_blob_sha1": "60f2d1498ac39d73a6640a19662eab8574159e92",
+      "sha256": "d6e5afffeb353158438692b6616d3fadc82da92dfb22bec0afb6222e73dd431e",
+      "bytes": 1404
+    },
+    {
+      "path": "verification/logs/t9-sweep.log",
+      "mode": "100644",
+      "git_blob_sha1": "8572536de74e00f0c76d31dc54efec42e1fccdc5",
+      "sha256": "2f8206af316aacdf55619c65986e335840e369fa52af0dd6a73c28e94c900c4c",
+      "bytes": 124
+    },
+    {
+      "path": "verification/results.json",
+      "mode": "100644",
+      "git_blob_sha1": "8a4d6b1eda5f9cbececaee582aa224d808e5e007",
+      "sha256": "f7f248fda68a90252fca3660f7773e2bcd0255b64b4e4b365c0a183c045ec55d",
+      "bytes": 35450
+    },
+    {
+      "path": "verification/s1-reta-orla.png",
+      "mode": "100644",
+      "git_blob_sha1": "aab932f6bfe7e473d25f5642a97d9b26124c15fd",
+      "sha256": "c16f64d6322532ff4099fd3a8940b1e0650a555bbd23c7f3c70015aca794e219",
+      "bytes": 2198863
+    },
+    {
+      "path": "verification/s10-baixa-vila.png",
+      "mode": "100644",
+      "git_blob_sha1": "f17cccc98ed1703f13dfd6b1507b91f42ec8bfe6",
+      "sha256": "ae2081fad3e9fc63240b4254d7c4c645ae5af02f1617b01d50cd393db57a2127",
+      "bytes": 2350737
+    },
+    {
+      "path": "verification/s11-escala.png",
+      "mode": "100644",
+      "git_blob_sha1": "cac770235b8a492a3c31de53285cf1b5bf47d426",
+      "sha256": "d384ce63c53032285bf547fd1ff26157b3638ebf37acb7cbfc5252dd655f2837",
+      "bytes": 3102463
+    },
+    {
+      "path": "verification/s12-mapa.png",
+      "mode": "100644",
+      "git_blob_sha1": "33799f63008bbce013a418b3989ea91e378d456b",
+      "sha256": "dfdf981817974a688aba1a13177fe05cfefdedd5dffbf1972983c6e5ccf83f06",
+      "bytes": 2701925
+    },
+    {
+      "path": "verification/s13-night-coast.png",
+      "mode": "100644",
+      "git_blob_sha1": "c9cb3725457402c8479ae4262b41385f94d42ba1",
+      "sha256": "2c9c4adc53e8db36138d4850a4f0a6b3608e8743b525d7343243615d8b7b9509",
+      "bytes": 1992316
+    },
+    {
+      "path": "verification/s14-night-village.png",
+      "mode": "100644",
+      "git_blob_sha1": "2fd152038041b3c9c8d8f0d03baa2d9936d1f39e",
+      "sha256": "9499ac73f48779a634d4801b734a2c941e58679f4d48db5de558e2a988b28aaf",
+      "bytes": 2191489
+    },
+    {
+      "path": "verification/s15-cockpit.png",
+      "mode": "100644",
+      "git_blob_sha1": "7164b786f2470446f08d52f453c129a1b294be5d",
+      "sha256": "93da5aacbb87dd0a97ef315db0e3d9deb92a23bf61628792a168f79cff07020a",
+      "bytes": 1709132
+    },
+    {
+      "path": "verification/s2-grid-3-4.png",
+      "mode": "100644",
+      "git_blob_sha1": "2a6d719b52ea7d3a214d1abd840c5b5e1b781a50",
+      "sha256": "c353ff5fb314736a52b0b9561d51d9bf8cb49a3ee7bddbdeadad47716178357d",
+      "bytes": 2073512
+    },
+    {
+      "path": "verification/s3-praia-espuma.png",
+      "mode": "100644",
+      "git_blob_sha1": "e50e0a21242ec252c93c756a875d593ca1f0509d",
+      "sha256": "26393d506f826892cc9e93758b23326591f789ac62dd115e5c25cd85ac93d21e",
+      "bytes": 2238284
+    },
+    {
+      "path": "verification/s4-falesia-mirante.png",
+      "mode": "100644",
+      "git_blob_sha1": "404b7cf544fc835d4c88253f9ff90308cbe44331",
+      "sha256": "d6f469daa3cde423cc8d1786d0ee57b15d1e344e09abf485101426ffe1284905",
+      "bytes": 2486368
+    },
+    {
+      "path": "verification/s5-vila-rua.png",
+      "mode": "100644",
+      "git_blob_sha1": "8bb6f059d0b07adb20b611a479067f67f5a272c0",
+      "sha256": "67a730668b6f083f94783ec9974e87bf992e9f80e5b271e5e34a0cd4844fabd8",
+      "bytes": 2926962
+    },
+    {
+      "path": "verification/s6-bosque-luz.png",
+      "mode": "100644",
+      "git_blob_sha1": "f8d3c056d7d02ceeb76c349c04a2ab892b7cf916",
+      "sha256": "1400298ca957620b6a6629d133f589edae9a9d5db506f8381d78aab5f9356f2d",
+      "bytes": 3013859
+    },
+    {
+      "path": "verification/s7-ponte-ou-tunel.png",
+      "mode": "100644",
+      "git_blob_sha1": "092ada598dcee2324c0efe9d126d6734a3832e09",
+      "sha256": "a0efb7bc4084f5f76f0932f32db1ab77c889a9f8d7464a7fcdbdafda80f9cb57",
+      "bytes": 3022861
+    },
+    {
+      "path": "verification/s8-disputa.png",
+      "mode": "100644",
+      "git_blob_sha1": "d61fcedbb5dac2fef87d71a11819c067bff95994",
+      "sha256": "617b3075ef246feeaac6fbe75e15b08e57600e279a332b1a5969d5ead691f38b",
+      "bytes": 2303683
+    },
+    {
+      "path": "verification/s9-close-pista.png",
+      "mode": "100644",
+      "git_blob_sha1": "6ec2a5cfd7a2212f217eab020326775defa50649",
+      "sha256": "e85564c8ca382d1f3acb76bf5057b5172adb363e617dfb3c2198e4d95a4e94c6",
+      "bytes": 2938911
+    },
+    {
+      "path": "verification/scene-stats.json",
+      "mode": "100644",
+      "git_blob_sha1": "7a03f39f8f5013464fd44b513881f76d48945431",
+      "sha256": "0096092f5e5a0cd2e88983454820d4a66ff379e95fb60487c7820f11511c910a",
+      "bytes": 89466
+    },
+    {
+      "path": "verification/sweep-sheet-low.png",
+      "mode": "100644",
+      "git_blob_sha1": "17464e320c99ac800570631df1752f43be229ecd",
+      "sha256": "fb3ccf10a0fcd68f58999a922663b2c96ee5df7ce543a56fd73b2e6152b4256d",
+      "bytes": 1384070
+    },
+    {
+      "path": "verification/sweep-sheet.png",
+      "mode": "100644",
+      "git_blob_sha1": "485e3488acde91fa611b41c9724b9e5cd9760d7f",
+      "sha256": "7f615e6b795c7e9820b6edd444d764afe74ad4ae609ab14688c2fd4239901022",
+      "bytes": 1482904
+    },
+    {
+      "path": "verification/sweep/high-0000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "99fbe0c6f9c33d042fa568f4996eff3e46d36c10",
+      "sha256": "82502fa5af1a8d8ce563eb645e51078d7e432a2e403a8fff59a4a06158ddd70c",
+      "bytes": 35459
+    },
+    {
+      "path": "verification/sweep/high-0025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9ba8bc57497db9552b0b442f52bde6a8682e50c7",
+      "sha256": "0fcac4e640c7dd8389b86045bdc7d537704246b97cb6d6b02221851faef16cc3",
+      "bytes": 33115
+    },
+    {
+      "path": "verification/sweep/high-0050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "df46bde4f25bd07c76a471cd0914e6ae381326f9",
+      "sha256": "397fd238b45698b8d82dcf7bd746516040801f27dd0cf4a778991eab457a8cda",
+      "bytes": 32248
+    },
+    {
+      "path": "verification/sweep/high-0075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "37093f79a7d49c4d19dd4c087c13bbb2261dda16",
+      "sha256": "bfacd08b6c923410c10072b6eb3dcec535054a6337cd975c82ac6b9cb15c24be",
+      "bytes": 33941
+    },
+    {
+      "path": "verification/sweep/high-0100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f92698a2eb87159a75f47c333ed0cf1da4b03beb",
+      "sha256": "e79160a1a41f1b8b993749233062b9ed984510091a5e3a2eaf4ccf40ae85b96e",
+      "bytes": 32377
+    },
+    {
+      "path": "verification/sweep/high-0125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4fc90019186cb11fc3580f5014731dd4884cad7a",
+      "sha256": "625a448f28fda3c35ed981bfaaa11ab1c5a712cdd6fd246d03e10577829d1b11",
+      "bytes": 34985
+    },
+    {
+      "path": "verification/sweep/high-0150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a9563bfc127b381e47b2a6c18dbd8786b9df5920",
+      "sha256": "f5d713e2e6038e0a55c01e9bce42fccfc7803bfa081b65d948bb8ffd05b2c6f1",
+      "bytes": 41594
+    },
+    {
+      "path": "verification/sweep/high-0175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cd592eb7a669c4621c4d6f76ac97857a311baa71",
+      "sha256": "b0596f24588fec55bd2181e930c353b9951c237a876af028989e3d2949cb239d",
+      "bytes": 34327
+    },
+    {
+      "path": "verification/sweep/high-0200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3d0fe18d2425f88061562d372796464570dcd3e0",
+      "sha256": "7c2cd9b51a71b206bd71db463d682a5e248c58717010e6b729b80be0b3615d08",
+      "bytes": 31182
+    },
+    {
+      "path": "verification/sweep/high-0225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fa98af904820cae38cef5e680d0136c05c3ae322",
+      "sha256": "7028999d42d0eeb8c14db70fdcd33637865738deeaa20dcb96aa59d46694a6de",
+      "bytes": 32533
+    },
+    {
+      "path": "verification/sweep/high-0250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1d714b2d7e624068d9fb566d8b54354a4f17045b",
+      "sha256": "88e07bd197f55cc1af38b10e35c36e716e035acd107484a2d4786f2734b4153c",
+      "bytes": 30711
+    },
+    {
+      "path": "verification/sweep/high-0275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f184bf0c43cc0342c346adb505c4e6c560f0bc30",
+      "sha256": "5558b8cea2a9d868f7f2eb678ec6f897297b86827e52b3be02b2a88043d74529",
+      "bytes": 31939
+    },
+    {
+      "path": "verification/sweep/high-0300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "46e1638d5bf5567cb5a478883e0f348217ff8ea3",
+      "sha256": "6881a268e07c7c8da38fff78e0c8b7e11b2c55fbc303ceaabf7301840ff1aad6",
+      "bytes": 30252
+    },
+    {
+      "path": "verification/sweep/high-0325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "596c69e02e31ebf5bae283bfd6ead2a42efe361b",
+      "sha256": "8fdbea97e5e239c859a2cef70674fa80df987034e9e32b9f4447f3c2abdb48ef",
+      "bytes": 31510
+    },
+    {
+      "path": "verification/sweep/high-0350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f0255fff5a9a2d83d50d6bf0e0bd2c2eef7af4cb",
+      "sha256": "e71afd1bf8d79470c6f38bd46af56b8b759cb71406a745b7bcf41a607376c9bd",
+      "bytes": 31490
+    },
+    {
+      "path": "verification/sweep/high-0375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6d29024e9f33d37c25b9e551a79994c45aba5627",
+      "sha256": "0f9cda27f5872a02e8fece3d9e7ce56953b9b8df66d1e63555736a1abb4053fa",
+      "bytes": 32028
+    },
+    {
+      "path": "verification/sweep/high-0400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "05d89cde9a711709a5009daa45c5194ebe9bd59d",
+      "sha256": "4d9ef633dbeee6be02884a83caf05338e6440164855e61837675cf5f4301de6a",
+      "bytes": 31977
+    },
+    {
+      "path": "verification/sweep/high-0425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e5abd926941e8cdd183d4f45255235f2b18e5945",
+      "sha256": "0d49962cc1c1b0458f019dbbf11998a98764a802c9f6d3b6fab60870cca0ea4a",
+      "bytes": 30080
+    },
+    {
+      "path": "verification/sweep/high-0450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "be44926dd03fe2df343efdcac5594387c085d99c",
+      "sha256": "b1349274d83a053a783f3d5d27f37318c96e56692bc69c642ec5b8006cb6243a",
+      "bytes": 33559
+    },
+    {
+      "path": "verification/sweep/high-0475m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bbbe2366493487743e65c37583b1a73b47760a28",
+      "sha256": "ee4f3135ee92700ff8486544569b0176b2caf47810a09fb7ee019609430f11bc",
+      "bytes": 31986
+    },
+    {
+      "path": "verification/sweep/high-0500m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0aeaa29f2890f32e729586eae2cb134121a61d27",
+      "sha256": "db32033143f65373eab2240a7907048add6cbeb497b09a1688f41e5384ec44c9",
+      "bytes": 32460
+    },
+    {
+      "path": "verification/sweep/high-0525m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a6dfba5be4544feb89e4d67b5ad44437c083fd7b",
+      "sha256": "b10010cf9ed466237c48255ddf10b6baf65a23068b6738eba5102af37444bd34",
+      "bytes": 32342
+    },
+    {
+      "path": "verification/sweep/high-0550m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5da6c1a1fe6437de94215f4c76bcb6d846550e98",
+      "sha256": "fee8536a097f1677238a4ee4c7d0a60828722b4602304739f33244f1b228cf0b",
+      "bytes": 34064
+    },
+    {
+      "path": "verification/sweep/high-0575m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a1d52023a2063e07397f1ceddb02205e8d24f14f",
+      "sha256": "d75eb5a73e7bf5383b6a1f3206e6c727d9f9a288b1b6fbb8fe31741bec745b66",
+      "bytes": 32082
+    },
+    {
+      "path": "verification/sweep/high-0600m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3b84596e9235bd02ef0e0d7f15d60adb041926b6",
+      "sha256": "c126b7fa8db936798ba5c157f30b9a226fb7807a8924ef56971dc712907829ce",
+      "bytes": 33511
+    },
+    {
+      "path": "verification/sweep/high-0625m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "43c883028d5543897080494fe39fbf09d8b8ae4f",
+      "sha256": "79b9a737574ead41e6a3b36e8b2a40ff425e13a7233cad381d1e57cc82c2f322",
+      "bytes": 33428
+    },
+    {
+      "path": "verification/sweep/high-0650m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ff95a366ba8fe5a09ad6d9e571b5b798c379ab69",
+      "sha256": "d84efe6dac20216f55a2100b0dc1b7407b46cb7856922435315ae4b07b07fd85",
+      "bytes": 34572
+    },
+    {
+      "path": "verification/sweep/high-0675m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "42f25657eb610b303f3f83d521dd7db0513f6b94",
+      "sha256": "b7807c7976f4323f93cbec751bb46c12af5202dfaca50de91ef039465e39aa00",
+      "bytes": 33529
+    },
+    {
+      "path": "verification/sweep/high-0700m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c5515412a904eeb2c03587ccafcbb6b15dc5506c",
+      "sha256": "4e57b1c7486975b5631651efc933f4a0a4f4a88bce42c790aefcb11091295eec",
+      "bytes": 33482
+    },
+    {
+      "path": "verification/sweep/high-0725m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7e01a994b750a5778003dd0859d275885d036f63",
+      "sha256": "6974d02b577164a315108c8bac61da32a993445dd8561650f2531d0d1d4f5d94",
+      "bytes": 31123
+    },
+    {
+      "path": "verification/sweep/high-0750m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7c9ab3b46cf71992597a5fb9ea1968d560742ac3",
+      "sha256": "4c8bdcb76a2386f8d6750c5a3234950855efbe5a15c9d93c45aa30cc9077198b",
+      "bytes": 33119
+    },
+    {
+      "path": "verification/sweep/high-0775m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e00d24691e07fb194f4123c158ac523c2003fe36",
+      "sha256": "ab50926cef6c8ee5502c158a319c56956292ea81ee1d8b968dcb787c776b6e4f",
+      "bytes": 31054
+    },
+    {
+      "path": "verification/sweep/high-0800m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b0ee986b3c0e4d51437ed337a9294edae1abe44f",
+      "sha256": "8ed34be5ae5783d25f94dc2bec4ba0edc3071fffa25f75cb4a49e44999c46f28",
+      "bytes": 33965
+    },
+    {
+      "path": "verification/sweep/high-0825m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d885828d2d5105fae5c78d8a549d1988ffed3828",
+      "sha256": "5f8d4b2c861e345a0767a93e6e386e515af9124bb8e4d452e70456926262c068",
+      "bytes": 33544
+    },
+    {
+      "path": "verification/sweep/high-0850m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "66c1ebb891b54b0d760a3858f5db9982b1b384a7",
+      "sha256": "9dbdb137e2dfd55d4672d3d1221f7ae5294a5aafd141059fbf042b377dd31ef3",
+      "bytes": 34546
+    },
+    {
+      "path": "verification/sweep/high-0875m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cda0810b4c795ea08d18f96464c313da106cf9fa",
+      "sha256": "bbb4ae1a4c79534d7b7699b3c274441fc81766a98df30b637aa402f07becfbfd",
+      "bytes": 34597
+    },
+    {
+      "path": "verification/sweep/high-0900m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "39fe20bd59fbb73472087e66fe48b3754db14eb5",
+      "sha256": "0c2fdc3a87c0edc4962aa2eaf40f8e781dc61b5bce1b2801f53c937bea8f3d43",
+      "bytes": 34350
+    },
+    {
+      "path": "verification/sweep/high-0925m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "25ce47ec1faeac65874a806de14c3cfd5464e95e",
+      "sha256": "60156ad57f9e129b4fc2a778026b444127d257d5016d6d74bd39dbdc56877213",
+      "bytes": 32512
+    },
+    {
+      "path": "verification/sweep/high-0950m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e279e5b96c89b07d78dfdaeb3052009a489d4105",
+      "sha256": "94e105146f9ae79646f188db8d8c728a0371f846d244504a4045cad65b4a415f",
+      "bytes": 32526
+    },
+    {
+      "path": "verification/sweep/high-0975m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "94e67c624dd71fe27bb1b0aa772cfa7b40771c12",
+      "sha256": "4ea11d4b6ba8bd283d36aca75b119ef92e302ec898234f04391cbc6a7c2717c7",
+      "bytes": 35609
+    },
+    {
+      "path": "verification/sweep/high-1000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4ccd51efb2e755dcf45a399b61b0526103eecb6f",
+      "sha256": "1b133ca683194060803ff1911f76d35a5b82047a34b16d69de2ed1dc8bfbabc5",
+      "bytes": 37358
+    },
+    {
+      "path": "verification/sweep/high-1025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e0f6cb404269311e403d35820b22247197eacfbb",
+      "sha256": "57e5b09b5385447187200d5968620e0d7e22ac165f26e710aa6201865fa35592",
+      "bytes": 37833
+    },
+    {
+      "path": "verification/sweep/high-1050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3cf6846757bfc3f05a533eb3da070dc56b8de637",
+      "sha256": "5e7ad107354a6795af8e0831d326225189ea671f6d30e473f3d621d48519e6d7",
+      "bytes": 38741
+    },
+    {
+      "path": "verification/sweep/high-1075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cad3d22d931a2d06918d25ab42e2d1cfeb345d0f",
+      "sha256": "a0ce22581f1da12e9cfd57f20da9224c3f54728d2a5d42f9b451fdebc4e5a4e6",
+      "bytes": 39765
+    },
+    {
+      "path": "verification/sweep/high-1100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "abec3d21db1ed840827427f0dca90827affbca08",
+      "sha256": "eb251ef3c4eb36f1373f89a33dab7942fb1cbb7628e65e43dbde89c4ebabf8c3",
+      "bytes": 44037
+    },
+    {
+      "path": "verification/sweep/high-1125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "467bb66aba9ace0665b3069d54489eabd6bf6cc0",
+      "sha256": "0bf2e19b7c484d1eb7032c3a9fba12d26502c3d014e540179f3e7ecc2f39d4ef",
+      "bytes": 44420
+    },
+    {
+      "path": "verification/sweep/high-1150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ac72cda86e40b9ce9c9950a3a85e414378aca55c",
+      "sha256": "3ac3edfad0ceda93e50dec2f80835a7384a45d3c1ddb14395b989c390e63fef5",
+      "bytes": 44206
+    },
+    {
+      "path": "verification/sweep/high-1175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "84d2ad19989c38c7dc839052b245c78c6d0e2208",
+      "sha256": "669cef38866271fc6bfc873cb826f9842420dc2a055f7848165f48c6d674077c",
+      "bytes": 43260
+    },
+    {
+      "path": "verification/sweep/high-1200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "78f99462bee4a7585d7a9e1ed359de880c190277",
+      "sha256": "d230846dc25f56c8b6a649fcdf93a6cab00ef144314cc926d3dbf8c84c11ea0e",
+      "bytes": 45158
+    },
+    {
+      "path": "verification/sweep/high-1225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9008752a0e754171080b01d435a602148f7030a9",
+      "sha256": "53625705af1190aa4ad8004309a14a5b9c6e718ca6bcba6369ba0e266b7256b6",
+      "bytes": 45921
+    },
+    {
+      "path": "verification/sweep/high-1250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fbdbf4675ccf620811b1d2f07e4a41a0f30cb9b1",
+      "sha256": "6fcb635a6b760a4804c58438bc70ce4f2c9caadf137e2acfc9214ea106280fd0",
+      "bytes": 43765
+    },
+    {
+      "path": "verification/sweep/high-1275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "321f715bc58ac7136d4944aed3715efe28d28f01",
+      "sha256": "0c204f610060f55e469bc32a0a35f7cada296da6f501b44a8fae6fef7e74042d",
+      "bytes": 41700
+    },
+    {
+      "path": "verification/sweep/high-1300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f58a986ae157095f9ff2eb196c9a0594854d7a96",
+      "sha256": "b75a7becfae99cb847c552e11102c0b8b9fcee45fa81ae97b27262454fc58dc5",
+      "bytes": 45206
+    },
+    {
+      "path": "verification/sweep/high-1325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cf2b73c3d49dc0f21ed3ca43e7b248d879fc757c",
+      "sha256": "0566116bb876bdaf955860bd27ef124c2a2b30c6b525d3c61fefc252bae36470",
+      "bytes": 41624
+    },
+    {
+      "path": "verification/sweep/high-1350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c5f6fb066560b09c50a919809ed6258d258c063c",
+      "sha256": "ecd4f78910ffd6475620db5884c4f085d4bd47c5d1b3318d1b0ab888c7eea8f8",
+      "bytes": 39134
+    },
+    {
+      "path": "verification/sweep/high-1375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e70770220e56c80270ac52816daba6bd58d02e64",
+      "sha256": "73fd9fddb3a64862eb2c44f3aa5da19e337efc67a278333bcc7e215a54919e94",
+      "bytes": 39143
+    },
+    {
+      "path": "verification/sweep/high-1400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "165fe798766fb4c695aa6fc1abf18dcd5c32e865",
+      "sha256": "a40da5f326647eb371f50a971d4d8734ad00020a59f3d51b033fb26d6033a351",
+      "bytes": 39983
+    },
+    {
+      "path": "verification/sweep/high-1425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "51e3516b302abc9281d0ca1f4dbfb7934a21c66c",
+      "sha256": "f7b4b19ea46deadde8a12f7d327f5aafd021e46608f456537f6e5b202351b5fa",
+      "bytes": 36041
+    },
+    {
+      "path": "verification/sweep/high-1450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cf9f215e373eb6b398e25859a86c2f4feef3c3a7",
+      "sha256": "b06b87747e1815f35bfcc40ffb7e90f71f463607acf61c768281cd5558e7fa89",
+      "bytes": 35431
+    },
+    {
+      "path": "verification/sweep/high-1475m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "586c872fef3b1aa7afdfded8e3c9dcd9a4eafd20",
+      "sha256": "d47228d04792c0600df3f744b62ccecc160db3877bbf07ca1e22961d2a578fa4",
+      "bytes": 34522
+    },
+    {
+      "path": "verification/sweep/high-1500m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fb02f9145c144e722d38bd309c8616eacb5f7bb5",
+      "sha256": "48f73aba74bcb1d2385d4fe213dddc3519708449c64e137a1496848f22f321a1",
+      "bytes": 38284
+    },
+    {
+      "path": "verification/sweep/high-1525m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "22f14002187ea43e0a43d68538853af7f692f275",
+      "sha256": "760dfb95b7678885211da65daa3fd5c6728f15e9f70add1e1939e64166b4df61",
+      "bytes": 41116
+    },
+    {
+      "path": "verification/sweep/high-1550m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "799f86f9e84b4cb2c8e467e27a963521b1b8eb89",
+      "sha256": "fb7478bd91fbd7fdbbd837393a4aca9b5dff6046c7b479c55cc7ae876fa0d7a5",
+      "bytes": 37960
+    },
+    {
+      "path": "verification/sweep/high-1575m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8ec88914fa2215e5be0487e514902bece1047412",
+      "sha256": "168066fe6adccb6db4b522e698efb31c9b5eeaaecf36541a65b76dd875e5bb1e",
+      "bytes": 40111
+    },
+    {
+      "path": "verification/sweep/high-1600m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "38a4b0e3bfed5c3e90c860946782771e184f0aaf",
+      "sha256": "eb362ceebfda9257f5963f698d7db18c8b4ce480a1e460e07e2489326236417b",
+      "bytes": 38736
+    },
+    {
+      "path": "verification/sweep/high-1625m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "52a409fefce76feda1ad5746ad3a2f8e4e5e4d07",
+      "sha256": "0919f9da0dcb1bdeafbdea3ae37adccbf1d8128976a87300ec249c9bcf79afc4",
+      "bytes": 40158
+    },
+    {
+      "path": "verification/sweep/high-1650m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d89778d6a7bdbfcd4bae80ca09ad5e465016acfb",
+      "sha256": "8decc2de149d7d4e6052af38531bc143f80fd2f9b9048a296a601e06dd3a4079",
+      "bytes": 45200
+    },
+    {
+      "path": "verification/sweep/high-1675m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6829176d4b231dde9d2b0de72fa1c2895aff373c",
+      "sha256": "32cd7921ab7402068a5c3cd61b69c1375a6eb04b63747b1a78f70dc7c00b8f92",
+      "bytes": 47455
+    },
+    {
+      "path": "verification/sweep/high-1700m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6000c11ec0882b2fcfd8393c742e1ec154aadb1a",
+      "sha256": "94d9fa053778e0fc59c8a3869b38bf09b6885f23315347e86aa04ce76e4d005d",
+      "bytes": 45875
+    },
+    {
+      "path": "verification/sweep/high-1725m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5527004190d5472ea38149cfcabe46b83372caa7",
+      "sha256": "261194f0ecacb869b2d4d155b10a303a72228e05aaea07bd6f3d8cc971e1fe63",
+      "bytes": 48336
+    },
+    {
+      "path": "verification/sweep/high-1750m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8393c77e230f732c873698ab8f0a8971336020c5",
+      "sha256": "c9c752f4f2bd70fcfd505b34d959ff2bb6a3b8bf3e153fc2fedbdd540c82bfc0",
+      "bytes": 48451
+    },
+    {
+      "path": "verification/sweep/high-1775m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fe94319a2681adfc2089ef002e2972d46d42fdcc",
+      "sha256": "6353f060fd47a7eef8f935002f7cb9fed546c8d10a692de39ea51e93e94e17d3",
+      "bytes": 50085
+    },
+    {
+      "path": "verification/sweep/high-1800m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3a50737e520864150d6764de3c923eae390c7453",
+      "sha256": "2558180ab79fb5cea17faa442e797f265c09bfc93fb7fcadf473655fb4e74956",
+      "bytes": 46444
+    },
+    {
+      "path": "verification/sweep/high-1825m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4dc85d450e1d8aefa78d7b0751e6f9dcfd041e45",
+      "sha256": "d33edafc6a297650fed5919860d97c4c469521b972caccb3e5aa2cd4594a179a",
+      "bytes": 51619
+    },
+    {
+      "path": "verification/sweep/high-1850m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "64dd78446fe71aab1961afb0fdd96519d432831d",
+      "sha256": "04d717e21c0d5452839e51557d7663b323725f2672468808c24ad125ae49490a",
+      "bytes": 54769
+    },
+    {
+      "path": "verification/sweep/high-1875m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "900ac4e603583cd95ce8deb38b3abc786dee47be",
+      "sha256": "1fc726db9e3746bbee454cc567d92fd9d67df8ce793c7bc0250057f09274ec11",
+      "bytes": 50308
+    },
+    {
+      "path": "verification/sweep/high-1900m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "abebdd757a6f3eb48c4cb6794d5566a0d604c9c5",
+      "sha256": "601b0870b1afddcaaeafa657bebf39c9fc1dc8da2fb438801cb8caa52da393ce",
+      "bytes": 49506
+    },
+    {
+      "path": "verification/sweep/high-1925m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "37335c5cd425906f336ccfc390726bd4312e1955",
+      "sha256": "0313212248c0053f0d50ab568638b1d337d6fa77d383c3f3feb28485654b290d",
+      "bytes": 49081
+    },
+    {
+      "path": "verification/sweep/high-1950m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bf8ae649d1bb142f963b2a79e80487d5c1529d41",
+      "sha256": "0ca23e9a07f3f61a3e34c72c3b21f5ebf825c65c0bfee1b53120a8e3736b7d65",
+      "bytes": 52929
+    },
+    {
+      "path": "verification/sweep/high-1975m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0f0d5a4eb9abdd97e7ffbe781b74ce16d6876a6f",
+      "sha256": "a176cde87e59df935a4aa2ec07532ac6a0231e67b6193957082855056a08c4b8",
+      "bytes": 52238
+    },
+    {
+      "path": "verification/sweep/high-2000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8255c1441a079203db4b2b80d701ba2f95b3080e",
+      "sha256": "f1d05ca7b85ea30299c199be82b87af4aad30d15f9b08476a9d06ef78d065e3d",
+      "bytes": 50871
+    },
+    {
+      "path": "verification/sweep/high-2025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c0818f232f55c451d796d6aa9ae4e7ae64f75311",
+      "sha256": "1a85c674f0a6b60ef875bd9a4b05bc96bc9d018435e6973baab8f9377df57d88",
+      "bytes": 46648
+    },
+    {
+      "path": "verification/sweep/high-2050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "15701afdd53ed4c107039aa00e60517187e66833",
+      "sha256": "f96bae7732f7815fa064490e93fb2aa4f174ae9a1d1da9e5973f08441b9fb03b",
+      "bytes": 48956
+    },
+    {
+      "path": "verification/sweep/high-2075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "15aaeac0828ed2f5a8adf0d4504f8d7a86534cc6",
+      "sha256": "099d54b2f05f486f80dac761bf13af98b73453fb9decccc3ec0417f27d061353",
+      "bytes": 47076
+    },
+    {
+      "path": "verification/sweep/high-2100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "08ac22499d2d141f4e76218e9e5e0b55b909357a",
+      "sha256": "d3f7e8ee13f41feb204c77493212223c5598cd5c51fec549bf7e2475862a2340",
+      "bytes": 46279
+    },
+    {
+      "path": "verification/sweep/high-2125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "158b37626c1d54b3ba1419f11bbfc5475e7c87b9",
+      "sha256": "52c9f6210dbafa8bc9f923abb40b7289909f86a9edd62d005b84626f4492b228",
+      "bytes": 47239
+    },
+    {
+      "path": "verification/sweep/high-2150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c4d2c53c84b9d9d145cb774672ec76cc0f630776",
+      "sha256": "ed4305cb2cbaba1d18505cb17dd4bd7052e7fcabddecd7be1ed100bfac434e0b",
+      "bytes": 46065
+    },
+    {
+      "path": "verification/sweep/high-2175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "00523431155919eded983157aad78c26dc71b3ef",
+      "sha256": "4ee20ef8e750869ca4c49bcbccbaeeea4dcfae58e6bc910ac8a2819a6c324022",
+      "bytes": 46503
+    },
+    {
+      "path": "verification/sweep/high-2200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0c4c4390eabe56394b849ceee56c6a9e80ddba91",
+      "sha256": "388733eb007cb6728f1540ff82e0c85dd4da6dbd66734ac14f36d013043c8002",
+      "bytes": 49970
+    },
+    {
+      "path": "verification/sweep/high-2225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cb1ccf1e30ef3d8c1412ddf2c9d73f6dc9752a64",
+      "sha256": "b7b0508cce173890bd3f01587bfdba8735e1c60f49340ea69104efbc90e656ee",
+      "bytes": 53040
+    },
+    {
+      "path": "verification/sweep/high-2250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d82f6f0f1dac3a32568d5bb0197f9190268b4614",
+      "sha256": "275a26bf05932cb7cc70ab0b4a1b5a127ba584cfa9eb92d5f869c06738cb9769",
+      "bytes": 52103
+    },
+    {
+      "path": "verification/sweep/high-2275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "16d7adbf464244cddf5a92ce142354236eb58e90",
+      "sha256": "33b8baa5ab2598d989731162d2ac01c1d5e68b50eb553b67d6eebc140ddebcca",
+      "bytes": 51887
+    },
+    {
+      "path": "verification/sweep/high-2300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "89f4fd5fc9272447f77c85026149bb521efb47f9",
+      "sha256": "c2918eefd55dce97782c4ddc1974a4050191ae459323316e9c69b94c4993550f",
+      "bytes": 44169
+    },
+    {
+      "path": "verification/sweep/high-2325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b24c0c3ee03c9726f97c0077a7694ef05575c22d",
+      "sha256": "73628e0e363efd9dac349fe36e2216edefa3141a2379648d339748a7b2006b15",
+      "bytes": 43920
+    },
+    {
+      "path": "verification/sweep/high-2350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4234a740c48c6e30fe3b6c4ce995413abc95b884",
+      "sha256": "62cce8ea68fd7b7c2c8494f74c12a66899996967e7488e574e8fc8807b8532de",
+      "bytes": 45291
+    },
+    {
+      "path": "verification/sweep/high-2375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9d08970f39aa7eef0287143f2de4fd471d0e44a6",
+      "sha256": "67255b20eda6c2d905eb9ce58553561f63d9c05c113135615123d4e294fc3c21",
+      "bytes": 46328
+    },
+    {
+      "path": "verification/sweep/high-2400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "94e83d7f15e62e321284c5409797a9cbd03f928c",
+      "sha256": "1b8c3c731d3243b4a009f799c4671ef478a5827664f2266db7a5e5053c25c14e",
+      "bytes": 46235
+    },
+    {
+      "path": "verification/sweep/high-2425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "17beaf0dc703a88112741b554bfc717d042c529f",
+      "sha256": "297c1574958843077db00bce6d0f77744ca75919e7206cb649c90480b2b53638",
+      "bytes": 46818
+    },
+    {
+      "path": "verification/sweep/high-2450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "06663ae968170ffc625327092196abbbc5760ba3",
+      "sha256": "bd1f157ace7845e7869baff47b846bf593754a13bb0a01c59a9ac6926a21b53a",
+      "bytes": 48800
+    },
+    {
+      "path": "verification/sweep/high-2475m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6cd2dbc9e18aaf20e4f19c5346c39efa390f02be",
+      "sha256": "ceeb481fb61e77f55f14ed0c47603e826b5d3881f116e985dcd49c6d9573a46f",
+      "bytes": 51562
+    },
+    {
+      "path": "verification/sweep/high-2500m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9043b56b8ca06fe5a9d66cb8162e7fd97b52ee70",
+      "sha256": "d1ed963e55a0e576e960fa7224b01479d7ab77a2dcb076bd18738af79048c3d0",
+      "bytes": 53513
+    },
+    {
+      "path": "verification/sweep/high-2525m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f233f5bf245c9128643bae43988be48c49c9cbc2",
+      "sha256": "91ab04d443b1c1615e6dc12645596c643d5771982c4e3780d3e922bd24dff5a4",
+      "bytes": 45905
+    },
+    {
+      "path": "verification/sweep/high-2550m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0bfb12edf74549baf7a7a27319f37f2b2b353cb1",
+      "sha256": "9b8ebe7bd22293871bc8742333e37d4106a7d861e0205532164a1539bc10f2fd",
+      "bytes": 45641
+    },
+    {
+      "path": "verification/sweep/high-2575m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4f8d5b86351419514491d148ad97225d79a73c7c",
+      "sha256": "60f79d6577f3faa717f3ddd3616a2ff56e505185043a15786ea5c348929484ad",
+      "bytes": 47280
+    },
+    {
+      "path": "verification/sweep/high-2600m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bf7c1079e8bf5f21a9c7042b503ad4b9f42ebbe0",
+      "sha256": "1ec56ab6df56f90dd1140f73fafb747538ec458f6f61a45f5c9a14652c104608",
+      "bytes": 48891
+    },
+    {
+      "path": "verification/sweep/high-2625m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0b6272edf466f629621e3fa3196d6e864397ada7",
+      "sha256": "0c62c26b95f35712461137ec4c47f60fb0d4a9e728e362de8d8e09a56a893afb",
+      "bytes": 48316
+    },
+    {
+      "path": "verification/sweep/high-2650m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f625a6d47aeae59031645d2b4deb258b5bd38281",
+      "sha256": "1227292d04c2f6a9b00b4891ab4592820028a8881d91c430f263fe947528823a",
+      "bytes": 52129
+    },
+    {
+      "path": "verification/sweep/high-2675m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1b27c9778887fb2d0999aa63ff10548acf2240bc",
+      "sha256": "d6bd351cd7fa0210ecf2abc8c2aea826346e6417e7c40072d0f253bd1b3984ac",
+      "bytes": 55064
+    },
+    {
+      "path": "verification/sweep/high-2700m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7737348ceaf7a1e6d8d7145192a7470ab0ddd978",
+      "sha256": "1832aee97e625d834c559e14442b074d2653eab3647a51c0974143a4315aeef5",
+      "bytes": 69984
+    },
+    {
+      "path": "verification/sweep/high-2725m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8511b459df236e3385545074fa4f0c3ddb67cbf1",
+      "sha256": "a8b31a1c7d68c1986c94e9576c772751069bb22e0dc20f3e9202af32935ebcf3",
+      "bytes": 69174
+    },
+    {
+      "path": "verification/sweep/high-2750m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4ea983a750605a4d8ae14c74959f3324c3e3546b",
+      "sha256": "88648c1a86f7e8093cfd3880e4db35fb0f311a6781df01f5fd51323d1ae4b1fd",
+      "bytes": 69051
+    },
+    {
+      "path": "verification/sweep/high-2775m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cf206ea9ca2c3ab269633438dfcc59cbbbd36855",
+      "sha256": "42b2ef8961e109170a3290783e730c8fa8afeae3df7b392cd8d93a6cd62de270",
+      "bytes": 76902
+    },
+    {
+      "path": "verification/sweep/high-2800m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cc7e211ed2b4d511c0d6e71e22d138c89d8c3287",
+      "sha256": "bfb2535d51fc40ba15b317479522dd4007b47729f917db86999a55359f83ce58",
+      "bytes": 71502
+    },
+    {
+      "path": "verification/sweep/high-2825m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a19e90fc6ccbc1ee8555ff53d8a26f0e6cd3578c",
+      "sha256": "76b21e97ef114bbcdae58cd15c5c21d2c71bd7b5c15336994a941bea701a1a3f",
+      "bytes": 65494
+    },
+    {
+      "path": "verification/sweep/high-2850m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "19a1885b12c8cd873bc46b445cef7d7a0215a051",
+      "sha256": "f18803c31aff7a444d22cd0f67692d537b06320973f2c52aa35aea7043eba2ee",
+      "bytes": 65337
+    },
+    {
+      "path": "verification/sweep/high-2875m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2475a77366ae0ffdab4f1d62ee5d4dca38a7e9cf",
+      "sha256": "cb50a4d176b01fa89dff6adae0140a60bdad1ed6c450e3d7e8b4d7d2f23fcd7b",
+      "bytes": 61628
+    },
+    {
+      "path": "verification/sweep/high-2900m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b794a4171c698da49022df42640e2054dd81e09a",
+      "sha256": "1f6f6ee42b5dcecf7d121b0f891c0ba0e38bb930d118ecc01e7e1c0e1de4eafc",
+      "bytes": 49487
+    },
+    {
+      "path": "verification/sweep/high-2925m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "37aaf748c4e2136231c6f6bb425fa1a7a82ff97f",
+      "sha256": "0c40d8635ae9dbbbe367aa4cccc5beef1b45bd2f13be82aced05f89ed6ecf344",
+      "bytes": 51998
+    },
+    {
+      "path": "verification/sweep/high-2950m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c61df1b3e15699f3bdf5d6ba0063dabbaf0d8a1d",
+      "sha256": "3f93e29ca03cdb1d1f551c736e5139e34554eefc7655839031d54adf46ecfe8c",
+      "bytes": 45950
+    },
+    {
+      "path": "verification/sweep/high-2975m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "250cf0dbce760351f907f67cfad72d975997f28d",
+      "sha256": "93e434bc3b1d55c893963624c62724a9fde58858ae582dbe800721ddf34b42bc",
+      "bytes": 59316
+    },
+    {
+      "path": "verification/sweep/high-3000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "682fa14e66a6255484aab69cf04c2a9cdee4d9a0",
+      "sha256": "71540170d4402e91cb54ae546d37e462d9ca99aed91e9c89a8d041671e8799fc",
+      "bytes": 63598
+    },
+    {
+      "path": "verification/sweep/high-3025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2287d36068f37ea5a4d9838ff6241d9bb00fdc2e",
+      "sha256": "2b17b4d127970669abb5b6571a36d5f6e6a439023230203f40416ada16f0944a",
+      "bytes": 54395
+    },
+    {
+      "path": "verification/sweep/high-3050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4beae77356f728f96eac53072a71d02c9a92ed22",
+      "sha256": "f5d4a372c732d72743bf8c6713d9af5fa6dc9e7879c53998059d273df016a337",
+      "bytes": 53950
+    },
+    {
+      "path": "verification/sweep/high-3075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "871093127d525fff8f36ed412a5e6d1f3579b9e2",
+      "sha256": "04e1580a551270a2d47be7fbbaa7838f0e2332901df11afdac5cd32739798c32",
+      "bytes": 53481
+    },
+    {
+      "path": "verification/sweep/high-3100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b1cca80902e8c4228398af418c63795ceec3a12f",
+      "sha256": "2902c676821cf236fac2e051118ccdda47629fd079d8119ee2da9230e44c42f2",
+      "bytes": 59207
+    },
+    {
+      "path": "verification/sweep/high-3125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b8fb98ef41616b66f14933dbcb9073cdddd2d90a",
+      "sha256": "35abcc38ba18462f23ebbb1952460fedc799995b2cb0f30f40100137ba4e3dac",
+      "bytes": 66496
+    },
+    {
+      "path": "verification/sweep/high-3150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0a0efb940e2d1d0e315d313e9232ffc3dff12443",
+      "sha256": "8f729a2f2fac8b64ea44bd3db4cf3f03bc1c642b057c1301d0a72132beab2af1",
+      "bytes": 65794
+    },
+    {
+      "path": "verification/sweep/high-3175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "462cfeee7480ea9944858533ae94d8c0192ee6df",
+      "sha256": "64259e8733df13c985e239855fe0f11b5f64edab195de79c27ab89e136132498",
+      "bytes": 65942
+    },
+    {
+      "path": "verification/sweep/high-3200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9a1394425b9d199b4737334c2cc8c2572535ffc1",
+      "sha256": "50ab85fe8d8dd6cfd15e729692e86d72ffd6fbe792c6aabe069089d520376741",
+      "bytes": 65881
+    },
+    {
+      "path": "verification/sweep/high-3225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b6d1f8919559e95501be45d9dc99e1b4d285ca72",
+      "sha256": "94934abcc4a3671c56d1b8ecfe6030a709a497ab61caf16e512ca715cd401acc",
+      "bytes": 68529
+    },
+    {
+      "path": "verification/sweep/high-3250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c29d0a0ff65925a35373498a1663bfe85115f7db",
+      "sha256": "8c801473ef67a8ed6428aac9f85e01a1df759442dca7d4942a6de4896f2ccce3",
+      "bytes": 65560
+    },
+    {
+      "path": "verification/sweep/high-3275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d5525fa3b009a9bfb60b66cfc04ba75bd873e787",
+      "sha256": "4d5d960072e79c8f7216899640ed3855ff8032dc595cbde00f09122291d77adb",
+      "bytes": 56092
+    },
+    {
+      "path": "verification/sweep/high-3300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a0eb884395027dcf8c1739a4c0ef3887515bae9d",
+      "sha256": "8d3a05937f6774693dc3a40fe61bccb64579f8db210286566f3025f43e525780",
+      "bytes": 35330
+    },
+    {
+      "path": "verification/sweep/high-3325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "09dc4a40663f5219b542183e731e8f34a2199e48",
+      "sha256": "70f57e9be4749d1fdf5b9c25e6eba62e64f6820fb79ed2c1ea12aa0e5d738fab",
+      "bytes": 25406
+    },
+    {
+      "path": "verification/sweep/high-3350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b2366487e64cffe0387495bedf033f8ad37efbc4",
+      "sha256": "403213d2cc1830ec48c289a836be3b9b43182f6628a312dc73ef0605a86b82cb",
+      "bytes": 26745
+    },
+    {
+      "path": "verification/sweep/high-3375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "49db9a2c901168e971b53b3b31a6b1fd80a860a8",
+      "sha256": "c90563cd9e4840efb79f805c4cb5f34050a749d9f254163f67cce1086b8a2813",
+      "bytes": 28999
+    },
+    {
+      "path": "verification/sweep/high-3400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "04294a90c1d91239d940c5226c9d69571df74dfc",
+      "sha256": "ae9d2ccb5bc96e76d6e5f68220efde164a5dcc88984b166131d815f81ecd0079",
+      "bytes": 33492
+    },
+    {
+      "path": "verification/sweep/high-3425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5e88fa268faadb7a3bb9df6d70d1c39c67195b43",
+      "sha256": "44d6727b20ca5c7fb98064232e57a4aab1757c707f4b1a8ecbb54040cab0d8ab",
+      "bytes": 34658
+    },
+    {
+      "path": "verification/sweep/high-3450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "49fd3755a21c3589c52ce8abd45a3a55808b103d",
+      "sha256": "997e1d53e1eb360206727159625c97676651f1ffb39d7054eb9e106bed66a46f",
+      "bytes": 34855
+    },
+    {
+      "path": "verification/sweep/low-0000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "47d349dad07202f75735384f2040d6253e975be7",
+      "sha256": "40385b2f8bd5efdcefb8569bdcf27f21a1c9a1bb990bc66e5213b5831bb9dded",
+      "bytes": 26674
+    },
+    {
+      "path": "verification/sweep/low-0025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a231adab9aea64f3da5b60d2b3a6643b4c9327c1",
+      "sha256": "0c42d272553e8b469ddf631c6d8b7a605c5975fff30156b3ca6bae6f2d057874",
+      "bytes": 23804
+    },
+    {
+      "path": "verification/sweep/low-0050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8efed27da93de388b6d9e6a5b02bcd6164f7278c",
+      "sha256": "946631c724d3cc2728a02aa2d2d093c85b380cd7899ae542b907b9ed53998f5d",
+      "bytes": 23328
+    },
+    {
+      "path": "verification/sweep/low-0075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6f70e0fa8f3b502d76dbee2f3c96d7f23edccccd",
+      "sha256": "14dfd18e0a7a9533275f565f2676306f712104957794fcfeaeda978a556a6dea",
+      "bytes": 24304
+    },
+    {
+      "path": "verification/sweep/low-0100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "efa35a80704b52b634b8d91fdbc9241568c6b0ce",
+      "sha256": "c017471b36893425f04d53fc3d5ee45b280e46a9ed357af31b6be68372e6d53a",
+      "bytes": 23163
+    },
+    {
+      "path": "verification/sweep/low-0125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0ff3af5752d9a058302f40f7212d4e55c3f3603f",
+      "sha256": "b0905994b2e9b4c8112f8299edda4928af854ba8927d410bd31d4297b0a63889",
+      "bytes": 26044
+    },
+    {
+      "path": "verification/sweep/low-0150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e74d7ad3b6919002dac76e164f1e7e705c3e069b",
+      "sha256": "38c5ab37ebf73be5af0403b6596b295cfc7cb39c75b8f9875b0d236f2a5c6be2",
+      "bytes": 31351
+    },
+    {
+      "path": "verification/sweep/low-0175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "042179e8bc08461582b2ec1491c7cedb30d585be",
+      "sha256": "0dcb1d33df8805b9351a6a8168283d84b94f3942c79756e8fa619d53368f48ef",
+      "bytes": 24656
+    },
+    {
+      "path": "verification/sweep/low-0200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "be20268c4dfc162b156c61e329cc002a53830e6e",
+      "sha256": "41a2b5bd4209c2b1be34bdade23a8a301d7c14b4feae17bd6f41dc273f8dcada",
+      "bytes": 22359
+    },
+    {
+      "path": "verification/sweep/low-0225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cdcc5874ecd23932f37f8618adf7a09c93e36b77",
+      "sha256": "96416f201e59df0b4b5ac4d9ba9a966883699d5c4ffe98a175d8cb3afbb4da8b",
+      "bytes": 23105
+    },
+    {
+      "path": "verification/sweep/low-0250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9499098932b67f4f7415491f2247c47be787ea9d",
+      "sha256": "e9624a07dd0048b99b3f54b233bbc2224cbc0901bf549fe7decd97c6b522a976",
+      "bytes": 21929
+    },
+    {
+      "path": "verification/sweep/low-0275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "77616284d10b25fe5c9acbb77d4cbaeffc90dd18",
+      "sha256": "414c8ddc95794af27259e55d7024a80183fcbf23410231f3e310b603357e2791",
+      "bytes": 22822
+    },
+    {
+      "path": "verification/sweep/low-0300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0e9538e8f8a8b4c230f76d1dbd8e6db41fab255b",
+      "sha256": "d928a62178018726083fb60b7566d719f7e88c6561b25e6a90b3240dca6c6959",
+      "bytes": 21949
+    },
+    {
+      "path": "verification/sweep/low-0325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "17bb9befcb71d47cc9febe6667255ffbccf19c1f",
+      "sha256": "7a505dd17ae42f6278e5fa61bad8c5c411441773b6dbc6605c54e39f089b4195",
+      "bytes": 22392
+    },
+    {
+      "path": "verification/sweep/low-0350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1572cc1344e90041e3cadb6227d8abfff02b5522",
+      "sha256": "d2b8680038c28286fd8b5ed784cde2a80bed4ecf2400e4edaa934f20f7c4bdbb",
+      "bytes": 22333
+    },
+    {
+      "path": "verification/sweep/low-0375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "86b3bbc6bfe2c53f13462f8103da6d9d7cd2e7fe",
+      "sha256": "b1ab304d86eba65256100db03f965f2f6adb063a18406217b218c0eada9d6bd8",
+      "bytes": 22810
+    },
+    {
+      "path": "verification/sweep/low-0400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "41b82301f34db9588df94f0e7f044e1f749e3445",
+      "sha256": "9b4e49e40b6acb071d2b9a8f2a129702f20af072d28b7a7b46b0c15fcc39edd5",
+      "bytes": 23114
+    },
+    {
+      "path": "verification/sweep/low-0425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "08c1288a0149969787976cf00aa1376fbd819799",
+      "sha256": "e101126bb18a78b848db166be97e8710b578b78fffc715be0f0771d637d9dbbf",
+      "bytes": 22248
+    },
+    {
+      "path": "verification/sweep/low-0450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c44b656799bde350ec16045db5149c3f89bc3898",
+      "sha256": "579b67f282c1788d357c3c527a5d0b1859149bb8f113888531b23a8a61bbf813",
+      "bytes": 24061
+    },
+    {
+      "path": "verification/sweep/low-0475m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "02417b6d8bae1f90e336850919993a9252ffc4f6",
+      "sha256": "0aca50d08a53d073817f9336c8bfa26ab0b9fb2e0679ac9c0f9e4338c97aa30f",
+      "bytes": 23243
+    },
+    {
+      "path": "verification/sweep/low-0500m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "df12a383db419a8688749a15df3e7d2a65b54c82",
+      "sha256": "60bd61f965028aaeb7327f3d26202701b1dc3b4e514f7a9376cc96c308f65bfa",
+      "bytes": 23351
+    },
+    {
+      "path": "verification/sweep/low-0525m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b1db8e66dd8d8caa2b958e362065f7888da794b9",
+      "sha256": "bdaa4a32651830b1b32a2a7da126611c0dfb723d0ddb9a0e61c10c81f4f7f13d",
+      "bytes": 23371
+    },
+    {
+      "path": "verification/sweep/low-0550m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "20001465489494b8ae1e7bd934720e40bd7432a0",
+      "sha256": "4cc65c23874fb0406290d844e81ead5a9c7681fbb9157ab46cb5c31eeb980fb7",
+      "bytes": 24412
+    },
+    {
+      "path": "verification/sweep/low-0575m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b18f773f370b9a8d0d8eef04cedb67688cca76a9",
+      "sha256": "6ff4315faefcea409bc897f5ce2271dc99cfd1858110c8ad01db4a5c88c77597",
+      "bytes": 22819
+    },
+    {
+      "path": "verification/sweep/low-0600m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7622cdeae53fce1e8ddbfb31a3ab498fecba1bcb",
+      "sha256": "c1581e69e31e274ce128eb49d639c2b889fe44c18ccb842a0cdb99cfd9ee22c4",
+      "bytes": 24025
+    },
+    {
+      "path": "verification/sweep/low-0625m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "512e80b506152d28f153dd90335168db44d13e01",
+      "sha256": "54923800025481b951279f214d89e9fdf0461be0f3055f94c1c2e06e1e3370ff",
+      "bytes": 24004
+    },
+    {
+      "path": "verification/sweep/low-0650m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "21da921b148bd532c6e8d7d2ea3b325dc4b71523",
+      "sha256": "414fb0b0e94d0d12c9c3b931816652fe8fd568ab3d10240160b87b0288a6e5db",
+      "bytes": 24471
+    },
+    {
+      "path": "verification/sweep/low-0675m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0fb581d3321172392248c849c876eb3f2b4c0574",
+      "sha256": "2509c6af0ae0666f9b1bd905bbb5032943582622db1054d1c0f8e45fd7404da6",
+      "bytes": 23619
+    },
+    {
+      "path": "verification/sweep/low-0700m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3603542583cb4bf67dc3e2ce407e88d357b4fcdf",
+      "sha256": "fd1b28dbe595b11ca5a658d3ff692e40952604e1b5212ad7be8eaa2f41c88436",
+      "bytes": 23735
+    },
+    {
+      "path": "verification/sweep/low-0725m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5548661a63075a054e59ec0527198c4cce5d1cfe",
+      "sha256": "b3b44c39000b032c9b41e60df28959037e208151b17803fa419bc648195ee642",
+      "bytes": 22198
+    },
+    {
+      "path": "verification/sweep/low-0750m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4d58769763466f2a1ae4e6d3bb13bf03da6088b4",
+      "sha256": "25dc5b5c23f785aeddd484e8403f228bac363e0170b8c2816e4fdfec7aa3f7f1",
+      "bytes": 23590
+    },
+    {
+      "path": "verification/sweep/low-0775m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "36544d0acf368f7d7284e7c65eeb559fb741e55b",
+      "sha256": "ace05acdca4fb13d475717f180692f14fc2a4b780a6749e22cd724130ae53d06",
+      "bytes": 22530
+    },
+    {
+      "path": "verification/sweep/low-0800m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d8930a80cd1f55407ca6c465bb35d6ebc9ca5ced",
+      "sha256": "86410771dc20ac28978d49f464d12375fcd573013a017107d971198137050a40",
+      "bytes": 24532
+    },
+    {
+      "path": "verification/sweep/low-0825m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f329d5fb7dfb7635c235815a715ca8ebc1dd075c",
+      "sha256": "918f3067fe34cc5dac5346a3addd924a12f6cebbbb3c96007ba33c2687f63cd3",
+      "bytes": 24296
+    },
+    {
+      "path": "verification/sweep/low-0850m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ce5252a95bfafc236bceb25b1721135ad30daf95",
+      "sha256": "764ad8ad9549e4166cd98ac4b10ea02fb81ea6c06cb194ff26a41ba7b1c084a3",
+      "bytes": 25057
+    },
+    {
+      "path": "verification/sweep/low-0875m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9db855c1fce6b6a4cd702bc2763005c8ff6a655d",
+      "sha256": "8e9567815d799bedf383e72bb1517738b4b4a1571fcab7ae71b4e5da8f9a5ad2",
+      "bytes": 25375
+    },
+    {
+      "path": "verification/sweep/low-0900m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c5a10f46c475eed3672847fb45ed0853592c8d9a",
+      "sha256": "09f668bc64a6e0eae7639199a76e3d454cb1c9a596857edf96b7d27322209d8f",
+      "bytes": 25336
+    },
+    {
+      "path": "verification/sweep/low-0925m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3612b6f2e12003cf59d09404560ffa224e6e7bc2",
+      "sha256": "1babb62abe3ba8b7f7adf3c1df46b67b8ae042376ab7709be157c31e7d3e7058",
+      "bytes": 24397
+    },
+    {
+      "path": "verification/sweep/low-0950m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "db46d4f827b90fe5f4bb3c0fa8fe150036127fda",
+      "sha256": "c70ce44f7f6627421744467055a97114ad26af35b14cd2ea725c6c70d85a1d8f",
+      "bytes": 24650
+    },
+    {
+      "path": "verification/sweep/low-0975m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0b06675b25577fede1c362596856f28c9899065e",
+      "sha256": "c440bace31bff0bebaf0f84d076536a37e4501c9fee07b742328e67c8169375a",
+      "bytes": 27412
+    },
+    {
+      "path": "verification/sweep/low-1000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "949e4235b080ba7876c83fc5a37d4ab25677afde",
+      "sha256": "0eb6e4f2a89dc295259714adfff5ed3c80abec26bbd545c7cb4629876f87f79a",
+      "bytes": 28592
+    },
+    {
+      "path": "verification/sweep/low-1025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "81ec103bfb66abace474fb24b838ab068c6c8822",
+      "sha256": "ce124b2365ec7abba74fcc64cbd47c11f2f1f39f3ec8cb3ee7544da7300483c9",
+      "bytes": 29560
+    },
+    {
+      "path": "verification/sweep/low-1050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7b7f4a431e80df102c7111d2f63c92570bebdcec",
+      "sha256": "d4899a572fa362926dd4b31698f4dc00e3a961dcb84434d0b4a42db3ddc4e67e",
+      "bytes": 30312
+    },
+    {
+      "path": "verification/sweep/low-1075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3a3c7c39addf5205a616e2ffdddb8c26ac83edb8",
+      "sha256": "099908759da03f33cca70972d3d5c3905437f1bae196ad0a8ad85d0294a32ed7",
+      "bytes": 30818
+    },
+    {
+      "path": "verification/sweep/low-1100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "29f8c39b1e11275744399f982603aaf87fa9555b",
+      "sha256": "803c77ef9f1f639fce0e7d4f5b7e88af080954ef36a285665ce7c3bb7d6e73d0",
+      "bytes": 34000
+    },
+    {
+      "path": "verification/sweep/low-1125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e1efab705830fed39349884db03ff73f3c466fe5",
+      "sha256": "0a36bafcd1ff0c6399a191d455b18754310fe584ae91bfef1a8041422074dac8",
+      "bytes": 33977
+    },
+    {
+      "path": "verification/sweep/low-1150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f5e06b29e586c1d7c3a125081757faf06c0d4dea",
+      "sha256": "3dd3fc922a4f6c24b046763e73fec40d304d5a0477c025e91c7d8d2b8356f2db",
+      "bytes": 33884
+    },
+    {
+      "path": "verification/sweep/low-1175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6b2f3f3bb503fa5e8fec28ad95e0f85ddede964b",
+      "sha256": "252966aaf3c0bb2eeda170971bc0823d58c9ee847ea4d7a0faaabbb3f27c003b",
+      "bytes": 33077
+    },
+    {
+      "path": "verification/sweep/low-1200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9ab1392b769782eeed94e88cbf8b3ba2c86e34c8",
+      "sha256": "1f87efff45ff1570ec58b46ab95df2042ea659ebcaf4929aa6c7dc8c7f40057a",
+      "bytes": 34756
+    },
+    {
+      "path": "verification/sweep/low-1225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7a60efbc7b7f3a8b1dcb8720d443ebf0bf8c14a5",
+      "sha256": "3cf3d84f2d864d1bfc0e7e9fea34d62b877a25428a2650d82822ff3f6ee1e758",
+      "bytes": 35577
+    },
+    {
+      "path": "verification/sweep/low-1250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0f60f5a28aef4f7ad782f57841de434b12b23f7a",
+      "sha256": "1ee4fa7478b0cdfb01f57fe45e0d7856382aca59f3b0c730762cd8e702e32bac",
+      "bytes": 34013
+    },
+    {
+      "path": "verification/sweep/low-1275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a27efd3d116914c135412044746a44b422505bfa",
+      "sha256": "f0d4e62e3d367b2b192f4d69d48237f8dbc85e185fc4b7cf3aa5ff72adbe4c89",
+      "bytes": 32838
+    },
+    {
+      "path": "verification/sweep/low-1300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "12f2c760a0198eda58195b393089a4da505c9d8b",
+      "sha256": "1d5a90a09be456dbbd2520cf5e81f224cf16bb464c830bb319f849a9b822f057",
+      "bytes": 35539
+    },
+    {
+      "path": "verification/sweep/low-1325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ccc321a4ff87447553f8a9417a75a304906f12ce",
+      "sha256": "2d2243efda080a98dbd79d07781d94aea4b3a38ff0f814ed608f8a988c6f00f0",
+      "bytes": 32798
+    },
+    {
+      "path": "verification/sweep/low-1350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "1613890125ac63faa1e823d84f7b8d011d86e0bb",
+      "sha256": "4307f3264135dfafa619dceb0709d4738562f0abce5e6cb38ee4a63c609ca8d9",
+      "bytes": 30451
+    },
+    {
+      "path": "verification/sweep/low-1375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "cb77a0fda72826dc5d742db83a7e5b75a3d657bc",
+      "sha256": "bcca38fb88c24bf597ba4d553614a170a11517daef8a4471cb7738f47e753d11",
+      "bytes": 30116
+    },
+    {
+      "path": "verification/sweep/low-1400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "07a7683bc7e0afaba9845bdfeedcf3ff792a7f94",
+      "sha256": "91f26cf6c99aca7ac2c6a3fe68c41726691d202ffdd5e81dfb53be7a4cb6eeda",
+      "bytes": 30781
+    },
+    {
+      "path": "verification/sweep/low-1425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2c9c31af976b65700c85047e6247745aabccd4c7",
+      "sha256": "e5224553df38ef1aa033a78227d78adce0e000e16d12fe14f97b852f07ff4f0b",
+      "bytes": 27878
+    },
+    {
+      "path": "verification/sweep/low-1450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "002e81201d219895d18ae0ef1378af546f40a0b2",
+      "sha256": "1407eb18f6c275644cbd4e1527c0425706c35e7e1f3e9d04c58f1e440f6a2e72",
+      "bytes": 27647
+    },
+    {
+      "path": "verification/sweep/low-1475m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "34075302c0544fc75edcb4c2c70987332ed2d63f",
+      "sha256": "e6e550050da58d5bd9e9e7c4f57b26425d274470d86e6c3bbf806b3b9fdc9b12",
+      "bytes": 27608
+    },
+    {
+      "path": "verification/sweep/low-1500m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "49bbde55a6e9f7d1c18d5d98df9a3762158b4504",
+      "sha256": "06c6de56b544cfff1ace172a0742e00312e5040dad314fbc7f31defa7ad6f0c3",
+      "bytes": 29823
+    },
+    {
+      "path": "verification/sweep/low-1525m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f01e18de497b4fb25c8a5b345e58e03a72c7af01",
+      "sha256": "d15ac6075ae40e38085c92bcd247874f750b28a380ac1125cbc41776174205be",
+      "bytes": 32120
+    },
+    {
+      "path": "verification/sweep/low-1550m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "160bfb365e3f7be629dfae9f0efa1a0df4534439",
+      "sha256": "46dc4ce368a48719996567db0f3c9116ffe2654e02e82066cf72fca9772a9bd1",
+      "bytes": 29372
+    },
+    {
+      "path": "verification/sweep/low-1575m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "865e0d5b5f95e9fa5377b4a33c06877005b45122",
+      "sha256": "f11fe332cd3e8ae274d8aa5be2220eaa05f2dcb8d9649b31601f1bf86f3ac6c8",
+      "bytes": 31396
+    },
+    {
+      "path": "verification/sweep/low-1600m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f5ff878c0a65f3eb34e2185db1f22e4013802b26",
+      "sha256": "38ebca6959eb65cf62754430beeb0cbcb03290f478114c871f5d6c2d2bf86f6f",
+      "bytes": 30832
+    },
+    {
+      "path": "verification/sweep/low-1625m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "41c86ee891b5d8598a62bb8559c1a68f8babee76",
+      "sha256": "1f528cac17dbfcb189a0a40790fff3c1ab1e7f5802bd30a82dbe894e5aced5c1",
+      "bytes": 31189
+    },
+    {
+      "path": "verification/sweep/low-1650m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "9a9710c33b2e058dece5fbbe04b31b16a89589b3",
+      "sha256": "ce071ffd5c638fb0827055231d5227f1b885e89634f5176942e52f4aa05371b6",
+      "bytes": 34313
+    },
+    {
+      "path": "verification/sweep/low-1675m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0f0d14b003ba71e822d67958bfdff61d5fa521e3",
+      "sha256": "552e9b3bce495f50bafb4f7473ab7a5bc7630d483efb5d795c679e2a93a2b512",
+      "bytes": 35889
+    },
+    {
+      "path": "verification/sweep/low-1700m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "639bab53ecc55922092c057b9f27fe07d1ce2e29",
+      "sha256": "542c6496b17c3fc4997d691d0ee22b4faba66d5d8b3677bc0a78b9ee7af0804a",
+      "bytes": 35106
+    },
+    {
+      "path": "verification/sweep/low-1725m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e6148d31b63c6a497e4d8f364bff34915617701b",
+      "sha256": "e27d5571df5994f39b2a47d33734b45787046633e75dfe3403a84e222f568dea",
+      "bytes": 36614
+    },
+    {
+      "path": "verification/sweep/low-1750m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0769f7db0691fe39c23e8fa59b1582fab8f9f7fa",
+      "sha256": "b27278506b1c3e565c3a07d617b444ff8d177e7b07628267b2d3ca50b5630879",
+      "bytes": 37106
+    },
+    {
+      "path": "verification/sweep/low-1775m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "78fc9179e28cdfb8674cdb61f00a288203b229c7",
+      "sha256": "e6224184518f9ff0f193da9e2888e4ccae544fe8990c2329447c07517e8f328c",
+      "bytes": 37954
+    },
+    {
+      "path": "verification/sweep/low-1800m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0e255bfc1229ecd756197563936a8bb63032511f",
+      "sha256": "aa4c70a78e922e5de276203b235a8e4dbd70a3c84aeef96313fa78bfcecbd73f",
+      "bytes": 36286
+    },
+    {
+      "path": "verification/sweep/low-1825m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "25cfbb246f684a291f309316cff3a8c5895ec0b1",
+      "sha256": "cc2f639f37d32905719034aa0519acd5d14da0c5b96bc0d3d007628fe04b7711",
+      "bytes": 39177
+    },
+    {
+      "path": "verification/sweep/low-1850m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b60ddf330cb935ee1209de35c7dd0ca5b2928f28",
+      "sha256": "7c225fd615b41297d027ab1645d3772a977d1ff2b237b75784c0281b53e2f5e2",
+      "bytes": 41511
+    },
+    {
+      "path": "verification/sweep/low-1875m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "fab76407541954e1ba850cca40862113c317d6da",
+      "sha256": "014117e6dc819762ae9ebc4b586055cea123b6749a313e9868bc07b18ae2b7f3",
+      "bytes": 38784
+    },
+    {
+      "path": "verification/sweep/low-1900m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "95acddab937d59556cd41d359229ba586177008d",
+      "sha256": "f091840fd020fe67f972cf89a2dbc810261b32b9573dc98a52a2673c56ea77ad",
+      "bytes": 38216
+    },
+    {
+      "path": "verification/sweep/low-1925m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f6e9fd2f69ed46beb30d6b35f579bc53a9ea8798",
+      "sha256": "1304d42a933a75a7bc0f2ec20391b08acdf7b36c39847072c5a0c277047f664b",
+      "bytes": 38016
+    },
+    {
+      "path": "verification/sweep/low-1950m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "780835da99c1a6372a0c6e651184233200433444",
+      "sha256": "0e3c582292bfd7cf6c19820603542b443c58e0a578b8e421bdc7687bdcfcab66",
+      "bytes": 40704
+    },
+    {
+      "path": "verification/sweep/low-1975m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f9121907409ff4079048f0e7f6b82e6f86492b98",
+      "sha256": "fa679d8c0bf2f5bd24a341d291105839c854713c5567743587ffafc05bc693c7",
+      "bytes": 42110
+    },
+    {
+      "path": "verification/sweep/low-2000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4f27b5b7e0adb8e5c9734d953a7b4087c34021ab",
+      "sha256": "4769dd5ad0519a9231d5a57837bd0f37b124ef3fddb38e237666bec84a0fbd0d",
+      "bytes": 41215
+    },
+    {
+      "path": "verification/sweep/low-2025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "364659b5209120346dd5e6403de600a874ed897c",
+      "sha256": "d7ce60d64f730f2ea673d2fc0186ff24199291fb8b5815b796cf5953042412d4",
+      "bytes": 38713
+    },
+    {
+      "path": "verification/sweep/low-2050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "70d7453612e7493bdf1fa9cbd9aa6ee463128a14",
+      "sha256": "9dfba80a73c1050b46adf49639e866edfe391e397bba3f2408cb460263dc11ad",
+      "bytes": 40893
+    },
+    {
+      "path": "verification/sweep/low-2075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "41b1360e9d4a3de00c8af18dadec2f0304d9ae31",
+      "sha256": "716e400c266653cf9ec813abfc1af8684d7bac3ebe8c7401f1d5dd4effcd1f49",
+      "bytes": 38660
+    },
+    {
+      "path": "verification/sweep/low-2100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "021d3212666ea95f38cf0e6957dd6025041351ae",
+      "sha256": "a53ef2652c5739e99c7ae59b1b8663d0aa7b62b77f2b245f475ad4d9cb9076f6",
+      "bytes": 38410
+    },
+    {
+      "path": "verification/sweep/low-2125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2654d59fabde60fb0496b24dfd2c80fb7405b3ff",
+      "sha256": "80fc839af47a7df2709673464f5cacddf5a8b8efc5866f586864f2c76e906757",
+      "bytes": 39233
+    },
+    {
+      "path": "verification/sweep/low-2150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c06df7a8f3d00abc85806f70ee5dc9cddb51b8cb",
+      "sha256": "201ed0c8774094761e74fd36000acd21cdd1c3abe66bb7c50b98eb5fc1746717",
+      "bytes": 37657
+    },
+    {
+      "path": "verification/sweep/low-2175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "476b73da593cc9eddaea54e0965e549414ef7a2d",
+      "sha256": "7c1199b5bd08662292ef0e6bdff9ee3adbf5b641a5a6b656497b81a48e963c8d",
+      "bytes": 37294
+    },
+    {
+      "path": "verification/sweep/low-2200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "14f47cfe21811315b68a7ac15bc552179e59e656",
+      "sha256": "dc1bbe9a66482daa337b458e57408460fee0c290d1695175edc8b57a076b24a3",
+      "bytes": 41077
+    },
+    {
+      "path": "verification/sweep/low-2225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "7ff7405fc5c8149412236fcaaf29dc73431cf176",
+      "sha256": "af69dd46e810d14b5b5e5cc6f35d0629adda85c770073610559483c4c183365d",
+      "bytes": 43589
+    },
+    {
+      "path": "verification/sweep/low-2250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "66afc709b6b84aab602ec1ee2f5dbaa16c362689",
+      "sha256": "c8232f3d582ef945319d4ee5310c14c683488be3f4dbe931306f08c29cfe01cf",
+      "bytes": 42647
+    },
+    {
+      "path": "verification/sweep/low-2275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "440650ff04c949bece82ad98ae4db9779e746651",
+      "sha256": "de00c401ef05f981878cebe0bb814c5cfa7f75c9889fc45695ca2eeee3fa1e8f",
+      "bytes": 42687
+    },
+    {
+      "path": "verification/sweep/low-2300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6e789545cae14c441ac48ae3d3be84aac40476d4",
+      "sha256": "4a484b3f613a1548d174051653e88a9c65903ae9095c7d31ab1ecc4a464f39ab",
+      "bytes": 37032
+    },
+    {
+      "path": "verification/sweep/low-2325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5c3c7e319a207079a676a3d410e364c23ac353b9",
+      "sha256": "e722f976324d819199c1a117e1773d2ae6a428a3bafa22ef8d4e54356fa280a6",
+      "bytes": 36289
+    },
+    {
+      "path": "verification/sweep/low-2350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4309b53e23e9ed952773cb20f9a382e3d68ddf9d",
+      "sha256": "bc95c931f634384a57a080719e59ecc361ca0513da6a44f9d74a8c94f3647b21",
+      "bytes": 37288
+    },
+    {
+      "path": "verification/sweep/low-2375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c915e0bbbc9e64ea90d13bcd0e7a53b25596d4c3",
+      "sha256": "ca0a9f5acdfb0755220aa1c71422c1294c8d2f5f231a512e88bf95f3aad2ae33",
+      "bytes": 38321
+    },
+    {
+      "path": "verification/sweep/low-2400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c854643821176a6be42801ff97c949459b0afa72",
+      "sha256": "c7fca9874f4620a841635a35c092720a63eee49c61cf39e4e2f1da0cdcb6af6f",
+      "bytes": 36373
+    },
+    {
+      "path": "verification/sweep/low-2425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3844671f88ee218e90fa6e6d78921e6e7f37357f",
+      "sha256": "ac4b7ed05ab03ffe653246a1dc4c8c3c849e35a5b70ac1814757d1084ede1948",
+      "bytes": 36150
+    },
+    {
+      "path": "verification/sweep/low-2450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ca2b91f2d6b51c82021cab3fba6cce9108d40b10",
+      "sha256": "51599e3abfc931e0ed834ee984520db00822b53daf85a833938212fb608a73e3",
+      "bytes": 37702
+    },
+    {
+      "path": "verification/sweep/low-2475m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "e2b8c24d6cdd6618b78ca5ff09dddf5df51d861d",
+      "sha256": "836ab2db1b56509cc43530240da72ffc32906437983a15a3de31a930cf676b9f",
+      "bytes": 40022
+    },
+    {
+      "path": "verification/sweep/low-2500m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6497f7da3586b4181bab3b634e3539a1df7fd390",
+      "sha256": "db0fc80a883821512e346f7551b4970b1011163d1ee46bb03bd5673a00ee233c",
+      "bytes": 41769
+    },
+    {
+      "path": "verification/sweep/low-2525m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "35ead1bb540bd0530bcc7d72dffc4dea85a64d44",
+      "sha256": "08a6da0174ddc52c1e5f113eeb4299157382ab050b6247ff694e8ddd6c98ccd4",
+      "bytes": 36278
+    },
+    {
+      "path": "verification/sweep/low-2550m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "387810996fba41248d394c099227cbfec5b71468",
+      "sha256": "059a694cfeeb6806fab4eb4e722a293a3aee51b6608eaed12d8432ddef4852eb",
+      "bytes": 35972
+    },
+    {
+      "path": "verification/sweep/low-2575m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "021bdbeb321a2f6ad312752c398971c693fffe36",
+      "sha256": "02f1cc5c40db2ccd1224fb8969c7cad072de47adc600b584d48f35dc207957f8",
+      "bytes": 36627
+    },
+    {
+      "path": "verification/sweep/low-2600m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b253d3458d4c8c7236a6df0d0553222ff696e19e",
+      "sha256": "6fbc12d6727452a3b0f9f90b4af704b3c3bcb0ff106ba81acfb61d46dc2e219f",
+      "bytes": 37796
+    },
+    {
+      "path": "verification/sweep/low-2625m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "c9fc89cccbe7f9cb0c88bd86ae73ea73a49c0f62",
+      "sha256": "2fb03bdacd0e365e8bf0b502f5ee292bfc27198ab4bd745d763505a502eb230a",
+      "bytes": 37204
+    },
+    {
+      "path": "verification/sweep/low-2650m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "560b6a884300588257b03b5b3306a8b0cbb4e312",
+      "sha256": "4160a18d3871f3651a54a1df719f44bc70ddc5db08493234d9309faaccfe3fae",
+      "bytes": 40273
+    },
+    {
+      "path": "verification/sweep/low-2675m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "8a523ca6b011f373da2ab5297cdfbbf51337b3db",
+      "sha256": "676484ae0a007059a84d7d1bb33a01f862be0fe2b0aebdb7fb3315c5a9a7126a",
+      "bytes": 42059
+    },
+    {
+      "path": "verification/sweep/low-2700m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "6a3875d5db39881582c4ba03e7467962804504ef",
+      "sha256": "2123e9cb4822ba254b26716bbe9e93767cf6ddafb0a3b1232c0250f3e6c4fb44",
+      "bytes": 52247
+    },
+    {
+      "path": "verification/sweep/low-2725m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "09859c66069e688b806b16e8a12aee46970110f5",
+      "sha256": "e0e2796235a31c686ff6d7a40b38f5501762a6ab4ac68cd6ac75ac328c658c94",
+      "bytes": 51517
+    },
+    {
+      "path": "verification/sweep/low-2750m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bdcabe5510d06a067a7df6ca96771d13b3775472",
+      "sha256": "1dead69ef2370ed0bc81c64f09e2ef0f9fe7dbf25074655dd96bf0ac9d971d6a",
+      "bytes": 51335
+    },
+    {
+      "path": "verification/sweep/low-2775m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "4abee9d8934fc1cfbbc4a9cdef66c8f7ceff3c38",
+      "sha256": "425c78fd56e2dd9f54f41b77100f86c925d1903af5b1bedc089a9ac1fc5e43c9",
+      "bytes": 56309
+    },
+    {
+      "path": "verification/sweep/low-2800m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bde3cd8187506ddf6fd9097dd06e62012b59e601",
+      "sha256": "f73db6181dfbe1fd971823cbc0155532abe1ac90b82d6e964765784dbb60cd18",
+      "bytes": 52795
+    },
+    {
+      "path": "verification/sweep/low-2825m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "51bb6f1d3af9b4caa9be682e8d7a4f94a949a7f5",
+      "sha256": "ede66395ac6ec7e4d791c6375cce36336771b7e75641e0a4c0f8b57c5491e780",
+      "bytes": 48743
+    },
+    {
+      "path": "verification/sweep/low-2850m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "94312407eb14e2614ca9b893077ba82673b452cd",
+      "sha256": "d6f13fe9dac6974199a100de811160e856ca52f68a8d5a6d7f78f1367c50e6bb",
+      "bytes": 48194
+    },
+    {
+      "path": "verification/sweep/low-2875m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "15e890b5950fa1305ca63f1133d1f499ee7c9c12",
+      "sha256": "7d31d42bf65619608e98830245ceafb1ac7350988063e9b2dc66465d10e39d95",
+      "bytes": 45619
+    },
+    {
+      "path": "verification/sweep/low-2900m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "defac3551a527ad10506152e5828ccaad864ac24",
+      "sha256": "ffd3c4b3ac8b13397d9cad3af093dd44173cf0cdd4ae1e0edbe67431b864acff",
+      "bytes": 37518
+    },
+    {
+      "path": "verification/sweep/low-2925m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ca2cd506929046e86e8c9de46cd2330cbae1b900",
+      "sha256": "33f5146d0be7a7d5d2153e7bb4725dcf0ec184053daa15b8577c06184863386d",
+      "bytes": 39307
+    },
+    {
+      "path": "verification/sweep/low-2950m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "5f0b3f904e11ab596d026887076360b949027427",
+      "sha256": "cb3cde3587a1506c6ba6ef0f8e2c7d0111871d7768febae41d4124a49a725bdc",
+      "bytes": 34798
+    },
+    {
+      "path": "verification/sweep/low-2975m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "f46efd1f356595ef5a28c6053c8ce6e23d22bc8f",
+      "sha256": "eb510c3baa7bc2a3cd0ba408b2dc929d9e9534af4ff33c81cfc7a282702c320c",
+      "bytes": 44532
+    },
+    {
+      "path": "verification/sweep/low-3000m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "2b15b69b57a531ad298e3a5c4c6163d7e17f4e5b",
+      "sha256": "0777e29da611519c18c70046c112d09b0dd2b4b959d016e93f5cb3afdf8d6022",
+      "bytes": 47450
+    },
+    {
+      "path": "verification/sweep/low-3025m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "470a1b5e22c4dfa4f7e4c4e58b2367848de0c358",
+      "sha256": "eb260b2257289af6d5caf2ff68ce03c733b66987af28492ce8f8478a60ebef1a",
+      "bytes": 40814
+    },
+    {
+      "path": "verification/sweep/low-3050m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "bcec50397182feff35477812c5fa435bd6c8f1e7",
+      "sha256": "437347c1b84b7ca6fcefe77ca9aa5c973d0c02daba08bc7ffad6eab6707568a8",
+      "bytes": 40940
+    },
+    {
+      "path": "verification/sweep/low-3075m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "ab28490d6f351d99e313dbc8e87e113af566014b",
+      "sha256": "39d37061dc4cd078f2d33f2d9f8c02feb7bef60b39f249dfbc29e5c4bd12b5ee",
+      "bytes": 41248
+    },
+    {
+      "path": "verification/sweep/low-3100m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "677794b3720ca56d4015551574df3a1d952ab4cf",
+      "sha256": "b86ed60857cb6de1805da7ed19029a085f8168f176081b517ac1bb715ad9fa47",
+      "bytes": 45073
+    },
+    {
+      "path": "verification/sweep/low-3125m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "3b389f2c0bf5e2b6be3b344c620f7030f1f27664",
+      "sha256": "3255e275e71dd315239845fc31565066ff37557948bf781fb2523e610d3a15d5",
+      "bytes": 49818
+    },
+    {
+      "path": "verification/sweep/low-3150m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "83cd8791673299b64c2a42a47350f20e1001e4fa",
+      "sha256": "3e2731aaca2ea2324f3c9b29368a57b05a0504b001dc8aff7357696182d7f260",
+      "bytes": 48691
+    },
+    {
+      "path": "verification/sweep/low-3175m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "a81be15332ec3f218431386c50ed4102fa721a6b",
+      "sha256": "6ee9b81b28fe20ef94592d9c349d3b14c216a16658be129ebcfbeefafb4ff026",
+      "bytes": 49905
+    },
+    {
+      "path": "verification/sweep/low-3200m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "382c4c046598470263acbfc22b214c36b735f28b",
+      "sha256": "d7f79e3840f75b8d941e02845500bc48c9cfa2d71c461c6b98d05a77f659f8db",
+      "bytes": 49082
+    },
+    {
+      "path": "verification/sweep/low-3225m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d7b494acea5f35ba3109af1ab742753c05964247",
+      "sha256": "0c39936ccf8f7b83edbaceec878a700d8b617ad48218db6b6a4c758f88ecf38b",
+      "bytes": 50803
+    },
+    {
+      "path": "verification/sweep/low-3250m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "dfeb489262259643d816d8a9dca4c0fa3b8ac01f",
+      "sha256": "a1107ecf468f3c6428a0b1fce88eb5d25b8e3aaa8a946bb997fc2f8f78cc0378",
+      "bytes": 49062
+    },
+    {
+      "path": "verification/sweep/low-3275m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "b4c56061199a0b1c913c0c3255bcd39264a9c138",
+      "sha256": "2b13835d7a3ca3ee78285f610a720dd4e27402c12efc2bb4a2a0602abe5417cd",
+      "bytes": 41620
+    },
+    {
+      "path": "verification/sweep/low-3300m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "db02c4966ba3b43a79dfd2bb95702ae755529526",
+      "sha256": "b3cf3a264e4cbb90ceac3b1fba3d370c1aeae1975d9561cd51827a6a5ba27e86",
+      "bytes": 27156
+    },
+    {
+      "path": "verification/sweep/low-3325m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0916404170d62f405bdf96a51d8e611741bde6ff",
+      "sha256": "a2cf1160b79ee185dcfd081870775e5ca24d01beedae258e624b1d3a80fe0941",
+      "bytes": 18769
+    },
+    {
+      "path": "verification/sweep/low-3350m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "d03a4ecf56fdfca6ba50cc1c19078eea997d82e3",
+      "sha256": "5b2152c6386daddaab06870fddba806bb0f109dcbbe74ab7397b3d24372c354f",
+      "bytes": 19637
+    },
+    {
+      "path": "verification/sweep/low-3375m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "21a445fd77bc6017c5e9e0a2115778dbde8a3afe",
+      "sha256": "3d6d5c54b2f3915ad15ef5bb525081da0be187ef2bc96e2e03995799f376d321",
+      "bytes": 21003
+    },
+    {
+      "path": "verification/sweep/low-3400m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "52aa2390a720e0076b3d48ed63b569bed5502244",
+      "sha256": "8c957d91f5539e3032714ce50577077ecb9704a8b9567ae7c24c62e6e2a98247",
+      "bytes": 24129
+    },
+    {
+      "path": "verification/sweep/low-3425m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "05ea42d022f1d1bebc6f32a012ddea6373ecab4d",
+      "sha256": "299204077a38a137d916173cb6279042ad59cbbff88088c5517a9d85c839e0f2",
+      "bytes": 25272
+    },
+    {
+      "path": "verification/sweep/low-3450m.jpg",
+      "mode": "100644",
+      "git_blob_sha1": "0c0c1751ba54f5d624aeb4357ddd5409c34481e7",
+      "sha256": "a7da1b4a8294f8ea80a9ac4fb2e0a8cdfb706edfa8d1b605ff6df1b84c3f81fb",
+      "bytes": 25364
+    },
+    {
+      "path": "verification/volta.webm",
+      "mode": "100644",
+      "git_blob_sha1": "2923f5569f0926620de0ca8ab0eb53d2906b68e7",
+      "sha256": "3c4aac3dc3dd08ac6db35893319fa063ab2d55e2f945b2aa256c0f6d3c94b36c",
+      "bytes": 25479605
+    }
+  ]
+}

@@ -1,0 +1,1925 @@
+{
+ "environment": {
+  "date": "2026-12-12T03:32:27.361Z",
+  "browser": "Chromium 160.0.8195.19 (Playwright, headless)",
+  "cpu": "AMD Ryzen 7 5700G with Radeon Graphics",
+  "cores": 16,
+  "platform": "win32 10.0.26300",
+  "node": "v24.14.1",
+  "refsDir": "found",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+ },
+ "t7-world-physics": {
+  "checks": [
+   {
+    "name": "validateWorld() reports 0 errors",
+    "pass": true,
+    "detail": "13 checks"
+   },
+   {
+    "name": "zero under-terrain / tunnelling / out-of-world resets across full races",
+    "pass": true,
+    "detail": "none in 3-lap, 6-lap and night runs (6 cars each)"
+   },
+   {
+    "name": "chase + cockpit cameras never under terrain or inside a collider",
+    "pass": true,
+    "detail": {
+     "framesChecked": 13006,
+     "byMode": {
+      "chase": 12829,
+      "cockpit": 177
+     },
+     "belowGround": 0,
+     "insideCollider": 0,
+     "worst": null
+    }
+   }
+  ],
+  "pass": true
+ },
+ "validateWorld": {
+  "ok": true,
+  "checks": [
+   {
+    "name": "terrain poke-through above asphalt (m)",
+    "value": -0.0661,
+    "limit": "<= 0.02",
+    "pass": true,
+    "detail": {
+     "samples": 75809,
+     "at": {
+      "i": 2407,
+      "lat": -5
+     }
+    }
+   },
+   {
+    "name": "gap between road edge and terrain (m)",
+    "value": 0.1214,
+    "limit": "<= 0.15",
+    "pass": true,
+    "detail": {
+     "at": {
+      "i": 2407,
+      "side": 0
+     }
+    }
+   },
+   {
+    "name": "min clearance of rigid obstacles from the asphalt edge (m)",
+    "value": 3,
+    "limit": ">= 3",
+    "pass": true,
+    "detail": {
+     "colliders": 2481,
+     "violations": 0,
+     "worst": {
+      "kind": "chevron",
+      "x": -419.9,
+      "z": -71.6
+     }
+    }
+   },
+   {
+    "name": "max height of an object base above the ground (m)",
+    "value": 0.08,
+    "limit": "<= 0.3",
+    "pass": true,
+    "detail": {
+     "objects": 6994,
+     "at": {
+      "kind": "fountain",
+      "x": -31.9,
+      "z": -431.7
+     }
+    }
+   },
+   {
+    "name": "overlapping building footprints",
+    "value": 0,
+    "limit": "0",
+    "pass": true,
+    "detail": {
+     "buildings": 221
+    }
+   },
+   {
+    "name": "max bank (deg)",
+    "value": 5.0781,
+    "limit": "<= 12",
+    "pass": true
+   },
+   {
+    "name": "max grade",
+    "value": 0.0883,
+    "limit": "<= 0.14",
+    "pass": true
+   },
+   {
+    "name": "min corner radius (m)",
+    "value": 29.1048,
+    "limit": ">= 25",
+    "pass": true,
+    "detail": {
+     "at": 1327
+    }
+   },
+   {
+    "name": "lap length (m)",
+    "value": 3477.0624,
+    "limit": "2500..3500",
+    "pass": true
+   },
+   {
+    "name": "Z2 elevation gain (m)",
+    "value": 45.4825,
+    "limit": ">= 40",
+    "pass": true
+   },
+   {
+    "name": "checkpoints off the track",
+    "value": 0,
+    "limit": "0",
+    "pass": true,
+    "detail": {
+     "checkpoints": 32
+    }
+   },
+   {
+    "name": "AI line samples outside the asphalt",
+    "value": 0,
+    "limit": "0",
+    "pass": true
+   },
+   {
+    "name": "grid slots off the road",
+    "value": 0,
+    "limit": "0",
+    "pass": true
+   }
+  ],
+  "failures": []
+ },
+ "t1-race-journey": {
+  "checks": [
+   {
+    "name": "boots into main menu",
+    "pass": true
+   },
+   {
+    "name": "menu -> garage",
+    "pass": true
+   },
+   {
+    "name": "garage: car + livery selectable",
+    "pass": true,
+    "detail": {
+     "car": "gt",
+     "livery": 1,
+     "laps": 3,
+     "difficulty": "normal",
+     "mode": "golden"
+    }
+   },
+   {
+    "name": "garage -> race setup",
+    "pass": true
+   },
+   {
+    "name": "setup -> grid intro",
+    "pass": true
+   },
+   {
+    "name": "web audio running after user gesture",
+    "pass": true,
+    "detail": "running"
+   },
+   {
+    "name": "grid intro -> 3-2-1 countdown",
+    "pass": true
+   },
+   {
+    "name": "countdown -> race (GO)",
+    "pass": true
+   },
+   {
+    "name": "nitro activates with Shift and drains the meter",
+    "pass": true,
+    "detail": {
+     "before": 0.61,
+     "after": 0.23
+    }
+   },
+   {
+    "name": "C toggles chase <-> cockpit",
+    "pass": true,
+    "detail": [
+     "chase",
+     "cockpit",
+     "chase"
+    ]
+   },
+   {
+    "name": "3-lap race completed with 5 AI",
+    "pass": true,
+    "detail": {
+     "laps": [
+      104.892,
+      101.883,
+      101.883
+     ],
+     "pos": 1
+    }
+   },
+   {
+    "name": "results screen lists 6 drivers; projected times carry \"≈\"",
+    "pass": true,
+    "detail": {
+     "approxRows": 5
+    }
+   },
+   {
+    "name": "results -> race again starts a fresh race",
+    "pass": true,
+    "detail": {
+     "st": "intro",
+     "t": 0,
+     "laps": 0,
+     "cars": 6
+    }
+   },
+   {
+    "name": "no JS errors during the journey",
+    "pass": true,
+    "detail": []
+   },
+   {
+    "name": "no JS errors across the whole test session",
+    "pass": true,
+    "detail": []
+   }
+  ],
+  "pass": true
+ },
+ "race3": {
+  "state": "results",
+  "raceState": "finished",
+  "raceTime": 342.57,
+  "laps": 3,
+  "entries": [
+   {
+    "name": "M. Ferrante",
+    "isPlayer": false,
+    "model": "hatch",
+    "pos": 5,
+    "lap": 2,
+    "lapTimes": [
+     118.792,
+     111.417
+    ],
+    "finished": false,
+    "finishTime": 343.49144083386705,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.77
+   },
+   {
+    "name": "L. Okafor",
+    "isPlayer": false,
+    "model": "gt",
+    "pos": 2,
+    "lap": 3,
+    "lapTimes": [
+     110.342,
+     105.1,
+     105.1
+    ],
+    "finished": true,
+    "finishTime": 323.9416666665364,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.82
+   },
+   {
+    "name": "S. Varga",
+    "isPlayer": false,
+    "model": "hatch",
+    "pos": 6,
+    "lap": 2,
+    "lapTimes": [
+     119.242,
+     111.475
+    ],
+    "finished": false,
+    "finishTime": 346.4957358430291,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.77
+   },
+   {
+    "name": "J. Castell",
+    "isPlayer": false,
+    "model": "gt",
+    "pos": 3,
+    "lap": 3,
+    "lapTimes": [
+     113.025,
+     105.058,
+     105
+    ],
+    "finished": true,
+    "finishTime": 327.49166666653315,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.82
+   },
+   {
+    "name": "R. Nakama",
+    "isPlayer": false,
+    "model": "hatch",
+    "pos": 4,
+    "lap": 3,
+    "lapTimes": [
+     114.983,
+     111.433,
+     111.433
+    ],
+    "finished": true,
+    "finishTime": 342.3999999998529,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.76
+   },
+   {
+    "name": "YOU",
+    "isPlayer": true,
+    "model": "gt",
+    "pos": 1,
+    "lap": 3,
+    "lapTimes": [
+     104.892,
+     101.883,
+     101.883
+    ],
+    "finished": true,
+    "finishTime": 313.5666666665458,
+    "approx": false,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0
+   }
+  ],
+  "overtakes": [
+   {
+    "t": 14.7,
+    "by": "J. Castell",
+    "passed": "S. Varga",
+    "at": 485
+   },
+   {
+    "t": 19.3,
+    "by": "J. Castell",
+    "passed": "L. Okafor",
+    "at": 686
+   },
+   {
+    "t": 22.8,
+    "by": "L. Okafor",
+    "passed": "J. Castell",
+    "at": 840
+   },
+   {
+    "t": 23.8,
+    "by": "R. Nakama",
+    "passed": "S. Varga",
+    "at": 853
+   },
+   {
+    "t": 24.6,
+    "by": "R. Nakama",
+    "passed": "J. Castell",
+    "at": 890
+   },
+   {
+    "t": 28.3,
+    "by": "L. Okafor",
+    "passed": "M. Ferrante",
+    "at": 1046
+   },
+   {
+    "t": 34.3,
+    "by": "R. Nakama",
+    "passed": "M. Ferrante",
+    "at": 1180
+   },
+   {
+    "t": 37.1,
+    "by": "M. Ferrante",
+    "passed": "R. Nakama",
+    "at": 1257
+   },
+   {
+    "t": 56.3,
+    "by": "J. Castell",
+    "passed": "R. Nakama",
+    "at": 1695
+   },
+   {
+    "t": 66,
+    "by": "J. Castell",
+    "passed": "M. Ferrante",
+    "at": 2004
+   },
+   {
+    "t": 69.4,
+    "by": "R. Nakama",
+    "passed": "M. Ferrante",
+    "at": 2104
+   }
+  ],
+  "log": [
+   {
+    "t": 5.6,
+    "type": "go"
+   }
+  ],
+  "results": [
+   {
+    "pos": 1,
+    "name": "YOU",
+    "isPlayer": true,
+    "time": 313.5666666665458,
+    "approx": false,
+    "best": 101.88333333324067,
+    "livery": 1,
+    "model": "gt"
+   },
+   {
+    "pos": 2,
+    "name": "L. Okafor",
+    "isPlayer": false,
+    "time": 323.7003145283583,
+    "approx": true,
+    "best": 105.09999999992871,
+    "livery": 2,
+    "model": "gt"
+   },
+   {
+    "pos": 3,
+    "name": "J. Castell",
+    "isPlayer": false,
+    "time": 326.48057959194614,
+    "approx": true,
+    "best": 105.05833333325579,
+    "livery": 4,
+    "model": "gt"
+   },
+   {
+    "pos": 4,
+    "name": "R. Nakama",
+    "isPlayer": false,
+    "time": 341.41076468573306,
+    "approx": true,
+    "best": 111.43333333324641,
+    "livery": 5,
+    "model": "hatch"
+   },
+   {
+    "pos": 5,
+    "name": "M. Ferrante",
+    "isPlayer": false,
+    "time": 343.49144083386705,
+    "approx": true,
+    "best": 111.41666666657683,
+    "livery": 0,
+    "model": "hatch"
+   },
+   {
+    "pos": 6,
+    "name": "S. Varga",
+    "isPlayer": false,
+    "time": 346.4957358430291,
+    "approx": true,
+    "best": 111.4749999999073,
+    "livery": 3,
+    "model": "hatch"
+   }
+  ]
+ },
+ "sceneStatsSummary": {
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "sceneTriangles": 6191157,
+  "materials": 191,
+  "cars": {
+   "hatch": {
+    "model": "hatch",
+    "lod0Triangles": 26794,
+    "distinctMaterials": 22,
+    "materialNames": [
+     "car-paint",
+     "car-glass",
+     "car-trim-plastic",
+     "car-carbon",
+     "car-chrome",
+     "car-headlight",
+     "car-taillight",
+     "car-brakelight",
+     "car-reverselight",
+     "car-arch-liner",
+     "car-interior",
+     "car-seat-leather",
+     "MeshBasicMaterial",
+     "car-tire-rubber",
+     "car-rim",
+     "car-brake-disc",
+     "car-caliper",
+     "car-number-decal",
+     "ShaderMaterial",
+     "ShaderMaterial",
+     "ShaderMaterial",
+     "ShaderMaterial"
+    ],
+    "wheels": 4,
+    "wheelsParentedToChassis": true,
+    "cockpitInterior": true,
+    "steeringWheelNode": "steeringWheel",
+    "steeringWheelInScene": true,
+    "steeringWheelAngle": -0.355
+   },
+   "gt": {
+    "model": "gt",
+    "lod0Triangles": 27998,
+    "distinctMaterials": 22,
+    "materialNames": [
+     "car-paint",
+     "car-glass",
+     "car-trim-plastic",
+     "car-carbon",
+     "car-chrome",
+     "car-headlight",
+     "car-taillight",
+     "car-brakelight",
+     "car-reverselight",
+     "car-arch-liner",
+     "car-interior",
+     "car-seat-leather",
+     "MeshBasicMaterial",
+     "car-tire-rubber",
+     "car-rim",
+     "car-brake-disc",
+     "car-caliper",
+     "car-number-decal",
+     "ShaderMaterial",
+     "ShaderMaterial",
+     "ShaderMaterial",
+     "ShaderMaterial"
+    ],
+    "wheels": 4,
+    "wheelsParentedToChassis": true,
+    "cockpitInterior": true,
+    "steeringWheelNode": "steeringWheel",
+    "steeringWheelInScene": true,
+    "steeringWheelAngle": -0.368
+   }
+  }
+ },
+ "t8-scene-audit": {
+  "checks": [
+   {
+    "name": "car gt: >=15000 tris, >=6 materials, chassis-parented wheels, cockpit + steering wheel node",
+    "pass": true,
+    "detail": {
+     "tris": 27998,
+     "mats": 22,
+     "wheelsParented": true,
+     "steeringWheel": "steeringWheel"
+    }
+   },
+   {
+    "name": "car hatch: >=15000 tris, >=6 materials, chassis-parented wheels, cockpit + steering wheel node",
+    "pass": true,
+    "detail": {
+     "tris": 26794,
+     "mats": 22,
+     "wheelsParented": true,
+     "steeringWheel": "steeringWheel"
+    }
+   },
+   {
+    "name": "CSM >= 3 cascades at >= 2048",
+    "pass": true,
+    "detail": {
+     "cascades": 3,
+     "size": 2048
+    }
+   },
+   {
+    "name": "ambient occlusion pass active (N8AO)",
+    "pass": true,
+    "detail": "$87431ee93b037844$export$2489f9981ab0fa82"
+   },
+   {
+    "name": "AgX/ACES tone mapping",
+    "pass": true,
+    "detail": "AgX"
+   },
+   {
+    "name": "anisotropic filtering >= 8x on the road",
+    "pass": true,
+    "detail": 16
+   },
+   {
+    "name": "MSAA/SMAA with post-processing",
+    "pass": true,
+    "detail": {
+     "msaa": 4,
+     "passes": [
+      "RenderPass",
+      "Pass",
+      "EffectPass",
+      "EffectPass"
+     ]
+    }
+   },
+   {
+    "name": "triplanar cliff shading",
+    "pass": true
+   },
+   {
+    "name": "foliage translucency",
+    "pass": true
+   },
+   {
+    "name": "primary world materials: file-backed albedo + normal at required resolution, no canvas/DataTexture",
+    "pass": true,
+    "detail": "51 materials checked"
+   },
+   {
+    "name": "village: >= 60 units, >= 5 archetypes, multi-layer depth",
+    "pass": true,
+    "detail": {
+     "units": 221,
+     "archetypes": 7,
+     "streetRow": 91,
+     "secondLayer": 121,
+     "streetLength": 428
+    }
+   },
+   {
+    "name": "woods Z4: >= 4 tree species + shrub + groundcover strata",
+    "pass": true,
+    "detail": {
+     "speciesZ4": {
+      "cypress": 145,
+      "oak": 339,
+      "pine": 464,
+      "olive": 154
+     },
+     "shrubs": 4057,
+     "groundcover": 23379
+    }
+   },
+   {
+    "name": "player engine: real AudioBuffer loops, >= 4 RPM bands",
+    "pass": true,
+    "detail": {
+     "model": "gt",
+     "rpmBands": 6,
+     "audioBufferLoops": true,
+     "bufferDurations": [
+      0.604,
+      0.517,
+      0.493,
+      0.473,
+      0.47,
+      0.381
+     ]
+    }
+   },
+   {
+    "name": "prop density >= 12 per 100 m in every zone",
+    "pass": true,
+    "detail": [
+     47.7,
+     71.1,
+     62.2,
+     237.2
+    ]
+   }
+  ],
+  "pass": true
+ },
+ "t2-six-laps-night": {
+  "checks": [
+   {
+    "name": "6-lap race completed",
+    "pass": true,
+    "detail": {
+     "laps": [
+      109.95,
+      108.5,
+      108.525,
+      107.158,
+      107.175,
+      107.2
+     ],
+     "pos": 3
+    }
+   },
+   {
+    "name": "night race boots cleanly",
+    "pass": true,
+    "detail": {
+     "mode": "night",
+     "spotLights": 7,
+     "spotsOn": 7,
+     "playerSpots": 2,
+     "lampPosts": 143,
+     "lampEmissive": 7,
+     "poolActive": 4,
+     "state": "race",
+     "errors": 0
+    }
+   },
+   {
+    "name": "headlights active (real SpotLights)",
+    "pass": true,
+    "detail": {
+     "spotLights": 7,
+     "on": 7
+    }
+   },
+   {
+    "name": "streetlamps lit (emissive lanterns + pooled lights)",
+    "pass": true,
+    "detail": {
+     "lamps": 143,
+     "emissive": 7,
+     "pooledLightsOn": 4
+    }
+   }
+  ],
+  "pass": true
+ },
+ "race6": {
+  "state": "results",
+  "raceState": "finished",
+  "raceTime": 689.52,
+  "laps": 6,
+  "entries": [
+   {
+    "name": "M. Ferrante",
+    "isPlayer": false,
+    "model": "hatch",
+    "pos": 5,
+    "lap": 6,
+    "lapTimes": [
+     119.175,
+     111.408,
+     111.492,
+     111.475,
+     111.425,
+     111.483
+    ],
+    "finished": true,
+    "finishTime": 678.9166666662136,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.77
+   },
+   {
+    "name": "L. Okafor",
+    "isPlayer": false,
+    "model": "gt",
+    "pos": 2,
+    "lap": 6,
+    "lapTimes": [
+     114.817,
+     106.525,
+     105.35,
+     105.092,
+     105.05,
+     105.208
+    ],
+    "finished": true,
+    "finishTime": 645.441666666244,
+    "approx": false,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.82
+   },
+   {
+    "name": "S. Varga",
+    "isPlayer": false,
+    "model": "hatch",
+    "pos": 4,
+    "lap": 6,
+    "lapTimes": [
+     116.258,
+     111.483,
+     111.475,
+     111.458,
+     111.475,
+     111.467
+    ],
+    "finished": true,
+    "finishTime": 677.2749999995484,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.77
+   },
+   {
+    "name": "J. Castell",
+    "isPlayer": false,
+    "model": "gt",
+    "pos": 1,
+    "lap": 6,
+    "lapTimes": [
+     112.042,
+     105.158,
+     105.15,
+     105.108,
+     105.175,
+     105.117
+    ],
+    "finished": true,
+    "finishTime": 642.1583333329137,
+    "approx": false,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.82
+   },
+   {
+    "name": "R. Nakama",
+    "isPlayer": false,
+    "model": "hatch",
+    "pos": 6,
+    "lap": 6,
+    "lapTimes": [
+     117.892,
+     112.133,
+     111.517,
+     111.483,
+     111.458,
+     111.558
+    ],
+    "finished": true,
+    "finishTime": 680.5999999995454,
+    "approx": true,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0.76
+   },
+   {
+    "name": "YOU",
+    "isPlayer": true,
+    "model": "hatch",
+    "pos": 3,
+    "lap": 6,
+    "lapTimes": [
+     109.95,
+     108.5,
+     108.525,
+     107.158,
+     107.175,
+     107.2
+    ],
+    "finished": true,
+    "finishTime": 653.216666666237,
+    "approx": false,
+    "missed": false,
+    "resets": [],
+    "recoveries": [],
+    "maxOffTrack": 0
+   }
+  ],
+  "overtakes": [
+   {
+    "t": 16,
+    "by": "L. Okafor",
+    "passed": "M. Ferrante",
+    "at": 556
+   },
+   {
+    "t": 20.1,
+    "by": "J. Castell",
+    "passed": "S. Varga",
+    "at": 708
+   },
+   {
+    "t": 27.7,
+    "by": "J. Castell",
+    "passed": "YOU",
+    "at": 1026
+   },
+   {
+    "t": 33.2,
+    "by": "M. Ferrante",
+    "passed": "L. Okafor",
+    "at": 1183
+   },
+   {
+    "t": 34.2,
+    "by": "J. Castell",
+    "passed": "L. Okafor",
+    "at": 1203
+   },
+   {
+    "t": 35.2,
+    "by": "S. Varga",
+    "passed": "L. Okafor",
+    "at": 1219
+   },
+   {
+    "t": 38.7,
+    "by": "L. Okafor",
+    "passed": "S. Varga",
+    "at": 1295
+   },
+   {
+    "t": 39,
+    "by": "M. Ferrante",
+    "passed": "YOU",
+    "at": 1325
+   },
+   {
+    "t": 62.8,
+    "by": "J. Castell",
+    "passed": "M. Ferrante",
+    "at": 1946
+   },
+   {
+    "t": 64.3,
+    "by": "L. Okafor",
+    "passed": "M. Ferrante",
+    "at": 1976
+   },
+   {
+    "t": 67.5,
+    "by": "S. Varga",
+    "passed": "M. Ferrante",
+    "at": 2050
+   },
+   {
+    "t": 140.7,
+    "by": "J. Castell",
+    "passed": "YOU",
+    "at": 1193
+   },
+   {
+    "t": 248.7,
+    "by": "L. Okafor",
+    "passed": "YOU",
+    "at": 1182
+   }
+  ],
+  "log": [
+   {
+    "t": 4,
+    "type": "go"
+   }
+  ],
+  "results": [
+   {
+    "pos": 1,
+    "name": "J. Castell",
+    "isPlayer": false,
+    "time": 642.1583333329137,
+    "approx": false,
+    "best": 105.10833333323774,
+    "livery": 4,
+    "model": "gt"
+   },
+   {
+    "pos": 2,
+    "name": "L. Okafor",
+    "isPlayer": false,
+    "time": 645.441666666244,
+    "approx": false,
+    "best": 105.04999999990451,
+    "livery": 1,
+    "model": "gt"
+   },
+   {
+    "pos": 3,
+    "name": "YOU",
+    "isPlayer": true,
+    "time": 653.216666666237,
+    "approx": false,
+    "best": 107.15833333323587,
+    "livery": 2,
+    "model": "hatch"
+   },
+   {
+    "pos": 4,
+    "name": "S. Varga",
+    "isPlayer": false,
+    "time": 676.3265155353016,
+    "approx": true,
+    "best": 111.45833333323196,
+    "livery": 3,
+    "model": "hatch"
+   },
+   {
+    "pos": 5,
+    "name": "M. Ferrante",
+    "isPlayer": false,
+    "time": 677.426965065272,
+    "approx": true,
+    "best": 111.40833333324285,
+    "livery": 0,
+    "model": "hatch"
+   },
+   {
+    "pos": 6,
+    "name": "R. Nakama",
+    "isPlayer": false,
+    "time": 679.0947567418402,
+    "approx": true,
+    "best": 111.45833333323202,
+    "livery": 5,
+    "model": "hatch"
+   }
+  ]
+ },
+ "raceNightPartial": {
+  "raceTime": 22.67,
+  "resets": []
+ },
+ "t3-state-memory": {
+  "checks": [
+   {
+    "name": "pause freezes the simulation and audio, resume continues",
+    "pass": true
+   },
+   {
+    "name": "mid-race restart resets race state",
+    "pass": true
+   },
+   {
+    "name": "no duplicated audio voices across 3 cycles",
+    "pass": true,
+    "detail": {
+     "race": [
+      44,
+      44,
+      44,
+      44
+     ],
+     "restart": [
+      44,
+      44,
+      44,
+      44
+     ],
+     "menu": [
+      14,
+      14,
+      14,
+      14
+     ]
+    }
+   },
+   {
+    "name": "no stale scene state (mesh / geometry / texture counts stable)",
+    "pass": true,
+    "detail": {
+     "meshes": [
+      1228,
+      1228,
+      1228,
+      1228
+     ],
+     "geometries": [
+      401,
+      401,
+      401,
+      401
+     ],
+     "textures": [
+      159,
+      159,
+      159,
+      159
+     ]
+    }
+   },
+   {
+    "name": "JS heap stable (menu heap after cycle 3 within 10% of cycle 1)",
+    "pass": true,
+    "detail": {
+     "heapMB": [
+      395.3,
+      398.7,
+      402.2,
+      405.7
+     ]
+    }
+   }
+  ],
+  "pass": true
+ },
+ "hygiene": {
+  "voices": {
+   "beforeRestarts": 44,
+   "afterRestarts": 44,
+   "menu": 14
+  },
+  "heapMB": [
+   395.3,
+   398.7,
+   402.2,
+   405.7
+  ]
+ },
+ "t4-steering-controls": {
+  "checks": [
+   {
+    "name": "D steers right: positive right lateral displacement + clockwise yaw (seen from above)",
+    "pass": true,
+    "detail": {
+     "key": "KeyD",
+     "zone": "Z1",
+     "speedKmh": 51,
+     "lateralRightM": 3.34,
+     "yawTowardRightDeg": 28.6
+    }
+   },
+   {
+    "name": "A steers left: negative lateral displacement + counter-clockwise yaw",
+    "pass": true,
+    "detail": {
+     "key": "KeyA",
+     "zone": "Z1",
+     "speedKmh": 51,
+     "lateralRightM": -2.36,
+     "yawTowardRightDeg": -24
+    }
+   },
+   {
+    "name": "arrow keys mirror WASD (ArrowRight steers right)",
+    "pass": true,
+    "detail": {
+     "key": "ArrowRight",
+     "zone": "Z1",
+     "speedKmh": 51,
+     "lateralRightM": 3.35,
+     "yawTowardRightDeg": 28.8
+    }
+   },
+   {
+    "name": "Shift (nitro) increases acceleration and drains the meter",
+    "pass": true,
+    "detail": {
+     "kmhGainedIn1_0s_from104": [
+      11.3,
+      13.3
+     ],
+     "accelGainPct": 19.6,
+     "nitro": [
+      0.62,
+      0.31
+     ]
+    }
+   },
+   {
+    "name": "gt: flat-pad targets (R30-40 corner at 75-95 km/h, nitro +15-25% accel, +15-20 km/h top speed, front-axle steering)",
+    "pass": true,
+    "detail": {
+     "skidpadKmh": {
+      "R30": 70,
+      "R35": 75,
+      "R40": 80
+     },
+     "nitroAccelPct": 18.6,
+     "nitroTopGain": 16.8,
+     "top": 205.7
+    }
+   },
+   {
+    "name": "hatch: flat-pad targets (R30-40 corner at 75-95 km/h, nitro +15-25% accel, +15-20 km/h top speed, front-axle steering)",
+    "pass": true,
+    "detail": {
+     "skidpadKmh": {
+      "R30": 70,
+      "R35": 75,
+      "R40": 82.5
+     },
+     "nitroAccelPct": 21,
+     "nitroTopGain": 19.9,
+     "top": 189
+    }
+   }
+  ],
+  "pass": true
+ },
+ "handling": {
+  "gt": {
+   "model": "gt",
+   "zeroTo100": 5.66,
+   "topSpeedKmh": 205.7,
+   "topSpeedNitroKmh": 222.5,
+   "nitroTopSpeedGainKmh": 16.8,
+   "accelAt100": 3.16,
+   "accelAt100Nitro": 3.75,
+   "nitroAccelGainPct": 18.6,
+   "dKeySteer": {
+    "headingTowardRight": 0.605,
+    "clockwiseFromAbove": true,
+    "frontWheelAngle": -0.56,
+    "frontAxleSteers": true
+   },
+   "skidpad": {
+    "R30": 70,
+    "R35": 75,
+    "R40": 80
+   }
+  },
+  "hatch": {
+   "model": "hatch",
+   "zeroTo100": 5.76,
+   "topSpeedKmh": 189,
+   "topSpeedNitroKmh": 208.9,
+   "nitroTopSpeedGainKmh": 19.9,
+   "accelAt100": 2.06,
+   "accelAt100Nitro": 2.49,
+   "nitroAccelGainPct": 21,
+   "dKeySteer": {
+    "headingTowardRight": 0.532,
+    "clockwiseFromAbove": true,
+    "frontWheelAngle": -0.58,
+    "frontAxleSteers": true
+   },
+   "skidpad": {
+    "R30": 70,
+    "R35": 75,
+    "R40": 82.5
+   }
+  }
+ },
+ "t5-anti-cut": {
+  "checks": [
+   {
+    "name": "teleport-cut from just after the start to 60 m before the line: crossing does not count a lap",
+    "pass": true,
+    "detail": {
+     "before": {
+      "lap": 0,
+      "nextCp": 1,
+      "cps": 32
+     },
+     "after": {
+      "lap": 0,
+      "nextCp": 1,
+      "missed": true,
+      "lapTimes": 0
+     },
+     "hudWarn": true
+    }
+   },
+   {
+    "name": "missed-checkpoint flag raised and shown to the player",
+    "pass": true,
+    "detail": {
+     "missed": true,
+     "hudWarn": true
+    }
+   }
+  ],
+  "pass": true
+ },
+ "t6-ai-competence": {
+  "checks": [
+   {
+    "name": "3-lap: no AI stuck/off-track > 5 s",
+    "pass": true,
+    "detail": {
+     "maxOffTrackSeconds": 0.82,
+     "stuckEvents": 0,
+     "recoveries": 0
+    }
+   },
+   {
+    "name": "3-lap: >= 1 genuine AI overtake logged",
+    "pass": true,
+    "detail": {
+     "total": 11,
+     "aiOnAi": 11,
+     "first": [
+      {
+       "t": 14.7,
+       "by": "J. Castell",
+       "passed": "S. Varga",
+       "at": 485
+      },
+      {
+       "t": 19.3,
+       "by": "J. Castell",
+       "passed": "L. Okafor",
+       "at": 686
+      },
+      {
+       "t": 22.8,
+       "by": "L. Okafor",
+       "passed": "J. Castell",
+       "at": 840
+      },
+      {
+       "t": 23.8,
+       "by": "R. Nakama",
+       "passed": "S. Varga",
+       "at": 853
+      }
+     ]
+    }
+   },
+   {
+    "name": "6-lap: no AI stuck/off-track > 5 s",
+    "pass": true,
+    "detail": {
+     "maxOffTrackSeconds": 0.82,
+     "stuckEvents": 0,
+     "recoveries": 0
+    }
+   },
+   {
+    "name": "6-lap: >= 1 genuine AI overtake logged",
+    "pass": true,
+    "detail": {
+     "total": 13,
+     "aiOnAi": 9,
+     "first": [
+      {
+       "t": 16,
+       "by": "L. Okafor",
+       "passed": "M. Ferrante",
+       "at": 556
+      },
+      {
+       "t": 20.1,
+       "by": "J. Castell",
+       "passed": "S. Varga",
+       "at": 708
+      },
+      {
+       "t": 27.7,
+       "by": "J. Castell",
+       "passed": "YOU",
+       "at": 1026
+      },
+      {
+       "t": 33.2,
+       "by": "M. Ferrante",
+       "passed": "L. Okafor",
+       "at": 1183
+      }
+     ]
+    }
+   }
+  ],
+  "pass": true
+ },
+ "lapTimeRange": {
+  "flyingLapMin": 101.883,
+  "flyingLapMax": 112.133,
+  "playerFirstLap": 104.892
+ },
+ "s5pose": {
+  "pos": [
+   -110.36712344033305,
+   52.58945739439976,
+   -441.7689363025893
+  ],
+  "quat": [
+   -0.04551287234902108,
+   -0.672891313190335,
+   -0.04154429422551078,
+   0.7371702182676891
+  ],
+  "fov": 63.284396524752594
+ },
+ "lowPipeline": {
+  "quality": "low",
+  "mode": "golden",
+  "csmCascades": 2,
+  "csmShadowMapSize": 1024,
+  "csmFar": 140,
+  "ao": "N8AO",
+  "aoHalfRes": true,
+  "toneMapping": "AgX",
+  "msaaSamples": 0,
+  "smaa": true,
+  "postProcessing": "EffectComposer(postprocessing)",
+  "bloom": true,
+  "godRays": false,
+  "motionBlur": false,
+  "renderScale": 0.75,
+  "anisotropy": 0,
+  "hdri": "assets/hdri/qwantani_sunset_puresky.hdr",
+  "sunElevationDeg": 9.167324722093172
+ },
+ "screenshots": {
+  "checks": [
+   {
+    "name": "15 mandatory screenshots captured at 1920x1080",
+    "pass": true,
+    "detail": 15
+   }
+  ],
+  "pass": true
+ },
+ "performance": {
+  "resolution": "1920x1080",
+  "note": "headless Chromium, requestAnimationFrame is vsync-capped at the display refresh rate; 12 s sample in Z3 (village) with 5 AI, real-time simulation",
+  "runs": {
+   "high-golden": {
+    "frames": 721,
+    "avgFps": 60,
+    "low1Fps": 60,
+    "medianFrameMs": 16.67,
+    "maxFrameMs": 16.7,
+    "zoneStart": "Z3",
+    "zoneEnd": "Z3",
+    "aiWithin150m": 3,
+    "drawCalls": 670,
+    "triangles": 2744182,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "pipeline": {
+     "quality": "high",
+     "mode": "golden",
+     "csmCascades": 3,
+     "csmShadowMapSize": 2048,
+     "csmFar": 200,
+     "ao": "N8AO",
+     "aoHalfRes": false,
+     "toneMapping": "AgX",
+     "msaaSamples": 4,
+     "smaa": false,
+     "postProcessing": "EffectComposer(postprocessing)",
+     "bloom": true,
+     "godRays": true,
+     "motionBlur": true,
+     "renderScale": 1,
+     "anisotropy": 0,
+     "hdri": "assets/hdri/qwantani_sunset_puresky.hdr",
+     "sunElevationDeg": 9.167324722093172
+    }
+   },
+   "high-night": {
+    "frames": 680,
+    "avgFps": 59.1,
+    "low1Fps": 24.7,
+    "medianFrameMs": 16.67,
+    "maxFrameMs": 100,
+    "zoneStart": "Z3",
+    "zoneEnd": "Z3",
+    "aiWithin150m": 3,
+    "drawCalls": 634,
+    "triangles": 2598302,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "pipeline": {
+     "quality": "high",
+     "mode": "night",
+     "csmCascades": 3,
+     "csmShadowMapSize": 2048,
+     "csmFar": 200,
+     "ao": "N8AO",
+     "aoHalfRes": false,
+     "toneMapping": "AgX",
+     "msaaSamples": 4,
+     "smaa": false,
+     "postProcessing": "EffectComposer(postprocessing)",
+     "bloom": true,
+     "godRays": false,
+     "motionBlur": true,
+     "renderScale": 1,
+     "anisotropy": 0,
+     "hdri": "assets/hdri/qwantani_moonrise_puresky.hdr",
+     "sunElevationDeg": 17.188733853924695
+    }
+   },
+   "low-golden": {
+    "frames": 721,
+    "avgFps": 60,
+    "low1Fps": 60,
+    "medianFrameMs": 16.67,
+    "maxFrameMs": 16.7,
+    "zoneStart": "Z3",
+    "zoneEnd": "Z3",
+    "aiWithin150m": 3,
+    "drawCalls": 678,
+    "triangles": 2777579,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "pipeline": {
+     "quality": "low",
+     "mode": "golden",
+     "csmCascades": 2,
+     "csmShadowMapSize": 1024,
+     "csmFar": 140,
+     "ao": "N8AO",
+     "aoHalfRes": true,
+     "toneMapping": "AgX",
+     "msaaSamples": 0,
+     "smaa": true,
+     "postProcessing": "EffectComposer(postprocessing)",
+     "bloom": true,
+     "godRays": false,
+     "motionBlur": false,
+     "renderScale": 0.75,
+     "anisotropy": 0,
+     "hdri": "assets/hdri/qwantani_sunset_puresky.hdr",
+     "sunElevationDeg": 9.167324722093172
+    }
+   }
+  }
+ },
+ "perf-fps": {
+  "checks": [
+   {
+    "name": "high-golden: sample recorded in Z3 with AI",
+    "pass": true,
+    "detail": {
+     "avg": 60,
+     "low1": 60
+    }
+   },
+   {
+    "name": "high-golden: 60 FPS target at 1080p on High (vsync-capped at 60; pass threshold avg >= 59.0)",
+    "pass": true,
+    "detail": 60
+   },
+   {
+    "name": "high-night: sample recorded in Z3 with AI",
+    "pass": true,
+    "detail": {
+     "avg": 59.1,
+     "low1": 24.7
+    }
+   },
+   {
+    "name": "high-night: 60 FPS target at 1080p on High (vsync-capped at 60; pass threshold avg >= 59.0)",
+    "pass": true,
+    "detail": 59.1
+   },
+   {
+    "name": "low-golden: sample recorded in Z3 with AI",
+    "pass": true,
+    "detail": {
+     "avg": 60,
+     "low1": 60
+    }
+   }
+  ],
+  "pass": true
+ },
+ "lap-capture": {
+  "checks": [
+   {
+    "name": "audio context unlocked by a real click",
+    "pass": true,
+    "detail": "running"
+   },
+   {
+    "name": "volta.webm recorded (full lap, video + audio track)",
+    "pass": true,
+    "detail": {
+     "MB": 24.3,
+     "lapTime": 115.60000000004194
+    }
+   },
+   {
+    "name": "audio-volta.wav = real master-bus PCM, peak <= -1.0 dBFS",
+    "pass": true,
+    "detail": {
+     "peakDbfs": -4.24,
+     "rmsDbfs": -14.78,
+     "seconds": 126.97
+    }
+   },
+   {
+    "name": "audio events present in the capture (shift, nitro, slip, impact, bridge, AI pass-by)",
+    "pass": true,
+    "detail": {
+     "gear shift": "00:08",
+     "nitro boost": "00:09",
+     "tire slip": "00:18",
+     "impact": "00:18",
+     "bridge transition": "01:45",
+     "AI pass-by": "00:12"
+    }
+   }
+  ],
+  "pass": true
+ },
+ "lapCapture": {
+  "video": {
+   "file": "volta.webm",
+   "bytes": 25479605,
+   "mime": "video/webm;codecs=vp9,opus",
+   "resolution": "1280x720@30"
+  },
+  "audio": {
+   "file": "audio-volta.wav",
+   "bytes": 22396972,
+   "seconds": 126.97,
+   "sampleRate": 44100,
+   "peakDbfs": -4.24,
+   "rmsDbfs": -14.78,
+   "maxSimultaneousVoices": 44,
+   "tap": "ScriptProcessor on the post-limiter node (PCM) + MediaStreamAudioDestinationNode (video track)"
+  },
+  "lapTime": 115.60000000004194,
+  "timestamps": {
+   "gear shift": "00:08",
+   "nitro boost": "00:09",
+   "tire slip": "00:18",
+   "impact": "00:18",
+   "bridge transition": "01:45",
+   "AI pass-by": "00:12"
+  },
+  "events": [
+   {
+    "t": 8.61,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 9.93,
+    "type": "nitro-boost"
+   },
+   {
+    "t": 12.06,
+    "type": "ai-pass-by",
+    "car": "R. Nakama",
+    "dist": 9
+   },
+   {
+    "t": 12.18,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 15.44,
+    "type": "ai-pass-by",
+    "car": "S. Varga",
+    "dist": 8.9
+   },
+   {
+    "t": 18.72,
+    "type": "tire-slip",
+    "slip": 0.27
+   },
+   {
+    "t": 18.93,
+    "type": "impact",
+    "speed": 2.1
+   },
+   {
+    "t": 19.06,
+    "type": "ai-pass-by",
+    "car": "M. Ferrante",
+    "dist": 9
+   },
+   {
+    "t": 21.84,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 23.16,
+    "type": "ai-pass-by",
+    "car": "M. Ferrante",
+    "dist": 4.5
+   },
+   {
+    "t": 25.64,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 29.27,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 36.57,
+    "type": "tire-slip",
+    "slip": 0.25
+   },
+   {
+    "t": 37.79,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 44.19,
+    "type": "ai-pass-by",
+    "car": "M. Ferrante",
+    "dist": 8.9
+   },
+   {
+    "t": 46.64,
+    "type": "tire-slip",
+    "slip": 0.25
+   },
+   {
+    "t": 50.27,
+    "type": "gear-shift",
+    "gear": 1
+   },
+   {
+    "t": 50.39,
+    "type": "tire-slip",
+    "slip": 0.42
+   },
+   {
+    "t": 55.77,
+    "type": "tire-slip",
+    "slip": 0.29
+   },
+   {
+    "t": 56.31,
+    "type": "gear-shift",
+    "gear": 1
+   },
+   {
+    "t": 64.39,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 69.01,
+    "type": "tire-slip",
+    "slip": 0.25
+   },
+   {
+    "t": 70.34,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 73.27,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 77.69,
+    "type": "tire-slip",
+    "slip": 0.25
+   },
+   {
+    "t": 77.89,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 82.96,
+    "type": "tire-slip",
+    "slip": 0.26
+   },
+   {
+    "t": 87.51,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 94.31,
+    "type": "gear-shift",
+    "gear": 4
+   },
+   {
+    "t": 95.82,
+    "type": "tire-slip",
+    "slip": 0.27
+   },
+   {
+    "t": 96.96,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 98.34,
+    "type": "tire-slip",
+    "slip": 0.45
+   },
+   {
+    "t": 101.37,
+    "type": "tire-slip",
+    "slip": 0.26
+   },
+   {
+    "t": 105.21,
+    "type": "bridge-enter"
+   },
+   {
+    "t": 105.46,
+    "type": "gear-shift",
+    "gear": 3
+   },
+   {
+    "t": 107.07,
+    "type": "bridge-exit"
+   },
+   {
+    "t": 107.46,
+    "type": "tire-slip",
+    "slip": 0.27
+   },
+   {
+    "t": 111.06,
+    "type": "tire-slip",
+    "slip": 0.27
+   },
+   {
+    "t": 111.21,
+    "type": "gear-shift",
+    "gear": 2
+   },
+   {
+    "t": 114.99,
+    "type": "tire-slip",
+    "slip": 0.26
+   },
+   {
+    "t": 119.74,
+    "type": "gear-shift",
+    "gear": 3
+   }
+  ],
+  "engine": {
+   "gt": {
+    "name": "flat-plane four (OGA racing loops)",
+    "rpmBands": 6,
+    "loops": [
+     "engA_0",
+     "engA_1",
+     "engA_2",
+     "engA_3",
+     "engA_4",
+     "engA_5"
+    ]
+   },
+   "hatch": {
+    "name": "cross-plane V8 (Freesound recordings)",
+    "rpmBands": 4,
+    "loops": [
+     "engB_0",
+     "engB_1",
+     "engB_2",
+     "engB_3"
+    ]
+   }
+  }
+ },
+ "sweep": {
+  "everyMeters": 25,
+  "stations": {
+   "high": 139,
+   "low": 139
+  },
+  "files": "verification/sweep/<quality>-<distance>m.jpg (960x540)",
+  "sheets": [
+   "sweep-sheet.png (High)",
+   "sweep-sheet-low.png (Low)"
+  ],
+  "cameraNote": "player car parked on the centre line at each station, game chase camera snapped behind it"
+ },
+ "t9-sweep": {
+  "checks": [
+   {
+    "name": "sweep thumbnails every 25 m on High and Low + contact sheets",
+    "pass": true,
+    "detail": {
+     "high": 139,
+     "low": 139
+    }
+   }
+  ],
+  "pass": true
+ },
+ "summary": {
+  "checks": 77,
+  "failed": 0,
+  "failedNames": [],
+  "minutes": 15.6
+ }
+}

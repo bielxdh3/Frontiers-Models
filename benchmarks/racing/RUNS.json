@@ -229,13 +229,13 @@
       "provenance": "runs/gpt-6.1-sol-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gpt-6.1-sol-v3.4/source",
       "manifest": "runs/gpt-6.1-sol-v3.4/SOURCE-FILES.json",
       "source_file_count": 104,
       "source_bytes": 142958723,
       "git_bundle": null,
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "gpt-6-astra-v3.4",
@@ -252,7 +252,7 @@
       "provenance": "runs/gpt-6-astra-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gpt-6-astra-v3.4/source",
       "manifest": "runs/gpt-6-astra-v3.4/SOURCE-FILES.json",
       "source_file_count": 1183,
@@ -265,7 +265,7 @@
         "high_preset_fps_requirement": "failed",
         "visual_gates_p2_p4": "not-demonstrated"
       },
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "gpt-astra-6.2-v3.4.1",
@@ -283,7 +283,7 @@
       "provenance": "runs/gpt-astra-6.2-v3.4.1/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "current-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gpt-astra-6.2-v3.4.1/source",
       "manifest": "runs/gpt-astra-6.2-v3.4.1/SOURCE-FILES.json",
       "source_file_count": 2394,
@@ -311,7 +311,8 @@
         "quota_is_approximate": true,
         "quota_reported_chat_weekly_percent": 21.55,
         "quota_reported_astra_model_share_percent": 98
-      }
+      },
+      "role": "outdated-frontier-run"
     },
     {
       "id": "opus-5.5-v3.4",
@@ -340,7 +341,8 @@
         "low_preset_average_fps": 157.5,
         "hardware_targets": "rtx-3060-and-integrated-gpu-not-measured",
         "visual_gates": "not-independently-approved"
-      }
+      },
+      "display_label": "Opus 5.5 (V3.4)"
     },
     {
       "id": "gemini-4-argon-v3.4",
@@ -357,7 +359,7 @@
       "provenance": "runs/gemini-4-argon-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gemini-4-argon-v3.4/source",
       "manifest": "runs/gemini-4-argon-v3.4/SOURCE-FILES.json",
       "source_file_count": 450,
@@ -365,12 +367,12 @@
       "git_bundle": null,
       "reported_verification": {
         "source": "original-readme-self-report",
-        "high_preset_average_fps": 60.0,
-        "low_preset_average_fps": 60.0,
+        "high_preset_average_fps": 60,
+        "low_preset_average_fps": 60,
         "hardware": "rtx-3070-ti-1080p",
         "full_benchmark_acceptance": "not-independently-verified"
       },
-      "role": "non-frontier-run"
+      "role": "outdated-frontier-run"
     },
     {
       "id": "sonnet-5.5-v3.4",
@@ -418,7 +420,7 @@
       "provenance": "runs/fable-5.2-v3.4.1/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "current-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/fable-5.2-v3.4.1/source",
       "manifest": "runs/fable-5.2-v3.4.1/SOURCE-FILES.json",
       "source_file_count": 487,
@@ -451,7 +453,67 @@
         },
         "details": "EXECUTION-METRICS.md",
         "primary_time_metric": "active_minutes_estimate"
-      }
+      },
+      "role": "outdated-frontier-run"
+    },
+    {
+      "id": "fable-5.2-v4",
+      "model": "Fable 5.2",
+      "display_label": "Fable 5.2",
+      "live_url": "https://racing-fable-5.2-v4.biel.dev.br/",
+      "site_url": "https://racing-fable-5.2-v4.biel.dev.br/",
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "1db47a636648411a0bc7d4f540bb4a7ff1c7a9c2",
+      "source_tree": "662105ef13b8471d2b768b2899a46031f7a3a531",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "The V4.0 prompt and 14 reference images match the separately archived input set by Git blob SHA-1.",
+      "provenance": "runs/fable-5.2-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "current-archived-source",
+      "archive_path": "runs/fable-5.2-v4/source",
+      "manifest": "runs/fable-5.2-v4/SOURCE-FILES.json",
+      "source_file_count": 604,
+      "source_bytes": 409522860,
+      "git_bundle": null,
+      "reported_verification": {
+        "status": "source-reported-77-of-77-automated-checks-with-declared-deviations",
+        "checks_passed": 77,
+        "checks_total": 77,
+        "independent_reproduction": false,
+        "report": "runs/fable-5.2-v4/source/verification/REPORT.md"
+      },
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "deduplicated-session-usage; model-only and delivery cutoff not independently established",
+        "client": "Claude Code 2.1.346",
+        "model_id": "claude-fable-5-2",
+        "source": "owner-supplied local JSONL summary",
+        "session_id": "cb6885bb-d823-4093-a15a-04846f0ac918",
+        "date_local": "2026-12-11",
+        "utc_offset": "-04:00",
+        "model_calls": 255,
+        "assistant_message_records": 548,
+        "automatic_compaction": true,
+        "tokens": {
+          "input_uncached": 518,
+          "cache_write": 1209598,
+          "cache_read": 56579051,
+          "output": 534644,
+          "total": 58323811
+        },
+        "thinking_tokens_included_in_output": 166644,
+        "input_total_including_cache": 57789167,
+        "project_elapsed_seconds": 13333.623,
+        "session_elapsed_seconds": 15831.418,
+        "turn_duration_seconds": 6588.845,
+        "turn_duration_events": 6,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     },
     {
       "id": "gemini-4-hydrogen-v3.4",
@@ -468,7 +530,7 @@
       "provenance": "runs/gemini-4-hydrogen-v3.4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "current-archived-source-site-owner-provided",
+      "display_status": "superseded-archived-source-site-owner-provided",
       "archive_path": "runs/gemini-4-hydrogen-v3.4/source",
       "manifest": "runs/gemini-4-hydrogen-v3.4/SOURCE-FILES.json",
       "source_file_count": 319,
@@ -480,7 +542,8 @@
         "low_preset_average_fps": 58.2,
         "hardware": "rtx-3070-ti-1080p-vsync-60hz",
         "full_benchmark_acceptance": "not-independently-verified"
-      }
+      },
+      "role": "outdated-frontier-run"
     },
     {
       "id": "gpt-6.2-sol-v3.5",
@@ -566,7 +629,7 @@
     {
       "id": "kimi-k3.1-pro-v4",
       "model": "Kimi K3.1 Pro",
-      "display_label": "Kimi K3.1 Pro (V4.0)",
+      "display_label": "Kimi K3.1 Pro",
       "live_url": "https://racing-kimi-k3.1-pro.biel.dev.br/",
       "site_url": "https://racing-kimi-k3.1-pro.biel.dev.br/",
       "site_status": "owner-provided-url",
@@ -616,6 +679,153 @@
         },
         "details": "EXECUTION-METRICS.md"
       }
+    },
+    {
+      "id": "gpt-6.3-astra-persistent-v4",
+      "model": "GPT-6.3 Astra Persistent",
+      "display_label": "GPT-6.3 Astra Persistent",
+      "live_url": "https://racing-gpt-6.3-astra-persistent.biel.dev.br/",
+      "site_url": "https://racing-gpt-6.3-astra-persistent.biel.dev.br/",
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "6c8e413fabb8ddc66c4e9fa8b3e3e1647200aa62",
+      "source_tree": "f36496f1e0478754dd5934b79db29cca0971057d",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "Source includes V4 prompt and references; original delivery not independently verified.",
+      "provenance": "runs/gpt-6.3-astra-persistent-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-lfs-pointer-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "current-archived-source",
+      "archive_path": "runs/gpt-6.3-astra-persistent-v4/source",
+      "manifest": "runs/gpt-6.3-astra-persistent-v4/SOURCE-FILES.json",
+      "source_file_count": 2810,
+      "source_bytes": 1099079308,
+      "git_bundle": null,
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "session usage; elapsed includes gaps",
+        "client": "Codex CLI 0.177.1",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "persistent",
+        "context_window_tokens": 828400,
+        "session_id": "01a2683b-8a4e-7da1-873b-8c6d6fa01443",
+        "session_title": "Inspect racing-v4.zip",
+        "source": "owner-supplied JSONL summary",
+        "usage_records": 324,
+        "tokens": {
+          "input_uncached": 531805,
+          "cache_read": 69450368,
+          "cache_write": 0,
+          "output": 181075,
+          "total": 70163248
+        },
+        "input_total_including_cache": 69982173,
+        "reasoning_tokens_included_in_output": 38727,
+        "project_elapsed_seconds": 29702.728,
+        "second_work_duration_seconds": 1394.655,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "quota_plan": "Business",
+        "quota_normalization": {
+          "reference_plan": "Plus",
+          "business_to_plus_capacity_ratio": 2,
+          "status": "owner-reported-capacity-ratio-not-independently-verified",
+          "five_hour_equivalent_percent": null,
+          "weekly_equivalent_percent": null,
+          "meaning": "Equivalent share of one Plus quota window from observed Business delta; not an isolated charge or direct Plus measurement"
+        },
+        "quota_readings": {
+          "five_hour_initial_percent": 25,
+          "five_hour_final_percent": 30,
+          "weekly_initial_percent": 78,
+          "weekly_final_percent": 15,
+          "five_hour_window_reset": true,
+          "net_consumption_percent": null
+        },
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
+    },
+    {
+      "id": "gpt-6.3-astra-max-v4",
+      "model": "GPT-6.3 Astra MAX",
+      "display_label": "GPT-6.3 Astra MAX",
+      "live_url": "https://racing-gpt-6.3-astra-max.biel.dev.br/",
+      "site_url": "https://racing-gpt-6.3-astra-max.biel.dev.br/",
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "6aafc5be06c01e25bf8f2ef5c44ec3c0785bc4af",
+      "source_tree": "72888d8821c985ca3c6203915a3dd37e83c3c2cf",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "Archived source prompt matches the canonical V4.0 prompt Git blob; the 14 reference inputs are not tracked in this source brief. Actual input delivery not independently verified.",
+      "provenance": "runs/gpt-6.3-astra-max-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-lfs-pointer-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "current-archived-source",
+      "archive_path": "runs/gpt-6.3-astra-max-v4/source",
+      "manifest": "runs/gpt-6.3-astra-max-v4/SOURCE-FILES.json",
+      "source_file_count": 526,
+      "source_bytes": 354703540,
+      "git_bundle": null,
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "session usage; elapsed wall-clock time; no independent JSONL audit",
+        "client": "Codex CLI 0.177.1",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "context_window_tokens": 828400,
+        "session_id": "01a26793-b5e5-7bb0-ae33-844483faac60",
+        "session_title": "Open racing-v4.zip",
+        "source": "owner-supplied local JSONL summary",
+        "date_local": "2026-12-11",
+        "utc_offset": "-04:00",
+        "session_start_local": "20:07:43.343",
+        "session_end_local": "20:51:22.527",
+        "usage_records": 117,
+        "tokens": {
+          "input_uncached": 116695,
+          "cache_read": 12578304,
+          "cache_write": 0,
+          "output": 75658,
+          "total": 12770657
+        },
+        "input_total_including_cache": 12694999,
+        "reasoning_tokens_included_in_output": 7510,
+        "project_elapsed_seconds": 2619.184,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "quota_plan": "Business",
+        "quota_normalization": {
+          "reference_plan": "Plus",
+          "business_to_plus_capacity_ratio": 2,
+          "status": "owner-reported-capacity-ratio-not-independently-verified",
+          "five_hour_equivalent_percent": 50,
+          "weekly_equivalent_percent": 8,
+          "meaning": "Equivalent share of one Plus quota window from observed Business delta; not an isolated charge or direct Plus measurement"
+        },
+        "quota_readings": {
+          "first_local": "20:08:27.834",
+          "last_local": "20:51:20.885",
+          "five_hour_window_minutes": 300,
+          "weekly_window_minutes": 10080,
+          "five_hour_initial_percent": 0,
+          "five_hour_final_percent": 25,
+          "five_hour_delta_percentage_points": 25,
+          "weekly_initial_percent": 74,
+          "weekly_final_percent": 78,
+          "weekly_delta_percentage_points": 4,
+          "precision": "integer percent; first reading is not a pre-call snapshot"
+        },
+        "last_call": {
+          "input": 176040,
+          "cache_read_included_in_input": 175872,
+          "output": 1102,
+          "reasoning_included_in_output": 141,
+          "total": 177142
+        },
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     }
   ],
   "current_prompt": "racing-v4",
@@ -625,19 +835,24 @@
     "gpt-6-astra"
   ],
   "current_arena": [
-    "gpt-astra-6.2-v3.4.1",
     "opus-5.5-v3.4",
-    "fable-5.2-v3.4.1",
-    "gemini-4-hydrogen-v3.4",
+    "fable-5.2-v4",
     "gpt-6.2-sol-v3.5",
     "gemini-4-neon-v3.5",
-    "kimi-k3.1-pro-v4"
+    "kimi-k3.1-pro-v4",
+    "gpt-6.3-astra-persistent-v4",
+    "gpt-6.3-astra-max-v4"
+  ],
+  "superseded_runs": [
+    "fable-5.2-v3.4.1",
+    "gpt-astra-6.2-v3.4.1",
+    "gpt-6-astra-v3.4",
+    "gpt-6.1-sol-v3.4",
+    "gemini-4-argon-v3.4",
+    "gemini-4-hydrogen-v3.4"
   ],
   "non_frontier_runs": [
     "gemini-3.8-v3.4",
-    "sonnet-5.5-v3.4",
-    "gpt-6-astra-v3.4",
-    "gpt-6.1-sol-v3.4",
-    "gemini-4-argon-v3.4"
+    "sonnet-5.5-v3.4"
   ]
 }

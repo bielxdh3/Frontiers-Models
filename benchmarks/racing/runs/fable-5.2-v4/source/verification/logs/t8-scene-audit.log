@@ -1,0 +1,14 @@
+PASS car gt: >=15000 tris, >=6 materials, chassis-parented wheels, cockpit + steering wheel node {"tris":27998,"mats":22,"wheelsParented":true,"steeringWheel":"steeringWheel"}
+PASS car hatch: >=15000 tris, >=6 materials, chassis-parented wheels, cockpit + steering wheel node {"tris":26794,"mats":22,"wheelsParented":true,"steeringWheel":"steeringWheel"}
+PASS CSM >= 3 cascades at >= 2048 {"cascades":3,"size":2048}
+PASS ambient occlusion pass active (N8AO) $87431ee93b037844$export$2489f9981ab0fa82
+PASS AgX/ACES tone mapping AgX
+PASS anisotropic filtering >= 8x on the road 16
+PASS MSAA/SMAA with post-processing {"msaa":4,"passes":["RenderPass","Pass","EffectPass","EffectPass"]}
+PASS triplanar cliff shading 
+PASS foliage translucency 
+PASS primary world materials: file-backed albedo + normal at required resolution, no canvas/DataTexture 51 materials checked
+PASS village: >= 60 units, >= 5 archetypes, multi-layer depth {"units":221,"archetypes":7,"streetRow":91,"secondLayer":121,"streetLength":428}
+PASS woods Z4: >= 4 tree species + shrub + groundcover strata {"speciesZ4":{"cypress":145,"oak":339,"pine":464,"olive":154},"shrubs":4057,"groundcover":23379}
+PASS player engine: real AudioBuffer loops, >= 4 RPM bands {"model":"gt","rpmBands":6,"audioBufferLoops":true,"bufferDurations":[0.604,0.517,0.493,0.473,0.47,0.381]}
+PASS prop density >= 12 per 100 m in every zone [47.7,71.1,62.2,237.2]

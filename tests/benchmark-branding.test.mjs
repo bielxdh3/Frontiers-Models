@@ -39,7 +39,7 @@ test('legacy archive paths and exact prompt integrity remain unchanged', () => {
 test('Racing current section excludes Gemini 3.8 while its archive remains discoverable', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
-    const first = s.indexOf('### Racing-bench V3.4');
+    const first = s.indexOf('### Racing-bench V4.0');
     const second = s.indexOf('### Orbitarium-bench — ');
     assert.ok(first >= 0 && first < second);
     const section = s.slice(first, second);
@@ -54,17 +54,18 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
     assert.match(section, /https:\/\/racing-opus-5\.5\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /https:\/\/racing-gemini-4-argon\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /gemini-4-argon-v3\.4\/source\//);
-    assert.match(section, /fable-5\.2-v3\.4\.1\/source\//);
+    assert.match(section, /fable-5\.2-v4\/source\//);
+    assert.doesNotMatch(section, /fable-5\.2-v3\.4\.1\/source\//);
     assert.doesNotMatch(section, /racing-sonnet-5\.5\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /HTTP 404|Source — archived here|Código — arquivado aqui|Source — gemini-3\.8/);
     assert.doesNotMatch(section, /33\/34/, 'QA annotations belong in run reports, not README');
     assert.doesNotMatch(section, /https:\/\/racing-gemini-3\.8-flash-old\.biel/);
-    for (const name of ['GPT-6.2 Sol', 'GPT-6.2 Astra', 'Opus 5.5', 'Fable 5.2 (V3.4.1)']) assert.ok(section.includes(name));
+    for (const name of ['GPT-6.2 Sol', 'Opus 5.5', 'Fable 5.2']) assert.ok(section.includes(name));
     assert.ok(s.indexOf('## Benchmark 002 — Racing-bench') < s.indexOf('## Benchmark 001 — Orbitarium-bench'));
   }
 });
 
-test('all five current Orbitarium sites remain displayed', () => {
+test('all current Orbitarium references remain displayed; Astra Persistent has a local source and no live URL', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
     const a = s.indexOf('### Orbitarium-bench — ');
@@ -72,7 +73,10 @@ test('all five current Orbitarium sites remain displayed', () => {
     const section = s.slice(a, b);
     for (const id of registry.current_arena) {
       const run = registry.runs.find(r => r.id === id);
-      assert.ok(section.includes('](' + run.live_url + ')'), id);
+      if (run.live_url === null) assert.ok(section.includes('**'+run.model+'** | — |'), id);
+      else assert.ok(section.includes('](' + run.live_url + ')'), id);
     }
+    assert.match(section, /\*\*GPT-6\.3 Astra Persistent\*\* \| — \|[^\n]*146[.,]39/);
+    assert.match(section, /GPT-6\.3 Astra Persistent[^\n]*2h 50/);
   }
 });

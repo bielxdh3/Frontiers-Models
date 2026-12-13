@@ -48,12 +48,12 @@
     {
       "id": "gpt-6-astra-max-frontier-v2",
       "model": "GPT-6 Astra",
-      "role": "frontier-run",
+      "role": "outdated-frontier-run",
       "source_commit": "fca2ef51b43dc1c7a91050fca3476dc6fbf7d3f5",
       "prompt": "prompts/frontier-v2.md",
       "target_path": "runs/gpt-6-astra-max/frontier-v2",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://orbitarium-gpt-6-astra.biel.dev.br",
       "notes": "Uses the exact shared Frontier V2 prompt archived and SHA-256 verified in this benchmark.",
       "legacy_source_repository": "bielxdh3/GPT6-ASTRA-MAX-SOLAR-SYSTEM",
@@ -106,12 +106,12 @@
     {
       "id": "fable-5.1-frontier-v2",
       "model": "Fable 5.1",
-      "role": "frontier-run",
+      "role": "outdated-frontier-run",
       "source_commit": "7e079669e41b633057dd3dc9ae2cdeca4a4d17fb",
       "prompt": "prompts/frontier-v2.md",
       "target_path": "runs/fable/frontier-v2",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://fable-solar-system.vercel.app",
       "notes": "Fable 5.1 uses the exact shared Frontier V2 prompt archived and SHA-256 verified in this benchmark.",
       "legacy_source_repository": "JouberthAlves/fable-solar-system",
@@ -160,14 +160,199 @@
       "notes": "Non-frontier reference kept visible outside the main arena. The website was reported deleted by the owner on 2026-11-16; the source repository is pinned, but prompt provenance is not archived in Frontier Models.",
       "legacy_source_repository": "bielxdh3/orbitario-luna",
       "archive_status": "source-repository-pinned"
+    },
+    {
+      "id": "fable-5.2-source",
+      "model": "Fable 5.2",
+      "role": "frontier-reference",
+      "source_commit": "c55968d84043deb7219293a2a1906ab57c671c29",
+      "source_tree": "11b045feddac9af021f2d3cd0ee8af3fd3759a6b",
+      "prompt": null,
+      "target_path": "runs/fable-5.2/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": "https://orbitarium-fable-5.2.biel.dev.br/",
+      "notes": "Complete byte-exact source snapshot; exact generating prompt not independently established.",
+      "archive_status": "self-contained",
+      "source_file_count": 1479,
+      "source_bytes": 47935500,
+      "manifest": "runs/fable-5.2/SOURCE-FILES.json",
+      "provenance": "runs/fable-5.2/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "Fable 5.2 only for tokens and CLI cost; time and activity are session-wide, including auxiliary model work",
+        "client": "Claude Code 2.1.346",
+        "model_id": "claude-fable-5-2",
+        "reasoning_effort": "max",
+        "session_id": "61bb3f3c-915a-4e42-b40c-d1233ec8e639",
+        "session_title": "Solar System Observatory",
+        "source": "owner-supplied final cost-state and JSONL summary",
+        "tokens": {
+          "input_uncached": 49467,
+          "cache_read": 86660711,
+          "cache_creation": 3526537,
+          "output": 1504240,
+          "total": 91740955
+        },
+        "input_total_including_cache": 90236715,
+        "thinking_tokens_included_in_output": 667849,
+        "cost_usd": "134.32207020",
+        "cost_status": "CLI estimate; not confirmed billing",
+        "session_elapsed_seconds": 25845.358,
+        "prompt_to_last_response_seconds": 24613.217,
+        "api_duration_seconds": 13998.562,
+        "tool_duration_seconds": 1535.268,
+        "model_only_duration_seconds": null,
+        "primary_time_metric": "session_elapsed_seconds",
+        "session_activity": {
+          "automatic_compactions": 9,
+          "lines_added": 13654,
+          "lines_removed": 585,
+          "has_unknown_model_cost": false
+        },
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
+    },
+    {
+      "id": "gpt-6.3-astra-max-source",
+      "model": "GPT-6.3 Astra MAX",
+      "role": "frontier-reference",
+      "source_commit": "5b5adb6635378cb3d73a97eb0a34cc5925cc300e",
+      "source_tree": "2c1d581cf8e45dc09a4a9c50132b987b62f3162d",
+      "prompt": null,
+      "target_path": "runs/gpt-6.3-astra-max/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": "https://orbitarium-gpt-6.3-astra-max.biel.dev.br/",
+      "notes": "Complete byte-exact source snapshot; exact generating prompt not independently established.",
+      "archive_status": "self-contained",
+      "source_file_count": 175,
+      "source_bytes": 26496718,
+      "manifest": "runs/gpt-6.3-astra-max/SOURCE-FILES.json",
+      "provenance": "runs/gpt-6.3-astra-max/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "Astra MAX main execution only; later Luna XHigh publication excluded; quota observations may include concurrent sessions",
+        "client": "Codex CLI",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "session_title": "Create solar system observatory",
+        "source": "owner-supplied local Codex log summary",
+        "tokens": {
+          "input_uncached": 127695,
+          "cache_read": 28176256,
+          "cache_write": 0,
+          "output": 105148,
+          "total": 28409099
+        },
+        "input_total_including_cache": 28303951,
+        "reasoning_tokens_included_in_output": 8800,
+        "project_elapsed_seconds": 3536.838,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "quota_plan": "Business",
+        "quota_normalization": {
+          "reference_plan": "Plus",
+          "business_to_plus_capacity_ratio": 2,
+          "status": "owner-reported-capacity-ratio-not-independently-verified",
+          "five_hour_equivalent_percent": 64,
+          "weekly_equivalent_percent": 10,
+          "meaning": "Equivalent share of one Plus quota window from observed Business delta; not an isolated charge or direct Plus measurement"
+        },
+        "quota_readings": {
+          "five_hour_initial_percent": 32,
+          "five_hour_final_percent": 64,
+          "five_hour_delta_percentage_points": 32,
+          "weekly_initial_percent": 15,
+          "weekly_final_percent": 20,
+          "weekly_delta_percentage_points": 5,
+          "attribution": "observed during Astra execution; concurrent sessions may contribute"
+        },
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
+    },
+    {
+      "id": "gpt-6.3-astra-persistent-source",
+      "model": "GPT-6.3 Astra Persistent",
+      "role": "frontier-reference",
+      "source_commit": "0c94995ee3cff6adfaee38c4cbd5153ad10e6128",
+      "source_tree": "cf6b3ee37136039b398af5d764f180d847fba2e7",
+      "prompt": null,
+      "target_path": "runs/gpt-6.3-astra-persistent/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": "https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/",
+      "notes": "Curated byte-exact application snapshot includes source, production build, public assets, scripts, tests, package metadata and standalone Observatorio.html. .workspace/, node_modules/ and verification/ are excluded as local workspace, reproducible dependencies and generated verification artifacts. Exact generating prompt not independently established.",
+      "archive_status": "self-contained",
+      "source_file_count": 219,
+      "source_bytes": 28216459,
+      "manifest": "runs/gpt-6.3-astra-persistent/SOURCE-FILES.json",
+      "provenance": "runs/gpt-6.3-astra-persistent/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "owner-reported-not-independently-verified",
+        "scope": "GPT-6.3 Astra only; no Luna tokens included.",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "persistent",
+        "source": "owner-supplied final Astra-only token, duration and quota summary",
+        "tokens": {
+          "input_uncached": 1236479,
+          "cache_read": 144843264,
+          "cache_write": 0,
+          "output": 314170,
+          "total": 146393913
+        },
+        "input_total_including_cache": 146079743,
+        "reasoning_tokens_included_in_output": 51893,
+        "first_execution_duration_seconds": 6894.299,
+        "second_execution_duration_seconds": 3325.039,
+        "project_elapsed_seconds": 10219.338,
+        "primary_time_metric": "project_elapsed_seconds",
+        "active_minutes_estimate": null,
+        "quota_readings": {
+          "five_hour": [
+            {
+              "execution": 1,
+              "initial_percent": 64,
+              "final_percent": 100,
+              "delta_percentage_points": 36
+            },
+            {
+              "execution": 2,
+              "initial_percent": 0,
+              "final_percent": 89,
+              "delta_percentage_points": 89
+            }
+          ],
+          "weekly": [
+            {
+              "execution": 1,
+              "initial_percent": 20,
+              "final_percent": 39,
+              "delta_percentage_points": 19
+            },
+            {
+              "execution": 2,
+              "initial_percent": 39,
+              "final_percent": 53,
+              "delta_percentage_points": 14
+            }
+          ],
+          "attribution": "Owner-reported readings during the two Astra-only executions; no plan or capacity normalization was supplied."
+        },
+        "details": "EXECUTION-METRICS.md"
+      },
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     }
   ],
   "current_arena": [
     "gpt-6.1-sol-source",
-    "gpt-6-astra-max-frontier-v2",
     "grok-4.7-solar-source",
-    "fable-5.1-frontier-v2",
-    "gemini-4-argon-source"
+    "gemini-4-argon-source",
+    "fable-5.2-source",
+    "gpt-6.3-astra-max-source",
+    "gpt-6.3-astra-persistent-source"
   ],
   "repository_mode": "hybrid-pinned",
   "external_source_dependency": true,
@@ -175,6 +360,8 @@
     "gpt-5.6-sun-max-frontier-v2",
     "gpt-5.6-luna-max-orbitario",
     "grok-4.6-frontier-v2",
-    "gemini-3.8-flash-high-frontier-v2"
+    "gemini-3.8-flash-high-frontier-v2",
+    "gpt-6-astra-max-frontier-v2",
+    "fable-5.1-frontier-v2"
   ]
 }

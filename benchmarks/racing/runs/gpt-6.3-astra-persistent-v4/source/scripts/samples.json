@@ -1,0 +1,302 @@
+{
+  "idle": {
+    "source": "https://freesound.org/people/YannSauvin/sounds/779214/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "779214_6921828-hq.mp3",
+    "at": 52.46,
+    "seconds": 3.76,
+    "loop": true,
+    "length": 155507,
+    "peak_dbfs": -3.09
+  },
+  "low": {
+    "source": "https://freesound.org/people/GiocoSound/sounds/401556/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "401556_5820033-hq.mp3",
+    "at": 0.09,
+    "seconds": 1.94,
+    "loop": true,
+    "length": 78795,
+    "peak_dbfs": -6.16
+  },
+  "cruise": {
+    "source": "https://freesound.org/people/YannSauvin/sounds/779214/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "779214_6921828-hq.mp3",
+    "at": 102.75,
+    "seconds": 3.99,
+    "loop": true,
+    "length": 165504,
+    "peak_dbfs": -3.37
+  },
+  "mid": {
+    "source": "https://freesound.org/people/YannSauvin/sounds/779214/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "779214_6921828-hq.mp3",
+    "at": 155.75,
+    "seconds": 4.55,
+    "loop": true,
+    "length": 194628,
+    "peak_dbfs": -2.53
+  },
+  "load": {
+    "source": "https://freesound.org/people/TheLittleCrow/sounds/669622/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "669622_5672786-hq.mp3",
+    "at": 27.62,
+    "seconds": 2.29,
+    "loop": true,
+    "length": 90255,
+    "peak_dbfs": -3.09
+  },
+  "red": {
+    "source": "https://freesound.org/people/martian/sounds/181161/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "181161_84709-hq.mp3",
+    "at": 37.76,
+    "seconds": 1.42,
+    "loop": true,
+    "length": 54975,
+    "peak_dbfs": -4.51
+  },
+  "idleOff": {
+    "source": "https://freesound.org/people/YannSauvin/sounds/779214/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "779214_6921828-hq.mp3",
+    "at": 61.62,
+    "seconds": 3.29,
+    "loop": true,
+    "length": 137412,
+    "peak_dbfs": -3.44
+  },
+  "rollOff": {
+    "source": "https://freesound.org/people/YannSauvin/sounds/779214/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "779214_6921828-hq.mp3",
+    "at": 110.1,
+    "seconds": 3.55,
+    "loop": true,
+    "length": 147659,
+    "peak_dbfs": -3.98
+  },
+  "highOff": {
+    "source": "https://freesound.org/people/YannSauvin/sounds/779214/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "779214_6921828-hq.mp3",
+    "at": 166.265,
+    "seconds": 3.04,
+    "loop": true,
+    "length": 124542,
+    "peak_dbfs": -3.09
+  },
+  "sportOff": {
+    "source": "https://freesound.org/people/TheLittleCrow/sounds/669622/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "669622_5672786-hq.mp3",
+    "at": 17.5,
+    "seconds": 2.75,
+    "loop": true,
+    "length": 111022,
+    "peak_dbfs": -2.22
+  },
+  "sportIdle": {
+    "source": "https://freesound.org/people/microman502/sounds/865228/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "865228_13610145-hq.mp3",
+    "at": 2.1,
+    "seconds": 2.75998,
+    "loop": true,
+    "length": 115507,
+    "peak_dbfs": -6.04
+  },
+  "surf": {
+    "source": "https://opengameart.org/content/beach-ocean-waves",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "wave_01_cc0-18363__jasinski__alkaibeach.flac",
+    "at": 0,
+    "seconds": 4.0,
+    "loop": true,
+    "length": 166355,
+    "peak_dbfs": -0.82
+  },
+  "gull": {
+    "source": "https://opengameart.org/content/solo-seagull-sound-effects",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "Seagull%20Ambient%201.wav",
+    "at": 0,
+    "seconds": 3.83,
+    "loop": false,
+    "length": 168903,
+    "peak_dbfs": -0.82
+  },
+  "wind": {
+    "source": "https://opengameart.org/content/mild-wind-background-noise",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "wind%20background%20noise%202.wav",
+    "at": 6,
+    "seconds": 9.24,
+    "loop": true,
+    "length": 397089,
+    "peak_dbfs": -0.82
+  },
+  "rush": {
+    "source": "https://opengameart.org/content/wind-whoosh-loop",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "wind%20woosh%20loop.ogg",
+    "at": 0,
+    "seconds": 5.9,
+    "loop": true,
+    "length": 252557,
+    "peak_dbfs": -1.73
+  },
+  "hiss": {
+    "source": "https://opengameart.org/content/compressed-gas-leak-sfx",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "compressed_gas_leak_0.ogg",
+    "at": 0.24,
+    "seconds": 1.45,
+    "loop": true,
+    "length": 53952,
+    "peak_dbfs": -3.41
+  },
+  "induction": {
+    "source": "https://opengameart.org/content/air-whoosh",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "whoosh2_0.wav",
+    "at": 0.28,
+    "seconds": 4.4,
+    "loop": false,
+    "length": 194040,
+    "peak_dbfs": -0.82
+  },
+  "chime": {
+    "source": "https://opengameart.org/content/bell-dingschimes",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "bell_ding1.wav",
+    "at": 0,
+    "seconds": 2.04998,
+    "loop": false,
+    "length": 90404,
+    "peak_dbfs": -0.82
+  },
+  "impact": {
+    "source": "https://opengameart.org/content/metal-impact-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "thud2.wav",
+    "at": 0,
+    "seconds": 0.58,
+    "loop": false,
+    "length": 25578,
+    "peak_dbfs": -0.82
+  },
+  "thump": {
+    "source": "https://opengameart.org/content/metal-impact-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "thud3.wav",
+    "at": 0,
+    "seconds": 0.41796,
+    "loop": false,
+    "length": 18432,
+    "peak_dbfs": -0.82
+  },
+  "clank": {
+    "source": "https://opengameart.org/content/mechanical-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "clank1.wav",
+    "at": 0,
+    "seconds": 0.65,
+    "loop": false,
+    "length": 28665,
+    "peak_dbfs": -0.82
+  },
+  "crackle": {
+    "source": "https://opengameart.org/content/mechanical-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "rattle1.wav",
+    "at": 0,
+    "seconds": 0.76,
+    "loop": false,
+    "length": 33516,
+    "peak_dbfs": -0.82
+  },
+  "birds": {
+    "source": "https://opengameart.org/content/ambient-bird-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "birds-isaiah658_0.ogg",
+    "at": 6,
+    "seconds": 11.45,
+    "loop": true,
+    "length": 494352,
+    "peak_dbfs": -0.82
+  },
+  "insect": {
+    "source": "https://opengameart.org/content/crickets-ambient-noise-loopable",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "crickets_1.mp3",
+    "at": 0.07,
+    "seconds": 9.41,
+    "loop": true,
+    "length": 408826,
+    "peak_dbfs": -0.82
+  },
+  "stone": {
+    "source": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "%5Bkdd%5DDifferentSteps_0.zip / stone01.ogg",
+    "at": 0.032,
+    "seconds": 0.18,
+    "loop": true,
+    "length": 6002,
+    "peak_dbfs": -0.82
+  },
+  "gravel": {
+    "source": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "%5Bkdd%5DDifferentSteps_0.zip / gravel.ogg",
+    "at": 0.11,
+    "seconds": 0.44,
+    "loop": true,
+    "length": 13337,
+    "peak_dbfs": -0.82
+  },
+  "dirt": {
+    "source": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "%5Bkdd%5DDifferentSteps_0.zip / leaves02.ogg",
+    "at": 0.01,
+    "seconds": 0.4,
+    "loop": true,
+    "length": 12271,
+    "peak_dbfs": -0.82
+  },
+  "slip": {
+    "source": "https://opengameart.org/content/31-pings-and-metal-filing-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "pings_and_scrapes.7z / pings and scrapes/pings and scrapes - Marker #20.wav",
+    "at": 0.39,
+    "seconds": 2.74399,
+    "loop": true,
+    "length": 113791,
+    "peak_dbfs": -0.82
+  },
+  "scrub": {
+    "source": "https://opengameart.org/content/31-pings-and-metal-filing-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "pings_and_scrapes.7z / pings and scrapes/pings and scrapes - Marker #28.wav",
+    "at": 0.235,
+    "seconds": 3.34299,
+    "loop": true,
+    "length": 139509,
+    "peak_dbfs": -0.82
+  },
+  "metal": {
+    "source": "https://opengameart.org/content/31-pings-and-metal-filing-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recording": "pings_and_scrapes.7z / pings and scrapes/pings and scrapes - Marker #19.wav",
+    "at": 0.78,
+    "seconds": 3.33798,
+    "loop": true,
+    "length": 141059,
+    "peak_dbfs": -0.82
+  }
+}

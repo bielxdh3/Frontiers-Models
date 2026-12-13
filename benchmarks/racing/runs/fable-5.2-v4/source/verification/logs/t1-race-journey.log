@@ -1,0 +1,18 @@
+PASS boots into main menu 
+PASS menu -> garage 
+PASS garage: car + livery selectable {"car":"gt","livery":1,"laps":3,"difficulty":"normal","mode":"golden"}
+PASS garage -> race setup 
+autopilot enabled for automation (declared); time scale x8 between interactions (same 120 Hz fixed step)
+PASS setup -> grid intro 
+PASS web audio running after user gesture running
+PASS grid intro -> 3-2-1 countdown 
+countdown digits visible: 1
+PASS countdown -> race (GO) 
+PASS nitro activates with Shift and drains the meter {"before":0.61,"after":0.23}
+PASS C toggles chase <-> cockpit ["chase","cockpit","chase"]
+PASS 3-lap race completed with 5 AI {"laps":[104.892,101.883,101.883],"pos":1}
+PASS results screen lists 6 drivers; projected times carry "≈" {"approxRows":5}
+results: 1. YOU 313.57 | 2. L. Okafor ≈323.70 | 3. J. Castell ≈326.48 | 4. R. Nakama ≈341.41 | 5. M. Ferrante ≈343.49 | 6. S. Varga ≈346.50
+PASS results -> race again starts a fresh race {"st":"intro","t":0,"laps":0,"cars":6}
+PASS no JS errors during the journey []
+PASS no JS errors across the whole test session []

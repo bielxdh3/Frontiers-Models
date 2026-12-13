@@ -1,0 +1,56 @@
+[
+  {
+    "before": 28,
+    "fresh": {
+      "seconds": 0.16666666666666666,
+      "meter": 1,
+      "lap": 0,
+      "cam": false,
+      "voices": 28
+    },
+    "clean": {
+      "heap": 411169838,
+      "voices": 28,
+      "bank": 7,
+      "phase": "main",
+      "raceCleared": true,
+      "loops": 28
+    }
+  },
+  {
+    "before": 28,
+    "fresh": {
+      "seconds": 0.16666666666666666,
+      "meter": 1,
+      "lap": 0,
+      "cam": false,
+      "voices": 28
+    },
+    "clean": {
+      "heap": 411202126,
+      "voices": 28,
+      "bank": 7,
+      "phase": "main",
+      "raceCleared": true,
+      "loops": 28
+    }
+  },
+  {
+    "before": 28,
+    "fresh": {
+      "seconds": 0.16666666666666666,
+      "meter": 1,
+      "lap": 0,
+      "cam": false,
+      "voices": 28
+    },
+    "clean": {
+      "heap": 411208894,
+      "voices": 28,
+      "bank": 7,
+      "phase": "main",
+      "raceCleared": true,
+      "loops": 28
+    }
+  }
+]

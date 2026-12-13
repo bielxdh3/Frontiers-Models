@@ -1,0 +1,9 @@
+PASS D steers right: positive right lateral displacement + clockwise yaw (seen from above) {"key":"KeyD","zone":"Z1","speedKmh":51,"lateralRightM":3.34,"yawTowardRightDeg":28.6}
+PASS A steers left: negative lateral displacement + counter-clockwise yaw {"key":"KeyA","zone":"Z1","speedKmh":51,"lateralRightM":-2.36,"yawTowardRightDeg":-24}
+PASS arrow keys mirror WASD (ArrowRight steers right) {"key":"ArrowRight","zone":"Z1","speedKmh":51,"lateralRightM":3.35,"yawTowardRightDeg":28.8}
+nitro acceleration run: autopilot holds the line and full throttle on the start straight (declared); Shift is a real key press
+PASS Shift (nitro) increases acceleration and drains the meter {"kmhGainedIn1_0s_from104":[11.3,13.3],"accelGainPct":19.6,"nitro":[0.62,0.31]}
+gt {"model":"gt","zeroTo100":5.66,"topSpeedKmh":205.7,"topSpeedNitroKmh":222.5,"nitroTopSpeedGainKmh":16.8,"accelAt100":3.16,"accelAt100Nitro":3.75,"nitroAccelGainPct":18.6,"dKeySteer":{"headingTowardRight":0.605,"clockwiseFromAbove":true,"frontWheelAngle":-0.56,"frontAxleSteers":true},"skidpad":{"R30":70,"R35":75,"R40":80}}
+PASS gt: flat-pad targets (R30-40 corner at 75-95 km/h, nitro +15-25% accel, +15-20 km/h top speed, front-axle steering) {"skidpadKmh":{"R30":70,"R35":75,"R40":80},"nitroAccelPct":18.6,"nitroTopGain":16.8,"top":205.7}
+hatch {"model":"hatch","zeroTo100":5.76,"topSpeedKmh":189,"topSpeedNitroKmh":208.9,"nitroTopSpeedGainKmh":19.9,"accelAt100":2.06,"accelAt100Nitro":2.49,"nitroAccelGainPct":21,"dKeySteer":{"headingTowardRight":0.532,"clockwiseFromAbove":true,"frontWheelAngle":-0.58,"frontAxleSteers":true},"skidpad":{"R30":70,"R35":75,"R40":82.5}}
+PASS hatch: flat-pad targets (R30-40 corner at 75-95 km/h, nitro +15-25% accel, +15-20 km/h top speed, front-axle steering) {"skidpadKmh":{"R30":70,"R35":75,"R40":82.5},"nitroAccelPct":21,"nitroTopGain":19.9,"top":189}

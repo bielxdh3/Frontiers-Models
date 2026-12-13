@@ -10,3 +10,4 @@
 - Owner-reported benchmark-only token and time measurements: [execution metrics](../../EXECUTION-METRICS.md). Haiku, Sonnet and post-delivery conversations are excluded; measurements are not independently verified.
 
 The source tree is preserved exactly; metadata is outside the snapshot.
+- This run is superseded by Fable 5.2 (V4.0); its original source snapshot and execution metrics remain preserved.

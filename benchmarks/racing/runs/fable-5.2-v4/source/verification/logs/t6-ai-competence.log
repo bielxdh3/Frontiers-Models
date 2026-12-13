@@ -1,0 +1,6 @@
+PASS 3-lap: no AI stuck/off-track > 5 s {"maxOffTrackSeconds":0.82,"stuckEvents":0,"recoveries":0}
+PASS 3-lap: >= 1 genuine AI overtake logged {"total":11,"aiOnAi":11,"first":[{"t":14.7,"by":"J. Castell","passed":"S. Varga","at":485},{"t":19.3,"by":"J. Castell","passed":"L. Okafor","at":686},{"t":22.8,"by":"L. Okafor","passed":"J. Castell","at":840},{"t":23.8,"by":"R. Nakama","passed":"S. Varga","at":853}]}
+3-lap AI laps: M. Ferrante: 118.8/111.4 | L. Okafor: 110.3/105.1/105.1 | S. Varga: 119.2/111.5 | J. Castell: 113.0/105.1/105.0 | R. Nakama: 115.0/111.4/111.4
+PASS 6-lap: no AI stuck/off-track > 5 s {"maxOffTrackSeconds":0.82,"stuckEvents":0,"recoveries":0}
+PASS 6-lap: >= 1 genuine AI overtake logged {"total":13,"aiOnAi":9,"first":[{"t":16,"by":"L. Okafor","passed":"M. Ferrante","at":556},{"t":20.1,"by":"J. Castell","passed":"S. Varga","at":708},{"t":27.7,"by":"J. Castell","passed":"YOU","at":1026},{"t":33.2,"by":"M. Ferrante","passed":"L. Okafor","at":1183}]}
+6-lap AI laps: M. Ferrante: 119.2/111.4/111.5/111.5/111.4/111.5 | L. Okafor: 114.8/106.5/105.3/105.1/105.0/105.2 | S. Varga: 116.3/111.5/111.5/111.5/111.5/111.5 | J. Castell: 112.0/105.2/105.2/105.1/105.2/105.1 | R. Nakama: 117.9/112.1/111.5/111.5/111.5/111.6
