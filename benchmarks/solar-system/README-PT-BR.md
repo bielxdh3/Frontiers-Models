@@ -19,7 +19,7 @@
 | ◈ **Gemini 4 Argon** | [Abrir](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código](./runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | [Abrir](https://orbitarium-fable-5.2.biel.dev.br/) | [Código](./runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
 | ✦ **GPT-6.3 Astra MAX** | [Abrir](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
-| ✦ **GPT-6.3 Astra Persistent** | — | [Código](./runs/gpt-6.3-astra-persistent/source/) | ~146,39 M | 2h 50min 19,338s (efetivo) | — |
+| ✦ **GPT-6.3 Astra Persistent** | [Abrir](https://orbitarium-gpt-63-astra-persistent.bielxdh.chatgpt.site) | [Código](./runs/gpt-6.3-astra-persistent/source/) | ~146,39 M | 2h 50min 19,338s (efetivo) | — |
 
 ## 🗂️ Outros projetos
 
