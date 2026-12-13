@@ -16,14 +16,15 @@ const orbitariumSites = new Map([
   ['grok-4.7-solar-source', 'https://orbitarium-grok-4.7.biel.dev.br'],
   ['gemini-4-argon-source', 'https://orbitarium-gemini-4-argon.biel.dev.br'],
   ['fable-5.2-source', 'https://orbitarium-fable-5.2.biel.dev.br/'],
-  ['gpt-6.3-astra-max-source', 'https://orbitarium-gpt-6.3-astra-max.biel.dev.br/']
+  ['gpt-6.3-astra-max-source', 'https://orbitarium-gpt-6.3-astra-max.biel.dev.br/'],
+  ['gpt-6.3-astra-persistent-source', 'https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/']
 ]);
 
-test('all seven indexed Orbitarium sites retain their owner-provided links', () => {
+test('all eight indexed Orbitarium sites retain their owner-provided links', () => {
   for (const [id, url] of orbitariumSites) {
     const run = orbitarium.find(run => run.id === id);
     assert.equal(run?.live_url, url, id);
-    if (['fable-5.2-source', 'gpt-6.3-astra-max-source'].includes(id)) {
+    if (['fable-5.2-source', 'gpt-6.3-astra-max-source', 'gpt-6.3-astra-persistent-source'].includes(id)) {
       assert.equal(run?.site_status, 'owner-provided-url-reachability-not-independently-verified', id);
     }
   }

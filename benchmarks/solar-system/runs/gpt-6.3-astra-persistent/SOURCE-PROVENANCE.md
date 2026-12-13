@@ -12,7 +12,7 @@
 | Included | Application source, existing dist/ build, public assets, scripts, tests, package metadata, package-lock.json, and standalone Observatorio.html export |
 | Excluded | .workspace/ (843 files), node_modules/ (11,953 files), and verification/ (316 generated verification artifacts) |
 | Integrity | Every included file matches its pinned upstream Git blob; Git blob SHA-1, SHA-256, mode and byte count are recorded in SOURCE-FILES.json |
-| Site URL | [Open the public default Sites URL](https://orbitarium-gpt-63-astra-persistent.bielxdh.chatgpt.site); no custom domain configured |
+| Site URL | [Owner-provided custom domain](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/); reachability not independently verified. [Default Sites URL](https://orbitarium-gpt-63-astra-persistent.bielxdh.chatgpt.site) |
 | Prompt | Exact generating prompt not independently established |
 
 This is a curated application snapshot, not a byte-for-byte mirror of the full upstream repository tree. The excluded .workspace/ contains local workspace data; node_modules/ is reproducible from the included package lockfile; and verification/ contains generated verification artifacts. The standalone 11,999,291-byte Observatorio.html export is included. No .git directory or repository history is copied into source/.

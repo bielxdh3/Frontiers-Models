@@ -283,7 +283,7 @@
       "target_path": "runs/gpt-6.3-astra-persistent/source",
       "status": "imported",
       "arena_visibility": "current",
-      "live_url": "https://orbitarium-gpt-63-astra-persistent.bielxdh.chatgpt.site",
+      "live_url": "https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/",
       "notes": "Curated byte-exact application snapshot includes source, production build, public assets, scripts, tests, package metadata and standalone Observatorio.html. .workspace/, node_modules/ and verification/ are excluded as local workspace, reproducible dependencies and generated verification artifacts. Exact generating prompt not independently established.",
       "archive_status": "self-contained",
       "source_file_count": 219,
@@ -343,7 +343,7 @@
         },
         "details": "EXECUTION-METRICS.md"
       },
-      "site_status": "public-sites-deployment-succeeded"
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     }
   ],
   "current_arena": [
