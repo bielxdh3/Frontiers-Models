@@ -1,0 +1,11 @@
+cycle 1: {"screen":"race","heapMB":635.3,"state":"running","voices":58,"loops":58,"peakVoices":63,"engines":6,"aiEngines":5,"geometries":1881,"textures":82,"sceneObjects":2939,"rigs":6,"uiNodes":0}
+cycle 2: {"screen":"race","heapMB":635.4,"state":"running","voices":58,"loops":58,"peakVoices":63,"engines":6,"aiEngines":5,"geometries":1881,"textures":82,"sceneObjects":2939,"rigs":6,"uiNodes":0}
+cycle 3: {"screen":"race","heapMB":635.4,"state":"running","voices":58,"loops":58,"peakVoices":63,"engines":6,"aiEngines":5,"geometries":1881,"textures":82,"sceneObjects":2939,"rigs":6,"uiNodes":0}
+PASS  pause holds the race and resume continues it (3x)  (3/3)
+PASS  every restart starts a clean race (3x)  (clock, laps, log and HUD reset)
+PASS  no duplicated audio voices  (looping voices 58, 58, 58, 58 (menu 58, 58, 58), all sources 58, 58, 58, 58, 6 engines)
+PASS  JS heap is stable across cycles  (634.9 -> 635.3 -> 635.4 -> 635.4 MB after forced GC)
+PASS  GPU geometries and textures do not grow  (geometries 1881, 1881, 1881, 1881; textures 82, 82, 82, 82)
+PASS  scene graph and menus do not accumulate  (scene objects 2939, 2939, 2939, 2939, menu nodes in race 0, 0, 0, 0)
+PASS  no console errors and no external requests  (clean)
+OK in 78.9 s

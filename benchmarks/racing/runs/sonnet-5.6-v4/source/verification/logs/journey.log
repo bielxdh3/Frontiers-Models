@@ -1,0 +1,17 @@
+PASS  sound unlocks on the first key press  (AudioContext running)
+PASS  garage changes car and livery  (aurora/0 -> falco/1)
+PASS  menu -> garage -> setup -> grid intro  (3 laps, normal, golden)
+PASS  3-2-1 countdown holds the grid: throttle only revs  (moved 0.000 m, 900 -> 7600 rpm)
+PASS  five AI cars on the grid with the player  (5 AI)
+PASS  chase/cockpit toggle during the race  (C -> cockpit -> chase)
+PASS  nitro fires on Shift during the race  (tank 0.60 -> 0.26 at 171 km/h)
+PASS  3-lap golden hour: the player completes 3 laps  (laps 111.24 / 106.91 / 105.7 s, finished P1)
+PASS  3-lap golden hour: results list all six, unfinished cars marked ≈  (6 rows, 5 estimated)
+PASS  3-lap golden hour: no safety reset (under-terrain, tunnelling, out of world or stuck AI)  ([])
+PASS  3-lap golden hour: tyres on the ground and chassis clear of it at every step  (worst tyre gap 4.2 cm, underside 3.0 cm clear at the least)
+PASS  3-lap golden hour: at least one AI overtake logged  (7 AI-on-AI, 10 in all)
+PASS  3-lap golden hour: chase and cockpit cameras never clip  (160 probes clear)
+PASS  race -> results
+PASS  Race again starts a fresh race  ({"screen":"race","phase":"countdown","time":0,"lap":0,"laps":0,"results":false})
+PASS  no console errors and no external requests  (clean)
+OK in 58.3 s

@@ -1,0 +1,64 @@
+PASS  validateWorld has no errors  ({"length":3489.9,"maxBankDeg":6,"maxGradePct":8.4,"minRadius":29.54,"maxTerrainAboveRoad":0.003,"maxEdgeGap":0.096,"objects":2807,"buildings":393})
+PASS  lap length is 2.5-3.5 km  (3489.9 m)
+PASS  the same seed builds the same world  (60e84711d8370ec3)
+PASS  steering right (D) moves and yaws right, clockwise  (lateral 1.90 m, yaw 28.0°)
+PASS  steering left (A) moves and yaws left, anticlockwise  (lateral -1.90 m, yaw -28.0°)
+PASS  aurora holds a 40 m circle at 75 km/h  (31.1 m)
+PASS  falco holds a 40 m circle at 75 km/h  (29.6 m)
+PASS  aurora nitro adds 15-25 % acceleration and drains  (60-140 km/h in 5.22 s, 4.38 s with nitro (+19.0 %), tank 0.46 after 2 s)
+PASS  aurora nitro adds 15-20 km/h of top speed  (166 -> 184 km/h)
+PASS  falco nitro adds 15-25 % acceleration and drains  (60-140 km/h in 5.32 s, 4.46 s with nitro (+19.3 %), tank 0.46 after 2 s)
+PASS  falco nitro adds 15-20 km/h of top speed  (160 -> 178 km/h)
+  easy, aurora player: t=5.21s car 2 passes car 3 at s=375 m
+  easy, aurora player: t=19.61s car 2 passes car 0 at s=877 m
+  easy, aurora player: t=44.81s car 4 passes car 3 at s=1548 m
+PASS  easy, aurora player: every AI finishes 3 laps  (flying laps 114.48-117.96 s)
+PASS  easy, aurora player: no AI stuck or off course for more than 5 s  (worst 0.35 s)
+PASS  easy, aurora player: no safety resets  ([])
+PASS  easy, aurora player: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.9 cm, underside 4.4 cm clear at the least)
+PASS  easy, aurora player: at least one AI-on-AI overtake  (6 AI-on-AI, 10 in all)
+  easy, falco player: t=10.81s car 2 passes car 3 at s=548 m
+  easy, falco player: t=16.01s car 3 passes car 2 at s=763 m
+  easy, falco player: t=18.01s car 3 passes car 0 at s=831 m
+PASS  easy, falco player: every AI finishes 3 laps  (flying laps 115.68-116.84 s)
+PASS  easy, falco player: no AI stuck or off course for more than 5 s  (worst 0.62 s)
+PASS  easy, falco player: no safety resets  ([])
+PASS  easy, falco player: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.8 cm, underside 5.7 cm clear at the least)
+PASS  easy, falco player: at least one AI-on-AI overtake  (5 AI-on-AI, 9 in all)
+  normal, aurora player: t=17.61s car 2 passes car 0 at s=855 m
+  normal, aurora player: t=85.61s car 3 passes car 0 at s=2867 m
+  normal, aurora player: t=159.61s car 4 passes car 0 at s=1733 m
+PASS  normal, aurora player: every AI finishes 3 laps  (flying laps 109.02-110.72 s)
+PASS  normal, aurora player: no AI stuck or off course for more than 5 s  (worst 1.4 s)
+PASS  normal, aurora player: no safety resets  ([])
+PASS  normal, aurora player: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.9 cm, underside 5.6 cm clear at the least)
+PASS  normal, aurora player: at least one AI-on-AI overtake  (5 AI-on-AI, 11 in all)
+  normal, falco player: t=6.41s car 2 passes car 3 at s=422 m
+  normal, falco player: t=8.81s car 3 passes car 2 at s=504 m
+  normal, falco player: t=16.41s car 3 passes car 0 at s=819 m
+PASS  normal, falco player: every AI finishes 3 laps  (flying laps 109.37-110.62 s)
+PASS  normal, falco player: no AI stuck or off course for more than 5 s  (worst 0.51 s)
+PASS  normal, falco player: no safety resets  ([])
+PASS  normal, falco player: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.9 cm, underside 5.6 cm clear at the least)
+PASS  normal, falco player: at least one AI-on-AI overtake  (7 AI-on-AI, 9 in all)
+  hard, aurora player: t=15.61s car 3 passes car 0 at s=813 m
+  hard, aurora player: t=30.01s car 2 passes car 0 at s=1196 m
+  hard, aurora player: t=53.21s car 4 passes car 0 at s=1898 m
+PASS  hard, aurora player: every AI finishes 3 laps  (flying laps 106.67-107.64 s)
+PASS  hard, aurora player: no AI stuck or off course for more than 5 s  (worst 0.43 s)
+PASS  hard, aurora player: no safety resets  ([])
+PASS  hard, aurora player: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.9 cm, underside 1.8 cm clear at the least)
+PASS  hard, aurora player: at least one AI-on-AI overtake  (3 AI-on-AI, 5 in all)
+  hard, falco player: t=4.81s car 2 passes car 3 at s=389 m
+  hard, falco player: t=16.01s car 3 passes car 2 at s=822 m
+  hard, falco player: t=18.01s car 3 passes car 0 at s=886 m
+PASS  hard, falco player: every AI finishes 3 laps  (flying laps 106.82-107.59 s)
+PASS  hard, falco player: no AI stuck or off course for more than 5 s  (worst 0.38 s)
+PASS  hard, falco player: no safety resets  ([])
+PASS  hard, falco player: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.9 cm, underside 5.6 cm clear at the least)
+PASS  hard, falco player: at least one AI-on-AI overtake  (5 AI-on-AI, 9 in all)
+PASS  aurora: 30-45 m corners are taken at 75 km/h or more, on the road  (slowest 75.5 km/h over 21 corners, 0.30 m past the edge at most, lap 96.58 s)
+PASS  falco: 30-45 m corners are taken at 75 km/h or more, on the road  (slowest 75.7 km/h over 21 corners, 0.50 m past the edge at most, lap 97.04 s)
+PASS  a short cut does not complete a lap  (lap 1 before, 1 after; still waiting for checkpoint 4 (was 4))
+PASS  a full lap through every checkpoint does  (lap 2)
+OK in 23.6 s

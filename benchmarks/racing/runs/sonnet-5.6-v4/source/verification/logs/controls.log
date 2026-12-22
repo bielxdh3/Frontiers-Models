@@ -1,0 +1,10 @@
+Z1 straight used: s 566 + 144 m
+PASS  D for 0.6 s steers right of the spline tangent (lateral and yaw)  (lateral 1.60 m, track offset 1.21 m, yaw 15.3° (clockwise positive))
+PASS  A for 0.6 s steers left of the spline tangent (lateral and yaw)  (lateral -1.60 m, track offset -1.88 m, yaw -15.3° (clockwise positive))
+PASS  Shift increases acceleration and drains the nitro meter  (+28.9 km/h in 1.5 s without, +33.4 km/h with Shift; tank 0.60)
+PASS  S brakes  (90 -> 37 km/h in 1 s)
+PASS  C switches between chase and cockpit  (cockpit -> chase)
+PASS  Esc pauses the race and resumes it  (screen paused, clock held at 7.26 s)
+PASS  gamepad stick steers and trigger accelerates  (offset +2.27 m, speed +9.3 km/h)
+PASS  no console errors and no external requests  (clean)
+OK in 21.6 s

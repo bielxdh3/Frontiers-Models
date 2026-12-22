@@ -1,0 +1,266 @@
+{
+  "rate": 44100,
+  "engines": {
+    "aurora": {
+      "cylinders": 8,
+      "on": [
+        {
+          "file": "assets/audio/engine-aurora-idle.wav",
+          "rpm": 1051,
+          "firingHz": 70,
+          "seconds": 2.471,
+          "source": "fs_177184 10-16s",
+          "seam": 0.38
+        },
+        {
+          "file": "assets/audio/engine-aurora-low.wav",
+          "rpm": 2583,
+          "firingHz": 172.2,
+          "seconds": 2.374,
+          "source": "fs_177184 31-38s",
+          "seam": 0.42
+        },
+        {
+          "file": "assets/audio/engine-aurora-mid.wav",
+          "rpm": 4800,
+          "firingHz": 320,
+          "seconds": 1.408,
+          "source": "fs_177184 66.6-68.4s",
+          "seam": 0.24
+        },
+        {
+          "file": "assets/audio/engine-aurora-high.wav",
+          "rpm": 6300,
+          "firingHz": 420,
+          "seconds": 1.481,
+          "source": "fs_177184 68.2-70.3s",
+          "seam": 0.38
+        },
+        {
+          "file": "assets/audio/engine-aurora-top.wav",
+          "rpm": 7350,
+          "firingHz": 490,
+          "seconds": 1.693,
+          "source": "fs_177184 70.2-72.6s",
+          "seam": 0.38
+        }
+      ],
+      "off": [
+        {
+          "file": "assets/audio/engine-aurora-coast-low.wav",
+          "rpm": 2250,
+          "firingHz": 150,
+          "seconds": 1.3,
+          "source": "fs_177184 107-109.6s",
+          "seam": 0.17
+        },
+        {
+          "file": "assets/audio/engine-aurora-coast-high.wav",
+          "rpm": 4650,
+          "firingHz": 310,
+          "seconds": 1.281,
+          "source": "fs_177184 104.6-106.6s",
+          "seam": 0.21
+        }
+      ]
+    },
+    "falco": {
+      "cylinders": 4,
+      "on": [
+        {
+          "file": "assets/audio/engine-falco-idle.wav",
+          "rpm": 888,
+          "firingHz": 29.6,
+          "seconds": 2.571,
+          "source": "fs_874840 4-12s",
+          "seam": 0.98
+        },
+        {
+          "file": "assets/audio/engine-falco-low.wav",
+          "rpm": 2001,
+          "firingHz": 66.7,
+          "seconds": 2.418,
+          "source": "fs_865228 1-8s",
+          "seam": 0.71
+        },
+        {
+          "file": "assets/audio/engine-falco-mid.wav",
+          "rpm": 2905,
+          "firingHz": 96.8,
+          "seconds": 1.285,
+          "source": "fs_181460 11.3-12.9s",
+          "seam": 0.94
+        },
+        {
+          "file": "assets/audio/engine-falco-upper.wav",
+          "rpm": 4193,
+          "firingHz": 139.8,
+          "seconds": 0.817,
+          "source": "fs_181460 17.1-18.2s",
+          "seam": 0.85
+        },
+        {
+          "file": "assets/audio/engine-falco-high.wav",
+          "rpm": 5095,
+          "firingHz": 169.8,
+          "seconds": 2.192,
+          "source": "fs_181460 23-27s",
+          "seam": 0.9
+        },
+        {
+          "file": "assets/audio/engine-falco-top.wav",
+          "rpm": 6840,
+          "firingHz": 228,
+          "seconds": 1.992,
+          "source": "fs_183654 19-22.7s",
+          "seam": 0.21
+        }
+      ],
+      "off": [
+        {
+          "file": "assets/audio/engine-falco-coast.wav",
+          "rpm": 3600,
+          "firingHz": 120,
+          "seconds": 1.184,
+          "source": "fs_181460 28.3-30.2s",
+          "seam": 0.06
+        }
+      ]
+    }
+  },
+  "loops": {
+    "nitro": {
+      "file": "assets/audio/nitro.wav",
+      "seconds": 1.54,
+      "source": "fs_404333 0.55-2.35s"
+    },
+    "squeal-a": {
+      "file": "assets/audio/squeal-a.wav",
+      "seconds": 4.74,
+      "source": "fs_71739 5-10s"
+    },
+    "squeal-b": {
+      "file": "assets/audio/squeal-b.wav",
+      "seconds": 3.73,
+      "source": "fs_71738 5.5-9.5s"
+    },
+    "roll-asphalt": {
+      "file": "assets/audio/roll-asphalt.wav",
+      "seconds": 5.9,
+      "source": "fs_411882 11-17.5s"
+    },
+    "roll-kerb": {
+      "file": "assets/audio/roll-kerb.wav",
+      "seconds": 4.79,
+      "source": "fs_62652 4.6-9.6s"
+    },
+    "roll-sand": {
+      "file": "assets/audio/roll-sand.wav",
+      "seconds": 5.48,
+      "source": "fs_487827 2-8s"
+    },
+    "roll-grass": {
+      "file": "assets/audio/roll-grass.wav",
+      "seconds": 6.38,
+      "source": "fs_521272 22-29s"
+    },
+    "wind": {
+      "file": "assets/audio/wind.wav",
+      "seconds": 6.19,
+      "source": "fs_411882 16.5-23.5s"
+    },
+    "scrape": {
+      "file": "assets/audio/scrape.wav",
+      "seconds": 4.28,
+      "source": "fs_534852 2.8-7.4s"
+    },
+    "amb-surf": {
+      "file": "assets/audio/amb-surf.wav",
+      "seconds": 23.99,
+      "source": "fs_341854 29-55s"
+    },
+    "amb-gulls": {
+      "file": "assets/audio/amb-gulls.wav",
+      "seconds": 25.99,
+      "source": "fs_511905 148-176s"
+    },
+    "amb-wind": {
+      "file": "assets/audio/amb-wind.wav",
+      "seconds": 19.99,
+      "source": "fs_659004 8-30s"
+    },
+    "amb-village": {
+      "file": "assets/audio/amb-village.wav",
+      "seconds": 25.98,
+      "source": "fs_861594 4-32s"
+    },
+    "amb-birds": {
+      "file": "assets/audio/amb-birds.wav",
+      "seconds": 26,
+      "source": "fs_474342 8-36s"
+    },
+    "amb-cicadas": {
+      "file": "assets/audio/amb-cicadas.wav",
+      "seconds": 18.49,
+      "source": "fs_272169 18-38s"
+    },
+    "amb-crickets": {
+      "file": "assets/audio/amb-crickets.wav",
+      "seconds": 22,
+      "source": "fs_479041 100-124s"
+    }
+  },
+  "shots": {
+    "nitro-start": {
+      "file": "assets/audio/nitro-start.wav",
+      "seconds": 0.95,
+      "source": "fs_404333 0-0.95s"
+    },
+    "impact-heavy": {
+      "file": "assets/audio/impact-heavy.wav",
+      "seconds": 2.18,
+      "source": "fs_237375 0-2.2s"
+    },
+    "impact-medium": {
+      "file": "assets/audio/impact-medium.wav",
+      "seconds": 0.9,
+      "source": "fs_332058 0-0.9s"
+    },
+    "impact-light": {
+      "file": "assets/audio/impact-light.wav",
+      "seconds": 0.31,
+      "source": "fs_332056 0-0.31s"
+    },
+    "bells": {
+      "file": "assets/audio/bells.wav",
+      "seconds": 13.3,
+      "source": "fs_711025 0.2-13.5s"
+    }
+  },
+  "pops": [
+    {
+      "file": "assets/audio/pop-1.wav",
+      "source": "fs_797835"
+    },
+    {
+      "file": "assets/audio/pop-2.wav",
+      "source": "fs_797835"
+    },
+    {
+      "file": "assets/audio/pop-3.wav",
+      "source": "fs_797835"
+    },
+    {
+      "file": "assets/audio/pop-4.wav",
+      "source": "fs_797835"
+    },
+    {
+      "file": "assets/audio/pop-5.wav",
+      "source": "fs_797835"
+    }
+  ],
+  "music": {
+    "file": "assets/audio/music.mp3",
+    "source": "oga_midnight_cruiser.mp3"
+  }
+}

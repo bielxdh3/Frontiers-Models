@@ -1,0 +1,7 @@
+PASS  index.html at the root of the build
+PASS  build is at most 400 MB  (168 MB in 319 files)
+PASS  no reference image is shipped in the build  (14 references compared by hash and name)
+PASS  the build starts to its main menu  (menu)
+PASS  no request leaves the local server  (offline)
+PASS  no console error or failed request while loading  (clean)
+OK in 19.7 s

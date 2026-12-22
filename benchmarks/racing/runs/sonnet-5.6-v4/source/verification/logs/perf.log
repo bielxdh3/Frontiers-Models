@@ -1,0 +1,8 @@
+{"gpu":"ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)","cpu":"AMD Ryzen 7 5700G with Radeon Graphics","browser":"Chromium 161.0.8219.4 (headless)","resolution":"1920x1080"}
+PASS  high golden, village: average at least 60 FPS  (slower of 2 passes: 103.2 FPS avg, 30.1 FPS 1% low, worst frame 45.2 ms (passes 106.4/70, 103.2/30.1), 1707 draw calls, 4.41 M triangles)
+PASS  high night, village: average at least 60 FPS  (slower of 2 passes: 97.4 FPS avg, 59.8 FPS 1% low, worst frame 33.4 ms (passes 105.2/71.6, 97.4/59.8), 1674 draw calls, 4.27 M triangles)
+PASS  high golden, woods: average at least 60 FPS  (slower of 2 passes: 97.6 FPS avg, 12.6 FPS 1% low, worst frame 94.5 ms (passes 100.8/18.7, 97.6/12.6), 1727 draw calls, 4.43 M triangles)
+PASS  low golden, village: average at least 60 FPS  (slower of 2 passes: 119.1 FPS avg, 44.7 FPS 1% low, worst frame 34.8 ms (passes 119.1/44.7, 122.8/80.2), 1433 draw calls, 3.25 M triangles)
+vsync on, golden: 3 of 2397 frames late, 0 over 50 ms, worst 34.1 ms
+vsync on, night: 71 of 2329 frames late, 0 over 50 ms, worst 34.7 ms
+OK in 308.6 s

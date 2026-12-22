@@ -1,0 +1,14 @@
+reached garage
+reached setup
+reached intro
+PASS  night race starts with 6 laps selected  (night, 6 laps, countdown)
+PASS  streetlamps are lit  (172 lamps, light map 903 px, strength 3.5)
+PASS  headlights and tail lights are on, AI included  (5 beams, 6 road pools, 6 tail glows)
+PASS  6-lap night: the player completes 6 laps  (laps 112.33 / 108.98 / 106.92 / 105.52 / 105.52 / 105.52 s, finished P1)
+PASS  6-lap night: results list all six, unfinished cars marked ≈  (6 rows, 5 estimated)
+PASS  6-lap night: no safety reset (under-terrain, tunnelling, out of world or stuck AI)  ([])
+PASS  6-lap night: tyres on the ground and chassis clear of it at every step  (worst tyre gap 3.9 cm, underside 5.6 cm clear at the least)
+PASS  6-lap night: at least one AI overtake logged  (5 AI-on-AI, 11 in all)
+PASS  6-lap night: chase and cockpit cameras never clip  (320 probes clear)
+PASS  no console errors and no external requests  (clean)
+OK in 46.1 s

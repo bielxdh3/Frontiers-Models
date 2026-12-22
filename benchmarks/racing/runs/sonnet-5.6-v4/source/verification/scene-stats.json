@@ -1,0 +1,709 @@
+{
+  "generated": "2026-12-22T07:57:31.117Z",
+  "renderer": {
+    "drawCalls": 863,
+    "triangles": 2463420,
+    "geometries": 1881,
+    "textures": 83,
+    "programs": 92
+  },
+  "cars": {
+    "aurora": {
+      "lod0Triangles": 122850,
+      "materials": 17,
+      "materialNames": [
+        "car-chrome",
+        "car-lamp",
+        "car-matte",
+        "car-gloss",
+        "car-paint",
+        "car-cabin",
+        "car-glass",
+        "car-lens",
+        "car-tail",
+        "car-reverse",
+        "car-mirror",
+        "car-display",
+        "car-alloy",
+        "ShaderMaterial",
+        "car-tyre"
+      ],
+      "wheelNodes": [
+        "wheel-fl",
+        "wheel-fr",
+        "wheel-rl",
+        "wheel-rr"
+      ],
+      "frontWheelSteerRad": -0.8,
+      "wheelSpinRad": 1,
+      "cockpit": {
+        "node": "cockpit-interior",
+        "triangles": 43992,
+        "steeringWheelNode": true,
+        "steeringWheelSweepRad": -3.5
+      }
+    },
+    "falco": {
+      "lod0Triangles": 130318,
+      "materials": 17,
+      "materialNames": [
+        "car-chrome",
+        "car-lamp",
+        "car-matte",
+        "car-gloss",
+        "car-paint",
+        "car-cabin",
+        "car-glass",
+        "car-lens",
+        "car-tail",
+        "car-reverse",
+        "car-mirror",
+        "car-display",
+        "car-alloy",
+        "ShaderMaterial",
+        "car-tyre"
+      ],
+      "wheelNodes": [
+        "wheel-fl",
+        "wheel-fr",
+        "wheel-rl",
+        "wheel-rr"
+      ],
+      "frontWheelSteerRad": -0.8,
+      "wheelSpinRad": 1,
+      "cockpit": {
+        "node": "cockpit-interior",
+        "triangles": 43104,
+        "steeringWheelNode": true,
+        "steeringWheelSweepRad": -3.5
+      }
+    }
+  },
+  "pipeline": {
+    "quality": "high",
+    "csm": {
+      "cascades": 3,
+      "shadowMaps": [
+        {
+          "size": 2048,
+          "allocated": 2048,
+          "casting": true
+        },
+        {
+          "size": 2048,
+          "allocated": 2048,
+          "casting": true
+        },
+        {
+          "size": 2048,
+          "allocated": 2048,
+          "casting": true
+        }
+      ]
+    },
+    "ambientOcclusion": {
+      "pass": "N8AO",
+      "radius": 1.7,
+      "intensity": 2.6,
+      "samples": 16
+    },
+    "toneMapping": {
+      "renderer": "AgX",
+      "inOutputShader": true,
+      "exposure": 0.8
+    },
+    "antialiasing": {
+      "msaaSamples": 4,
+      "gpuMultisampled": true,
+      "passes": [
+        "$05f6997e4b65da14$export$2d57db20b5eb5e0a",
+        "ShaderPass",
+        "UnrealBloomPass",
+        "ShaderPass"
+      ]
+    },
+    "roadAnisotropy": {
+      "texture": 16,
+      "gpu": 16,
+      "max": 16
+    },
+    "triplanarCliff": {
+      "material": "ground-splat",
+      "inProgram": true
+    },
+    "foliageTranslucency": {
+      "material": "foliage",
+      "inProgram": true
+    }
+  },
+  "materials": [
+    {
+      "root": "terrain",
+      "material": "ground-splat",
+      "exampleMesh": "terrain_2_0",
+      "meshes": 371,
+      "triangles": 406528,
+      "albedo": [
+        "assets/textures/sand_01_diff.jpg",
+        "assets/textures/gravelly_sand_diff.jpg",
+        "assets/textures/sparse_grass_diff.jpg",
+        "assets/textures/forrest_ground_01_diff.jpg",
+        "assets/textures/aerial_grass_rock_diff.jpg",
+        "assets/textures/rock_face_03_diff.jpg",
+        "assets/textures/pavement_02_diff.jpg",
+        "assets/textures/coast_sand_01_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/sand_01_nor.jpg",
+        "assets/textures/gravelly_sand_nor.jpg",
+        "assets/textures/sparse_grass_nor.jpg",
+        "assets/textures/forrest_ground_01_nor.jpg",
+        "assets/textures/aerial_grass_rock_nor.jpg",
+        "assets/textures/rock_face_03_nor.jpg",
+        "assets/textures/pavement_02_nor.jpg",
+        "assets/textures/coast_sand_01_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "road",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "road_0",
+      "meshes": 55,
+      "triangles": 41880,
+      "albedo": [
+        "assets/textures/asphalt_04_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/asphalt_04_nor.jpg"
+      ],
+      "resolution": 2048,
+      "required": 2048,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "road",
+      "material": "ground-splat",
+      "exampleMesh": "verge_0_0",
+      "meshes": 88,
+      "triangles": 20992,
+      "albedo": [
+        "assets/textures/sand_01_diff.jpg",
+        "assets/textures/gravelly_sand_diff.jpg",
+        "assets/textures/sparse_grass_diff.jpg",
+        "assets/textures/forrest_ground_01_diff.jpg",
+        "assets/textures/aerial_grass_rock_diff.jpg",
+        "assets/textures/rock_face_03_diff.jpg",
+        "assets/textures/pavement_02_diff.jpg",
+        "assets/textures/coast_sand_01_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/sand_01_nor.jpg",
+        "assets/textures/gravelly_sand_nor.jpg",
+        "assets/textures/sparse_grass_nor.jpg",
+        "assets/textures/forrest_ground_01_nor.jpg",
+        "assets/textures/aerial_grass_rock_nor.jpg",
+        "assets/textures/rock_face_03_nor.jpg",
+        "assets/textures/pavement_02_nor.jpg",
+        "assets/textures/coast_sand_01_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "road",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "kerb_768_0",
+      "meshes": 50,
+      "triangles": 17264,
+      "albedo": [
+        "assets/textures/concrete_floor_worn_001_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/concrete_floor_worn_001_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "road",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "curb_1536_0",
+      "meshes": 30,
+      "triangles": 13760,
+      "albedo": [
+        "assets/textures/concrete_wall_003_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/concrete_wall_003_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "road",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "walk_1536_0",
+      "meshes": 30,
+      "triangles": 13024,
+      "albedo": [
+        "assets/textures/pavement_02_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/pavement_02_nor.jpg"
+      ],
+      "resolution": 2048,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "barriers",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "barrier_seawall:sea",
+      "meshes": 33,
+      "triangles": 11248,
+      "albedo": [
+        "assets/textures/stone_wall_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/stone_wall_nor.jpg"
+      ],
+      "resolution": 2048,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "barriers",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "barrier_seawall:coping",
+      "meshes": 50,
+      "triangles": 16864,
+      "albedo": [
+        "assets/textures/concrete_wall_003_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/concrete_wall_003_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "barriers",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "barrier_guardrail:steel",
+      "meshes": 34,
+      "triangles": 13080,
+      "albedo": [
+        "assets/_acg/Metal041A/Metal041A_1K-JPG_Color.jpg"
+      ],
+      "normal": [
+        "assets/_acg/Metal041A/Metal041A_1K-JPG_NormalGL.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "barriers",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "barrier_rail:white",
+      "meshes": 54,
+      "triangles": 64416,
+      "albedo": [
+        "assets/textures/painted_plaster_wall_diff.jpg"
+      ],
+      "normal": [
+        "assets/_acg/PaintedMetal004/PaintedMetal004_1K-JPG_NormalGL.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "barriers",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "barrier_rock:retaining",
+      "meshes": 12,
+      "triangles": 5854,
+      "albedo": [
+        "assets/textures/rustic_stone_wall_02_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/rustic_stone_wall_02_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "barriers",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "barrier_fence:wood",
+      "meshes": 51,
+      "triangles": 19248,
+      "albedo": [
+        "assets/textures/weathered_brown_planks_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/weathered_brown_planks_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "environment",
+      "material": "architecture",
+      "exampleMesh": "houses_-6,-2",
+      "meshes": 337,
+      "triangles": 1173335,
+      "albedo": [
+        "assets/textures/white_plaster_02_diff.jpg",
+        "assets/textures/painted_plaster_wall_diff.jpg",
+        "assets/textures/plastered_wall_04_diff.jpg",
+        "assets/textures/red_plaster_weathered_diff.jpg",
+        "assets/textures/stone_wall_diff.jpg",
+        "assets/textures/rustic_stone_wall_02_diff.jpg",
+        "assets/textures/clay_roof_tiles_02_diff.jpg",
+        "assets/textures/ceramic_roof_01_diff.jpg",
+        "assets/textures/weathered_brown_planks_diff.jpg",
+        "assets/textures/old_planks_02_diff.jpg",
+        "assets/textures/concrete_wall_003_diff.jpg",
+        "assets/textures/cobblestone_floor_04_diff.jpg",
+        "assets/textures/pine_bark_diff.jpg",
+        "assets/textures/bark_brown_02_diff.jpg",
+        "assets/textures/palm_tree_bark_diff.jpg",
+        "assets/textures/concrete_floor_worn_001_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/white_plaster_02_nor.jpg",
+        "assets/textures/painted_plaster_wall_nor.jpg",
+        "assets/textures/plastered_wall_04_nor.jpg",
+        "assets/textures/red_plaster_weathered_nor.jpg",
+        "assets/textures/stone_wall_nor.jpg",
+        "assets/textures/rustic_stone_wall_02_nor.jpg",
+        "assets/textures/clay_roof_tiles_02_nor.jpg",
+        "assets/textures/ceramic_roof_01_nor.jpg",
+        "assets/textures/weathered_brown_planks_nor.jpg",
+        "assets/textures/old_planks_02_nor.jpg",
+        "assets/textures/concrete_wall_003_nor.jpg",
+        "assets/textures/cobblestone_floor_04_nor.jpg",
+        "assets/textures/pine_bark_nor.jpg",
+        "assets/textures/bark_brown_02_nor.jpg",
+        "assets/textures/palm_tree_bark_nor.jpg",
+        "assets/textures/concrete_floor_worn_001_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "environment",
+      "material": "cloth",
+      "exampleMesh": "cloth",
+      "meshes": 1,
+      "triangles": 10312,
+      "albedo": [
+        "assets/_acg/Fabric082A/Fabric082A_1K-JPG_Color.jpg"
+      ],
+      "normal": [
+        "assets/_acg/Fabric082A/Fabric082A_1K-JPG_NormalGL.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "environment",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "start-light",
+      "meshes": 1,
+      "triangles": 24,
+      "excluded": "emissive lamp"
+    },
+    {
+      "root": "environment",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "start-light",
+      "meshes": 1,
+      "triangles": 24,
+      "excluded": "emissive lamp"
+    },
+    {
+      "root": "environment",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "start-light",
+      "meshes": 1,
+      "triangles": 24,
+      "excluded": "emissive lamp"
+    },
+    {
+      "root": "environment",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "start-light",
+      "meshes": 1,
+      "triangles": 24,
+      "excluded": "emissive lamp"
+    },
+    {
+      "root": "environment",
+      "material": "MeshStandardMaterial",
+      "exampleMesh": "start-light",
+      "meshes": 1,
+      "triangles": 24,
+      "excluded": "emissive lamp"
+    },
+    {
+      "root": "environment",
+      "material": "beacon",
+      "exampleMesh": "",
+      "meshes": 2,
+      "triangles": 48,
+      "excluded": "emissive effect"
+    },
+    {
+      "root": "environment",
+      "material": "ground-splat",
+      "exampleMesh": "cliff",
+      "meshes": 49,
+      "triangles": 1015598,
+      "albedo": [
+        "assets/textures/sand_01_diff.jpg",
+        "assets/textures/gravelly_sand_diff.jpg",
+        "assets/textures/sparse_grass_diff.jpg",
+        "assets/textures/forrest_ground_01_diff.jpg",
+        "assets/textures/aerial_grass_rock_diff.jpg",
+        "assets/textures/rock_face_03_diff.jpg",
+        "assets/textures/pavement_02_diff.jpg",
+        "assets/textures/coast_sand_01_diff.jpg"
+      ],
+      "normal": [
+        "assets/textures/sand_01_nor.jpg",
+        "assets/textures/gravelly_sand_nor.jpg",
+        "assets/textures/sparse_grass_nor.jpg",
+        "assets/textures/forrest_ground_01_nor.jpg",
+        "assets/textures/aerial_grass_rock_nor.jpg",
+        "assets/textures/rock_face_03_nor.jpg",
+        "assets/textures/pavement_02_nor.jpg",
+        "assets/textures/coast_sand_01_nor.jpg"
+      ],
+      "resolution": 1024,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    },
+    {
+      "root": "environment",
+      "material": "foliage",
+      "exampleMesh": "trees_-4,-3",
+      "meshes": 364,
+      "triangles": 403254,
+      "albedo": [
+        "assets/foliage/atlas_color.png"
+      ],
+      "normal": [
+        "assets/foliage/atlas_normal.jpg"
+      ],
+      "resolution": 2048,
+      "required": 1024,
+      "anisotropy": 16,
+      "procedural": false,
+      "pass": true
+    }
+  ],
+  "village": {
+    "units": 314,
+    "distinctUnits": 308,
+    "archetypes": {
+      "shop": 21,
+      "cottage": 56,
+      "stone": 72,
+      "townhouse": 80,
+      "tower": 42,
+      "villa": 43
+    },
+    "rows": {
+      "row 0": 132,
+      "row 1": 111,
+      "row 2": 41,
+      "row 3": 30
+    }
+  },
+  "woods": {
+    "trees": {
+      "pine": 482,
+      "cypress": 179,
+      "olive": 278,
+      "palm": 67
+    },
+    "shrubs": 1929,
+    "groundcover": 1666
+  },
+  "propsPer100m": {
+    "Z1": 26,
+    "Z2": 17.6,
+    "Z3": 29.1,
+    "Z4": 19.7
+  },
+  "audio": {
+    "engines": {
+      "aurora": {
+        "on": [
+          {
+            "rpm": 1051,
+            "file": "assets/audio/engine-aurora-idle.wav",
+            "seconds": 2.47,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 2583,
+            "file": "assets/audio/engine-aurora-low.wav",
+            "seconds": 2.37,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 4800,
+            "file": "assets/audio/engine-aurora-mid.wav",
+            "seconds": 1.41,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 6300,
+            "file": "assets/audio/engine-aurora-high.wav",
+            "seconds": 1.48,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 7350,
+            "file": "assets/audio/engine-aurora-top.wav",
+            "seconds": 1.69,
+            "audioBuffer": true
+          }
+        ],
+        "off": [
+          {
+            "rpm": 2250,
+            "file": "assets/audio/engine-aurora-coast-low.wav",
+            "seconds": 1.3,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 4650,
+            "file": "assets/audio/engine-aurora-coast-high.wav",
+            "seconds": 1.28,
+            "audioBuffer": true
+          }
+        ]
+      },
+      "falco": {
+        "on": [
+          {
+            "rpm": 888,
+            "file": "assets/audio/engine-falco-idle.wav",
+            "seconds": 2.57,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 2001,
+            "file": "assets/audio/engine-falco-low.wav",
+            "seconds": 2.42,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 2905,
+            "file": "assets/audio/engine-falco-mid.wav",
+            "seconds": 1.28,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 4193,
+            "file": "assets/audio/engine-falco-upper.wav",
+            "seconds": 0.82,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 5095,
+            "file": "assets/audio/engine-falco-high.wav",
+            "seconds": 2.19,
+            "audioBuffer": true
+          },
+          {
+            "rpm": 6840,
+            "file": "assets/audio/engine-falco-top.wav",
+            "seconds": 1.99,
+            "audioBuffer": true
+          }
+        ],
+        "off": [
+          {
+            "rpm": 3600,
+            "file": "assets/audio/engine-falco-coast.wav",
+            "seconds": 1.18,
+            "audioBuffer": true
+          }
+        ]
+      }
+    },
+    "playerVoice": {
+      "car": "aurora",
+      "onBands": 5,
+      "offBands": 2,
+      "loopingBuffers": true
+    }
+  },
+  "scenery": {
+    "buildings": 391,
+    "streets": 5,
+    "jetties": 2,
+    "props": 824,
+    "walls": 167,
+    "strings": 31,
+    "laundry": 22,
+    "flags": 94,
+    "banners": 39,
+    "reflectors": 726,
+    "lamps": 172,
+    "trees": 1317,
+    "shrubs": 2644,
+    "grass": 3146,
+    "plants": 325,
+    "farTrees": 4123,
+    "cliffs": 1,
+    "rocks": 5221
+  }
+}

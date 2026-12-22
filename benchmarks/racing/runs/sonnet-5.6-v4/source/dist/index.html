@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Costa Dourada — Coastal Circuit Racing</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/ui/ui.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/",
+      "three/examples/jsm/": "./vendor/three/addons/",
+      "postprocessing": "./vendor/postprocessing/index.js",
+      "n8ao": "./vendor/n8ao/N8AO.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <canvas id="hud"></canvas>
+  <div id="ui"></div>
+  <div id="loading" role="status">
+    <div class="loading-inner">
+      <div class="brand"><span class="brand-a">COSTA</span><span class="brand-b">DOURADA</span></div>
+      <div class="bar"><i id="load-fill"></i></div>
+      <div id="load-label">Starting…</div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
