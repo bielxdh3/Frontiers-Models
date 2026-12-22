@@ -58,11 +58,11 @@ Execuções marcadas com V3 usam o prompt atual; as outras são anteriores a ele
 | ♬ **Opus 5.6 (V3)** | [Abrir Opus 5.6](https://orbitarium-opus-5.6.biel.dev.br/) | [Código: Opus 5.6](./benchmarks/solar-system/runs/opus-5.6/source/) | ~330,5 M | 11h 11min (decorrido) | US$ 137,58 |
 | ✧ **Sonnet 5.6 (V3)** | [Abrir Sonnet 5.6](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Código: Sonnet 5.6](./benchmarks/solar-system/runs/sonnet-5.6/source/) | ~452,2 M | 10h 48min (decorrido) | US$ 123,69 |
 | ✦ **GPT-6.3 Astra MAX (V3)** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max-v3/source/) | ~78,23 M | 1h 30min 11s (efetivo) | — |
+| ✦ **GPT-6.3 Astra Persistent (V3)** | [Abrir GPT-6.3 Astra Persistent](https://orbitarium-astra-6.3-persistent.biel.dev.br/) | [Código: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent-v3/source/) | ~73,32 M | 1h 51min 48s (efetivo) | — |
 | ☀️ **GPT-6.1 Sol** | [Abrir GPT-6.1 Sol](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código: GPT-6.1 Sol](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Abrir Grok 4.7](https://orbitarium-grok-4.7.biel.dev.br) | [Código: Grok 4.7](./benchmarks/solar-system/runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | [Abrir Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
-| ✦ **GPT-6.3 Astra Persistent** | [Abrir GPT-6.3 Astra Persistent](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Código: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) | ~146,39 M | 2h 50min 19,338s (efetivo) | — |
 
 **Entradas V3:** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
 
@@ -82,9 +82,9 @@ FRONTIER MODELS                         2 benchmarks · 16 execuções atuais
 │
 ├── ORBITARIUM-BENCH (V3 padrão)        8 referências atuais
 │   ├── entradas    orbitarium-v3/ · 42 referências visuais · anterior: frontier-v2.md
-│   ├── atuais      Opus 5.6 (V3) · Sonnet 5.6 (V3) · GPT-6.3 Astra MAX (V3)
-│   │               GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon
-│   │               Fable 5.2 · GPT-6.3 Astra Persistent
+│   ├── atuais      Opus 5.6 (V3) · Sonnet 5.6 (V3)
+│   │               GPT-6.3 Astra MAX (V3) · GPT-6.3 Astra Persistent (V3)
+│   │               GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon · Fable 5.2
 │   └── histórico   execuções antigas e não frontier
 │
 └── ORGANIZAÇÃO DO ACERVO (por benchmark)
@@ -131,6 +131,7 @@ Execuções anteriores e referências fora da arena atual.
 | ✦ **GPT-6 Astra** | Desatualizado | [Abrir](https://orbitarium-gpt-6-astra.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) |
 | ◆ **Fable 5.1** | Desatualizado | [Abrir](https://fable-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/fable/frontier-v2/) |
 | ✦ **GPT-6.3 Astra MAX** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) |
+| ✦ **GPT-6.3 Astra Persistent** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) |
 
 ## O que é Frontier Models?
 

@@ -1,0 +1,248 @@
+{
+  "moon": {
+    "hand": {
+      "readout": "0 particles · 60 fps",
+      "notice": ""
+    },
+    "launch": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "pull": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "spin": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "bodies": {
+      "readout": "21,504 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "swarm": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "ring": {
+      "readout": "45,056 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "sculpt": {
+      "readout": "23,509 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "laser": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "slice": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "bomb": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "hole": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "mass": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "heat": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "material": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "clone": {
+      "readout": "40,960 particles · 60 fps",
+      "notice": "Placed beside Moon"
+    },
+    "gravity": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "nova": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Click the star to trigger the collapse."
+    },
+    "anti": {
+      "readout": "20,209 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "xray": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    }
+  },
+  "jupiter": {
+    "hand": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "launch": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "pull": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "spin": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "bodies": {
+      "readout": "18,432 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "swarm": {
+      "readout": "803 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "ring": {
+      "readout": "45,056 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "sculpt": {
+      "readout": "20,437 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "laser": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": ""
+    },
+    "slice": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": ""
+    },
+    "bomb": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "hole": {
+      "readout": "16,749 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "mass": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "heat": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "material": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "clone": {
+      "readout": "34,816 particles · 60 fps",
+      "notice": "Placed beside Jupiter"
+    },
+    "gravity": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "nova": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Click the star to trigger the collapse."
+    },
+    "anti": {
+      "readout": "17,196 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    },
+    "xray": {
+      "readout": "17,408 particles · 60 fps",
+      "notice": "Empty space · Choose Bodies to start"
+    }
+  },
+  "fragment": {
+    "hand": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "launch": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "pull": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "spin": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "bodies": {
+      "readout": "21,504 particles · 60 fps",
+      "notice": ""
+    },
+    "swarm": {
+      "readout": "20,868 particles · 60 fps",
+      "notice": ""
+    },
+    "ring": {
+      "readout": "65,536 particles · 60 fps",
+      "notice": ""
+    },
+    "sculpt": {
+      "readout": "23,509 particles · 60 fps",
+      "notice": ""
+    },
+    "laser": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "slice": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "bomb": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "hole": {
+      "readout": "10,560 particles · 60 fps",
+      "notice": ""
+    },
+    "mass": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "heat": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "material": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "clone": {
+      "readout": "40,960 particles · 60 fps",
+      "notice": "Placed beside Earth"
+    },
+    "gravity": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    },
+    "nova": {
+      "readout": "0 particles · 60 fps",
+      "notice": "Click the star to trigger the collapse."
+    },
+    "anti": {
+      "readout": "20,208 particles · 60 fps",
+      "notice": ""
+    },
+    "xray": {
+      "readout": "20,480 particles · 60 fps",
+      "notice": ""
+    }
+  }
+}
