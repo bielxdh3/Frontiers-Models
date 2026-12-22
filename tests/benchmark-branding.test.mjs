@@ -78,7 +78,7 @@ test('all current Orbitarium references remain displayed; Astra Persistent has a
       if (run.live_url === null) assert.ok(section.includes('**'+(run.display_label ?? run.model)+'** | — |'), id);
       else assert.ok(section.includes('](' + run.live_url + ')'), id);
     }
-    assert.match(section, /\*\*GPT-6\.3 Astra Persistent \(V3\)\*\* \| [^\n]*73[.,]32/);
-    assert.match(section, /GPT-6\.3 Astra Persistent \(V3\)[^\n]*1h 51/);
+    assert.match(section, /\*\*GPT-6\.3 Astra Persistent\*\* \| \[[^\n]*146[.,]39/);
+    assert.match(section, /GPT-6\.3 Astra Persistent[^\n]*2h 50/);
   }
 });

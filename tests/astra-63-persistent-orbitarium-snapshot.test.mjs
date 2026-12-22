@@ -16,7 +16,7 @@ const read = path => readFileSync(resolve(root, path), 'utf8');
 
 test('Astra Persistent preserves a curated, byte-exact application snapshot from the pinned source tree', () => {
   assert.ok(run);
-  assert.ok(!registry.current_arena.includes(id) && registry.non_frontier_or_outdated.includes(id));
+  assert.ok(registry.current_arena.includes(id));
   assert.equal(run.model, 'GPT-6.3 Astra Persistent');
   assert.equal(run.source_commit, '0c94995ee3cff6adfaee38c4cbd5153ad10e6128');
   assert.equal(run.source_tree, 'cf6b3ee37136039b398af5d764f180d847fba2e7');
@@ -24,7 +24,7 @@ test('Astra Persistent preserves a curated, byte-exact application snapshot from
   assert.equal(run.live_url, 'https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/');
   assert.equal(run.target_path, 'runs/gpt-6.3-astra-persistent/source');
   assert.equal(run.status, 'imported');
-  assert.equal(run.arena_visibility, 'non-frontier-or-outdated');
+  assert.equal(run.arena_visibility, 'current');
   assert.equal(run.archive_status, 'self-contained');
   assert.equal(run.source_file_count, 219);
   assert.equal(run.source_bytes, 28216459);
@@ -116,9 +116,10 @@ test('both homepages list the local Astra Persistent source with the owner-provi
     const row = read(path).split('\n').find(line => line.startsWith('|') &&
       line.includes('**GPT-6.3 Astra Persistent**') &&
       line.includes('runs/gpt-6.3-astra-persistent/source/'));
-    assert.ok(row, path + ': outdated Astra Persistent row');
+    assert.ok(row, path + ': current Astra Persistent row');
     assert.ok(row.includes('](' + run.live_url + ')'), path + ': owner-provided live URL');
-    assert.match(row, /Outdated|Desatualizado/, path + ': classification');
+    assert.match(row, /146[.,]39/, path + ': token total');
+    assert.match(row, /2h 50/, path + ': effective execution time');
     assert.ok(!row.includes('chatgpt.site'), path + ': custom domain is primary');
   }
 

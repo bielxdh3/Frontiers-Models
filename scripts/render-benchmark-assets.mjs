@@ -21,7 +21,7 @@ const racingRuns = racing.current_arena.map(id => {
 });
 const currentRunCount = racingRuns.length + orbitRuns.length;
 const expectedRacing = ['opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'];
-const expectedOrbitarium = ['opus-5.6-source', 'sonnet-5.6-source', 'gpt-6.3-astra-max-v3-source', 'gpt-6.3-astra-persistent-v3-source', 'gpt-6.1-sol-source', 'grok-4.7-solar-source', 'gemini-4-argon-source', 'fable-5.2-source'];
+const expectedOrbitarium = ['opus-5.6-source', 'sonnet-5.6-source', 'gpt-6.3-astra-max-v3-source', 'gpt-6.1-sol-source', 'grok-4.7-solar-source', 'gemini-4-argon-source', 'fable-5.2-source', 'gpt-6.3-astra-persistent-source'];
 if (JSON.stringify(racing.current_arena) !== JSON.stringify(expectedRacing) ||
     JSON.stringify(orbitarium.current_arena) !== JSON.stringify(expectedOrbitarium) ||
     racing.current_prompt !== 'racing-v4' ||
