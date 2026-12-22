@@ -58,7 +58,7 @@ Execuções marcadas com V3 usam o prompt atual; as outras são anteriores a ele
 | ♬ **Opus 5.6 (V3)** | [Abrir Opus 5.6](https://orbitarium-opus-5.6.biel.dev.br/) | [Código: Opus 5.6](./benchmarks/solar-system/runs/opus-5.6/source/) | ~330,5 M | 11h 11min (decorrido) | US$ 137,58 |
 | ✧ **Sonnet 5.6 (V3)** | [Abrir Sonnet 5.6](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Código: Sonnet 5.6](./benchmarks/solar-system/runs/sonnet-5.6/source/) | ~452,2 M | 10h 48min (decorrido) | US$ 123,69 |
 | ✦ **GPT-6.3 Astra MAX (V3)** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max-v3/source/) | ~78,23 M | 1h 30min 11s (efetivo) | — |
-| ✦ **GPT-6.3 Astra Persistent (V3)** | — | [Código: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent-v3/source/) | ~95,53 M | 2h 02min 28s (efetivo) | — |
+| ✦ **GPT-6.3 Astra Persistent (V3)** | [Abrir GPT-6.3 Astra Persistent](https://orbitarium-astra-6.3-persistent.biel.dev.br/) | [Código: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent-v3/source/) | ~95,53 M | 2h 02min 28s (efetivo) | — |
 | ☀️ **GPT-6.1 Sol** | [Abrir GPT-6.1 Sol](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código: GPT-6.1 Sol](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Abrir Grok 4.7](https://orbitarium-grok-4.7.biel.dev.br) | [Código: Grok 4.7](./benchmarks/solar-system/runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
