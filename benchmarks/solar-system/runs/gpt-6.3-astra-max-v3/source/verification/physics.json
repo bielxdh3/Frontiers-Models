@@ -1,0 +1,484 @@
+[
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 0,
+    "mass": 441428.81,
+    "barycentricEscape": 9.7,
+    "escapePct": 9.7,
+    "innerPct": 90.3,
+    "outerBoundPct": 0,
+    "orbitPct": 0,
+    "coldBound": 90.3,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 26313
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 1752,
+    "mass": 441428.81,
+    "barycentricEscape": 22.24,
+    "escapePct": 95.69,
+    "innerPct": 3.87,
+    "outerBoundPct": 0.18,
+    "orbitPct": 0.02,
+    "coldBound": 1.82,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 24020
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 4500,
+    "mass": 441428.81,
+    "barycentricEscape": 27.5,
+    "escapePct": 96.25,
+    "innerPct": 1.98,
+    "outerBoundPct": 1.59,
+    "orbitPct": 0.89,
+    "coldBound": 1.41,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 59402
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 9000,
+    "mass": 441428.81,
+    "barycentricEscape": 30.54,
+    "escapePct": 42.52,
+    "innerPct": 9.3,
+    "outerBoundPct": 47.9,
+    "orbitPct": 31.42,
+    "coldBound": 12.36,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 69895
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 15500,
+    "mass": 441428.81,
+    "barycentricEscape": 32.95,
+    "escapePct": 42.6,
+    "innerPct": 16.21,
+    "outerBoundPct": 41.11,
+    "orbitPct": 25.8,
+    "coldBound": 18.96,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 112062
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 32000,
+    "mass": 441428.81,
+    "barycentricEscape": 37.63,
+    "escapePct": 46.93,
+    "innerPct": 20.82,
+    "outerBoundPct": 32.26,
+    "orbitPct": 20.28,
+    "coldBound": 22.19,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 214028,
+    "connected": [
+      {
+        "n": 2532,
+        "massPct": 20.783,
+        "bound": true
+      },
+      {
+        "n": 238,
+        "massPct": 2.29,
+        "bound": false
+      },
+      {
+        "n": 222,
+        "massPct": 2.095,
+        "bound": true
+      },
+      {
+        "n": 198,
+        "massPct": 1.946,
+        "bound": true
+      },
+      {
+        "n": 185,
+        "massPct": 1.777,
+        "bound": true
+      },
+      {
+        "n": 179,
+        "massPct": 1.74,
+        "bound": true
+      }
+    ],
+    "partition": [
+      {
+        "kind": "remnant",
+        "radius": 4579,
+        "mass": 91742.94
+      },
+      {
+        "kind": "remnant",
+        "radius": 3407,
+        "mass": 9247.5
+      },
+      {
+        "kind": "remnant",
+        "radius": 2681,
+        "mass": 8588.84
+      },
+      {
+        "kind": "remnant",
+        "radius": 2622,
+        "mass": 7842.03
+      },
+      {
+        "kind": "remnant",
+        "radius": 3159,
+        "mass": 7681.53
+      },
+      {
+        "kind": "remnant",
+        "radius": 2316,
+        "mass": 7591.15
+      },
+      {
+        "kind": "remnant",
+        "radius": 2701,
+        "mass": 6384.55
+      },
+      {
+        "kind": "remnant",
+        "radius": 2770,
+        "mass": 6597.08
+      },
+      {
+        "kind": "remnant",
+        "radius": 2453,
+        "mass": 6283.31
+      },
+      {
+        "kind": "remnant",
+        "radius": 2429,
+        "mass": 5812.65
+      },
+      {
+        "kind": "remnant",
+        "radius": 2526,
+        "mass": 5465.63
+      },
+      {
+        "kind": "remnant",
+        "radius": 3151,
+        "mass": 5248.74
+      },
+      {
+        "kind": "debris",
+        "radius": 6371,
+        "mass": 272942.87
+      }
+    ]
+  },
+  {
+    "speed": 1,
+    "theta": 45,
+    "t": 4600,
+    "mass": 441428.81,
+    "barycentricEscape": 0.19,
+    "escapePct": 1.2,
+    "innerPct": 93.72,
+    "outerBoundPct": 4.49,
+    "orbitPct": 3.63,
+    "coldBound": 88.42,
+    "meanVelocity": [
+      -0.5543,
+      0,
+      -0.0351
+    ],
+    "radius90": 6977
+  },
+  {
+    "speed": 1,
+    "theta": 45,
+    "t": 7400,
+    "mass": 441428.81,
+    "barycentricEscape": 0,
+    "escapePct": 0,
+    "innerPct": 94.15,
+    "outerBoundPct": 5.81,
+    "orbitPct": 4.61,
+    "coldBound": 83.2,
+    "meanVelocity": [
+      -0.5543,
+      0,
+      -0.0351
+    ],
+    "radius90": 6398
+  },
+  {
+    "speed": 1,
+    "theta": 45,
+    "t": 13800,
+    "mass": 441428.81,
+    "barycentricEscape": 0,
+    "escapePct": 0,
+    "innerPct": 95.02,
+    "outerBoundPct": 4.98,
+    "orbitPct": 4.77,
+    "coldBound": 77.83,
+    "meanVelocity": [
+      -0.5543,
+      0,
+      -0.0351
+    ],
+    "radius90": 6290
+  },
+  {
+    "speed": 1,
+    "theta": 45,
+    "t": 22000,
+    "mass": 441428.81,
+    "barycentricEscape": 0.01,
+    "escapePct": 0.01,
+    "innerPct": 95.02,
+    "outerBoundPct": 4.97,
+    "orbitPct": 4.96,
+    "coldBound": 79.12,
+    "meanVelocity": [
+      -0.5543,
+      0,
+      -0.0351
+    ],
+    "radius90": 6270
+  },
+  {
+    "speed": 1,
+    "theta": 45,
+    "t": 33000,
+    "mass": 441428.81,
+    "barycentricEscape": 0.02,
+    "escapePct": 0.27,
+    "innerPct": 95.85,
+    "outerBoundPct": 3.51,
+    "orbitPct": 2.78,
+    "coldBound": 81.18,
+    "meanVelocity": [
+      -0.5543,
+      0,
+      -0.0351
+    ],
+    "radius90": 6230,
+    "connected": [
+      {
+        "n": 10774,
+        "massPct": 99.903,
+        "bound": true
+      },
+      {
+        "n": 3,
+        "massPct": 0.018,
+        "bound": false
+      },
+      {
+        "n": 1,
+        "massPct": 0.006,
+        "bound": false
+      },
+      {
+        "n": 1,
+        "massPct": 0.006,
+        "bound": false
+      },
+      {
+        "n": 1,
+        "massPct": 0.006,
+        "bound": false
+      },
+      {
+        "n": 1,
+        "massPct": 0.006,
+        "bound": false
+      }
+    ],
+    "partition": [
+      {
+        "kind": "remnant",
+        "radius": 11690,
+        "mass": 441000.79
+      },
+      {
+        "kind": "debris",
+        "radius": 3390,
+        "mass": 428.02
+      }
+    ]
+  },
+  {
+    "speed": 1,
+    "theta": 0,
+    "t": 12400,
+    "mass": 441428.81,
+    "barycentricEscape": 0,
+    "escapePct": 0,
+    "innerPct": 99.99,
+    "outerBoundPct": 0.01,
+    "orbitPct": 0.01,
+    "coldBound": 70.22,
+    "meanVelocity": [
+      -0.4867,
+      0,
+      -0.2677
+    ],
+    "radius90": 6129,
+    "connected": [
+      {
+        "n": 10789,
+        "massPct": 99.994,
+        "bound": true
+      },
+      {
+        "n": 1,
+        "massPct": 0.006,
+        "bound": false
+      }
+    ],
+    "partition": [
+      {
+        "kind": "remnant",
+        "radius": 6805,
+        "mass": 441402.06
+      },
+      {
+        "kind": "debris",
+        "radius": 3390,
+        "mass": 26.75
+      }
+    ]
+  },
+  {
+    "speed": 2,
+    "theta": 55,
+    "t": 6000,
+    "mass": 441428.81,
+    "barycentricEscape": 9.11,
+    "escapePct": 9.2,
+    "innerPct": 90.62,
+    "outerBoundPct": 0.16,
+    "orbitPct": 0.14,
+    "coldBound": 85.71,
+    "meanVelocity": [
+      -1.6667,
+      0,
+      -0.2916
+    ],
+    "radius90": 75452,
+    "connected": [
+      {
+        "n": 9245,
+        "massPct": 90.618,
+        "bound": true
+      },
+      {
+        "n": 1303,
+        "massPct": 7.896,
+        "bound": true
+      },
+      {
+        "n": 5,
+        "massPct": 0.03,
+        "bound": false
+      },
+      {
+        "n": 5,
+        "massPct": 0.03,
+        "bound": false
+      },
+      {
+        "n": 4,
+        "massPct": 0.024,
+        "bound": false
+      },
+      {
+        "n": 4,
+        "massPct": 0.024,
+        "bound": false
+      }
+    ],
+    "partition": [
+      {
+        "kind": "remnant",
+        "radius": 6307,
+        "mass": 400015.35
+      },
+      {
+        "kind": "remnant",
+        "radius": 3562,
+        "mass": 34856.58
+      },
+      {
+        "kind": "debris",
+        "radius": 3390,
+        "mass": 6556.88
+      }
+    ]
+  },
+  {
+    "speed": 0,
+    "theta": 0,
+    "t": 16000,
+    "mass": 398600.43,
+    "barycentricEscape": 0,
+    "escapePct": 0,
+    "innerPct": 100,
+    "outerBoundPct": 0,
+    "orbitPct": 0,
+    "coldBound": 100,
+    "meanVelocity": [
+      0,
+      0,
+      0
+    ],
+    "radius90": 5811,
+    "connected": [
+      {
+        "n": 9189,
+        "massPct": 100,
+        "bound": true
+      }
+    ],
+    "partition": [
+      {
+        "kind": "remnant",
+        "radius": 6271,
+        "mass": 398600.43
+      }
+    ]
+  }
+]

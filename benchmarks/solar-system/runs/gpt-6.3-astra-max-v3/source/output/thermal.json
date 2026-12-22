@@ -1,0 +1,87 @@
+[
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 0,
+    "mass": 441428.81,
+    "escapePct": 9.7,
+    "innerPct": 90.3,
+    "outerBoundPct": 0,
+    "orbitPct": 0,
+    "coldBound": 90.3,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 26313
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 1752,
+    "mass": 441428.81,
+    "escapePct": 95.69,
+    "innerPct": 3.87,
+    "outerBoundPct": 0.17,
+    "orbitPct": 0.02,
+    "coldBound": 1.82,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 24020
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 4500,
+    "mass": 441428.81,
+    "escapePct": 96.25,
+    "innerPct": 1.98,
+    "outerBoundPct": 1.59,
+    "orbitPct": 0.89,
+    "coldBound": 1.41,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 59404
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 9000,
+    "mass": 441428.81,
+    "escapePct": 42.54,
+    "innerPct": 9.38,
+    "outerBoundPct": 47.81,
+    "orbitPct": 31.63,
+    "coldBound": 12.34,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 69909
+  },
+  {
+    "speed": 5,
+    "theta": 0,
+    "t": 15500,
+    "mass": 441428.81,
+    "escapePct": 42.38,
+    "innerPct": 16.02,
+    "outerBoundPct": 41.41,
+    "orbitPct": 25.85,
+    "coldBound": 19.07,
+    "meanVelocity": [
+      -3.9907,
+      0,
+      -2.1949
+    ],
+    "radius90": 112030
+  }
+]
