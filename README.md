@@ -59,6 +59,10 @@ V4.0 is the default; earlier runs carry their version.
 | ✦ **GPT-6.3 Astra MAX** | [Open GPT-6.3 Astra MAX](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Code: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28.41M | 58m 56s | — |
 | ✦ **GPT-6.3 Astra Persistent** | [Open GPT-6.3 Astra Persistent](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Code: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) | ~146.39M | 2h 50m 19.338s (effective) | — |
 
+**V3 inputs (upcoming runs):** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 reference images](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
+
+**Frontier V2 inputs:** [Prompt](./benchmarks/solar-system/prompts/frontier-v2.md).
+
 ## How it fits together
 
 ```text
@@ -72,7 +76,7 @@ FRONTIER MODELS                         2 benchmarks · 13 current runs
 │   └── history     superseded / non-frontier · legacy V2.6 + earlier prompts
 │
 ├── ORBITARIUM-BENCH (Frontier V2)      6 current references
-│   ├── inputs      frontier-v2.md
+│   ├── inputs      frontier-v2.md · next: orbitarium-v3/ · 42 visual references
 │   ├── current     GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon
 │   │               Fable 5.2 · GPT-6.3 Astra MAX · GPT-6.3 Astra Persistent
 │   └── history     earlier and non-frontier runs
@@ -139,6 +143,12 @@ Previous prompts: [V3.3](./benchmarks/racing/prompts/racing-v3.3.md), [V3.2](./b
 ## Benchmark 001 — Orbitarium-bench
 
 Orbitarium-bench asks each model to build a complete interactive Solar System product from a dense product specification. It stresses product design, simulation and orbital logic, camera/navigation, time state, accessibility, performance, robustness, scientific honesty, learning tools and QA.
+
+**Orbitarium V3** is the next edition: a cinematic Solar System to explore and, one button away, a physics sandbox with twenty tools and planets that collide as simulated matter.
+
+[V3 prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 visual references](./benchmarks/solar-system/prompts/orbitarium-v3/refs/) · [Projects and source](./benchmarks/solar-system/README.md).
+
+Previous prompts: [Frontier V2](./benchmarks/solar-system/prompts/frontier-v2.md) and [the original](./benchmarks/solar-system/prompts/sun-original.md).
 
 ---
 

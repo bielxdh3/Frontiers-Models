@@ -4,8 +4,26 @@ Prompts are immutable benchmark inputs. A run is only fully auditable when the e
 
 | Prompt | Used by | Status |
 | --- | --- | --- |
+| **[`orbitarium-v3.md`](./orbitarium-v3/orbitarium-v3.md)** + [42 reference images](./orbitarium-v3/refs/) | Upcoming runs | ✅ Frozen and approved |
 | [`sun-original.md`](./sun-original.md) | GPT-5.6 Sol V1 historical baseline | ✅ Archived verbatim |
 | [`frontier-v2.md`](./frontier-v2.md) | GPT-5.6 Sol V2; GPT-6 Astra; Grok 4.6; Fable 5.1 | ✅ Archived verbatim + integrity verified |
+
+## Orbitarium V3 integrity record
+
+V3 is a new prompt, not a revision of Frontier V2. It asks for a cinematic observation mode and a physics sandbox with twenty tools. Runs built from the two prompts are not directly comparable.
+
+| Property | Verified value |
+| --- | --- |
+| Repository path | `benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md` |
+| SHA-256 | `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81` |
+| Size | `47,821 bytes` |
+| Lines | `549` |
+| First heading | `Orbitarium-bench V3.0 — Living Observatory & Physics Sandbox` |
+| Reference images | 42: 6 in `inspiration/`, 34 in `open/`, 2 in `ui/` |
+| Image credits | [`refs/CREDITS.md`](./orbitarium-v3/refs/CREDITS.md) |
+| Current consumers | None yet |
+
+**For a V3 run, provide exactly this package:** the prompt and its complete `refs/` folder, in an empty project folder, with no other context. Images in `inspiration/` are look-only and must not appear in a submission. The package is stored without line-ending conversion, so its checksum holds on every platform. Any later change is a new version.
 
 ## Frontier V2 integrity record
 
@@ -29,7 +47,7 @@ The shared Frontier V2 prompt was supplied as `solar-system-master-prompt.md` an
       SOL V2         ASTRA        GROK 4.6          FABLE 5.1
 ```
 
-The older `sun-original.md` remains preserved separately for historical prompt-leverage analysis and is not part of the current Frontier V2 arena.
+The older `sun-original.md` remains preserved separately for historical prompt-leverage analysis and is not part of the current arena.
 
 **Naming note:** The correct model display name is **GPT-5.6 Sol** (V1 and V2), not the former English-language label. The original `sun-original.md` filename, historical `gpt-5.6-sun-max` archive paths/registry IDs and source-repository name are legacy identifiers retained to preserve archival provenance and exact source integrity; they are not current model names. Live links now follow the owner's canonical `orbitarium-gpt-5.6-sol` domains (including the exact `.sol.v1.` hostname). The astronomical Sun in imagery and source assets is unrelated to this correction.
 

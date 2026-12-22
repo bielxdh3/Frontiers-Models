@@ -22,7 +22,9 @@
 
 **Classification** refers to the run's status *within its benchmark*: Current, Historical, Outdated (superseded), or Non-frontier. **Source status** refers only to source-file preservation: Archived (local snapshot) or Pinned only (source revision recorded, without a full local snapshot). It does not assert prompt equivalence or gameplay quality.
 
-The exact shared Orbitarium prompt is [`frontier-v2.md`](./prompts/frontier-v2.md), SHA-256 `7c2833a0486938c38671139807bd4a8c16371c3740175376ad02a6c0c3c06d65`.
+The exact shared Frontier V2 prompt is [`frontier-v2.md`](./prompts/frontier-v2.md), SHA-256 `7c2833a0486938c38671139807bd4a8c16371c3740175376ad02a6c0c3c06d65`.
+
+Upcoming runs use the V3 package: [`orbitarium-v3.md`](./prompts/orbitarium-v3/orbitarium-v3.md), SHA-256 `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81`, with its 42 reference images. No run in this table used it.
 
 ## Português
 
@@ -46,7 +48,9 @@ The exact shared Orbitarium prompt is [`frontier-v2.md`](./prompts/frontier-v2.m
 
 **Classificação** indica a posição da execução *dentro do próprio benchmark*: Atual, Histórico, Desatualizado (substituído) ou Non-frontier. **Status da fonte** indica apenas a preservação dos arquivos: Arquivado (snapshot local) ou Apenas fonte fixada (revisão registrada sem snapshot completo). Isso não comprova equivalência dos prompts nem qualidade do gameplay.
 
-O prompt compartilhado exato do Orbitarium é [`frontier-v2.md`](./prompts/frontier-v2.md), SHA-256 `7c2833a0486938c38671139807bd4a8c16371c3740175376ad02a6c0c3c06d65`.
+O prompt compartilhado exato do Frontier V2 é [`frontier-v2.md`](./prompts/frontier-v2.md), SHA-256 `7c2833a0486938c38671139807bd4a8c16371c3740175376ad02a6c0c3c06d65`.
+
+As próximas execuções usam o pacote V3: [`orbitarium-v3.md`](./prompts/orbitarium-v3/orbitarium-v3.md), SHA-256 `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81`, com as 42 imagens de referência. Nenhuma execução desta tabela o utilizou.
 
 
 Details for GPT-6.3 Astra Persistent: [source provenance](./runs/gpt-6.3-astra-persistent/SOURCE-PROVENANCE.md) and [file manifest](./runs/gpt-6.3-astra-persistent/SOURCE-FILES.json).

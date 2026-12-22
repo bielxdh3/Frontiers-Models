@@ -14,6 +14,18 @@
       "bytes": 115983,
       "lines": 1153,
       "source_filename": "solar-system-master-prompt.md"
+    },
+    "orbitarium-v3": {
+      "path": "prompts/orbitarium-v3/orbitarium-v3.md",
+      "status": "approved-for-upcoming-runs",
+      "sha256": "4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81",
+      "bytes": 47821,
+      "lines": 549,
+      "source_filename": "orbitarium-v3.md",
+      "reference_directory": "prompts/orbitarium-v3/refs",
+      "reference_images": 42,
+      "reference_credits": "prompts/orbitarium-v3/refs/CREDITS.md",
+      "required_input": "prompt-plus-42-visual-references"
     }
   },
   "runs": [
