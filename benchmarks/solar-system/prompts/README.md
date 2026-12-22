@@ -4,7 +4,7 @@ Prompts are immutable benchmark inputs. A run is only fully auditable when the e
 
 | Prompt | Used by | Status |
 | --- | --- | --- |
-| **[`orbitarium-v3.md`](./orbitarium-v3/orbitarium-v3.md)** + [42 reference images](./orbitarium-v3/refs/) | Opus 5.6; Sonnet 5.6 | ✅ Frozen + integrity verified |
+| **[`orbitarium-v3.md`](./orbitarium-v3/orbitarium-v3.md)** + [42 reference images](./orbitarium-v3/refs/) | Opus 5.6; Sonnet 5.6; GPT-6.3 Astra MAX (V3) | ✅ Frozen + integrity verified |
 | [`sun-original.md`](./sun-original.md) | GPT-5.6 Sol V1 historical baseline | ✅ Archived verbatim |
 | [`frontier-v2.md`](./frontier-v2.md) | GPT-5.6 Sol V2; GPT-6 Astra; Grok 4.6; Fable 5.1 | ✅ Archived verbatim + integrity verified |
 
@@ -22,7 +22,7 @@ V3 is a new prompt, not a revision of Frontier V2. It asks for a cinematic obser
 | Reference images | 42: 6 in `inspiration/`, 34 in `open/`, 2 in `ui/` |
 | Image credits | [`refs/CREDITS.md`](./orbitarium-v3/refs/CREDITS.md) |
 | Operational addendum | [`EXECUTION-ADDENDUM.md`](../EXECUTION-ADDENDUM.md), 703 bytes, SHA-256 `db3b5cd1aa072d9ccfada53b3ec6273f1eafa0e88e6b2170e029c818c78f89ca` |
-| Current consumers | Opus 5.6 + Sonnet 5.6 |
+| Current consumers | Opus 5.6 + Sonnet 5.6 + GPT-6.3 Astra MAX (V3) |
 
 **For a V3 run, provide exactly this:** the prompt and its complete `refs/` folder, in an empty project folder, plus the three-paragraph [operational addendum](../EXECUTION-ADDENDUM.md). Supply no other context. Images in `inspiration/` are look-only and must not appear in a submission. The package is stored without line-ending conversion, so its checksum holds on every platform. Any later change is a new version.
 

@@ -6,7 +6,7 @@ const read=p=>readFileSync(p,'utf8');
 const R='benchmarks/racing/', O='benchmarks/solar-system/';
 const r=JSON.parse(read(R+'RUNS.json')),o=JSON.parse(read(O+'RUNS.json'));
 const archivedR=["opus-5.5-v3.4", "fable-5.2-v3.4.1", "gpt-astra-6.2-v3.4.1", "gpt-6-astra-v3.4", "gpt-6.1-sol-v3.4", "gemini-4-argon-v3.4", "gemini-4-hydrogen-v3.4"];
-const archivedO=['gpt-6-astra-max-frontier-v2','fable-5.1-frontier-v2'];
+const archivedO=['gpt-6-astra-max-frontier-v2','fable-5.1-frontier-v2','gpt-6.3-astra-max-source'];
 test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
  assert.equal(r.current_arena.length,8);
  assert.equal(o.current_arena.length,8);
