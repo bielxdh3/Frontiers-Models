@@ -131,7 +131,7 @@ Earlier runs and references outside the current arena.
 | ✦ **GPT-6 Astra** | Outdated | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) |
 | ◆ **Fable 5.1** | Outdated | [Open](https://fable-solar-system.vercel.app) | [Code](./benchmarks/solar-system/runs/fable/frontier-v2/) |
 | ✦ **GPT-6.3 Astra MAX** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Code](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) |
-| ✦ **GPT-6.3 Astra Persistent** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Code](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) |
+| ✦ **GPT-6.3 Astra Persistent** | Outdated | [Open](https://orbitarium-gpt-63-astra-persistent.bielxdh.chatgpt.site/) | [Code](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) |
 
 ## What is Frontier Models?
 
