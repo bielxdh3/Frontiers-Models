@@ -1,1 +1,2 @@
 benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/** -text
+benchmarks/solar-system/prompts/orbitarium-v3/** -text
