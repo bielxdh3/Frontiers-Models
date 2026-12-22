@@ -13,7 +13,7 @@ const run = id => {
   assert.ok(found,id);
   return found;
 };
-const active = ['opus-5.6-source','sonnet-5.6-source','gpt-6.3-astra-max-v3-source','gpt-6.1-sol-source','grok-4.7-solar-source','gemini-4-argon-source','fable-5.2-source','gpt-6.3-astra-persistent-source'];
+const active = ['opus-5.6-source','sonnet-5.6-source','gpt-6.3-astra-max-v3-source','gpt-6.3-astra-persistent-v3-source','gpt-6.1-sol-source','grok-4.7-solar-source','gemini-4-argon-source','fable-5.2-source'];
 const historical = [
   ['gpt-5.6-sun-max-original','GPT-5.6 Sol V1','Historical','Histórico'],
   ['gpt-5.6-sun-max-frontier-v2','GPT-5.6 Sol V2','Outdated','Desatualizado'],
@@ -23,6 +23,7 @@ const historical = [
   ['gpt-6-astra-max-frontier-v2','GPT-6 Astra','Outdated','Desatualizado'],
   ['fable-5.1-frontier-v2','Fable 5.1','Outdated','Desatualizado'],
   ['gpt-6.3-astra-max-source','GPT-6.3 Astra MAX','Outdated','Desatualizado'],
+  ['gpt-6.3-astra-persistent-source','GPT-6.3 Astra Persistent','Outdated','Desatualizado'],
 ];
 function table(content,title){
   const part=content.split(title)[1];
@@ -46,7 +47,7 @@ for (const [file,pt,isBench] of [
       ?(pt?'## 🗂️ Outros projetos':'## 🗂️ Other projects')
       :(pt?'## 🗂️ Outros projetos do Orbitarium':'## 🗂️ Other Orbitarium projects');
     const rows=table(content,heading);
-    assert.equal(rows.length,8);
+    assert.equal(rows.length,9);
     for(let i=0;i<rows.length;i++){
       const [id,name,en,br]=historical[i],r=run(id),row=rows[i];
       assert.equal(row.length,4,name);
@@ -78,9 +79,9 @@ for (const [file,pt,isBench] of [
       assert.equal(row[1],r.live_url?'['+(pt?'Abrir':'Open')+']('+r.live_url+')':'—');
       assert.equal(row[2],'['+(pt?'Código':'Code')+'](./'+r.target_path+'/)');
       assert.ok(tracked('benchmarks/solar-system/'+r.target_path));
-      if (r.id === 'gpt-6.3-astra-persistent-source') {
-        assert.match(row[3], /146[.,]39/);
-        assert.match(row[4], /2h 50/);
+      if (r.id === 'gpt-6.3-astra-persistent-v3-source') {
+        assert.match(row[3], /73[.,]32/);
+        assert.match(row[4], /1h 51/);
         assert.equal(row[5], '—');
       } else if (!['opus-5.6-source','sonnet-5.6-source','fable-5.2-source','gpt-6.3-astra-max-v3-source'].includes(r.id)) assert.deepEqual(row.slice(3), ['—','—','—']);
     }
