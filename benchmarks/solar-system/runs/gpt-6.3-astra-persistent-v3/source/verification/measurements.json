@@ -1,0 +1,279 @@
+{
+  "platform": {
+    "browser": "Chrome 150.0.7871.127",
+    "devices": [
+      "NVIDIA GeForce RTX 3070 Ti",
+      "NVIDIA GeForce RTX 3070 Ti",
+      "Microsoft Basic Render Driver"
+    ],
+    "webgpu": "enabled"
+  },
+  "frames": {
+    "unit": "Animation callbacks per second at 1920 by 1080. p95 and max are milliseconds between callbacks.",
+    "overview": {
+      "n": 210,
+      "fps": 59.99828576326393,
+      "p95": 17.799999999999272,
+      "max": 18.5
+    },
+    "fast": {
+      "n": 349,
+      "fps": 60.10401956394442,
+      "p95": 18.19999999999709,
+      "max": 18.700000000004366,
+      "readout": "24,832 particles · 60 fps"
+    }
+  },
+  "layout": [
+    {
+      "lang": "en-US",
+      "width": 1280,
+      "height": 720,
+      "panels": 20,
+      "issues": []
+    },
+    {
+      "lang": "en-US",
+      "width": 1920,
+      "height": 1080,
+      "panels": 20,
+      "issues": []
+    },
+    {
+      "lang": "en-US",
+      "width": 2560,
+      "height": 1440,
+      "panels": 20,
+      "issues": []
+    },
+    {
+      "lang": "pt-BR",
+      "width": 1280,
+      "height": 720,
+      "panels": 20,
+      "issues": []
+    },
+    {
+      "lang": "pt-BR",
+      "width": 1920,
+      "height": 1080,
+      "panels": 20,
+      "issues": []
+    },
+    {
+      "lang": "pt-BR",
+      "width": 2560,
+      "height": 1440,
+      "panels": 20,
+      "issues": []
+    }
+  ],
+  "solver": {
+    "protocol": "Isolated GPU trial. Starts at 2.95 times the sum of the radii. Sample times are independent of the screen recordings.",
+    "keys": {
+      "t": "Simulated seconds since initial placement",
+      "count": "Live particle count",
+      "total": "Sum of particle GM divided by the initial combined GM",
+      "near": "Mass fraction within 1.36 Earth radii of the Earth-source centroid",
+      "distant": "Mass fraction beyond 1.36 Earth radii",
+      "bound": "Subset of distant mass below the two-body escape threshold with h squared divided by GM larger than Earth radius",
+      "unbound": "Fraction with squared speed >= 2 GM / max(radius, distance), relative to the Earth-source mean velocity",
+      "max": "Greatest distance from the Earth-source centroid in kilometres",
+      "separation": "Distance between the two source centroids in kilometres, zero for a single sleeping aggregate",
+      "asleep": "Solver has measured coherent rigid motion and is retaining the full site buffers",
+      "reawakened": "The sleeping aggregate successfully resumed integration with the same number of sites"
+    },
+    "caveat": "The speed and angular momentum tests use the initial combined GM as a point mass. These instantaneous estimates do not certify a permanent orbit or escape. No aggregate centre is tracked after complete disruption.",
+    "samples": {
+      "slow": [
+        {
+          "t": 6800,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9971297711815983,
+          "distant": 0.0028702537717009394,
+          "bound": 0,
+          "unbound": 0,
+          "max": 19979.21060394468,
+          "separation": 4758.024014151739
+        },
+        {
+          "t": 13000,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 1.000000024953299,
+          "distant": 0,
+          "bound": 0,
+          "unbound": 0,
+          "max": 7157.254732229706,
+          "separation": 3918.164683269366
+        },
+        {
+          "t": 13362,
+          "asleep": true,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 1.000000024953299,
+          "distant": 0,
+          "bound": 0,
+          "unbound": 0,
+          "max": 6762.7761387908195,
+          "separation": 0,
+          "reawakened": true
+        }
+      ],
+      "grazing": [
+        {
+          "t": 1600,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9662232886517087,
+          "distant": 0.03377673630159517,
+          "bound": 0,
+          "unbound": 0.09463341985422827,
+          "max": 11092.78957879696,
+          "separation": 7928.70463050576
+        },
+        {
+          "t": 3100,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.90263365340455,
+          "distant": 0.09736637154876307,
+          "bound": 0.0014155662628172272,
+          "unbound": 0.09391472946392615,
+          "max": 32848.60957796421,
+          "separation": 26449.49051289132
+        },
+        {
+          "t": 6100,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9038981836622304,
+          "distant": 0.09610184129108225,
+          "bound": 0.00038201112389388015,
+          "unbound": 0.09407723930185596,
+          "max": 86241.67042114866,
+          "separation": 72339.55352506111
+        }
+      ],
+      "fast": [
+        {
+          "t": 1800,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.3017378493759746,
+          "distant": 0.6982621755775656,
+          "bound": 0,
+          "unbound": 0.40864516606355983,
+          "max": 62656.71135298346,
+          "separation": 7463.149131924283
+        },
+        {
+          "t": 3800,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.20005051027881235,
+          "distant": 0.7999495146746501,
+          "bound": 0,
+          "unbound": 0.4536855199111559,
+          "max": 149469.3058477246,
+          "separation": 13636.448889753421
+        },
+        {
+          "t": 8800,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.22164141936501705,
+          "distant": 0.778358605588465,
+          "bound": 0,
+          "unbound": 0.4843341052115971,
+          "max": 366565.6310638463,
+          "separation": 27702.97199708897
+        },
+        {
+          "t": 17500,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.010900562277047807,
+          "distant": 0.9890994626762577,
+          "bound": 0.008567324237706463,
+          "unbound": 0.5000087570304208,
+          "max": 745872.9739867441,
+          "separation": 51292.996052211834
+        }
+      ],
+      "birth": [
+        {
+          "t": 6800,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9438004200925595,
+          "distant": 0.05619960486074955,
+          "bound": 0.036622934666519655,
+          "unbound": 0.00004100362531001348,
+          "max": 29304.813928149,
+          "separation": 10505.88429024782
+        },
+        {
+          "t": 13000,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9693861463923118,
+          "distant": 0.03061387856099239,
+          "bound": 0.020943747828183975,
+          "unbound": 0.00004100362531001348,
+          "max": 63573.70232242974,
+          "separation": 8569.832287083455
+        },
+        {
+          "t": 20000,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9823818689688395,
+          "distant": 0.017618155984461297,
+          "bound": 0.017249123356671146,
+          "unbound": 0.00004100362531001348,
+          "max": 94557.13414990745,
+          "separation": 3040.207946960747
+        },
+        {
+          "t": 32000,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9827524062599398,
+          "distant": 0.017247618693360896,
+          "bound": 0.01720661506805088,
+          "unbound": 0.00004100362531001348,
+          "max": 142916.7693494561,
+          "separation": 4366.269127063451
+        },
+        {
+          "t": 48000,
+          "asleep": false,
+          "count": 24832,
+          "total": 1.000000024953299,
+          "near": 0.9829779261991448,
+          "distant": 0.017022098754155803,
+          "bound": 0.016878586065570744,
+          "unbound": 0.00012301087593004044,
+          "max": 197641.94111312108,
+          "separation": 10113.79736329094
+        }
+      ]
+    }
+  }
+}

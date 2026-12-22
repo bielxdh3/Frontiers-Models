@@ -1,0 +1,27 @@
+const {chromium}=require('playwright')
+;(async()=>{
+const browser=await chromium.launch({channel:'chrome',headless:false})
+try{
+ const page=await browser.newPage({viewport:{width:1920,height:1080},locale:'en-US'})
+ page.on('pageerror',e=>{console.error(e);process.exitCode=1})
+ page.on('console',m=>console.log(m.text()))
+ await page.goto('http://localhost:5173/')
+ const wait=ms=>page.waitForTimeout(ms)
+ const save=async label=>{await page.screenshot({path:'output/playwright/obs-'+label+'.png'}); console.log(label)}
+ await page.waitForSelector('#load.done',{timeout:12000})
+ await wait(2220);await save('opening')
+ await wait(2450);await save('middle')
+ await page.waitForSelector('#ui:not([hidden])')
+ await wait(680);await save('overview')
+ console.log(await page.locator('#names').ariaSnapshot())
+ const fps=await page.evaluate(()=>new Promise(resolve=>{let t=performance.now(),i=0;const f=now=>{if(now-t>2500)resolve(i*1000/(now-t));else{i++;requestAnimationFrame(f)}};requestAnimationFrame(f)}))
+ console.log('RAF',fps)
+ await page.getByRole('button',{name:'Saturn',exact:true}).click()
+ await wait(4160);await save('saturn')
+ await page.mouse.move(880,435);await page.mouse.wheel(0,-735)
+ await wait(1440);await save('ice')
+ await page.keyboard.press('Home')
+ await wait(2680);await page.locator('#real').click()
+ await wait(1860);await save('real')
+}finally{await browser.close()}
+})()

@@ -1,0 +1,20 @@
+const {run}=require('./driver.cjs')
+run(async({page,init,box,wait,shot,click,key,tool,empty,pointer,drag})=>{
+ await init();await box()
+ for(const k of ['hand','clone']){
+   await empty()
+   await tool('slice')
+   await drag(447,315,404,0,190)
+   await wait(1080)
+   await tool(k)
+   await pointer.move(640,181)
+   await pointer.down()
+   await pointer.move(357,210,{steps:16})
+   await wait(240)
+   await shot('piece-'+k+'-hold')
+   await pointer.up()
+   await wait(420)
+   await shot('piece-'+k+'-release')
+   await key('p');await wait(140);await shot('piece-'+k+'-P');await key('p')
+ }
+},{width:1280,height:720})
