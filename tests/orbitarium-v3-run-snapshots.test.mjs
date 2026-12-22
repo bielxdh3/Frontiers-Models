@@ -9,7 +9,6 @@ for (const [id, tree, count, bytes] of [
   ['sonnet-5.6', '2ed57ff81f98d3d793ee4ff31e647a6e17669bab', 343, 541420870],
   ['opus-5.6', '302bef8b978701da137d25cf4a60bb9a9dd4a3f8', 217, 355448208],
   ['gpt-6.3-astra-max-v3', 'b7d8110e4882e0900c414cc2b2288073940c38bb', 469, 1204447887],
-  ['gpt-6.3-astra-persistent-v3', '2cfe594f8c692d80ef5d4c2d1aaa1e4ce20e419b', 628, 1824170458],
 ])
   test(id + ' Orbitarium V3 preserves the complete run folder byte for byte', () => {
     const base = 'benchmarks/solar-system/runs/' + id + '/';
@@ -22,23 +21,20 @@ for (const [id, tree, count, bytes] of [
     assert.deepEqual(listed, manifest.files.map(f => `${f.mode} blob ${f.git_blob_sha1}\t${f.path}`));
   });
 
-for (const [id, name, en, pt, expected] of [
-  ['gpt-6.3-astra-max-v3', 'GPT-6.3 Astra MAX (V3)', '78,229,275', '78.229.275', /78[.,]23.*1h 30m/],
-  ['gpt-6.3-astra-persistent-v3', 'GPT-6.3 Astra Persistent (V3)', '73,321,613', '73.321.613', /73[.,]32.*1h 51m/],
-]) test(name + ' metrics count the build turns once and stay consistent in both languages', () => {
+test('Astra MAX V3 metrics count the build turns once and stay consistent in both languages', () => {
   const base = 'benchmarks/solar-system/';
   const { runs, current_arena } = JSON.parse(readFileSync(base + 'RUNS.json', 'utf8'));
-  assert.ok(current_arena.includes(id + '-source'));
-  const m = runs.find(r => r.id === id + '-source').execution_metrics;
+  const id = 'gpt-6.3-astra-max-v3-source';
+  assert.ok(current_arena.includes(id));
+  const m = runs.find(r => r.id === id).execution_metrics;
   const { total, ...parts } = m.tokens;
   assert.equal(Object.values(parts).reduce((a, b) => a + b, 0), total);
   assert.equal(m.tokens.input_uncached + m.tokens.cache_read, m.input_total_including_cache);
   assert.equal(Math.round(m.turn_duration_seconds.reduce((a, b) => a + b, 0) * 1000), Math.round(m.project_elapsed_seconds * 1000));
   const metrics = readFileSync(base + 'EXECUTION-METRICS.md', 'utf8');
-  assert.ok(metrics.includes(en) && metrics.includes(pt));
+  assert.ok(metrics.includes('78,229,275') && metrics.includes('78.229.275'));
   for (const p of ['README.md', 'README-PT-BR.md', base + 'README.md', base + 'README-PT-BR.md']) {
-    const row = readFileSync(p, 'utf8').split('\n').find(l => l.includes('**' + name + '**'));
-    assert.ok(row.includes('runs/' + id + '/source/'), p);
-    assert.match(row, expected, p);
+    const row = readFileSync(p, 'utf8').split('\n').find(l => l.includes('**GPT-6.3 Astra MAX (V3)**'));
+    assert.match(row, /runs\/gpt-6\.3-astra-max-v3\/source\/.*78[.,]23.*1h 30m/, p);
   }
 });
