@@ -75,7 +75,7 @@ test('all current Orbitarium references remain displayed; Astra Persistent has a
     const section = s.slice(a, b);
     for (const id of registry.current_arena) {
       const run = registry.runs.find(r => r.id === id);
-      if (run.live_url === null) assert.ok(section.includes('**'+run.model+'** | — |'), id);
+      if (run.live_url === null) assert.ok(section.includes('**'+(run.display_label ?? run.model)+'** | — |'), id);
       else assert.ok(section.includes('](' + run.live_url + ')'), id);
     }
     assert.match(section, /\*\*GPT-6\.3 Astra Persistent\*\* \| \[[^\n]*146[.,]39/);
