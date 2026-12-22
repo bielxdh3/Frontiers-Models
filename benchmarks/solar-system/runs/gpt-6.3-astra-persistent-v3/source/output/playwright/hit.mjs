@@ -1,0 +1,16 @@
+import {session} from '../../scripts/session.js'
+await session(async({p,wait,key})=>{
+ await key('Enter')
+ await wait(700)
+ const e=p.getByRole("button",{name:'Earth',exact:true})
+ const check=async()=>console.log(await e.evaluate(b=>{let {x,y,width,height}=b.getBoundingClientRect();return [x,y,width,height,getComputedStyle(b).pointerEvents,document.elementsFromPoint(x+width/2,y+height/2).map(v=>v.tagName+' '+v.id+' '+v.className)]}))
+ await check()
+ const pos=await e.boundingBox()
+ await p.mouse.move(pos.x+pos.width/2,pos.y+pos.height/2)
+ await check()
+ await p.mouse.down()
+ await check()
+ await p.mouse.up()
+ await wait(200)
+ console.log(await p.locator('#info').innerText())
+})

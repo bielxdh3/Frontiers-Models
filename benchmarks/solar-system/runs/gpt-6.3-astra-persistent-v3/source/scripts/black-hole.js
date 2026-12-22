@@ -1,0 +1,52 @@
+import { session } from './session.js'
+import { copyFile } from 'node:fs/promises'
+await session(
+  async ({ p, click, wait, shot, key, away }) => {
+    const m = p.mouse
+    await key('Enter')
+    await wait(560)
+    await click('#sandbox')
+    await click('#lesson .flat')
+    await click('#clear')
+    await wait(570)
+    await key('Space')
+    await click('[data-tool=hole]')
+    const slider = await p.locator('#opt-hole').boundingBox()
+    await m.click(slider.x + 7 + (slider.width - 14) * 0.34, slider.y + slider.height * 0.5)
+    console.log('hole', await p.locator('#panel').innerText())
+    await m.click(960, 490)
+    await click('[data-tool=bodies]')
+    await click('[data-value=true]')
+    await m.click(1490, 490)
+    await click('[data-tool=hand]')
+    await m.move(990, 600)
+    await m.down({ button: 'right' })
+    await m.move(968, 801, { steps: 17 })
+    await m.up({ button: 'right' })
+    await m.wheel(0, 683)
+    await away()
+    await wait(760)
+    await key('h')
+    await wait(115)
+    await shot('bound-start')
+    await key('Space')
+    await wait(385)
+    await key('h')
+    await p.locator('#speed').press('Home')
+    for (let i = 0; i < 5; i++) await p.locator('#speed').press('ArrowRight')
+    await key('h')
+    await m.wheel(0, 180)
+    await wait(285)
+    const start = Date.now()
+    for (const t of [630, 1240, 1880, 2370, 2940, 3770, 4680, 5850, 7270]) {
+      await wait(Math.max(1, t + start - Date.now()))
+      await shot('spiral-' + t)
+    }
+    await key('h')
+    await key('p')
+    await wait(320)
+    console.log(await p.locator('#meter').innerText())
+  },
+  { dir: 'dist', offline: true },
+)
+await copyFile('output/playwright/spiral-1880.png', 'verification/17-black-hole.png')

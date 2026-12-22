@@ -1,0 +1,47 @@
+import { session } from './session.js'
+await session(
+  async ({ p, click, key, wait, shot, verify, away }) => {
+    await key('Enter')
+    await p.locator('#hud').waitFor({ state: 'visible' })
+    await key('Space')
+    const m = p.mouse
+    const go = async (name) => {
+      await p.getByRole('button', { name, exact: true }).first().click()
+      await away()
+      await wait(3100)
+    }
+    await go('Saturn')
+    await go('Enceladus')
+    await m.move(971, 460)
+    await m.down({ button: 'right' })
+    await m.move(1100, 467, { steps: 10 })
+    await m.up({ button: 'right' })
+    await m.wheel(0, 36)
+    await key('h')
+    await wait(530)
+    await verify('26-enceladus')
+    await key('h')
+    await click('#home')
+    await away()
+    await wait(3100)
+    await go('Mars')
+    await p.locator('#speed').focus()
+    await key('End')
+    for (let i = 0; i < 3; i++) await key('ArrowLeft')
+    await key('h')
+    await wait(160)
+    await key('Space')
+    const start = Date.now()
+    await wait(3190)
+    await key('Space')
+    await wait(160)
+    await shot('mars-angle')
+    await key('Space')
+    await wait(426)
+    await key('Space')
+    await wait(120)
+    console.log('Mars rotation', Date.now() - start)
+    await verify('25-mars')
+  },
+  { dir: 'dist', offline: true },
+)

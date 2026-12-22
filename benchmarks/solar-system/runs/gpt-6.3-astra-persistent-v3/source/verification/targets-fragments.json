@@ -1,0 +1,182 @@
+[
+  {
+    "name": "hand",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Selected",
+      "Rock"
+    ]
+  },
+  {
+    "name": "launch",
+    "before": 267,
+    "after": 667,
+    "panel": [
+      "Impact angle",
+      "32°"
+    ]
+  },
+  {
+    "name": "pull",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Strength",
+      "1×"
+    ]
+  },
+  {
+    "name": "spin",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Torque",
+      "1×"
+    ]
+  },
+  {
+    "name": "bodies",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "In orbit",
+      "Load Solar System"
+    ]
+  },
+  {
+    "name": "swarm",
+    "before": 267,
+    "after": 666,
+    "panel": [
+      "Density",
+      "3×"
+    ]
+  },
+  {
+    "name": "ring",
+    "before": 267,
+    "after": 18767,
+    "panel": [
+      "Ice",
+      "Rock"
+    ]
+  },
+  {
+    "name": "sculpt",
+    "before": 267,
+    "after": 348,
+    "panel": [
+      "9%",
+      "Release to gravity"
+    ]
+  },
+  {
+    "name": "laser",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Power",
+      "1×"
+    ]
+  },
+  {
+    "name": "slice",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Separation",
+      "83%"
+    ]
+  },
+  {
+    "name": "bomb",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Charge",
+      "0%"
+    ]
+  },
+  {
+    "name": "hole",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Mass",
+      "0.99 M☉"
+    ]
+  },
+  {
+    "name": "mass",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Radius",
+      "1×"
+    ]
+  },
+  {
+    "name": "heat",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Intensity",
+      "1×"
+    ]
+  },
+  {
+    "name": "material",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Lava",
+      "Gas"
+    ]
+  },
+  {
+    "name": "clone",
+    "before": 267,
+    "after": 340,
+    "panel": [
+      "",
+      "Drag a copy away from a world or a clump of debris."
+    ]
+  },
+  {
+    "name": "gravity",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "1×",
+      "Restore 1×"
+    ]
+  },
+  {
+    "name": "supernova",
+    "before": 267,
+    "after": 0,
+    "panel": [
+      "",
+      "Click a star to collapse it. Empty skies get a new star."
+    ]
+  },
+  {
+    "name": "anti",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Radius",
+      "22%"
+    ]
+  },
+  {
+    "name": "xray",
+    "before": 267,
+    "after": 267,
+    "panel": [
+      "Plane angle",
+      "0°"
+    ]
+  }
+]

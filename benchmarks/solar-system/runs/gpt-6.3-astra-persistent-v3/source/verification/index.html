@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Orbitarium · Capture gallery</title>
+    <link rel="icon" href="../assets/mark.svg" />
+    <style>
+      @font-face {
+        font-family: Manrope;
+        src: url(../assets/manrope.woff2) format('woff2');
+        font-weight: 200 800;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        color-scheme: dark;
+        background: #08090c;
+        color: #f3f4f6;
+        font:
+          16px/1.55 Manrope,
+          Arial,
+          sans-serif;
+        --gold: #ffc476;
+        --line: #292b30;
+        --soft: #a7aab3;
+      }
+      body {
+        margin: auto;
+        width: min(1360px, 92%);
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 4px;
+      }
+      a:hover {
+        color: var(--gold);
+      }
+      :focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 4px;
+      }
+      header,
+      header div,
+      footer,
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+      }
+      header,
+      footer {
+        justify-content: space-between;
+        padding: 24px 0;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        font-weight: 650;
+      }
+      header div {
+        font-size: 20px;
+        gap: 12px;
+      }
+      header small {
+        font-size: 12px;
+        color: var(--soft);
+        font-weight: 500;
+        padding: 3px 0 2px 10px;
+        border-left: 1px solid var(--line);
+      }
+      nav {
+        font-size: 14px;
+        gap: 25px;
+      }
+      nav a {
+        text-decoration: none;
+      }
+      .go {
+        background: var(--gold);
+        padding: 10px 17px;
+        font-weight: 800;
+        color: #20190e;
+        border-radius: 7px;
+      }
+      .go:hover {
+        background: #ffdaaa;
+        color: #08090c;
+      }
+      #moment {
+        display: grid;
+        grid-template-columns: 2.15fr 1fr;
+        align-items: center;
+        gap: 4.2%;
+        padding: 42px 0;
+      }
+      #moment > div {
+        padding-right: min(3vw, 40px);
+      }
+      h1,
+      h2,
+      p,
+      figure {
+        margin: 0;
+      }
+      .eyebrow,
+      .ordinal {
+        color: var(--gold);
+        font-size: 12px;
+        font-weight: 750;
+        letter-spacing: 0.12em;
+        font-variant-numeric: tabular-nums;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: clamp(28px, 3.3vw, 52px);
+        letter-spacing: -0.053em;
+        line-height: 1.1;
+        margin: 14px 0 19px;
+      }
+      h2 {
+        font-size: clamp(20px, 2vw, 30px);
+        letter-spacing: -0.04em;
+        line-height: 1.2;
+        margin: 0 0 22px;
+      }
+      p {
+        font-size: 15px;
+        color: #b8bac2;
+        max-width: 43ch;
+      }
+      #image img,
+      video,
+      .grid img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        display: block;
+        background: #030406;
+      }
+      #image img {
+        border-radius: 12px;
+      }
+      #layers {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 23px 0 20px;
+      }
+      button {
+        font: inherit;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 8px 13px;
+        cursor: pointer;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: #14161a;
+      }
+      button:hover {
+        border-color: #797c88;
+      }
+      button[aria-pressed='true'] {
+        background: #f1efec;
+        color: #101115;
+      }
+      #desc {
+        color: var(--soft);
+        font-size: 13px;
+      }
+      section {
+        border-bottom: 1px solid var(--line);
+        padding: 38px 0;
+      }
+      .videos,
+      .grid {
+        display: grid;
+        gap: 24px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(282px, 100%), 1fr));
+        gap: 24px 18px;
+      }
+      .grid a {
+        text-decoration: none;
+        display: block;
+      }
+      .grid a:hover img {
+        border-color: var(--gold);
+      }
+      figcaption,
+      .caption {
+        display: flex;
+        gap: 12px;
+        align-items: baseline;
+        margin-top: 11px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+      figcaption {
+        justify-content: space-between;
+        font-size: 16px;
+      }
+      figcaption small {
+        font-size: 13px;
+        color: var(--soft);
+        font-weight: 500;
+      }
+      .ordinal {
+        font-size: 11px;
+      }
+      footer {
+        font-size: 13px;
+        color: var(--soft);
+        padding: 24px 0 44px;
+      }
+      @media (max-width: 920px) {
+        #moment {
+          grid-template-columns: 1fr;
+          gap: 22px;
+        }
+        #moment > div {
+          padding: 0;
+        }
+        p {
+          max-width: 70ch;
+        }
+        .videos {
+          grid-template-columns: 1fr;
+        }
+        nav {
+          gap: 14px;
+        }
+      }
+      @media (max-width: 655px) {
+        header,
+        footer {
+          flex-wrap: wrap;
+          gap: 14px;
+        }
+        nav {
+          flex-wrap: wrap;
+        }
+        figcaption {
+          flex-wrap: wrap;
+          gap: 5px;
+        }
+        header small {
+          display: none;
+        }
+        #moment {
+          padding: 24px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <img src="../assets/mark.svg" width="34" height="34" alt="" />Orbitarium
+        <small>V3 &nbsp; / &nbsp; Verification</small>
+      </div>
+      <nav>
+        <a href="#recordings">Recordings</a><a href="#stills">Stills</a><a href="NOTES.md">Test notes</a
+        ><a class="go" href="../dist/index.html">Open Orbitarium ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section id="moment" aria-label="Three views of the collision">
+        <a id="image" href="12-contact.png"
+          ><img id="hero" src="12-contact.png" alt="The hot seam between Earth and Mars at first contact"
+        /></a>
+        <div>
+          <span class="eyebrow">Birth of the Moon</span>
+          <h1>One impact,<br />three views</h1>
+          <p>
+            Compare the molten surface, the 8,072 particles that formed it and the layers underneath. The
+            simulation stayed paused while the view changed.
+          </p>
+          <div id="layers" role="group" aria-label="Collision view">
+            <button data-id="12" aria-pressed="true">Surface</button
+            ><button data-id="14" aria-pressed="false">Particles</button
+            ><button data-id="24" aria-pressed="false">X-ray</button>
+          </div>
+          <p id="desc" aria-live="polite">12 &nbsp; / &nbsp; Surface at contact</p>
+        </div>
+      </section>
+      <section id="recordings">
+        <h2>Real-time recordings</h2>
+        <div class="videos">
+          <figure>
+            <video
+              src="free-throw.webm"
+              poster="free-throw.jpg"
+              preload="metadata"
+              controls
+              playsinline
+              aria-label="A planet thrown by hand at Earth"
+            ></video>
+            <figcaption>
+              <a href="free-throw.webm">Free throw</a><small>Earth and Mars placed by hand</small>
+            </figcaption>
+          </figure>
+          <figure>
+            <video
+              src="toolbox.webm"
+              poster="toolbox.jpg"
+              preload="metadata"
+              controls
+              playsinline
+              aria-label="All twenty tools used in the sandbox"
+            ></video>
+            <figcaption>
+              <a href="toolbox.webm">Toolbox</a><small>20 tools · 7 particle views</small>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="stills">
+        <h2>Full-resolution stills</h2>
+        <div class="grid"></div>
+      </section>
+      <section id="extra">
+        <h2>Other moments</h2>
+        <div class="grid"></div>
+      </section>
+    </main>
+    <footer>
+      <span>Windows · Chrome 150 · GeForce RTX 3070 Ti</span>
+      <nav>
+        <a href="frame-times.json">Frame times</a><a href="trajectories.json">Trajectories</a
+        ><a href="manifest.json">File manifest</a>
+      </nav>
+    </footer>
+    <script>
+      const shots = [
+        ['01-opening', 'Sunrise over Earth'],
+        ['02-overview', 'Exploration scale'],
+        ['03-sun-close', 'The solar limb'],
+        ['04-earth-terminator', 'Day and night on Earth'],
+        ['05-jupiter', 'Jupiter'],
+        ['06-saturn', 'Saturn'],
+        ['07-inside-rings', 'Inside the rings'],
+        ['08-io', 'A plume on Io'],
+        ['09-proportional', 'Proportional scale'],
+        ['10-sandbox', 'Entering the sandbox'],
+        ['11-before-contact', 'Final approach'],
+        ['12-contact', 'Surface at contact'],
+        ['13-debris-disc', 'The debris disc'],
+        ['14-particles', 'Particles by origin'],
+        ['15-grazing', 'Grazing blow'],
+        ['16-shattered', 'Fast head-on'],
+        ['17-black-hole', 'A tight orbit around a black hole'],
+        ['18-laser', 'Laser trench'],
+        ['19-empty-space', 'Earth in empty space'],
+        ['20-ui-1280', 'Sandbox at 1280 × 720'],
+        ['21-ui-2560', 'Sandbox at 2560 × 1440'],
+        ['22-sculpt', 'Sculpted rock before release'],
+        ['23-supernova', 'The supernova reaches the inner system'],
+        ['24-xray', 'Core and mantle at contact'],
+        ['25-mars', 'Valles Marineris'],
+        ['26-enceladus', 'The ice jets of Enceladus'],
+        ['return-stream', 'Material falling back toward Earth'],
+        ['parabolic-stream', 'The parabolic black hole preset'],
+      ]
+      for (const [i, [key, title]] of shots.entries()) {
+        const a = document.createElement('a')
+        a.href = key + '.png'
+        const img = document.createElement('img')
+        img.alt = title
+        img.loading = 'lazy'
+        img.src = a.href
+        const text = document.createElement('span')
+        text.className = 'caption'
+        const n = document.createElement('span')
+        n.className = 'ordinal'
+        n.textContent = i < 26 ? key.slice(0, 2) : '＋'
+        text.append(n, title)
+        a.append(img, text)
+        document.querySelector((i < 26 ? '#stills' : '#extra') + ' .grid').append(a)
+      }
+      const buttons = document.querySelectorAll('#layers button')
+      for (const button of buttons)
+        button.onclick = () => {
+          const i = button.dataset.id
+          const [key, title] = shots[Number(i) - 1]
+          const hero = document.querySelector('#hero')
+          hero.src = key + '.png'
+          hero.alt = title
+          document.querySelector('#image').href = key + '.png'
+          document.querySelector('#desc').textContent = i + '  /  ' + title
+          for (const b of buttons) b.setAttribute('aria-pressed', b === button)
+        }
+      for (const v of document.querySelectorAll('video'))
+        v.onplay = () => {
+          for (const other of document.querySelectorAll('video')) if (v !== other) other.pause()
+        }
+    </script>
+  </body>
+</html>

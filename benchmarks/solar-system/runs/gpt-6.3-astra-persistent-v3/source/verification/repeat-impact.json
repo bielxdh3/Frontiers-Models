@@ -1,0 +1,35 @@
+[
+  {
+    "impact": 1,
+    "awoke": true,
+    "time": 9912,
+    "minD": 4516.387778934806,
+    "maxHeat": 0.6507449703039003,
+    "retainedMass": 0.9999999273594211,
+    "sleeping": true,
+    "activeCount": 0,
+    "coreParticles": 7397
+  },
+  {
+    "impact": 2,
+    "awoke": true,
+    "time": 19768,
+    "minD": 4508.285349723006,
+    "maxHeat": 1.058907707437033,
+    "retainedMass": 0.9999998981186309,
+    "sleeping": true,
+    "activeCount": 0,
+    "coreParticles": 7768
+  },
+  {
+    "impact": 3,
+    "awoke": true,
+    "time": 32312,
+    "minD": 4661.303620847392,
+    "maxHeat": 1.300900670250664,
+    "retainedMass": 0.999999864839063,
+    "sleeping": true,
+    "activeCount": 0,
+    "coreParticles": 8141
+  }
+]
