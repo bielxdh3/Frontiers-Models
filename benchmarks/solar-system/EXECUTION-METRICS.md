@@ -66,6 +66,36 @@ Owner-supplied Codex log summary, session Create solar system observatory, GPT-6
 
 Owner-supplied final Astra-only summary. Input including cache equals uncached input plus cache read; total equals input including cache plus output. Reasoning is included in output and is not counted twice. Effective duration is the sum of the two executions. Quota readings are raw owner-reported observations; no plan or capacity normalization was supplied. No monetary cost or generation TPS is inferred.
 
+### Sonnet 5.6 (V3.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Elapsed time (first prompt to delivery) | 10h 48m |
+| API time (session) | 6h 00m |
+| Uncached input | ~244.1K |
+| Cache write | ~11.4M |
+| Cache read | ~437.2M |
+| Output | ~3.4M |
+| **Total tokens including cache** | **~452.2M** |
+| Estimated cost (USD) | 123.69 |
+
+Source: owner-provided Claude Code usage report, with rounded token figures. Elapsed time matches the local session log, December 21–22, 2026 (UTC−4), and includes waiting; it is not active time. The report warns that earlier messages may be left out. The cost is an estimate, not a charge.
+
+### Opus 5.6 (V3.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Elapsed time (first prompt to delivery) | 11h 11m |
+| API time (session) | 4h 09m |
+| Uncached input | ~30.7K |
+| Cache write | ~4.4M |
+| Cache read | ~324.2M |
+| Output | ~1.9M |
+| **Total tokens including cache** | **~330.5M** |
+| Estimated cost (USD) | 137.58 |
+
+Source: owner-provided Claude Code usage report, with rounded token figures; Haiku 5.5 helper usage (about 3K tokens) is excluded from the tokens but included in the cost. Elapsed time matches the local session log, December 21–22, 2026 (UTC−4), and includes waiting; it is not active time. The report warns that earlier messages may be left out. The cost is an estimate, not a charge.
+
 ## Português
 
 **Normalização de cotas (somente GPT-6.3 Astra MAX):** O mantenedor informa que a execução Astra MAX utilizou Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas. Nenhum plano ou fator de capacidade foi informado para o Astra Persistent; suas leituras brutas de cota são registradas separadamente, sem normalização.
@@ -131,3 +161,33 @@ Resumo dos logs do Codex fornecido pelo mantenedor, sessão Create solar system 
 | Custo estimado | Não informado |
 
 Resumo final somente do Astra fornecido pelo mantenedor. A entrada incluindo cache corresponde à entrada sem cache somada à leitura do cache; o total corresponde à entrada incluindo cache somada à saída. O reasoning já está incluído na saída, sem dupla contagem. A duração efetiva é a soma das duas execuções. As cotas são leituras brutas informadas pelo mantenedor; nenhum plano ou fator de capacidade foi informado, portanto não há normalização. Não se infere custo monetário nem TPS de geração.
+
+### Sonnet 5.6 (V3.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Tempo decorrido (primeiro prompt até a entrega) | 10h 48min |
+| Tempo de API (sessão) | 6h 00min |
+| Entrada sem cache | ~244,1 mil |
+| Gravação de cache | ~11,4 M |
+| Leitura de cache | ~437,2 M |
+| Saída | ~3,4 M |
+| **Total de tokens incluindo cache** | **~452,2 M** |
+| Custo estimado (US$) | 123,69 |
+
+Fonte: relatório de uso do Claude Code fornecido pelo mantenedor, com tokens arredondados. O tempo decorrido confere com o registro local da sessão, 21–22/12/2026 (UTC−4), e inclui esperas; não é tempo ativo. O relatório avisa que mensagens antigas podem ficar de fora. O custo é uma estimativa, não uma cobrança.
+
+### Opus 5.6 (V3.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Tempo decorrido (primeiro prompt até a entrega) | 11h 11min |
+| Tempo de API (sessão) | 4h 09min |
+| Entrada sem cache | ~30,7 mil |
+| Gravação de cache | ~4,4 M |
+| Leitura de cache | ~324,2 M |
+| Saída | ~1,9 M |
+| **Total de tokens incluindo cache** | **~330,5 M** |
+| Custo estimado (US$) | 137,58 |
+
+Fonte: relatório de uso do Claude Code fornecido pelo mantenedor, com tokens arredondados; o uso auxiliar do Haiku 5.5 (cerca de 3 mil tokens) fica fora dos tokens, mas está incluído no custo. O tempo decorrido confere com o registro local da sessão, 21–22/12/2026 (UTC−4), e inclui esperas; não é tempo ativo. O relatório avisa que mensagens antigas podem ficar de fora. O custo é uma estimativa, não uma cobrança.
