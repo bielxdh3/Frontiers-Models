@@ -59,6 +59,10 @@ V4.0 é o padrão; execuções anteriores indicam a versão.
 | ✦ **GPT-6.3 Astra MAX** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
 | ✦ **GPT-6.3 Astra Persistent** | [Abrir GPT-6.3 Astra Persistent](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Código: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) | ~146,39 M | 2h 50min 19,338s (efetivo) | — |
 
+**Entradas V3 (próximas execuções):** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
+
+**Entradas Frontier V2:** [Prompt](./benchmarks/solar-system/prompts/frontier-v2.md).
+
 ## Como se organiza
 
 ```text
@@ -72,7 +76,7 @@ FRONTIER MODELS                         2 benchmarks · 13 execuções atuais
 │   └── histórico   substituídos / não frontier · legado V2.6 + prompts anteriores
 │
 ├── ORBITARIUM-BENCH (Frontier V2)      6 referências atuais
-│   ├── entradas    frontier-v2.md
+│   ├── entradas    frontier-v2.md · próxima: orbitarium-v3/ · 42 referências visuais
 │   ├── atuais      GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon
 │   │               Fable 5.2 · GPT-6.3 Astra MAX · GPT-6.3 Astra Persistent
 │   └── histórico   execuções antigas e não frontier
@@ -139,6 +143,12 @@ Prompts anteriores: [V3.3](./benchmarks/racing/prompts/racing-v3.3.md), [V3.2](.
 ## Benchmark 001 — Orbitarium-bench
 
 O Orbitarium-bench pede a cada modelo que construa um produto completo e interativo do Sistema Solar a partir de uma especificação extensa. Ele testa design de produto, simulação e lógica orbital, câmera/navegação, estado temporal, acessibilidade, desempenho, robustez, honestidade científica, ferramentas educacionais e QA.
+
+O **Orbitarium V3** é a próxima edição: um Sistema Solar cinematográfico para explorar e, a um botão de distância, um sandbox de física com vinte ferramentas e planetas que colidem como matéria simulada.
+
+[Prompt V3](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 referências visuais](./benchmarks/solar-system/prompts/orbitarium-v3/refs/) · [Projetos e código](./benchmarks/solar-system/README-PT-BR.md).
+
+Prompts anteriores: [Frontier V2](./benchmarks/solar-system/prompts/frontier-v2.md) e [o original](./benchmarks/solar-system/prompts/sun-original.md).
 
 ---
 

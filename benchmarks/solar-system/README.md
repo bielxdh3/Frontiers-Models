@@ -33,10 +33,20 @@
 | ✦ **GPT-6 Astra** | Outdated | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./runs/gpt-6-astra-max/frontier-v2/) |
 | ◆ **Fable 5.1** | Outdated | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) |
 
+## Next edition: Orbitarium V3
+
+A Solar System made to be admired, and then broken. V3 opens in a cinematic observation mode and leads to a physics sandbox: twenty tools, two scales, and planets that stretch, melt and shatter as simulated matter.
+
+<img src="./prompts/orbitarium-v3/refs/ui/sandbox.png" alt="Interface sketch of the Orbitarium V3 sandbox: a planet collision in the centre and a hotbar with twenty tools" width="100%" />
+
+<sub>Interface sketch from the prompt package.</sub>
+
+[V3 prompt](./prompts/orbitarium-v3/orbitarium-v3.md) · [42 reference images](./prompts/orbitarium-v3/refs/) · [Image credits](./prompts/orbitarium-v3/refs/CREDITS.md)
+
 ## What this benchmark tests
 
 Models build an interactive Solar System experience in the browser, including orbital simulation, navigation, camera movement, time controls, scientific information, accessibility and responsive interface design.
 
 ## Explore
 
-[Frontier V2 prompt](./prompts/frontier-v2.md) · [Earlier prompts](./prompts/README.md) · [Run records](./RUN-PROVENANCE.md) · [Project index](./RUNS.json) · [Archive policy](../../docs/ARCHIVE-POLICY.md).
+[V3 prompt](./prompts/orbitarium-v3/orbitarium-v3.md) · [Frontier V2 prompt](./prompts/frontier-v2.md) · [Earlier prompts](./prompts/README.md) · [Run records](./RUN-PROVENANCE.md) · [Project index](./RUNS.json) · [Archive policy](../../docs/ARCHIVE-POLICY.md).

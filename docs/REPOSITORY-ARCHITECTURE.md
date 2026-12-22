@@ -26,7 +26,8 @@ Frontiers-Models/
    │  ├─ *-FILES.json
    │  ├─ prompts/
    │  │  ├─ sun-original.md
-   │  │  └─ frontier-v2.md
+   │  │  ├─ frontier-v2.md
+   │  │  └─ orbitarium-v3/   (upcoming runs; prompt + 42 visual references)
    │  └─ runs/
    │     ├─ gpt-5.6-sun-max/
    │     ├─ gpt-6.1-sol/
@@ -108,6 +109,8 @@ A vendored run folder contains a self-contained copy of model-produced files fro
 ## Current references and history
 
 The Orbitarium-bench current arena contains GPT-6.1 Sol, Grok 4.7, Gemini 4 Argon, Fable 5.2, GPT-6.3 Astra MAX and GPT-6.3 Astra Persistent. GPT-6 Astra and Fable 5.1 are outdated archived references. Historical and non-frontier runs remain discoverable. GPT-5.6 Sol V1 uses a different prompt and is kept outside the current reference hero.
+
+Orbitarium V3 is the input package for upcoming runs: a frozen prompt with 42 credited visual references. It does not replace the prompt association of any archived run, and the current arena changes only when a V3 run is imported.
 
 ## Provenance and future benchmarks
 
