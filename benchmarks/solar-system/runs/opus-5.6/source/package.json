@@ -1,0 +1,19 @@
+{
+  "name": "orbitarium",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A living Solar System you can explore, and then break. WebGPU, desktop browsers.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.74",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

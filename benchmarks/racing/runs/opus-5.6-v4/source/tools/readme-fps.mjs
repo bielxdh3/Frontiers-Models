@@ -1,0 +1,3 @@
+// Copies the frame rates of the last verification run into README.md (between the fps markers).
+import fs from 'node:fs';
+const R = JSON.parse(fs.readFileSync('verification/results.json', 'utf8')), P = R.perf.summary, row = (k, n) => `| ${n} | ${Math.round(P[k].avg)} | ${Math.round(P[k].low1)} |`, t = ['| Preset | Average FPS | 1 % low |', '| --- | --- | --- |', row('high-golden', 'High, Golden Hour'), row('high-night', 'High, Night'), row('low-golden', 'Low, Golden Hour'), row('low-night', 'Low, Night')].join('\n'), s = fs.readFileSync('README.md', 'utf8'); fs.writeFileSync('README.md', s.replace(/<!-- fps -->[\s\S]*?<!-- \/fps -->/, `<!-- fps -->\n${t}\n<!-- /fps -->`)); console.log(t);

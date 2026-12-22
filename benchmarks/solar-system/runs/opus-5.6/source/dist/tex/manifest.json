@@ -1,0 +1,166 @@
+{
+ "earth_day": {
+  "file": "earth_day.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "earth_sea": {
+  "file": "earth_sea.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "earth_clouds": {
+  "file": "earth_clouds.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "earth_night": {
+  "file": "earth_night.webp",
+  "w": 12288,
+  "h": 6144
+ },
+ "earth_h": {
+  "file": "earth_h.png",
+  "w": 4096,
+  "h": 2048,
+  "lo": 0.0,
+  "step": 6.0
+ },
+ "moon": {
+  "file": "moon.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "moon_h": {
+  "file": "moon_h.png",
+  "w": 4096,
+  "h": 2048,
+  "lo": -9044.0,
+  "step": 2.5
+ },
+ "mercury": {
+  "file": "mercury.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "mercury_h": {
+  "file": "mercury_h.png",
+  "w": 4096,
+  "h": 2048,
+  "lo": -10746.0,
+  "step": 3.0
+ },
+ "jupiter": {
+  "file": "jupiter.webp",
+  "w": 4096,
+  "h": 2048
+ },
+ "saturn": {
+  "file": "saturn.webp",
+  "w": 4096,
+  "h": 2048
+ },
+ "venus": {
+  "file": "venus.webp",
+  "w": 4096,
+  "h": 2048
+ },
+ "neptune": {
+  "file": "neptune.webp",
+  "w": 2048,
+  "h": 1024
+ },
+ "saturn_ring": {
+  "file": "saturn_ring.png",
+  "w": 8192,
+  "h": 2
+ },
+ "io": {
+  "file": "io.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "europa": {
+  "file": "europa.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "ganymede": {
+  "file": "ganymede.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "callisto": {
+  "file": "callisto.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "enceladus": {
+  "file": "enceladus.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "triton": {
+  "file": "triton.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "pluto": {
+  "file": "pluto.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "charon": {
+  "file": "charon.webp",
+  "w": 4096,
+  "h": 2048
+ },
+ "vesta_h": {
+  "file": "vesta_h.png",
+  "w": 2048,
+  "h": 1024,
+  "lo": 211962.0,
+  "step": 4.0
+ },
+ "vesta": {
+  "file": "vesta.webp",
+  "w": 4096,
+  "h": 2048
+ },
+ "ceres_h": {
+  "file": "ceres_h.png",
+  "w": 2048,
+  "h": 1024,
+  "lo": -21557.0,
+  "step": 4.0
+ },
+ "milkyway": {
+  "file": "milkyway.webp",
+  "w": 2048,
+  "h": 1024
+ },
+ "mars_h": {
+  "file": "mars_h.png",
+  "w": 4096,
+  "h": 2048,
+  "lo": -8160.0,
+  "step": 3.0
+ },
+ "mars": {
+  "file": "mars.webp",
+  "w": 8192,
+  "h": 4096
+ },
+ "valles": {
+  "file": "valles.webp",
+  "w": 3328,
+  "h": 1152
+ },
+ "valles_h": {
+  "file": "valles_h.png",
+  "w": 4096,
+  "h": 1418,
+  "lo": -5748.0,
+  "step": 3.0
+ }
+}

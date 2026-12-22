@@ -8,7 +8,7 @@ const id='gpt-6.3-astra-max-source';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8'});
 test('Astra MAX Orbitarium preserves exact source and all earlier current references',()=>{
  const r=catalog.runs.find(r=>r.id===id);
- assert.ok(r && catalog.current_arena.includes(id));
+ assert.ok(r && !catalog.current_arena.includes(id) && catalog.non_frontier_or_outdated.includes(id));
  assert.ok(catalog.current_arena.includes('fable-5.2-source'));
  assert.ok(catalog.non_frontier_or_outdated.includes('gpt-6-astra-max-frontier-v2') && !catalog.current_arena.includes('gpt-6-astra-max-frontier-v2'));
  assert.equal(r.prompt,null);
@@ -40,7 +40,7 @@ test('Astra-only execution excludes publishing work and distinguishes quota obse
  assert.equal(m.reasoning_effort,'max');
  for(const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']){
   const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra MAX**')&&l.includes('runs/gpt-6.3-astra-max/source/'));
-  assert.match(row,/28[.,]41.*58m.*56s/);
+  assert.match(row,/Outdated|Desatualizado/);
   assert.ok(row.includes('runs/gpt-6.3-astra-max/source/'));
  }
 });

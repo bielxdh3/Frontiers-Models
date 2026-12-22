@@ -1,0 +1,323 @@
+{
+ "title": "Full race journey, 3 laps, Golden Hour",
+ "pass": true,
+ "seconds": 88,
+ "checks": [
+  {
+   "name": "garage switches between the two cars and the liveries",
+   "pass": true,
+   "detail": "{\"a\":[0,0],\"b\":1,\"d\":[0,0]}"
+  },
+  {
+   "name": "defaults are 3 laps, normal, Golden Hour",
+   "pass": true,
+   "detail": "{\"car\":0,\"livery\":0,\"laps\":3,\"level\":\"normal\",\"tod\":\"golden\"}"
+  },
+  {
+   "name": "audio context is running after the first key",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "nitro fires on Shift and drains the meter",
+   "pass": true,
+   "detail": "{\"before\":{\"s\":379.94818923541743,\"t\":2.3601507208754318,\"yaw\":-0.0028888129229332664,\"kmh\":27.869182861827834,\"nitro\":0.5,\"clock\":1.2583333333333313,\"time\":10.066666666666736},\"after\":{\"s\":400.85342796666464,\"t\":2.3511597894550853,\"yaw\":-0.10203350394743627,\"kmh\":71.81239822993427,\"nitro\":0.13888888888889017,\"clock\":2.774999999999993,\"time\":11.583333333333316}}"
+  },
+  {
+   "name": "C switches to the cockpit",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "C switches back to the chase camera",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "player completed 3 timed laps",
+   "pass": true,
+   "detail": "[118.05,107.05,107.017]"
+  },
+  {
+   "name": "lap time within 1:40-2:30",
+   "pass": true,
+   "detail": "[118.05,107.05,107.017]"
+  },
+  {
+   "name": "results list all six drivers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "cars still running carry a projected time marked ≈",
+   "pass": true,
+   "detail": "[\" DRIVER TIME GAP BEST LAP\",\"1 You 5:32.117 1:47.017\",\"2 Lindqvist ≈ 5:56.735 ≈ +24.6 1:56.108\",\"3 Okafor ≈ 6:00.198 ≈ +28.1 1:55.967\",\"4 Sorel ≈ 6:02.485 ≈ +30.4 1:56.992\",\"5 Marchetti ≈ 6:05.494 ≈ +33.4 1:57.317\",\"6 Ibanez ≈ 6:05.752 ≈ +33.6 1:57.158\"]"
+  },
+  {
+   "name": "RACE AGAIN starts a fresh race",
+   "pass": true,
+   "detail": "{\"lap\":0,\"laps\":[0,0,0,0,0,0],\"clock\":0.03333333333333333,\"events\":0}"
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "data": {
+  "bootMs": 18720,
+  "race": {
+   "laps": 3,
+   "clock": 335.94166666652546,
+   "entries": [
+    {
+     "name": "You",
+     "laps": [
+      118.05,
+      107.05,
+      107.017
+     ],
+     "maxOffTrack": 0,
+     "crossed": 49
+    },
+    {
+     "name": "Marchetti",
+     "laps": [
+      122.058,
+      117.317
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Sorel",
+     "laps": [
+      122.925,
+      116.992
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Ibanez",
+     "laps": [
+      124.492,
+      117.158
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Okafor",
+     "laps": [
+      124.292,
+      115.967
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Lindqvist",
+     "laps": [
+      122.825,
+      116.108
+     ],
+     "maxOffTrack": 0,
+     "crossed": 46
+    }
+   ],
+   "passes": [
+    {
+     "t": 11.4,
+     "by": "You",
+     "over": "Lindqvist",
+     "s": 679,
+     "genuine": true
+    },
+    {
+     "t": 19.8,
+     "by": "You",
+     "over": "Okafor",
+     "s": 940,
+     "genuine": true
+    },
+    {
+     "t": 21.7,
+     "by": "You",
+     "over": "Ibanez",
+     "s": 992,
+     "genuine": true
+    },
+    {
+     "t": 22.2,
+     "by": "Okafor",
+     "over": "Ibanez",
+     "s": 1002,
+     "genuine": true
+    },
+    {
+     "t": 28.8,
+     "by": "Lindqvist",
+     "over": "Ibanez",
+     "s": 1157,
+     "genuine": true
+    },
+    {
+     "t": 52.3,
+     "by": "You",
+     "over": "Sorel",
+     "s": 1775,
+     "genuine": true
+    },
+    {
+     "t": 61.9,
+     "by": "Lindqvist",
+     "over": "Okafor",
+     "s": 1982,
+     "genuine": true
+    },
+    {
+     "t": 70.8,
+     "by": "You",
+     "over": "Marchetti",
+     "s": 2234,
+     "genuine": true
+    },
+    {
+     "t": 97.9,
+     "by": "Lindqvist",
+     "over": "Sorel",
+     "s": 3009,
+     "genuine": true
+    },
+    {
+     "t": 222.2,
+     "by": "Lindqvist",
+     "over": "Marchetti",
+     "s": 3266,
+     "genuine": true
+    },
+    {
+     "t": 255.8,
+     "by": "Sorel",
+     "over": "Marchetti",
+     "s": 986,
+     "genuine": true
+    },
+    {
+     "t": 255.8,
+     "by": "Okafor",
+     "over": "Marchetti",
+     "s": 987,
+     "genuine": true
+    },
+    {
+     "t": 287,
+     "by": "Okafor",
+     "over": "Sorel",
+     "s": 1770,
+     "genuine": true
+    }
+   ],
+   "results": [
+    {
+     "pos": 1,
+     "name": "You",
+     "time": 332.117,
+     "best": 107.017,
+     "projected": false
+    },
+    {
+     "pos": 2,
+     "name": "Lindqvist",
+     "time": 356.735,
+     "best": 116.108,
+     "projected": true
+    },
+    {
+     "pos": 3,
+     "name": "Okafor",
+     "time": 360.198,
+     "best": 115.967,
+     "projected": true
+    },
+    {
+     "pos": 4,
+     "name": "Sorel",
+     "time": 362.485,
+     "best": 116.992,
+     "projected": true
+    },
+    {
+     "pos": 5,
+     "name": "Marchetti",
+     "time": 365.494,
+     "best": 117.317,
+     "projected": true
+    },
+    {
+     "pos": 6,
+     "name": "Ibanez",
+     "time": 365.752,
+     "best": 117.158,
+     "projected": true
+    }
+   ],
+   "table": [
+    " DRIVER TIME GAP BEST LAP",
+    "1 You 5:32.117 1:47.017",
+    "2 Lindqvist ≈ 5:56.735 ≈ +24.6 1:56.108",
+    "3 Okafor ≈ 6:00.198 ≈ +28.1 1:55.967",
+    "4 Sorel ≈ 6:02.485 ≈ +30.4 1:56.992",
+    "5 Marchetti ≈ 6:05.494 ≈ +33.4 1:57.317",
+    "6 Ibanez ≈ 6:05.752 ≈ +33.6 1:57.158"
+   ],
+   "resets": [],
+   "monitor": {
+    "chase": {
+     "frames": 1404,
+     "minGround": 2.188,
+     "minWall": 1.726,
+     "violations": 0,
+     "examples": []
+    },
+    "cockpit": {
+     "frames": 1740,
+     "minGround": 1.051,
+     "minWall": 3.872,
+     "violations": 0,
+     "examples": []
+    },
+    "maxStuckSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "maxOffTrackSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hubError": 0,
+    "physics": {
+     "safetyResets": 0,
+     "autoResets": 0,
+     "maxWheelGap": 0.2272919071796764,
+     "minClearance": 0.4443171429727286,
+     "steps": 41370,
+     "tunnels": 0,
+     "maxWallPen": 0.012211512980220163,
+     "minCore": 0.9706776056124281
+    },
+    "steps": 39853
+   }
+  }
+ },
+ "console": []
+}

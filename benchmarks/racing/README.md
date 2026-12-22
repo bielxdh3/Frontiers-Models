@@ -8,7 +8,8 @@ The current package is the [V4.0 prompt](./prompts/racing-v4/racing-v4.md) with 
 
 | Current model | Play | Source | Tokens | Time |
 | --- | --- | --- | ---: | ---: |
-| ♬ **Opus 5.5 (V3.4)** | [Play racing](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./runs/opus-5.5-v3.4/source/) | — | — |
+| ♬ **Opus 5.6** | [Play racing](https://racing-opus-5.6.biel.dev.br/) | [Opus 5.6](./runs/opus-5.6-v4/source/) | ~293.8M | ~13h 41m (elapsed) |
+| ✧ **Sonnet 5.6** | [Play racing](https://racing-sonnet-5.6.biel.dev.br/) | [Sonnet 5.6](./runs/sonnet-5.6-v4/source/) | ~333.3M | ~9h 15m (elapsed) |
 | ✧ **Fable 5.2** | [Jogar](https://racing-fable-5.2-v4.biel.dev.br/) | [Fable 5.2](./runs/fable-5.2-v4/source/) | ~58.32M | 3h 42m (elapsed) |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Play racing](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./runs/gpt-6.2-sol-v3.5/source/) | 5.75%\* | 1h 22m |
 | ◈ **Gemini 4 Neon (V3.5)** | [Play racing](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./runs/gemini-4-neon-v3.5/source/) | ~33.08M | 3h 03m 19s |
@@ -26,6 +27,7 @@ The current package is the [V4.0 prompt](./prompts/racing-v4/racing-v4.md) with 
 
 | Model | Previous site | Source code | Tokens | Time |
 | --- | --- | --- | ---: | ---: |
+| ♬ **Opus 5.5 (V3.4)** | [Play racing](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./runs/opus-5.5-v3.4/source/) | — | — |
 | ✧ **Fable 5.2 (V3.4.1)** | [Play racing](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./runs/fable-5.2-v3.4.1/source/) | ~475.74M | ~11h |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Play racing](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5h 02m\* |
 | ✦ **GPT-6 Astra (V3.4)** | [Play racing](https://racing-gpt-6-astra.biel.dev.br/) | [GPT-6 Astra](./runs/gpt-6-astra-v3.4/source/) | — | — |

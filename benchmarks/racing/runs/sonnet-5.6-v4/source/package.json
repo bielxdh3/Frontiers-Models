@@ -1,0 +1,26 @@
+{
+  "name": "costa-dourada-racing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Costa Dourada: a coastal circuit racer with procedurally modeled cars and world",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "vendor": "node tools/vendor.mjs",
+    "assets": "node tools/fetch-assets.mjs",
+    "fetch-audio": "node tools/fetch-audio.mjs",
+    "build-foliage": "node tools/build-foliage.mjs",
+    "build-audio": "node tools/build-audio.mjs",
+    "licenses": "node tools/licenses.mjs",
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs"
+  },
+  "dependencies": {
+    "n8ao": "2.1.2",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,7 @@
+scripted slip on the straight at s 2353 (69.1 s race time)
+PASS  video holds a complete lap with five AI cars, chase camera, with sound  (lap 112.36 s, video 121.7 s at 1280x720, 84 MB)
+PASS  master audio captured from the live graph  (121.3 s, 88.8 MB WAV)
+PASS  master peak at or below -1.0 dBFS  (-4.19 dBFS)
+PASS  the lap holds shift, nitro, slip, impact, bridge and pass-by  (gear shift 00:05, nitro boost 00:08, tyre slip 01:12, impact 00:28, bridge transition 01:35, AI pass-by 00:05)
+PASS  no console errors and no external requests  (clean)
+OK in 141.9 s

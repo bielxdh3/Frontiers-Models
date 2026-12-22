@@ -25,7 +25,7 @@ const expectedRacing = [
 function displayName(run) {
   if (run.id === 'gpt-5.6-sun-max-original') return 'GPT-5.6 Sol V1';
   if (run.id === 'gpt-5.6-sun-max-frontier-v2') return 'GPT-5.6 Sol V2';
-  if (['fable-5.2-v3.4.1', 'fable-5.2-v4'].includes(run.id)) return run.display_label;
+  if (['fable-5.2-v3.4.1', 'fable-5.2-v4', 'gpt-6.3-astra-max-v3-source'].includes(run.id)) return run.display_label;
   return run.model;
 }
 
@@ -43,7 +43,8 @@ function classification(run, isRacing, pt) {
 
 function sourceStatus(run, isRacing, pt) {
   const archived = isRacing
-    ? ['complete-tracked-git-snapshot-and-full-history-bundle',
+    ? ['complete-run-folder-no-history-bundle',
+      'complete-tracked-git-snapshot-and-full-history-bundle',
       'complete-tracked-git-snapshot-lfs-pointer-no-history-bundle',
       'complete-tracked-git-snapshot-no-history-bundle'].includes(run.archival_status)
     : run.archive_status === 'self-contained';

@@ -1,0 +1,575 @@
+[
+ {
+  "t": 5.86,
+  "type": "nitro"
+ },
+ {
+  "t": 6.82,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 9.51,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 12.64,
+  "type": "impact",
+  "info": {
+   "speed": 4.3,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 16.61,
+  "type": "shift",
+  "info": {
+   "gear": 4
+  }
+ },
+ {
+  "t": 17.84,
+  "type": "pass-by",
+  "info": {
+   "car": 5,
+   "rel": "we pass",
+   "speed": -2.2
+  }
+ },
+ {
+  "t": 18.51,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 19.34,
+  "type": "impact",
+  "info": {
+   "speed": 2.5,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 19.35,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 19.51,
+  "type": "pass-by",
+  "info": {
+   "car": 5,
+   "rel": "they pass",
+   "speed": -0.1
+  }
+ },
+ {
+  "t": 21.46,
+  "type": "pass-by",
+  "info": {
+   "car": 5,
+   "rel": "we pass",
+   "speed": -1.7
+  }
+ },
+ {
+  "t": 21.49,
+  "type": "nitro"
+ },
+ {
+  "t": 23.2,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 23.22,
+  "type": "impact",
+  "info": {
+   "speed": 1.7,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 25.22,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 27.99,
+  "type": "impact",
+  "info": {
+   "speed": 3,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 28.31,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 29.09,
+  "type": "pass-by",
+  "info": {
+   "car": 4,
+   "rel": "we pass",
+   "speed": -3.8
+  }
+ },
+ {
+  "t": 30.67,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 30.77,
+  "type": "impact",
+  "info": {
+   "speed": 2.5,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 31.19,
+  "type": "pass-by",
+  "info": {
+   "car": 4,
+   "rel": "they pass",
+   "speed": 4.9
+  }
+ },
+ {
+  "t": 31.87,
+  "type": "impact",
+  "info": {
+   "speed": 2.2,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 34.72,
+  "type": "impact",
+  "info": {
+   "speed": 2.8,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 35.22,
+  "type": "impact",
+  "info": {
+   "speed": 1.4,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 35.52,
+  "type": "impact",
+  "info": {
+   "speed": 1.2,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 36.4,
+  "type": "slip",
+  "info": {
+   "slide": 0.65
+  }
+ },
+ {
+  "t": 36.44,
+  "type": "slip",
+  "info": {
+   "slide": 0.49
+  }
+ },
+ {
+  "t": 38.94,
+  "type": "pass-by",
+  "info": {
+   "car": 5,
+   "rel": "they pass",
+   "speed": -2.3
+  }
+ },
+ {
+  "t": 42.87,
+  "type": "nitro"
+ },
+ {
+  "t": 44.12,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 45.59,
+  "type": "slip",
+  "info": {
+   "slide": 0.47
+  }
+ },
+ {
+  "t": 46.4,
+  "type": "impact",
+  "info": {
+   "speed": 1.7,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 46.44,
+  "type": "pass-by",
+  "info": {
+   "car": 5,
+   "rel": "we pass",
+   "speed": -1.5
+  }
+ },
+ {
+  "t": 46.6,
+  "type": "impact",
+  "info": {
+   "speed": 1,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 47.2,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 49.5,
+  "type": "impact",
+  "info": {
+   "speed": 2.1,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 50.57,
+  "type": "impact",
+  "info": {
+   "speed": 2.3,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 51.6,
+  "type": "slip",
+  "info": {
+   "slide": 0.5
+  }
+ },
+ {
+  "t": 52.37,
+  "type": "impact",
+  "info": {
+   "speed": 2,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 54.85,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 57.04,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 57.1,
+  "type": "slip",
+  "info": {
+   "slide": 0.42
+  }
+ },
+ {
+  "t": 59.2,
+  "type": "slip",
+  "info": {
+   "slide": 0.42
+  }
+ },
+ {
+  "t": 59.74,
+  "type": "nitro"
+ },
+ {
+  "t": 62.05,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 64.54,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 65.8,
+  "type": "bell"
+ },
+ {
+  "t": 68.42,
+  "type": "impact",
+  "info": {
+   "speed": 3.5,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 70.25,
+  "type": "impact",
+  "info": {
+   "speed": 3.5,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 72.27,
+  "type": "impact",
+  "info": {
+   "speed": 1.9,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 73.92,
+  "type": "slip",
+  "info": {
+   "slide": 0.49
+  }
+ },
+ {
+  "t": 74.12,
+  "type": "impact",
+  "info": {
+   "speed": 1,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 74.89,
+  "type": "pass-by",
+  "info": {
+   "car": 3,
+   "rel": "we pass",
+   "speed": -1.3
+  }
+ },
+ {
+  "t": 75.24,
+  "type": "slip",
+  "info": {
+   "slide": 0.42
+  }
+ },
+ {
+  "t": 78.04,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 79.2,
+  "type": "impact",
+  "info": {
+   "speed": 1.2,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 80.15,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 81.44,
+  "type": "pass-by",
+  "info": {
+   "car": 4,
+   "rel": "we pass",
+   "speed": -3.4
+  }
+ },
+ {
+  "t": 81.92,
+  "type": "nitro"
+ },
+ {
+  "t": 82.02,
+  "type": "impact",
+  "info": {
+   "speed": 4,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 83.24,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 89.87,
+  "type": "shift",
+  "info": {
+   "gear": 4
+  }
+ },
+ {
+  "t": 90.5,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 93.84,
+  "type": "impact",
+  "info": {
+   "speed": 3.4,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 95.3,
+  "type": "nitro"
+ },
+ {
+  "t": 96.07,
+  "type": "impact",
+  "info": {
+   "speed": 4,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 96.87,
+  "type": "bridge-in"
+ },
+ {
+  "t": 98.55,
+  "type": "impact",
+  "info": {
+   "speed": 1.7,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 98.59,
+  "type": "bridge-out"
+ },
+ {
+  "t": 98.8,
+  "type": "pass-by",
+  "info": {
+   "car": 2,
+   "rel": "we pass",
+   "speed": -3.5
+  }
+ },
+ {
+  "t": 98.82,
+  "type": "impact",
+  "info": {
+   "speed": 1.7,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 98.84,
+  "type": "impact",
+  "info": {
+   "speed": 1.3,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 105.47,
+  "type": "shift",
+  "info": {
+   "gear": 4
+  }
+ },
+ {
+  "t": 106.7,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 108.19,
+  "type": "shift",
+  "info": {
+   "gear": 2
+  }
+ },
+ {
+  "t": 110.95,
+  "type": "nitro"
+ },
+ {
+  "t": 112.27,
+  "type": "shift",
+  "info": {
+   "gear": 3
+  }
+ },
+ {
+  "t": 113.29,
+  "type": "impact",
+  "info": {
+   "speed": 1.7,
+   "kind": "car"
+  }
+ },
+ {
+  "t": 118.72,
+  "type": "shift",
+  "info": {
+   "gear": 4
+  }
+ },
+ {
+  "t": 120.47,
+  "type": "nitro"
+ }
+]

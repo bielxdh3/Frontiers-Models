@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#06080c" />
+    <link rel="icon" href="./assets/mark.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>Orbitarium</title>
+  </head>
+  <body>
+    <canvas aria-label="Orbitarium"></canvas>
+    <div id="ui" hidden>
+      <div id="labels"></div>
+      <nav id="top">
+        <button id="home"></button>
+        <div class="spacer"></div>
+        <div id="actions" class="bar" hidden></div>
+        <div id="scales" class="bar"></div>
+      </nav>
+      <aside id="info" hidden></aside>
+      <aside id="panel" hidden></aside>
+      <div id="bottom">
+        <div id="scenarios" hidden></div>
+        <div id="time" class="bar"></div>
+        <div id="tools" hidden></div>
+      </div>
+      <div id="notice" role="status" hidden></div>
+      <div id="tutor" hidden></div>
+      <div id="count" hidden></div>
+      <div id="aim" hidden></div>
+      <div id="brush" hidden></div>
+      <button id="handle" hidden></button>
+      <div id="tip" role="tooltip" hidden></div>
+    </div>
+    <main id="loader">
+      <img src="./assets/mark.svg" alt="" width="70" height="70" />
+      <h1>Orbitarium</h1>
+      <div id="gauge"><i></i></div>
+      <p></p>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

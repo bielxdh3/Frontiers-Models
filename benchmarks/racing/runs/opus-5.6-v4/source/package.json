@@ -1,0 +1,25 @@
+{
+  "name": "costa-brisa-racing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Costa Brisa GP - a 3D coastal racing game built entirely from code-authored geometry",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "node tools/serve.mjs dist 4173",
+    "verify": "node verify/run.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "ktx2-encoder": "^0.6.0",
+    "opentype.js": "^1.3.4",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

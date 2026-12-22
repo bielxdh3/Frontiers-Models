@@ -1,0 +1,1627 @@
+{
+  "build": {
+    "name": "build",
+    "ok": true,
+    "checks": [
+      {
+        "label": "index.html at the root of the build",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "label": "build is at most 400 MB",
+        "ok": true,
+        "detail": "168 MB in 319 files"
+      },
+      {
+        "label": "no reference image is shipped in the build",
+        "ok": true,
+        "detail": "14 references compared by hash and name"
+      },
+      {
+        "label": "the build starts to its main menu",
+        "ok": true,
+        "detail": "menu"
+      },
+      {
+        "label": "no request leaves the local server",
+        "ok": true,
+        "detail": "offline"
+      },
+      {
+        "label": "no console error or failed request while loading",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {
+      "build": {
+        "files": 319,
+        "mb": 168,
+        "referenceImages": 14
+      }
+    }
+  },
+  "world": {
+    "name": "world",
+    "ok": true,
+    "checks": [
+      {
+        "label": "validateWorld has no errors",
+        "ok": true,
+        "detail": "{\"length\":3489.9,\"maxBankDeg\":6,\"maxGradePct\":8.4,\"minRadius\":29.54,\"maxTerrainAboveRoad\":0.003,\"maxEdgeGap\":0.096,\"objects\":2807,\"buildings\":393}"
+      },
+      {
+        "label": "lap length is 2.5-3.5 km",
+        "ok": true,
+        "detail": "3489.9 m"
+      },
+      {
+        "label": "the same seed builds the same world",
+        "ok": true,
+        "detail": "60e84711d8370ec3"
+      },
+      {
+        "label": "steering right (D) moves and yaws right, clockwise",
+        "ok": true,
+        "detail": "lateral 1.90 m, yaw 28.0°"
+      },
+      {
+        "label": "steering left (A) moves and yaws left, anticlockwise",
+        "ok": true,
+        "detail": "lateral -1.90 m, yaw -28.0°"
+      },
+      {
+        "label": "aurora holds a 40 m circle at 75 km/h",
+        "ok": true,
+        "detail": "31.1 m"
+      },
+      {
+        "label": "falco holds a 40 m circle at 75 km/h",
+        "ok": true,
+        "detail": "29.6 m"
+      },
+      {
+        "label": "aurora nitro adds 15-25 % acceleration and drains",
+        "ok": true,
+        "detail": "60-140 km/h in 5.22 s, 4.38 s with nitro (+19.0 %), tank 0.46 after 2 s"
+      },
+      {
+        "label": "aurora nitro adds 15-20 km/h of top speed",
+        "ok": true,
+        "detail": "166 -> 184 km/h"
+      },
+      {
+        "label": "falco nitro adds 15-25 % acceleration and drains",
+        "ok": true,
+        "detail": "60-140 km/h in 5.32 s, 4.46 s with nitro (+19.3 %), tank 0.46 after 2 s"
+      },
+      {
+        "label": "falco nitro adds 15-20 km/h of top speed",
+        "ok": true,
+        "detail": "160 -> 178 km/h"
+      },
+      {
+        "label": "easy, aurora player: every AI finishes 3 laps",
+        "ok": true,
+        "detail": "flying laps 114.48-117.96 s"
+      },
+      {
+        "label": "easy, aurora player: no AI stuck or off course for more than 5 s",
+        "ok": true,
+        "detail": "worst 0.35 s"
+      },
+      {
+        "label": "easy, aurora player: no safety resets",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "easy, aurora player: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.9 cm, underside 4.4 cm clear at the least"
+      },
+      {
+        "label": "easy, aurora player: at least one AI-on-AI overtake",
+        "ok": true,
+        "detail": "6 AI-on-AI, 10 in all"
+      },
+      {
+        "label": "easy, falco player: every AI finishes 3 laps",
+        "ok": true,
+        "detail": "flying laps 115.68-116.84 s"
+      },
+      {
+        "label": "easy, falco player: no AI stuck or off course for more than 5 s",
+        "ok": true,
+        "detail": "worst 0.62 s"
+      },
+      {
+        "label": "easy, falco player: no safety resets",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "easy, falco player: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.8 cm, underside 5.7 cm clear at the least"
+      },
+      {
+        "label": "easy, falco player: at least one AI-on-AI overtake",
+        "ok": true,
+        "detail": "5 AI-on-AI, 9 in all"
+      },
+      {
+        "label": "normal, aurora player: every AI finishes 3 laps",
+        "ok": true,
+        "detail": "flying laps 109.02-110.72 s"
+      },
+      {
+        "label": "normal, aurora player: no AI stuck or off course for more than 5 s",
+        "ok": true,
+        "detail": "worst 1.4 s"
+      },
+      {
+        "label": "normal, aurora player: no safety resets",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "normal, aurora player: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.9 cm, underside 5.6 cm clear at the least"
+      },
+      {
+        "label": "normal, aurora player: at least one AI-on-AI overtake",
+        "ok": true,
+        "detail": "5 AI-on-AI, 11 in all"
+      },
+      {
+        "label": "normal, falco player: every AI finishes 3 laps",
+        "ok": true,
+        "detail": "flying laps 109.37-110.62 s"
+      },
+      {
+        "label": "normal, falco player: no AI stuck or off course for more than 5 s",
+        "ok": true,
+        "detail": "worst 0.51 s"
+      },
+      {
+        "label": "normal, falco player: no safety resets",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "normal, falco player: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.9 cm, underside 5.6 cm clear at the least"
+      },
+      {
+        "label": "normal, falco player: at least one AI-on-AI overtake",
+        "ok": true,
+        "detail": "7 AI-on-AI, 9 in all"
+      },
+      {
+        "label": "hard, aurora player: every AI finishes 3 laps",
+        "ok": true,
+        "detail": "flying laps 106.67-107.64 s"
+      },
+      {
+        "label": "hard, aurora player: no AI stuck or off course for more than 5 s",
+        "ok": true,
+        "detail": "worst 0.43 s"
+      },
+      {
+        "label": "hard, aurora player: no safety resets",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "hard, aurora player: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.9 cm, underside 1.8 cm clear at the least"
+      },
+      {
+        "label": "hard, aurora player: at least one AI-on-AI overtake",
+        "ok": true,
+        "detail": "3 AI-on-AI, 5 in all"
+      },
+      {
+        "label": "hard, falco player: every AI finishes 3 laps",
+        "ok": true,
+        "detail": "flying laps 106.82-107.59 s"
+      },
+      {
+        "label": "hard, falco player: no AI stuck or off course for more than 5 s",
+        "ok": true,
+        "detail": "worst 0.38 s"
+      },
+      {
+        "label": "hard, falco player: no safety resets",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "hard, falco player: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.9 cm, underside 5.6 cm clear at the least"
+      },
+      {
+        "label": "hard, falco player: at least one AI-on-AI overtake",
+        "ok": true,
+        "detail": "5 AI-on-AI, 9 in all"
+      },
+      {
+        "label": "aurora: 30-45 m corners are taken at 75 km/h or more, on the road",
+        "ok": true,
+        "detail": "slowest 75.5 km/h over 21 corners, 0.30 m past the edge at most, lap 96.58 s"
+      },
+      {
+        "label": "falco: 30-45 m corners are taken at 75 km/h or more, on the road",
+        "ok": true,
+        "detail": "slowest 75.7 km/h over 21 corners, 0.50 m past the edge at most, lap 97.04 s"
+      },
+      {
+        "label": "a short cut does not complete a lap",
+        "ok": true,
+        "detail": "lap 1 before, 1 after; still waiting for checkpoint 4 (was 4)"
+      },
+      {
+        "label": "a full lap through every checkpoint does",
+        "ok": true,
+        "detail": "lap 2"
+      }
+    ],
+    "data": {
+      "validate": {
+        "length": 3489.9,
+        "maxBankDeg": 6,
+        "maxGradePct": 8.4,
+        "minRadius": 29.54,
+        "maxTerrainAboveRoad": 0.003,
+        "maxEdgeGap": 0.096,
+        "objects": 2807,
+        "buildings": 393,
+        "errors": 0
+      },
+      "turning": [
+        {
+          "car": "aurora",
+          "kmh": 75,
+          "radius": 31.1
+        },
+        {
+          "car": "aurora",
+          "kmh": 95,
+          "radius": 52.8
+        },
+        {
+          "car": "falco",
+          "kmh": 75,
+          "radius": 29.6
+        },
+        {
+          "car": "falco",
+          "kmh": 95,
+          "radius": 50.8
+        }
+      ],
+      "nitro": [
+        {
+          "car": "aurora",
+          "from60to140": 5.22,
+          "withNitro": 4.38,
+          "accel": 19,
+          "vmax": 165.7,
+          "vmaxNitro": 183.5
+        },
+        {
+          "car": "falco",
+          "from60to140": 5.32,
+          "withNitro": 4.46,
+          "accel": 19.3,
+          "vmax": 160.3,
+          "vmaxNitro": 178.1
+        }
+      ],
+      "ai": {
+        "easy": {
+          "aurora": {
+            "laps": [
+              114.48,
+              117.96
+            ],
+            "overtakes": 10,
+            "aiOvertakes": 6,
+            "resets": 0,
+            "worstStuckOrOff": 0.35,
+            "worstTyreGap": 0.039,
+            "minUnderside": 0.044
+          },
+          "falco": {
+            "laps": [
+              115.68,
+              116.84
+            ],
+            "overtakes": 9,
+            "aiOvertakes": 5,
+            "resets": 0,
+            "worstStuckOrOff": 0.62,
+            "worstTyreGap": 0.038,
+            "minUnderside": 0.057
+          }
+        },
+        "normal": {
+          "aurora": {
+            "laps": [
+              109.02,
+              110.72
+            ],
+            "overtakes": 11,
+            "aiOvertakes": 5,
+            "resets": 0,
+            "worstStuckOrOff": 1.4,
+            "worstTyreGap": 0.039,
+            "minUnderside": 0.056
+          },
+          "falco": {
+            "laps": [
+              109.37,
+              110.62
+            ],
+            "overtakes": 9,
+            "aiOvertakes": 7,
+            "resets": 0,
+            "worstStuckOrOff": 0.51,
+            "worstTyreGap": 0.039,
+            "minUnderside": 0.056
+          }
+        },
+        "hard": {
+          "aurora": {
+            "laps": [
+              106.67,
+              107.64
+            ],
+            "overtakes": 5,
+            "aiOvertakes": 3,
+            "resets": 0,
+            "worstStuckOrOff": 0.43,
+            "worstTyreGap": 0.039,
+            "minUnderside": 0.018
+          },
+          "falco": {
+            "laps": [
+              106.82,
+              107.59
+            ],
+            "overtakes": 9,
+            "aiOvertakes": 5,
+            "resets": 0,
+            "worstStuckOrOff": 0.38,
+            "worstTyreGap": 0.039,
+            "minUnderside": 0.056
+          }
+        }
+      },
+      "corners": {
+        "aurora": {
+          "lap": 96.58,
+          "beyond": 0.3,
+          "tight": [
+            {
+              "s": 1092,
+              "radius": 30,
+              "kmh": 75.5
+            },
+            {
+              "s": 1716,
+              "radius": 31,
+              "kmh": 86.2
+            },
+            {
+              "s": 1776,
+              "radius": 30,
+              "kmh": 107.6
+            },
+            {
+              "s": 1804,
+              "radius": 30,
+              "kmh": 91.3
+            },
+            {
+              "s": 1934,
+              "radius": 30,
+              "kmh": 105.3
+            },
+            {
+              "s": 1994,
+              "radius": 30,
+              "kmh": 92.6
+            },
+            {
+              "s": 2140,
+              "radius": 43,
+              "kmh": 138.7
+            },
+            {
+              "s": 2222,
+              "radius": 43,
+              "kmh": 127.2
+            },
+            {
+              "s": 2272,
+              "radius": 42,
+              "kmh": 141.4
+            },
+            {
+              "s": 2696,
+              "radius": 43,
+              "kmh": 93.9
+            },
+            {
+              "s": 2746,
+              "radius": 30,
+              "kmh": 98.2
+            },
+            {
+              "s": 2836,
+              "radius": 30,
+              "kmh": 86.9
+            },
+            {
+              "s": 2872,
+              "radius": 30,
+              "kmh": 79.2
+            },
+            {
+              "s": 2918,
+              "radius": 30,
+              "kmh": 98.3
+            },
+            {
+              "s": 2962,
+              "radius": 38,
+              "kmh": 115.9
+            },
+            {
+              "s": 3000,
+              "radius": 30,
+              "kmh": 81.8
+            },
+            {
+              "s": 3044,
+              "radius": 35,
+              "kmh": 100.8
+            },
+            {
+              "s": 3076,
+              "radius": 38,
+              "kmh": 112.4
+            },
+            {
+              "s": 3106,
+              "radius": 30,
+              "kmh": 79.7
+            },
+            {
+              "s": 3144,
+              "radius": 30,
+              "kmh": 93.2
+            },
+            {
+              "s": 3256,
+              "radius": 44,
+              "kmh": 103.4
+            }
+          ]
+        },
+        "falco": {
+          "lap": 97.04,
+          "beyond": 0.5,
+          "tight": [
+            {
+              "s": 1092,
+              "radius": 30,
+              "kmh": 75.7
+            },
+            {
+              "s": 1716,
+              "radius": 31,
+              "kmh": 86
+            },
+            {
+              "s": 1776,
+              "radius": 30,
+              "kmh": 108.1
+            },
+            {
+              "s": 1804,
+              "radius": 30,
+              "kmh": 91.6
+            },
+            {
+              "s": 1934,
+              "radius": 30,
+              "kmh": 105.7
+            },
+            {
+              "s": 1994,
+              "radius": 30,
+              "kmh": 92.7
+            },
+            {
+              "s": 2140,
+              "radius": 43,
+              "kmh": 138.1
+            },
+            {
+              "s": 2222,
+              "radius": 43,
+              "kmh": 127.3
+            },
+            {
+              "s": 2272,
+              "radius": 42,
+              "kmh": 141.1
+            },
+            {
+              "s": 2696,
+              "radius": 43,
+              "kmh": 93.5
+            },
+            {
+              "s": 2746,
+              "radius": 30,
+              "kmh": 98.5
+            },
+            {
+              "s": 2836,
+              "radius": 30,
+              "kmh": 87
+            },
+            {
+              "s": 2872,
+              "radius": 30,
+              "kmh": 79.3
+            },
+            {
+              "s": 2918,
+              "radius": 30,
+              "kmh": 98.1
+            },
+            {
+              "s": 2962,
+              "radius": 38,
+              "kmh": 116.4
+            },
+            {
+              "s": 3000,
+              "radius": 30,
+              "kmh": 82.1
+            },
+            {
+              "s": 3044,
+              "radius": 35,
+              "kmh": 101.3
+            },
+            {
+              "s": 3076,
+              "radius": 38,
+              "kmh": 113.6
+            },
+            {
+              "s": 3106,
+              "radius": 30,
+              "kmh": 79.9
+            },
+            {
+              "s": 3144,
+              "radius": 30,
+              "kmh": 93.5
+            },
+            {
+              "s": 3256,
+              "radius": 44,
+              "kmh": 103.6
+            }
+          ]
+        }
+      }
+    }
+  },
+  "perf": {
+    "name": "perf",
+    "ok": true,
+    "checks": [
+      {
+        "label": "high golden, village: average at least 60 FPS",
+        "ok": true,
+        "detail": "slower of 2 passes: 103.2 FPS avg, 30.1 FPS 1% low, worst frame 45.2 ms (passes 106.4/70, 103.2/30.1), 1707 draw calls, 4.41 M triangles"
+      },
+      {
+        "label": "high night, village: average at least 60 FPS",
+        "ok": true,
+        "detail": "slower of 2 passes: 97.4 FPS avg, 59.8 FPS 1% low, worst frame 33.4 ms (passes 105.2/71.6, 97.4/59.8), 1674 draw calls, 4.27 M triangles"
+      },
+      {
+        "label": "high golden, woods: average at least 60 FPS",
+        "ok": true,
+        "detail": "slower of 2 passes: 97.6 FPS avg, 12.6 FPS 1% low, worst frame 94.5 ms (passes 100.8/18.7, 97.6/12.6), 1727 draw calls, 4.43 M triangles"
+      },
+      {
+        "label": "low golden, village: average at least 60 FPS",
+        "ok": true,
+        "detail": "slower of 2 passes: 119.1 FPS avg, 44.7 FPS 1% low, worst frame 34.8 ms (passes 119.1/44.7, 122.8/80.2), 1433 draw calls, 3.25 M triangles"
+      }
+    ],
+    "data": {
+      "machine": {
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "cpu": "AMD Ryzen 7 5700G with Radeon Graphics",
+        "browser": "Chromium 161.0.8219.4 (headless)",
+        "resolution": "1920x1080"
+      },
+      "fps": [
+        {
+          "name": "high golden, village",
+          "fps": 103.2,
+          "low1": 30.1,
+          "worstMs": 45.2,
+          "frames": 1549,
+          "drawCalls": 1707,
+          "triangles": 4407978,
+          "endS": 2018,
+          "passes": [
+            {
+              "fps": 106.4,
+              "low1": 70,
+              "worstMs": 16.2,
+              "frames": 1597,
+              "drawCalls": 1710,
+              "triangles": 4427008,
+              "endS": 2016
+            },
+            {
+              "fps": 103.2,
+              "low1": 30.1,
+              "worstMs": 45.2,
+              "frames": 1549,
+              "drawCalls": 1707,
+              "triangles": 4407978,
+              "endS": 2018
+            }
+          ]
+        },
+        {
+          "name": "high night, village",
+          "fps": 97.4,
+          "low1": 59.8,
+          "worstMs": 33.4,
+          "frames": 1462,
+          "drawCalls": 1674,
+          "triangles": 4272788,
+          "endS": 2018,
+          "passes": [
+            {
+              "fps": 105.2,
+              "low1": 71.6,
+              "worstMs": 14.8,
+              "frames": 1580,
+              "drawCalls": 1675,
+              "triangles": 4274760,
+              "endS": 2015
+            },
+            {
+              "fps": 97.4,
+              "low1": 59.8,
+              "worstMs": 33.4,
+              "frames": 1462,
+              "drawCalls": 1674,
+              "triangles": 4272788,
+              "endS": 2018
+            }
+          ]
+        },
+        {
+          "name": "high golden, woods",
+          "fps": 97.6,
+          "low1": 12.6,
+          "worstMs": 94.5,
+          "frames": 1466,
+          "drawCalls": 1727,
+          "triangles": 4432686,
+          "endS": 2859,
+          "passes": [
+            {
+              "fps": 100.8,
+              "low1": 18.7,
+              "worstMs": 63.5,
+              "frames": 1518,
+              "drawCalls": 1718,
+              "triangles": 4394258,
+              "endS": 2868
+            },
+            {
+              "fps": 97.6,
+              "low1": 12.6,
+              "worstMs": 94.5,
+              "frames": 1466,
+              "drawCalls": 1727,
+              "triangles": 4432686,
+              "endS": 2859
+            }
+          ]
+        },
+        {
+          "name": "low golden, village",
+          "fps": 119.1,
+          "low1": 44.7,
+          "worstMs": 34.8,
+          "frames": 1789,
+          "drawCalls": 1433,
+          "triangles": 3247086,
+          "endS": 2015,
+          "passes": [
+            {
+              "fps": 119.1,
+              "low1": 44.7,
+              "worstMs": 34.8,
+              "frames": 1789,
+              "drawCalls": 1433,
+              "triangles": 3247086,
+              "endS": 2015
+            },
+            {
+              "fps": 122.8,
+              "low1": 80.2,
+              "worstMs": 13.4,
+              "frames": 1844,
+              "drawCalls": 1447,
+              "triangles": 3272170,
+              "endS": 2018
+            }
+          ]
+        }
+      ],
+      "steady": [
+        {
+          "name": "golden",
+          "seconds": 40,
+          "frames": 2397,
+          "dropped": 3,
+          "over50": 0,
+          "worstMs": 34.1
+        },
+        {
+          "name": "night",
+          "seconds": 40,
+          "frames": 2329,
+          "dropped": 71,
+          "over50": 0,
+          "worstMs": 34.7
+        }
+      ]
+    }
+  },
+  "controls": {
+    "name": "controls",
+    "ok": true,
+    "checks": [
+      {
+        "label": "D for 0.6 s steers right of the spline tangent (lateral and yaw)",
+        "ok": true,
+        "detail": "lateral 1.60 m, track offset 1.21 m, yaw 15.3° (clockwise positive)"
+      },
+      {
+        "label": "A for 0.6 s steers left of the spline tangent (lateral and yaw)",
+        "ok": true,
+        "detail": "lateral -1.60 m, track offset -1.88 m, yaw -15.3° (clockwise positive)"
+      },
+      {
+        "label": "Shift increases acceleration and drains the nitro meter",
+        "ok": true,
+        "detail": "+28.9 km/h in 1.5 s without, +33.4 km/h with Shift; tank 0.60"
+      },
+      {
+        "label": "S brakes",
+        "ok": true,
+        "detail": "90 -> 37 km/h in 1 s"
+      },
+      {
+        "label": "C switches between chase and cockpit",
+        "ok": true,
+        "detail": "cockpit -> chase"
+      },
+      {
+        "label": "Esc pauses the race and resumes it",
+        "ok": true,
+        "detail": "screen paused, clock held at 7.26 s"
+      },
+      {
+        "label": "gamepad stick steers and trigger accelerates",
+        "ok": true,
+        "detail": "offset +2.27 m, speed +9.3 km/h"
+      },
+      {
+        "label": "no console errors and no external requests",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {
+      "right": {
+        "lateralM": 1.6,
+        "trackDeltaD": 1.21,
+        "yawDeg": 15.3
+      },
+      "left": {
+        "lateralM": -1.6,
+        "trackDeltaD": -1.88,
+        "yawDeg": -15.3
+      },
+      "nitro": {
+        "plainGainKmh": 28.9,
+        "shiftGainKmh": 33.4,
+        "tankAfter": 0.6
+      }
+    }
+  },
+  "journey": {
+    "name": "journey",
+    "ok": true,
+    "checks": [
+      {
+        "label": "sound unlocks on the first key press",
+        "ok": true,
+        "detail": "AudioContext running"
+      },
+      {
+        "label": "garage changes car and livery",
+        "ok": true,
+        "detail": "aurora/0 -> falco/1"
+      },
+      {
+        "label": "menu -> garage -> setup -> grid intro",
+        "ok": true,
+        "detail": "3 laps, normal, golden"
+      },
+      {
+        "label": "3-2-1 countdown holds the grid: throttle only revs",
+        "ok": true,
+        "detail": "moved 0.000 m, 900 -> 7600 rpm"
+      },
+      {
+        "label": "five AI cars on the grid with the player",
+        "ok": true,
+        "detail": "5 AI"
+      },
+      {
+        "label": "chase/cockpit toggle during the race",
+        "ok": true,
+        "detail": "C -> cockpit -> chase"
+      },
+      {
+        "label": "nitro fires on Shift during the race",
+        "ok": true,
+        "detail": "tank 0.60 -> 0.26 at 171 km/h"
+      },
+      {
+        "label": "3-lap golden hour: the player completes 3 laps",
+        "ok": true,
+        "detail": "laps 111.24 / 106.91 / 105.7 s, finished P1"
+      },
+      {
+        "label": "3-lap golden hour: results list all six, unfinished cars marked ≈",
+        "ok": true,
+        "detail": "6 rows, 5 estimated"
+      },
+      {
+        "label": "3-lap golden hour: no safety reset (under-terrain, tunnelling, out of world or stuck AI)",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "3-lap golden hour: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 4.2 cm, underside 3.0 cm clear at the least"
+      },
+      {
+        "label": "3-lap golden hour: at least one AI overtake logged",
+        "ok": true,
+        "detail": "7 AI-on-AI, 10 in all"
+      },
+      {
+        "label": "3-lap golden hour: chase and cockpit cameras never clip",
+        "ok": true,
+        "detail": "160 probes clear"
+      },
+      {
+        "label": "race -> results",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "label": "Race again starts a fresh race",
+        "ok": true,
+        "detail": "{\"screen\":\"race\",\"phase\":\"countdown\",\"time\":0,\"lap\":0,\"laps\":0,\"results\":false}"
+      },
+      {
+        "label": "no console errors and no external requests",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {
+      "race": {
+        "laps": 3,
+        "difficulty": "normal",
+        "time": 331.71,
+        "playerFinished": true,
+        "playerLaps": [
+          111.24,
+          106.91,
+          105.7
+        ],
+        "position": 1,
+        "resets": [],
+        "contact": {
+          "gap": 0.041567092153023566,
+          "sink": 0.0948124406587354,
+          "failed": false
+        },
+        "overtakes": 10,
+        "aiOvertakes": 7,
+        "results": [
+          {
+            "name": "You",
+            "position": 1,
+            "time": 327.21,
+            "projected": false
+          },
+          {
+            "name": "E. Solana",
+            "position": 2,
+            "time": 336.25,
+            "projected": true
+          },
+          {
+            "name": "A. Sendo",
+            "position": 3,
+            "time": 337.22,
+            "projected": true
+          },
+          {
+            "name": "T. Rivo",
+            "position": 4,
+            "time": 338.41,
+            "projected": true
+          },
+          {
+            "name": "L. Maretti",
+            "position": 5,
+            "time": 339.4,
+            "projected": true
+          },
+          {
+            "name": "N. Bravi",
+            "position": 6,
+            "time": 342.47,
+            "projected": true
+          }
+        ],
+        "rows": 6,
+        "approx": 5
+      }
+    }
+  },
+  "night": {
+    "name": "night",
+    "ok": true,
+    "checks": [
+      {
+        "label": "night race starts with 6 laps selected",
+        "ok": true,
+        "detail": "night, 6 laps, countdown"
+      },
+      {
+        "label": "streetlamps are lit",
+        "ok": true,
+        "detail": "172 lamps, light map 903 px, strength 3.5"
+      },
+      {
+        "label": "headlights and tail lights are on, AI included",
+        "ok": true,
+        "detail": "5 beams, 6 road pools, 6 tail glows"
+      },
+      {
+        "label": "6-lap night: the player completes 6 laps",
+        "ok": true,
+        "detail": "laps 112.33 / 108.98 / 106.92 / 105.52 / 105.52 / 105.52 s, finished P1"
+      },
+      {
+        "label": "6-lap night: results list all six, unfinished cars marked ≈",
+        "ok": true,
+        "detail": "6 rows, 5 estimated"
+      },
+      {
+        "label": "6-lap night: no safety reset (under-terrain, tunnelling, out of world or stuck AI)",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "label": "6-lap night: tyres on the ground and chassis clear of it at every step",
+        "ok": true,
+        "detail": "worst tyre gap 3.9 cm, underside 5.6 cm clear at the least"
+      },
+      {
+        "label": "6-lap night: at least one AI overtake logged",
+        "ok": true,
+        "detail": "5 AI-on-AI, 11 in all"
+      },
+      {
+        "label": "6-lap night: chase and cockpit cameras never clip",
+        "ok": true,
+        "detail": "320 probes clear"
+      },
+      {
+        "label": "no console errors and no external requests",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {
+      "lights": {
+        "mode": "night",
+        "phase": "countdown",
+        "laps": 6,
+        "lampStrength": 3.5,
+        "lampMap": 903,
+        "lamps": 172,
+        "headPools": 6,
+        "tailGlows": 6,
+        "beams": 5
+      },
+      "race": {
+        "laps": 6,
+        "difficulty": "normal",
+        "time": 652.71,
+        "playerFinished": true,
+        "playerLaps": [
+          112.33,
+          108.98,
+          106.92,
+          105.52,
+          105.52,
+          105.52
+        ],
+        "position": 1,
+        "resets": [],
+        "contact": {
+          "gap": 0.03926939672684959,
+          "sink": 0.06894290024784766,
+          "failed": false
+        },
+        "overtakes": 11,
+        "aiOvertakes": 5,
+        "results": [
+          {
+            "name": "You",
+            "position": 1,
+            "time": 648.2,
+            "projected": false
+          },
+          {
+            "name": "E. Solana",
+            "position": 2,
+            "time": 666.03,
+            "projected": true
+          },
+          {
+            "name": "T. Rivo",
+            "position": 3,
+            "time": 666.73,
+            "projected": true
+          },
+          {
+            "name": "A. Sendo",
+            "position": 4,
+            "time": 667.64,
+            "projected": true
+          },
+          {
+            "name": "L. Maretti",
+            "position": 5,
+            "time": 668.3,
+            "projected": true
+          },
+          {
+            "name": "N. Bravi",
+            "position": 6,
+            "time": 671.94,
+            "projected": true
+          }
+        ],
+        "rows": 6,
+        "approx": 5
+      }
+    }
+  },
+  "hygiene": {
+    "name": "hygiene",
+    "ok": true,
+    "checks": [
+      {
+        "label": "pause holds the race and resume continues it (3x)",
+        "ok": true,
+        "detail": "3/3"
+      },
+      {
+        "label": "every restart starts a clean race (3x)",
+        "ok": true,
+        "detail": "clock, laps, log and HUD reset"
+      },
+      {
+        "label": "no duplicated audio voices",
+        "ok": true,
+        "detail": "looping voices 58, 58, 58, 58 (menu 58, 58, 58), all sources 58, 58, 58, 58, 6 engines"
+      },
+      {
+        "label": "JS heap is stable across cycles",
+        "ok": true,
+        "detail": "634.9 -> 635.3 -> 635.4 -> 635.4 MB after forced GC"
+      },
+      {
+        "label": "GPU geometries and textures do not grow",
+        "ok": true,
+        "detail": "geometries 1881, 1881, 1881, 1881; textures 82, 82, 82, 82"
+      },
+      {
+        "label": "scene graph and menus do not accumulate",
+        "ok": true,
+        "detail": "scene objects 2939, 2939, 2939, 2939, menu nodes in race 0, 0, 0, 0"
+      },
+      {
+        "label": "no console errors and no external requests",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {
+      "before": {
+        "screen": "race",
+        "heapMB": 634.9,
+        "state": "running",
+        "voices": 58,
+        "loops": 58,
+        "peakVoices": 63,
+        "engines": 6,
+        "aiEngines": 5,
+        "geometries": 1881,
+        "textures": 82,
+        "sceneObjects": 2939,
+        "rigs": 6,
+        "uiNodes": 0
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "paused": {
+            "screen": "paused",
+            "heapMB": 634.9,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 20
+          },
+          "menu": {
+            "screen": "menu",
+            "heapMB": 635.2,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 18
+          },
+          "race": {
+            "screen": "race",
+            "heapMB": 635.3,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 0
+          }
+        },
+        {
+          "cycle": 2,
+          "paused": {
+            "screen": "paused",
+            "heapMB": 635.3,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 20
+          },
+          "menu": {
+            "screen": "menu",
+            "heapMB": 635.4,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 18
+          },
+          "race": {
+            "screen": "race",
+            "heapMB": 635.4,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 0
+          }
+        },
+        {
+          "cycle": 3,
+          "paused": {
+            "screen": "paused",
+            "heapMB": 635.4,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 20
+          },
+          "menu": {
+            "screen": "menu",
+            "heapMB": 635.5,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 18
+          },
+          "race": {
+            "screen": "race",
+            "heapMB": 635.4,
+            "state": "running",
+            "voices": 58,
+            "loops": 58,
+            "peakVoices": 63,
+            "engines": 6,
+            "aiEngines": 5,
+            "geometries": 1881,
+            "textures": 82,
+            "sceneObjects": 2939,
+            "rigs": 6,
+            "uiNodes": 0
+          }
+        }
+      ],
+      "voicesBeforeRestarts": 58,
+      "voicesAfterRestarts": 58
+    }
+  },
+  "audit": {
+    "name": "audit",
+    "ok": true,
+    "checks": [
+      {
+        "label": "aurora: at least 15,000 LOD0 triangles",
+        "ok": true,
+        "detail": "122850"
+      },
+      {
+        "label": "aurora: at least 6 distinct materials",
+        "ok": true,
+        "detail": "17: car-chrome, car-lamp, car-matte, car-gloss, car-paint, car-cabin, car-glass, car-lens, car-tail, car-reverse, car-mirror, car-display, car-alloy, ShaderMaterial, car-tyre"
+      },
+      {
+        "label": "aurora: four chassis-parented wheel nodes that steer and spin",
+        "ok": true,
+        "detail": "wheel-fl, wheel-fr, wheel-rl, wheel-rr"
+      },
+      {
+        "label": "aurora: cockpit interior with a rotating steering wheel",
+        "ok": true,
+        "detail": "43992 triangles, wheel sweeps -3.5 rad"
+      },
+      {
+        "label": "falco: at least 15,000 LOD0 triangles",
+        "ok": true,
+        "detail": "130318"
+      },
+      {
+        "label": "falco: at least 6 distinct materials",
+        "ok": true,
+        "detail": "17: car-chrome, car-lamp, car-matte, car-gloss, car-paint, car-cabin, car-glass, car-lens, car-tail, car-reverse, car-mirror, car-display, car-alloy, ShaderMaterial, car-tyre"
+      },
+      {
+        "label": "falco: four chassis-parented wheel nodes that steer and spin",
+        "ok": true,
+        "detail": "wheel-fl, wheel-fr, wheel-rl, wheel-rr"
+      },
+      {
+        "label": "falco: cockpit interior with a rotating steering wheel",
+        "ok": true,
+        "detail": "43104 triangles, wheel sweeps -3.5 rad"
+      },
+      {
+        "label": "CSM: at least 3 cascades of 2048² or more",
+        "ok": true,
+        "detail": "2048 / 2048 / 2048"
+      },
+      {
+        "label": "ambient occlusion active (N8AO)",
+        "ok": true,
+        "detail": "{\"pass\":\"N8AO\",\"radius\":1.7,\"intensity\":2.6,\"samples\":16}"
+      },
+      {
+        "label": "AgX tone mapping",
+        "ok": true,
+        "detail": "renderer AgX, applied in the grade pass"
+      },
+      {
+        "label": "MSAA with post-processing",
+        "ok": true,
+        "detail": "4x, $05f6997e4b65da14$export$2d57db20b5eb5e0a > ShaderPass > UnrealBloomPass > ShaderPass"
+      },
+      {
+        "label": "road anisotropy 8x or more",
+        "ok": true,
+        "detail": "{\"texture\":16,\"gpu\":16,\"max\":16}"
+      },
+      {
+        "label": "triplanar cliff shading in the live program",
+        "ok": true,
+        "detail": "ground-splat"
+      },
+      {
+        "label": "foliage translucency in the live program",
+        "ok": true,
+        "detail": "foliage"
+      },
+      {
+        "label": "every primary world material has file-backed albedo and normal at full resolution",
+        "ok": true,
+        "detail": "16 materials, 6 water/emissive excluded"
+      },
+      {
+        "label": "village: 60+ distinct units, 5+ archetypes, several layers deep",
+        "ok": true,
+        "detail": "314 units (308 distinct), 6 archetypes, {\"row 0\":132,\"row 1\":111,\"row 2\":41,\"row 3\":30}"
+      },
+      {
+        "label": "woods: 4+ tree species over shrubs and groundcover",
+        "ok": true,
+        "detail": "{\"pine\":482,\"cypress\":179,\"olive\":278,\"palm\":67}, 1929 shrubs, 1666 grass tufts"
+      },
+      {
+        "label": "12 or more non-flora props per 100 m in every zone",
+        "ok": true,
+        "detail": "Z1 26, Z2 17.6, Z3 29.1, Z4 19.7"
+      },
+      {
+        "label": "engine audio: real looping AudioBuffers in 4+ RPM bands",
+        "ok": true,
+        "detail": "player aurora: 5 on-load + 2 off-load bands"
+      },
+      {
+        "label": "no console errors and no external requests",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {}
+  },
+  "capture": {
+    "name": "capture",
+    "ok": true,
+    "checks": [
+      {
+        "label": "video holds a complete lap with five AI cars, chase camera, with sound",
+        "ok": true,
+        "detail": "lap 112.36 s, video 121.7 s at 1280x720, 84 MB"
+      },
+      {
+        "label": "master audio captured from the live graph",
+        "ok": true,
+        "detail": "121.3 s, 88.8 MB WAV"
+      },
+      {
+        "label": "master peak at or below -1.0 dBFS",
+        "ok": true,
+        "detail": "-4.19 dBFS"
+      },
+      {
+        "label": "the lap holds shift, nitro, slip, impact, bridge and pass-by",
+        "ok": true,
+        "detail": "gear shift 00:05, nitro boost 00:08, tyre slip 01:12, impact 00:28, bridge transition 01:35, AI pass-by 00:05"
+      },
+      {
+        "label": "no console errors and no external requests",
+        "ok": true,
+        "detail": "clean"
+      }
+    ],
+    "data": {
+      "lapSeconds": 112.36,
+      "position": 3,
+      "camera": "chase",
+      "video": {
+        "duration": 121.658,
+        "width": 1280,
+        "height": 720,
+        "audioBytes": 220167,
+        "videoFrames": 182,
+        "recordedSeconds": 121.7,
+        "drawnFps": 59,
+        "mb": 84.5
+      },
+      "audio": {
+        "peakDb": -4.19,
+        "seconds": 121.3,
+        "peakVoices": 64,
+        "events": 60,
+        "first": {
+          "gear shift": "00:05",
+          "nitro boost": "00:08",
+          "tyre slip": "01:12",
+          "impact": "00:28",
+          "bridge transition": "01:35",
+          "AI pass-by": "00:05"
+        }
+      }
+    }
+  },
+  "shots": {
+    "name": "shots",
+    "ok": true,
+    "checks": [
+      {
+        "label": "every screenshot captured from the running game without errors",
+        "ok": true,
+        "detail": "15 shots"
+      },
+      {
+        "label": "the fifteen screenshots at 1920x1080 under their required names",
+        "ok": true,
+        "detail": "s1 - s15"
+      },
+      {
+        "label": "a side-by-side sheet for every screenshot with a reference",
+        "ok": true,
+        "detail": "8 sheets in compare/"
+      }
+    ],
+    "data": {}
+  },
+  "sweep": {
+    "name": "sweep",
+    "ok": true,
+    "checks": [
+      {
+        "label": "high: chase camera never clips on 140 stops",
+        "ok": true,
+        "detail": "clear"
+      },
+      {
+        "label": "low: chase camera never clips on 140 stops",
+        "ok": true,
+        "detail": "clear"
+      }
+    ],
+    "data": {
+      "sweep": {
+        "stops": [
+          [
+            "high",
+            140
+          ],
+          [
+            "low",
+            140
+          ]
+        ]
+      }
+    }
+  },
+  "critique": {
+    "name": "critique",
+    "ok": true,
+    "checks": [
+      {
+        "label": "s1-reta-orla: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "5 listed"
+      },
+      {
+        "label": "s2-grid-3-4: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "5 listed"
+      },
+      {
+        "label": "s3-praia-espuma: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "4 listed"
+      },
+      {
+        "label": "s4-falesia-mirante: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "4 listed"
+      },
+      {
+        "label": "s5-vila-rua: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "5 listed"
+      },
+      {
+        "label": "s6-bosque-luz: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "4 listed"
+      },
+      {
+        "label": "s7-ponte-ou-tunel: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "5 listed"
+      },
+      {
+        "label": "s8-disputa: comparison sheet with at least 3 concrete differences",
+        "ok": true,
+        "detail": "4 listed"
+      }
+    ],
+    "data": {}
+  }
+}

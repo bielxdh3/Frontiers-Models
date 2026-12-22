@@ -1,0 +1,211 @@
+{
+ "title": "World, physics and camera integrity",
+ "pass": true,
+ "seconds": 18,
+ "checks": [
+  {
+   "name": "validateWorld() reports 0 errors",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "the driver camera keeps clear of roof, pillars and dash at every head position",
+   "pass": true,
+   "detail": "{\"coupe\":{\"nearest\":0.133,\"nearestInView\":0.164,\"headTravel\":0.087,\"nearPlane\":0.05},\"hatch\":{\"nearest\":0.153,\"nearestInView\":0.175,\"headTravel\":0.087,\"nearPlane\":0.05}}"
+  },
+  {
+   "name": "barrier stress: 2088 rams at 270 km/h with nitro around the whole circuit, nothing gets through",
+   "pass": true,
+   "detail": "{\"kmh\":270,\"runs\":2088,\"hits\":1776,\"kinds\":{\"wood\":271,\"rock\":198,\"post\":420,\"stone\":318,\"rail\":391,\"building\":178},\"deepest\":1.71,\"deepestCase\":\"Vento GT at s = 1150 m, coming down on the barrier out of a jump\",\"closest\":0.24,\"through\":[],\"belowGround\":[]}"
+  },
+  {
+   "name": "golden: zero safety resets, zero tunnelling",
+   "pass": true,
+   "detail": "{\"safetyResets\":0,\"autoResets\":0,\"maxWheelGap\":0.2272919071796764,\"minClearance\":0.4443171429727286,\"steps\":41370,\"tunnels\":0,\"maxWallPen\":0.012211512980220163,\"minCore\":0.9706776056124281}"
+  },
+  {
+   "name": "golden: wheels stay on a surface (gap ≤ 1.5 m) and the chassis above it",
+   "pass": true,
+   "detail": "{\"gap\":0.2272919071796764,\"clearance\":0.4443171429727286}"
+  },
+  {
+   "name": "golden: chase camera never inside geometry",
+   "pass": true,
+   "detail": "{\"frames\":1404,\"minGround\":2.188,\"minWall\":1.726,\"violations\":0,\"examples\":[]}"
+  },
+  {
+   "name": "golden: cockpit camera never below ground",
+   "pass": true,
+   "detail": "{\"frames\":1740,\"minGround\":1.051,\"minWall\":3.872,\"violations\":0,\"examples\":[]}"
+  },
+  {
+   "name": "golden: wheel hubs coincide with the chassis transform",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "night: zero safety resets, zero tunnelling",
+   "pass": true,
+   "detail": "{\"safetyResets\":0,\"autoResets\":0,\"maxWheelGap\":0.2528636746047894,\"minClearance\":0.44550593386160386,\"steps\":81009,\"tunnels\":0,\"maxWallPen\":0,\"minCore\":1.6667942739207866}"
+  },
+  {
+   "name": "night: wheels stay on a surface (gap ≤ 1.5 m) and the chassis above it",
+   "pass": true,
+   "detail": "{\"gap\":0.2528636746047894,\"clearance\":0.44550593386160386}"
+  },
+  {
+   "name": "night: chase camera never inside geometry",
+   "pass": true,
+   "detail": "{\"frames\":3509,\"minGround\":2.187,\"minWall\":1.813,\"violations\":0,\"examples\":[]}"
+  },
+  {
+   "name": "night: wheel hubs coincide with the chassis transform",
+   "pass": true,
+   "detail": "0"
+  }
+ ],
+ "data": {
+  "validateWorld": {
+   "ok": true,
+   "errors": [],
+   "metrics": {
+    "terrainAboveRoad": -0.271,
+    "edgeStep": 0.128,
+    "maxBankDeg": 5.29,
+    "maxGrade": 0.076,
+    "minRadius": 30.112,
+    "length": 3462.035,
+    "minRigidClearance": 3.084,
+    "maxBaseOffset": 0.26,
+    "overlappingBuildings": 0
+   },
+   "checked": {
+    "roadSamples": 60021,
+    "objects": 22519,
+    "buildings": 314,
+    "checkpoints": 16
+   }
+  },
+  "cabin": {
+   "coupe": {
+    "nearest": 0.133,
+    "nearestInView": 0.164,
+    "headTravel": 0.087,
+    "nearPlane": 0.05
+   },
+   "hatch": {
+    "nearest": 0.153,
+    "nearestInView": 0.175,
+    "headTravel": 0.087,
+    "nearPlane": 0.05
+   }
+  },
+  "ram": {
+   "kmh": 270,
+   "runs": 2088,
+   "hits": 1776,
+   "kinds": {
+    "wood": 271,
+    "rock": 198,
+    "post": 420,
+    "stone": 318,
+    "rail": 391,
+    "building": 178
+   },
+   "deepest": 1.71,
+   "deepestCase": "Vento GT at s = 1150 m, coming down on the barrier out of a jump",
+   "closest": 0.24,
+   "through": [],
+   "belowGround": []
+  },
+  "golden": {
+   "chase": {
+    "frames": 1404,
+    "minGround": 2.188,
+    "minWall": 1.726,
+    "violations": 0,
+    "examples": []
+   },
+   "cockpit": {
+    "frames": 1740,
+    "minGround": 1.051,
+    "minWall": 3.872,
+    "violations": 0,
+    "examples": []
+   },
+   "maxStuckSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "maxOffTrackSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hubError": 0,
+   "physics": {
+    "safetyResets": 0,
+    "autoResets": 0,
+    "maxWheelGap": 0.2272919071796764,
+    "minClearance": 0.4443171429727286,
+    "steps": 41370,
+    "tunnels": 0,
+    "maxWallPen": 0.012211512980220163,
+    "minCore": 0.9706776056124281
+   },
+   "steps": 39853
+  },
+  "night": {
+   "chase": {
+    "frames": 3509,
+    "minGround": 2.187,
+    "minWall": 1.813,
+    "violations": 0,
+    "examples": []
+   },
+   "cockpit": {
+    "frames": 0,
+    "minGround": 99,
+    "minWall": 99,
+    "violations": 0,
+    "examples": []
+   },
+   "maxStuckSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "maxOffTrackSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hubError": 0,
+   "physics": {
+    "safetyResets": 0,
+    "autoResets": 0,
+    "maxWheelGap": 0.2528636746047894,
+    "minClearance": 0.44550593386160386,
+    "steps": 81009,
+    "tunnels": 0,
+    "maxWallPen": 0,
+    "minCore": 1.6667942739207866
+   },
+   "steps": 79491
+  }
+ },
+ "console": []
+}

@@ -50,8 +50,10 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
     assert.doesNotMatch(section, /https:\/\/racing-gpt-6-astra\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /https:\/\/racing-gpt-6\.1-sol\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /gpt-6-astra-v3\.4\/source\//);
-    assert.match(section, /opus-5\.5-v3\.4\/source\//);
-    assert.match(section, /https:\/\/racing-opus-5\.5\.biel\.dev\.br\//);
+    assert.doesNotMatch(section, /opus-5\.5-v3\.4\/source\//);
+    assert.match(section, /opus-5\.6-v4\/source\//);
+    assert.match(section, /sonnet-5\.6-v4\/source\//);
+    assert.doesNotMatch(section, /https:\/\/racing-opus-5\.5\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /https:\/\/racing-gemini-4-argon\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /gemini-4-argon-v3\.4\/source\//);
     assert.match(section, /fable-5\.2-v4\/source\//);
@@ -60,12 +62,12 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
     assert.doesNotMatch(section, /HTTP 404|Source — archived here|Código — arquivado aqui|Source — gemini-3\.8/);
     assert.doesNotMatch(section, /33\/34/, 'QA annotations belong in run reports, not README');
     assert.doesNotMatch(section, /https:\/\/racing-gemini-3\.8-flash-old\.biel/);
-    for (const name of ['GPT-6.2 Sol', 'Opus 5.5', 'Fable 5.2']) assert.ok(section.includes(name));
+    for (const name of ['GPT-6.2 Sol', 'Opus 5.6', 'Sonnet 5.6', 'Fable 5.2']) assert.ok(section.includes(name));
     assert.ok(s.indexOf('## Benchmark 002 — Racing-bench') < s.indexOf('## Benchmark 001 — Orbitarium-bench'));
   }
 });
 
-test('all current Orbitarium references remain displayed; Astra Persistent has a local source and no live URL', () => {
+test('all current Orbitarium references remain displayed; Astra Persistent has a local source and its owner-provided site', () => {
   for (const path of ['README.md', 'README-PT-BR.md']) {
     const s = read(path);
     const a = s.indexOf('### Orbitarium-bench — ');
@@ -73,10 +75,10 @@ test('all current Orbitarium references remain displayed; Astra Persistent has a
     const section = s.slice(a, b);
     for (const id of registry.current_arena) {
       const run = registry.runs.find(r => r.id === id);
-      if (run.live_url === null) assert.ok(section.includes('**'+run.model+'** | — |'), id);
+      if (run.live_url === null) assert.ok(section.includes('**'+(run.display_label ?? run.model)+'** | — |'), id);
       else assert.ok(section.includes('](' + run.live_url + ')'), id);
     }
-    assert.match(section, /\*\*GPT-6\.3 Astra Persistent\*\* \| — \|[^\n]*146[.,]39/);
+    assert.match(section, /\*\*GPT-6\.3 Astra Persistent\*\* \| \[[^\n]*146[.,]39/);
     assert.match(section, /GPT-6\.3 Astra Persistent[^\n]*2h 50/);
   }
 });

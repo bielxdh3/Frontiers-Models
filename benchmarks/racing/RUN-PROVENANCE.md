@@ -9,13 +9,15 @@
 | **GPT-6.1 Sol** | Git `6f55263669…` | Legacy | Archived |
 | **Gemini 3.8 Flash** | Git `a18fcaee71…` | Legacy | Archived |
 | **GPT-6 Astra** | Git `0c615e8dc3…` | Legacy | Archived |
-| **Opus 5.5** | Git `e75f298d49…` | Current | Archived |
+| **Opus 5.6** | Git `e6bf873ac3…` | Current | Archived |
+| **Sonnet 5.6** | Git `f4607a1232…` | Current | Archived |
 | **Fable 5.2** | Git `1db47a6366…` | Current | Archived |
 | **GPT-6.2 Sol** | Git `30b991965c…` | Current | Archived |
 | **Gemini 4 Neon** | Git `514c63c3ff…` | Current | Archived |
 | **Kimi K3.1 Pro** | Git `9bf6c93c9a…` | Current | Archived |
 | **GPT-6.3 Astra Persistent** | Git `6c8e413fab…` | Current | Archived |
 | **GPT-6.3 Astra MAX** | Git `6aafc5be06…` | Current | Archived |
+| **Opus 5.5** | Git `e75f298d49…` | Outdated | Archived |
 | **Fable 5.2 (V3.4.1)** | Git `6de1bddaae…` | Outdated | Archived |
 | **GPT-6.2 Astra** | Git `8f1ff2b06c…` | Outdated | Archived |
 | **GPT-6 Astra** | Git `daf0099699…` | Outdated | Archived |
@@ -36,13 +38,15 @@ Exact source hashes and project copies are indexed by [RUNS.json](./RUNS.json) a
 | **GPT-6.1 Sol** | Git `6f55263669…` | Legado | Arquivado |
 | **Gemini 3.8 Flash** | Git `a18fcaee71…` | Legado | Arquivado |
 | **GPT-6 Astra** | Git `0c615e8dc3…` | Legado | Arquivado |
-| **Opus 5.5** | Git `e75f298d49…` | Atual | Arquivado |
+| **Opus 5.6** | Git `e6bf873ac3…` | Atual | Arquivado |
+| **Sonnet 5.6** | Git `f4607a1232…` | Atual | Arquivado |
 | **Fable 5.2** | Git `1db47a6366…` | Atual | Arquivado |
 | **GPT-6.2 Sol** | Git `30b991965c…` | Atual | Arquivado |
 | **Gemini 4 Neon** | Git `514c63c3ff…` | Atual | Arquivado |
 | **Kimi K3.1 Pro** | Git `9bf6c93c9a…` | Atual | Arquivado |
 | **GPT-6.3 Astra Persistent** | Git `6c8e413fab…` | Atual | Arquivado |
 | **GPT-6.3 Astra MAX** | Git `6aafc5be06…` | Atual | Arquivado |
+| **Opus 5.5** | Git `e75f298d49…` | Desatualizado | Arquivado |
 | **Fable 5.2 (V3.4.1)** | Git `6de1bddaae…` | Desatualizado | Arquivado |
 | **GPT-6.2 Astra** | Git `8f1ff2b06c…` | Desatualizado | Arquivado |
 | **GPT-6 Astra** | Git `daf0099699…` | Desatualizado | Arquivado |

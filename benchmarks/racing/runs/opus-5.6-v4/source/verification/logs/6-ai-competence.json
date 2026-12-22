@@ -1,0 +1,164 @@
+{
+ "title": "AI competence over both races",
+ "pass": true,
+ "seconds": 0,
+ "checks": [
+  {
+   "name": "golden: no AI car stuck for more than 5 s",
+   "pass": true,
+   "detail": "[0,0,0,0,0,0]"
+  },
+  {
+   "name": "golden: no AI car off the track for more than 5 s",
+   "pass": true,
+   "detail": "[0,0,0,0,0]"
+  },
+  {
+   "name": "golden: at least one genuine AI overtake",
+   "pass": true,
+   "detail": "[{\"t\":22.2,\"by\":\"Okafor\",\"over\":\"Ibanez\",\"s\":1002,\"genuine\":true},{\"t\":28.8,\"by\":\"Lindqvist\",\"over\":\"Ibanez\",\"s\":1157,\"genuine\":true},{\"t\":61.9,\"by\":\"Lindqvist\",\"over\":\"Okafor\",\"s\":1982,\"genuine\":true}]"
+  },
+  {
+   "name": "night: no AI car stuck for more than 5 s",
+   "pass": true,
+   "detail": "[0,0,0,0,0,0]"
+  },
+  {
+   "name": "night: no AI car off the track for more than 5 s",
+   "pass": true,
+   "detail": "[0,0,0,0,0]"
+  },
+  {
+   "name": "night: at least one genuine AI overtake",
+   "pass": true,
+   "detail": "[{\"t\":26.5,\"by\":\"Lindqvist\",\"over\":\"Okafor\",\"s\":1112,\"genuine\":true},{\"t\":32.6,\"by\":\"Lindqvist\",\"over\":\"Ibanez\",\"s\":1266,\"genuine\":true},{\"t\":68.8,\"by\":\"Okafor\",\"over\":\"Ibanez\",\"s\":2110,\"genuine\":true}]"
+  }
+ ],
+ "data": {
+  "golden": {
+   "stuckSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "offTrackSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "genuineAiOvertakes": 8,
+   "first": [
+    {
+     "t": 22.2,
+     "by": "Okafor",
+     "over": "Ibanez",
+     "s": 1002,
+     "genuine": true
+    },
+    {
+     "t": 28.8,
+     "by": "Lindqvist",
+     "over": "Ibanez",
+     "s": 1157,
+     "genuine": true
+    },
+    {
+     "t": 61.9,
+     "by": "Lindqvist",
+     "over": "Okafor",
+     "s": 1982,
+     "genuine": true
+    },
+    {
+     "t": 97.9,
+     "by": "Lindqvist",
+     "over": "Sorel",
+     "s": 3009,
+     "genuine": true
+    },
+    {
+     "t": 222.2,
+     "by": "Lindqvist",
+     "over": "Marchetti",
+     "s": 3266,
+     "genuine": true
+    },
+    {
+     "t": 255.8,
+     "by": "Sorel",
+     "over": "Marchetti",
+     "s": 986,
+     "genuine": true
+    }
+   ],
+   "resets": []
+  },
+  "night": {
+   "stuckSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "offTrackSeconds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "genuineAiOvertakes": 8,
+   "first": [
+    {
+     "t": 26.5,
+     "by": "Lindqvist",
+     "over": "Okafor",
+     "s": 1112,
+     "genuine": true
+    },
+    {
+     "t": 32.6,
+     "by": "Lindqvist",
+     "over": "Ibanez",
+     "s": 1266,
+     "genuine": true
+    },
+    {
+     "t": 68.8,
+     "by": "Okafor",
+     "over": "Ibanez",
+     "s": 2110,
+     "genuine": true
+    },
+    {
+     "t": 159.4,
+     "by": "Lindqvist",
+     "over": "Sorel",
+     "s": 1517,
+     "genuine": true
+    },
+    {
+     "t": 178.8,
+     "by": "Okafor",
+     "over": "Sorel",
+     "s": 1972,
+     "genuine": true
+    },
+    {
+     "t": 223,
+     "by": "Lindqvist",
+     "over": "Marchetti",
+     "s": 3289,
+     "genuine": true
+    }
+   ],
+   "resets": []
+  }
+ },
+ "console": []
+}

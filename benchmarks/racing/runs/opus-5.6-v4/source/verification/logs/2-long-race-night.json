@@ -1,0 +1,305 @@
+{
+ "title": "Extended race, 6 laps, Night",
+ "pass": true,
+ "seconds": 109,
+ "checks": [
+  {
+   "name": "setup accepts 6 laps and Night",
+   "pass": true,
+   "detail": "{\"car\":0,\"livery\":0,\"laps\":6,\"level\":\"normal\",\"tod\":\"night\"}"
+  },
+  {
+   "name": "headlights and street lamps are active",
+   "pass": true,
+   "detail": "{\"headlights\":4,\"cones\":12,\"lampGrid\":true,\"lamps\":152,\"lampShaders\":true}"
+  },
+  {
+   "name": "player completed 6 timed laps",
+   "pass": true,
+   "detail": "[117.092,108.992,109.017,109.05,109.167,109.117]"
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "cold boot straight into Night starts a clean race",
+   "pass": true,
+   "detail": "{\"tod\":\"night\",\"headlights\":4,\"lamps\":true,\"clock\":1.5666666666666635,\"errors\":[]}"
+  }
+ ],
+ "data": {
+  "race": {
+   "laps": 6,
+   "clock": 666.2583333328918,
+   "entries": [
+    {
+     "name": "You",
+     "laps": [
+      117.092,
+      108.992,
+      109.017,
+      109.05,
+      109.167,
+      109.117
+     ],
+     "maxOffTrack": 0,
+     "crossed": 97
+    },
+    {
+     "name": "Marchetti",
+     "laps": [
+      122.325,
+      116.667,
+      117.883,
+      117.792,
+      116.308
+     ],
+     "maxOffTrack": 0,
+     "crossed": 90
+    },
+    {
+     "name": "Sorel",
+     "laps": [
+      123.133,
+      117.358,
+      116.483,
+      116.675,
+      113.917
+     ],
+     "maxOffTrack": 0,
+     "crossed": 91
+    },
+    {
+     "name": "Ibanez",
+     "laps": [
+      125.65,
+      116.45,
+      115.833,
+      117.625,
+      116.25
+     ],
+     "maxOffTrack": 0,
+     "crossed": 90
+    },
+    {
+     "name": "Okafor",
+     "laps": [
+      124.25,
+      115.142,
+      112.858,
+      112.858,
+      113.008
+     ],
+     "maxOffTrack": 0,
+     "crossed": 92
+    },
+    {
+     "name": "Lindqvist",
+     "laps": [
+      123.583,
+      115.033,
+      112.675,
+      112.708,
+      112.95
+     ],
+     "maxOffTrack": 0,
+     "crossed": 93
+    }
+   ],
+   "passes": [
+    {
+     "t": 8.4,
+     "by": "You",
+     "over": "Lindqvist",
+     "s": 565,
+     "genuine": true
+    },
+    {
+     "t": 15.1,
+     "by": "You",
+     "over": "Okafor",
+     "s": 822,
+     "genuine": true
+    },
+    {
+     "t": 23.4,
+     "by": "You",
+     "over": "Ibanez",
+     "s": 1039,
+     "genuine": true
+    },
+    {
+     "t": 26.5,
+     "by": "Lindqvist",
+     "over": "Okafor",
+     "s": 1112,
+     "genuine": true
+    },
+    {
+     "t": 28.8,
+     "by": "You",
+     "over": "Sorel",
+     "s": 1191,
+     "genuine": true
+    },
+    {
+     "t": 32.6,
+     "by": "Lindqvist",
+     "over": "Ibanez",
+     "s": 1266,
+     "genuine": true
+    },
+    {
+     "t": 45.1,
+     "by": "You",
+     "over": "Marchetti",
+     "s": 1604,
+     "genuine": true
+    },
+    {
+     "t": 68.8,
+     "by": "Okafor",
+     "over": "Ibanez",
+     "s": 2110,
+     "genuine": true
+    },
+    {
+     "t": 159.4,
+     "by": "Lindqvist",
+     "over": "Sorel",
+     "s": 1517,
+     "genuine": true
+    },
+    {
+     "t": 178.8,
+     "by": "Okafor",
+     "over": "Sorel",
+     "s": 1972,
+     "genuine": true
+    },
+    {
+     "t": 223,
+     "by": "Lindqvist",
+     "over": "Marchetti",
+     "s": 3289,
+     "genuine": true
+    },
+    {
+     "t": 253.6,
+     "by": "Okafor",
+     "over": "Marchetti",
+     "s": 956,
+     "genuine": true
+    },
+    {
+     "t": 464.9,
+     "by": "Sorel",
+     "over": "Marchetti",
+     "s": 41,
+     "genuine": true
+    }
+   ],
+   "results": [
+    {
+     "pos": 1,
+     "name": "You",
+     "time": 662.433,
+     "best": 108.992,
+     "projected": false
+    },
+    {
+     "pos": 2,
+     "name": "Lindqvist",
+     "time": 694.322,
+     "best": 112.675,
+     "projected": true
+    },
+    {
+     "pos": 3,
+     "name": "Okafor",
+     "time": 695.715,
+     "best": 112.858,
+     "projected": true
+    },
+    {
+     "pos": 4,
+     "name": "Sorel",
+     "time": 707.765,
+     "best": 113.917,
+     "projected": true
+    },
+    {
+     "pos": 5,
+     "name": "Marchetti",
+     "time": 714.139,
+     "best": 116.308,
+     "projected": true
+    },
+    {
+     "pos": 6,
+     "name": "Ibanez",
+     "time": 715.137,
+     "best": 115.833,
+     "projected": true
+    }
+   ],
+   "table": [
+    " DRIVER TIME GAP BEST LAP",
+    "1 You 11:02.433 1:48.992",
+    "2 Lindqvist ≈ 11:34.322 ≈ +31.9 1:52.675",
+    "3 Okafor ≈ 11:35.715 ≈ +33.3 1:52.858",
+    "4 Sorel ≈ 11:47.765 ≈ +45.3 1:53.917",
+    "5 Marchetti ≈ 11:54.139 ≈ +51.7 1:56.308",
+    "6 Ibanez ≈ 11:55.137 ≈ +52.7 1:55.833"
+   ],
+   "resets": [],
+   "monitor": {
+    "chase": {
+     "frames": 3509,
+     "minGround": 2.187,
+     "minWall": 1.813,
+     "violations": 0,
+     "examples": []
+    },
+    "cockpit": {
+     "frames": 0,
+     "minGround": 99,
+     "minWall": 99,
+     "violations": 0,
+     "examples": []
+    },
+    "maxStuckSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "maxOffTrackSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hubError": 0,
+    "physics": {
+     "safetyResets": 0,
+     "autoResets": 0,
+     "maxWheelGap": 0.2528636746047894,
+     "minClearance": 0.44550593386160386,
+     "steps": 81009,
+     "tunnels": 0,
+     "maxWallPen": 0,
+     "minCore": 1.6667942739207866
+    },
+    "steps": 79491
+   }
+  }
+ },
+ "console": []
+}

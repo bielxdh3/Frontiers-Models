@@ -1,0 +1,244 @@
+{
+ "engines": {
+  "coupe": {
+   "idle": 1000,
+   "redline": 7800,
+   "on": [
+    {
+     "file": "coupe_idle",
+     "rpm": 1199
+    },
+    {
+     "file": "coupe_on1",
+     "rpm": 1657
+    },
+    {
+     "file": "coupe_on2",
+     "rpm": 2767
+    },
+    {
+     "file": "coupe_on3",
+     "rpm": 3599
+    },
+    {
+     "file": "coupe_on4",
+     "rpm": 4951
+    },
+    {
+     "file": "coupe_on5",
+     "rpm": 5950
+    },
+    {
+     "file": "coupe_on6",
+     "rpm": 6868
+    },
+    {
+     "file": "coupe_on7",
+     "rpm": 7570
+    }
+   ],
+   "off": [
+    {
+     "file": "coupe_off1",
+     "rpm": 1634
+    },
+    {
+     "file": "coupe_off2",
+     "rpm": 2352
+    },
+    {
+     "file": "coupe_off3",
+     "rpm": 3221
+    },
+    {
+     "file": "coupe_off4",
+     "rpm": 4136
+    },
+    {
+     "file": "coupe_off5",
+     "rpm": 6576
+    }
+   ]
+  },
+  "hatch": {
+   "idle": 900,
+   "redline": 7400,
+   "on": [
+    {
+     "file": "hatch_idle",
+     "rpm": 839
+    },
+    {
+     "file": "hatch_on1",
+     "rpm": 1471
+    },
+    {
+     "file": "hatch_on2",
+     "rpm": 2008
+    },
+    {
+     "file": "hatch_on3",
+     "rpm": 2751
+    },
+    {
+     "file": "hatch_on4",
+     "rpm": 3628
+    },
+    {
+     "file": "hatch_on5",
+     "rpm": 4440
+    },
+    {
+     "file": "hatch_on6",
+     "rpm": 5393
+    },
+    {
+     "file": "hatch_on7",
+     "rpm": 6323
+    },
+    {
+     "file": "hatch_on8",
+     "rpm": 7167
+    }
+   ],
+   "off": [
+    {
+     "file": "hatch_off1",
+     "rpm": 1472
+    },
+    {
+     "file": "hatch_off2",
+     "rpm": 2009
+    },
+    {
+     "file": "hatch_off3",
+     "rpm": 3519
+    },
+    {
+     "file": "hatch_off4",
+     "rpm": 5157
+    }
+   ]
+  }
+ },
+ "loops": {
+  "squeal_a": {
+   "rms": 0.1
+  },
+  "squeal_b": {
+   "rms": 0.1
+  },
+  "squeal_c": {
+   "rms": 0.1
+  },
+  "roll_asphalt": {
+   "rms": 0.1
+  },
+  "roll_sand": {
+   "rms": 0.1
+  },
+  "roll_dirt": {
+   "rms": 0.1
+  },
+  "wind": {
+   "rms": 0.1
+  },
+  "scrape": {
+   "rms": 0.1
+  },
+  "nitro_loop": {
+   "rms": 0.1
+  },
+  "surf": {
+   "rms": 0.1
+  },
+  "surf_rocks": {
+   "rms": 0.1
+  },
+  "coast_wind": {
+   "rms": 0.1
+  },
+  "gulls": {
+   "rms": 0.06
+  },
+  "village": {
+   "rms": 0.1
+  },
+  "birds": {
+   "rms": 0.1
+  },
+  "cicadas": {
+   "rms": 0.1
+  },
+  "crickets": {
+   "rms": 0.1
+  },
+  "flags": {
+   "rms": 0.1
+  },
+  "walla": {
+   "rms": 0.1
+  },
+  "roll_curb": {
+   "rms": 0.14,
+   "refSpeed": 20
+  }
+ },
+ "shots": {
+  "nitro_start": {
+   "seconds": 2.4
+  },
+  "blowoff": {
+   "seconds": 1.2
+  },
+  "pop_a": {
+   "seconds": 0.49
+  },
+  "pop_b": {
+   "seconds": 0.7
+  },
+  "gear_a": {
+   "seconds": 0.32
+  },
+  "gear_b": {
+   "seconds": 0.84
+  },
+  "hit_metal": {
+   "seconds": 1.36
+  },
+  "hit_wall": {
+   "seconds": 0.59
+  },
+  "hit_light": {
+   "seconds": 0.98
+  },
+  "hit_heavy": {
+   "seconds": 3
+  },
+  "thump": {
+   "seconds": 0.57
+  },
+  "dirt_spray": {
+   "seconds": 1.7
+  },
+  "gull_a": {
+   "seconds": 4.6
+  },
+  "gull_b": {
+   "seconds": 3
+  },
+  "bell": {
+   "seconds": 16.87
+  },
+  "airhorn": {
+   "seconds": 2.9
+  },
+  "crowd": {
+   "seconds": 14
+  }
+ },
+ "music": {
+  "menu": "music_menu.ogg",
+  "results": "music_results.ogg"
+ }
+}

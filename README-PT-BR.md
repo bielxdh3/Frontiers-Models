@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — coleção de benchmarks independentes Racing e Orbitarium com 13 execuções em destaque (7 Racing e 6 Orbitarium)" width="100%" />
+<img src="./assets/frontier-models-hero-v7.svg" alt="Frontier Models — coleção de benchmarks independentes Racing e Orbitarium com 16 execuções em destaque (8 Racing e 8 Orbitarium)" width="100%" />
 
 <br/>
 
 [![Benchmark](https://img.shields.io/badge/benchmark-frontier%20models-7C3AED?style=flat)](./benchmarks)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2-2563EB?style=flat)](./docs/REPOSITORY-ARCHITECTURE.md)
-[![Execuções atuais](https://img.shields.io/badge/execu%C3%A7%C3%B5es%20atuais-13-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
+[![Execuções atuais](https://img.shields.io/badge/execu%C3%A7%C3%B5es%20atuais-16-DB2777?style=flat)](./benchmarks/racing/RUNS.json)
 
 # Frontier Models
 
@@ -28,7 +28,8 @@ V4.0 é o padrão; execuções anteriores indicam a versão.
 
 | Modelo atual | Jogar | Código-fonte | Tokens | Tempo |
 | --- | --- | --- | ---: | ---: |
-| ♬ **Opus 5.5 (V3.4)** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./benchmarks/racing/runs/opus-5.5-v3.4/source/) | — | — |
+| ♬ **Opus 5.6** | [Jogar](https://racing-opus-5.6.biel.dev.br/) | [Opus 5.6](./benchmarks/racing/runs/opus-5.6-v4/source/) | ~293,8 M | ~13h 41min (decorrido) |
+| ✧ **Sonnet 5.6** | [Jogar](https://racing-sonnet-5.6.biel.dev.br/) | [Sonnet 5.6](./benchmarks/racing/runs/sonnet-5.6-v4/source/) | ~333,3 M | ~9h 15min (decorrido) |
 | ✧ **Fable 5.2** | [Jogar](https://racing-fable-5.2-v4.biel.dev.br/) | [Fable 5.2](./benchmarks/racing/runs/fable-5.2-v4/source/) | ~58,32 M | 3h 42min (decorrido) |
 | ☀️ **GPT-6.2 Sol (V3.5)** | [Jogar](https://racing-gpt-6.2-sol.biel.dev.br/) | [GPT-6.2 Sol (V3.5)](./benchmarks/racing/runs/gpt-6.2-sol-v3.5/source/) | 5,75%\* | 1h 22min |
 | ◈ **Gemini 4 Neon (V3.5)** | [Jogar](https://racing-gemini-4-neon.biel.dev.br/) | [Gemini 4 Neon (V3.5)](./benchmarks/racing/runs/gemini-4-neon-v3.5/source/) | ~33,08 M | 3h 03min 19s |
@@ -50,35 +51,40 @@ V4.0 é o padrão; execuções anteriores indicam a versão.
 
 ### Orbitarium-bench — referências atuais
 
+Execuções marcadas com V3 usam o prompt atual; as outras são anteriores a ele.
+
 | Modelo | Projeto ao vivo | Código-fonte | Tokens | Tempo | Custo estimado |
 | --- | --- | --- | ---: | ---: | ---: |
+| ♬ **Opus 5.6 (V3)** | [Abrir Opus 5.6](https://orbitarium-opus-5.6.biel.dev.br/) | [Código: Opus 5.6](./benchmarks/solar-system/runs/opus-5.6/source/) | ~330,5 M | 11h 11min (decorrido) | US$ 137,58 |
+| ✧ **Sonnet 5.6 (V3)** | [Abrir Sonnet 5.6](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Código: Sonnet 5.6](./benchmarks/solar-system/runs/sonnet-5.6/source/) | ~452,2 M | 10h 48min (decorrido) | US$ 123,69 |
+| ✦ **GPT-6.3 Astra MAX (V3)** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max-v3/source/) | ~78,23 M | 1h 30min 11s (efetivo) | — |
 | ☀️ **GPT-6.1 Sol** | [Abrir GPT-6.1 Sol](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código: GPT-6.1 Sol](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Abrir Grok 4.7](https://orbitarium-grok-4.7.biel.dev.br) | [Código: Grok 4.7](./benchmarks/solar-system/runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Abrir Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | [Abrir Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
-| ✦ **GPT-6.3 Astra MAX** | [Abrir GPT-6.3 Astra MAX](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) | ~28,41 M | 58min 56s | — |
 | ✦ **GPT-6.3 Astra Persistent** | [Abrir GPT-6.3 Astra Persistent](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Código: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) | ~146,39 M | 2h 50min 19,338s (efetivo) | — |
 
-**Entradas V3 (próximas execuções):** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
+**Entradas V3:** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
 
 **Entradas Frontier V2:** [Prompt](./benchmarks/solar-system/prompts/frontier-v2.md).
 
 ## Como se organiza
 
 ```text
-FRONTIER MODELS                         2 benchmarks · 13 execuções atuais
+FRONTIER MODELS                         2 benchmarks · 16 execuções atuais
 │
-├── RACING-BENCH (V4.0 padrão)                 7 execuções atuais
+├── RACING-BENCH (V4.0 padrão)                 8 execuções atuais
 │   ├── entradas    racing-v4/ · 14 referências visuais
-│   ├── atuais      Opus 5.5 (V3.4) · Fable 5.2 · GPT-6.2 Sol (V3.5)
+│   ├── atuais      Opus 5.6 · Sonnet 5.6 · Fable 5.2 · GPT-6.2 Sol (V3.5)
 │   │               Gemini 4 Neon (V3.5) · Kimi K3.1 Pro
 │   │               GPT-6.3 Astra Persistent · GPT-6.3 Astra MAX
 │   └── histórico   substituídos / não frontier · legado V2.6 + prompts anteriores
 │
-├── ORBITARIUM-BENCH (Frontier V2)      6 referências atuais
-│   ├── entradas    frontier-v2.md · próxima: orbitarium-v3/ · 42 referências visuais
-│   ├── atuais      GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon
-│   │               Fable 5.2 · GPT-6.3 Astra MAX · GPT-6.3 Astra Persistent
+├── ORBITARIUM-BENCH (V3 padrão)        8 referências atuais
+│   ├── entradas    orbitarium-v3/ · 42 referências visuais · anterior: frontier-v2.md
+│   ├── atuais      Opus 5.6 (V3) · Sonnet 5.6 (V3) · GPT-6.3 Astra MAX (V3)
+│   │               GPT-6.1 Sol · Grok 4.7 · Gemini 4 Argon
+│   │               Fable 5.2 · GPT-6.3 Astra Persistent
 │   └── histórico   execuções antigas e não frontier
 │
 └── ORGANIZAÇÃO DO ACERVO (por benchmark)
@@ -94,6 +100,7 @@ Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as 
 
 | Modelo | Site anterior | Código-fonte | Tokens | Tempo |
 | --- | --- | --- | ---: | ---: |
+| ♬ **Opus 5.5 (V3.4)** | [Jogar](https://racing-opus-5.5.biel.dev.br/) | [Opus 5.5](./benchmarks/racing/runs/opus-5.5-v3.4/source/) | — | — |
 | ✧ **Fable 5.2 (V3.4.1)** | [Jogar](https://racing-fable-5.2.biel.dev.br/) | [Fable 5.2 (V3.4.1)](./benchmarks/racing/runs/fable-5.2-v3.4.1/source/) | ~475,74 M | ~11 h |
 | ✦ **GPT-6.2 Astra (V3.4.1)** | [Jogar](https://racing-gpt-6.2-astra.biel.dev.br/) | [GPT-6.2 Astra (V3.4.1)](./benchmarks/racing/runs/gpt-astra-6.2-v3.4.1/source/) | ~21%\* | 5 h 02 min\* |
 | ✦ **GPT-6 Astra (V3.4)** | [Jogar](https://racing-gpt-6-astra.biel.dev.br/) | [GPT-6 Astra](./benchmarks/racing/runs/gpt-6-astra-v3.4/source/) | — | — |
@@ -123,6 +130,7 @@ Execuções anteriores e referências fora da arena atual.
 | ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/GEMINI-3.8-FLASH-PROVENANCE.md) |
 | ✦ **GPT-6 Astra** | Desatualizado | [Abrir](https://orbitarium-gpt-6-astra.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) |
 | ◆ **Fable 5.1** | Desatualizado | [Abrir](https://fable-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/fable/frontier-v2/) |
+| ✦ **GPT-6.3 Astra MAX** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) |
 
 ## O que é Frontier Models?
 
@@ -144,7 +152,7 @@ Prompts anteriores: [V3.3](./benchmarks/racing/prompts/racing-v3.3.md), [V3.2](.
 
 O Orbitarium-bench pede a cada modelo que construa um produto completo e interativo do Sistema Solar a partir de uma especificação extensa. Ele testa design de produto, simulação e lógica orbital, câmera/navegação, estado temporal, acessibilidade, desempenho, robustez, honestidade científica, ferramentas educacionais e QA.
 
-O **Orbitarium V3** é a próxima edição: um Sistema Solar cinematográfico para explorar e, a um botão de distância, um sandbox de física com vinte ferramentas e planetas que colidem como matéria simulada.
+O **Orbitarium V3** é a edição atual: um Sistema Solar cinematográfico para explorar e, a um botão de distância, um sandbox de física com vinte ferramentas e planetas que colidem como matéria simulada.
 
 [Prompt V3](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 referências visuais](./benchmarks/solar-system/prompts/orbitarium-v3/refs/) · [Projetos e código](./benchmarks/solar-system/README-PT-BR.md).
 
