@@ -57,7 +57,7 @@ Runs marked V3 use the current prompt; the others came before it.
 | --- | --- | --- | ---: | ---: | ---: |
 | ♬ **Opus 5.6 (V3)** | [Open Opus 5.6](https://orbitarium-opus-5.6.biel.dev.br/) | [Code: Opus 5.6](./benchmarks/solar-system/runs/opus-5.6/source/) | ~330.5M | 11h 11m (elapsed) | $137.58 |
 | ✧ **Sonnet 5.6 (V3)** | [Open Sonnet 5.6](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Code: Sonnet 5.6](./benchmarks/solar-system/runs/sonnet-5.6/source/) | ~452.2M | 10h 48m (elapsed) | $123.69 |
-| ✦ **GPT-6.3 Astra MAX (V3)** | — | [Code: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max-v3/source/) | ~78.23M | 1h 30m 11s (effective) | — |
+| ✦ **GPT-6.3 Astra MAX (V3)** | [Open GPT-6.3 Astra MAX](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Code: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max-v3/source/) | ~78.23M | 1h 30m 11s (effective) | — |
 | ☀️ **GPT-6.1 Sol** | [Open GPT-6.1 Sol](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code: GPT-6.1 Sol](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Open Grok 4.7](https://orbitarium-grok-4.7.biel.dev.br) | [Code: Grok 4.7](./benchmarks/solar-system/runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Open Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
