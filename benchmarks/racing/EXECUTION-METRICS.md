@@ -148,6 +148,21 @@ Codex CLI 0.177.1; model gpt-6.3-astra; persistent; context 828,400 tokens. Sess
 
 Owner-supplied Codex CLI 0.177.1 JSONL summary, session 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); model gpt-6.3-astra, effort max, context 828,400 tokens. December 11, 2026 (reported UTC−4), start 20:07:43.343, completion 20:51:22.527; quota readings 20:08:27.834 and 20:51:20.885. Last call: input 176,040 (including cache 175,872), output 1,102 (including reasoning 141), total 177,142. Cache and reasoning are included, not added twice. Quotas are integer percentages; no pre-first-call snapshot or exact quota-unit conversion. Elapsed is not independently established active time. No monetary cost or generation TPS inferred.
 
+### Sonnet 5.6 (V4.0)
+
+| Measurement | Reported value |
+| --- | ---: |
+| Project elapsed time (first prompt to delivery) | ~9h 15m |
+| API time (session) | 4h 48m |
+| Uncached input | ~108.2K |
+| Cache write | ~8.5M |
+| Cache read | ~321.9M |
+| Output | ~2.8M |
+| **Total tokens including cache** | **~333.3M** |
+| Estimated cost (USD) | 94.24 |
+
+Source: owner-provided Claude Code usage panel, Sonnet 5.6 column only; token figures are rounded by the panel. Elapsed time comes from the local session log, December 21–22, 2026 (UTC−4), and includes waiting for tests; it is not active time. The panel counters cover the whole session and may include work done after delivery. The cost is an estimate, not a charge.
+
 ## Português
 
 **Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
@@ -296,3 +311,18 @@ Codex CLI 0.177.1; modelo gpt-6.3-astra; persistent; contexto 828.400 tokens. Se
 | Cota equivalente Plus semanal | ~8% |
 
 Resumo JSONL do Codex CLI 0.177.1 fornecido pelo mantenedor, sessão 01a26793-b5e5-7bb0-ae33-844483faac60 (Open racing-v4.zip); modelo gpt-6.3-astra, esforço max, contexto 828.400 tokens. 11/12/2026 (UTC−4 informado), início 20:07:43.343, conclusão 20:51:22.527; leituras da cota 20:08:27.834 e 20:51:20.885. Última chamada: entrada 176.040 (inclui cache 175.872), saída 1.102 (inclui reasoning 141), total 177.142. Cache e reasoning não são somados novamente. Cotas em percentuais inteiros; sem leitura imediatamente anterior à primeira chamada ou conversão exata em unidades. Tempo decorrido não equivale a tempo ativo confirmado. Não se infere custo monetário nem TPS de geração.
+
+### Sonnet 5.6 (V4.0)
+
+| Medida | Valor informado |
+| --- | ---: |
+| Tempo decorrido do projeto (primeiro prompt até a entrega) | ~9h 15min |
+| Tempo de API (sessão) | 4h 48min |
+| Entrada sem cache | ~108,2 mil |
+| Gravação de cache | ~8,5 M |
+| Leitura de cache | ~321,9 M |
+| Saída | ~2,8 M |
+| **Total de tokens incluindo cache** | **~333,3 M** |
+| Custo estimado (US$) | 94,24 |
+
+Fonte: painel de uso do Claude Code fornecido pelo mantenedor, somente a coluna do Sonnet 5.6; os tokens são arredondados pelo painel. O tempo decorrido vem do registro local da sessão, 21–22/12/2026 (UTC−4), e inclui a espera dos testes; não é tempo ativo. Os contadores do painel cobrem a sessão inteira e podem incluir trabalho posterior à entrega. O custo é uma estimativa, não uma cobrança.
