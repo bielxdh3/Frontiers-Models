@@ -1,0 +1,45 @@
+{
+ "title": "Cutting off the track does not count a lap",
+ "pass": true,
+ "seconds": 31,
+ "checks": [
+  {
+   "name": "crossing the line without the checkpoints counts no lap",
+   "pass": true,
+   "detail": "{\"a\":{\"crossed\":1,\"lap\":1,\"progress\":0.9787548603248979},\"b\":{\"crossed\":1,\"lap\":1,\"laps\":0,\"progress\":18.612027652429333}}"
+  },
+  {
+   "name": "leaving the road for more than 3 s brings the car back to it",
+   "pass": true,
+   "detail": "{\"reset\":true,\"after\":3.82,\"farthest\":43.4,\"reason\":\"off-track\",\"backAt\":0.01}"
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "data": {
+  "shortCut": {
+   "a": {
+    "crossed": 1,
+    "lap": 1,
+    "progress": 0.9787548603248979
+   },
+   "b": {
+    "crossed": 1,
+    "lap": 1,
+    "laps": 0,
+    "progress": 18.612027652429333
+   }
+  },
+  "offRoad": {
+   "reset": true,
+   "after": 3.82,
+   "farthest": 43.4,
+   "reason": "off-track",
+   "backAt": 0.01
+  }
+ },
+ "console": []
+}

@@ -1,0 +1,4601 @@
+{
+ "errors": {},
+ "build": {
+  "files": 202,
+  "megabytes": 242.1,
+  "indexAtRoot": true,
+  "track": true,
+  "modelFiles": [],
+  "refsShipped": [],
+  "addressesInCode": [],
+  "pass": true
+ },
+ "machine": {
+  "cpu": "AMD Ryzen 7 5700G with Radeon Graphics",
+  "threads": 16,
+  "memoryGB": 32,
+  "os": "Windows_NT 10.0.26300",
+  "node": "v24.14.1",
+  "browser": "chrome 150.0.7871.127",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+ },
+ "tests": {
+  "1-race-journey": {
+   "title": "Full race journey, 3 laps, Golden Hour",
+   "pass": true,
+   "seconds": 88,
+   "checks": [
+    {
+     "name": "garage switches between the two cars and the liveries",
+     "pass": true,
+     "detail": "{\"a\":[0,0],\"b\":1,\"d\":[0,0]}"
+    },
+    {
+     "name": "defaults are 3 laps, normal, Golden Hour",
+     "pass": true,
+     "detail": "{\"car\":0,\"livery\":0,\"laps\":3,\"level\":\"normal\",\"tod\":\"golden\"}"
+    },
+    {
+     "name": "audio context is running after the first key",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "nitro fires on Shift and drains the meter",
+     "pass": true,
+     "detail": "{\"before\":{\"s\":379.94818923541743,\"t\":2.3601507208754318,\"yaw\":-0.0028888129229332664,\"kmh\":27.869182861827834,\"nitro\":0.5,\"clock\":1.2583333333333313,\"time\":10.066666666666736},\"after\":{\"s\":400.85342796666464,\"t\":2.3511597894550853,\"yaw\":-0.10203350394743627,\"kmh\":71.81239822993427,\"nitro\":0.13888888888889017,\"clock\":2.774999999999993,\"time\":11.583333333333316}}"
+    },
+    {
+     "name": "C switches to the cockpit",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "C switches back to the chase camera",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "player completed 3 timed laps",
+     "pass": true,
+     "detail": "[118.05,107.05,107.017]"
+    },
+    {
+     "name": "lap time within 1:40-2:30",
+     "pass": true,
+     "detail": "[118.05,107.05,107.017]"
+    },
+    {
+     "name": "results list all six drivers",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "cars still running carry a projected time marked ≈",
+     "pass": true,
+     "detail": "[\" DRIVER TIME GAP BEST LAP\",\"1 You 5:32.117 1:47.017\",\"2 Lindqvist ≈ 5:56.735 ≈ +24.6 1:56.108\",\"3 Okafor ≈ 6:00.198 ≈ +28.1 1:55.967\",\"4 Sorel ≈ 6:02.485 ≈ +30.4 1:56.992\",\"5 Marchetti ≈ 6:05.494 ≈ +33.4 1:57.317\",\"6 Ibanez ≈ 6:05.752 ≈ +33.6 1:57.158\"]"
+    },
+    {
+     "name": "RACE AGAIN starts a fresh race",
+     "pass": true,
+     "detail": "{\"lap\":0,\"laps\":[0,0,0,0,0,0],\"clock\":0.03333333333333333,\"events\":0}"
+    },
+    {
+     "name": "no console errors",
+     "pass": true,
+     "detail": "[]"
+    }
+   ]
+  },
+  "2-long-race-night": {
+   "title": "Extended race, 6 laps, Night",
+   "pass": true,
+   "seconds": 109,
+   "checks": [
+    {
+     "name": "setup accepts 6 laps and Night",
+     "pass": true,
+     "detail": "{\"car\":0,\"livery\":0,\"laps\":6,\"level\":\"normal\",\"tod\":\"night\"}"
+    },
+    {
+     "name": "headlights and street lamps are active",
+     "pass": true,
+     "detail": "{\"headlights\":4,\"cones\":12,\"lampGrid\":true,\"lamps\":152,\"lampShaders\":true}"
+    },
+    {
+     "name": "player completed 6 timed laps",
+     "pass": true,
+     "detail": "[117.092,108.992,109.017,109.05,109.167,109.117]"
+    },
+    {
+     "name": "no console errors",
+     "pass": true,
+     "detail": "[]"
+    },
+    {
+     "name": "cold boot straight into Night starts a clean race",
+     "pass": true,
+     "detail": "{\"tod\":\"night\",\"headlights\":4,\"lamps\":true,\"clock\":1.5666666666666635,\"errors\":[]}"
+    }
+   ]
+  },
+  "3-state-hygiene": {
+   "title": "Pause, restart and menu, three cycles",
+   "pass": true,
+   "seconds": 66,
+   "checks": [
+    {
+     "name": "pausing freezes the simulation and resuming continues it",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "pausing mutes the race buses",
+     "pass": true,
+     "detail": "[0,0,0]"
+    },
+    {
+     "name": "a restart carries nothing over",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "voices do not pile up",
+     "pass": true,
+     "detail": "[[65,66,3],[66,66,3],[67,66,3]]"
+    },
+    {
+     "name": "JS heap is stable (cycle 3 against cycle 1, after GC)",
+     "pass": true,
+     "detail": "[579.8,580.1,580.3]"
+    },
+    {
+     "name": "nothing stays on the graphics card that no object uses any more",
+     "pass": true,
+     "detail": "{\"uploadedSinceStart\":62,\"unused\":[]}"
+    },
+    {
+     "name": "scene graph, textures and shadow casters are the same after every cycle",
+     "pass": true,
+     "detail": "[{\"geometries\":1305,\"textures\":87,\"objects\":1325,\"casters\":936},{\"geometries\":1309,\"textures\":87,\"objects\":1325,\"casters\":936},{\"geometries\":1309,\"textures\":87,\"objects\":1325,\"casters\":936}]"
+    },
+    {
+     "name": "no frame hooks leak",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "no console errors",
+     "pass": true,
+     "detail": "[]"
+    }
+   ]
+  },
+  "4-steering-controls": {
+   "title": "Steering and control integrity on the Z1 straight",
+   "pass": true,
+   "seconds": 80,
+   "checks": [
+    {
+     "name": "D steers right: positive lateral displacement and clockwise yaw",
+     "pass": true,
+     "detail": "{\"kmh\":83.5,\"heldSeconds\":0.608,\"lateral\":3.81,\"yaw\":19.25}"
+    },
+    {
+     "name": "A steers left: negative lateral displacement and counter-clockwise yaw",
+     "pass": true,
+     "detail": "{\"kmh\":83.3,\"heldSeconds\":0.6,\"lateral\":-3.54,\"yaw\":-18.74}"
+    },
+    {
+     "name": "arrow keys agree with D and A",
+     "pass": true,
+     "detail": "{\"R\":{\"kmh\":83.5,\"heldSeconds\":0.6,\"lateral\":3.72,\"yaw\":19.04},\"L\":{\"kmh\":82.9,\"heldSeconds\":0.6,\"lateral\":-3.76,\"yaw\":-18.74}}"
+    },
+    {
+     "name": "Shift raises acceleration",
+     "pass": true,
+     "detail": "{\"without\":{\"seconds\":2.017,\"from\":90.7,\"to\":115.2,\"accel\":3.368,\"meter\":[0.512,0.561]},\"with\":{\"seconds\":2.017,\"from\":90.2,\"to\":119.5,\"accel\":4.027,\"meter\":[0.511,0.031]},\"gainPercent\":19.6}"
+    },
+    {
+     "name": "Shift drains the nitro meter",
+     "pass": true,
+     "detail": "{\"without\":{\"seconds\":2.017,\"from\":90.7,\"to\":115.2,\"accel\":3.368,\"meter\":[0.512,0.561]},\"with\":{\"seconds\":2.017,\"from\":90.2,\"to\":119.5,\"accel\":4.027,\"meter\":[0.511,0.031]},\"gainPercent\":19.6}"
+    },
+    {
+     "name": "gamepad: RT, LT, stick, A, RB, Y and Start do what the table says",
+     "pass": true,
+     "detail": "{\"rt\":1,\"stickRight\":0.7060499469820307,\"stickLeft\":-0.7060499469820307,\"rb\":true,\"a\":true,\"lt\":1,\"y\":true,\"start\":\"paused\"}"
+    },
+    {
+     "name": "no console errors",
+     "pass": true,
+     "detail": "[]"
+    }
+   ]
+  },
+  "5-anti-cut": {
+   "title": "Cutting off the track does not count a lap",
+   "pass": true,
+   "seconds": 31,
+   "checks": [
+    {
+     "name": "crossing the line without the checkpoints counts no lap",
+     "pass": true,
+     "detail": "{\"a\":{\"crossed\":1,\"lap\":1,\"progress\":0.9787548603248979},\"b\":{\"crossed\":1,\"lap\":1,\"laps\":0,\"progress\":18.612027652429333}}"
+    },
+    {
+     "name": "leaving the road for more than 3 s brings the car back to it",
+     "pass": true,
+     "detail": "{\"reset\":true,\"after\":3.82,\"farthest\":43.4,\"reason\":\"off-track\",\"backAt\":0.01}"
+    },
+    {
+     "name": "no console errors",
+     "pass": true,
+     "detail": "[]"
+    }
+   ]
+  },
+  "6-ai-competence": {
+   "title": "AI competence over both races",
+   "pass": true,
+   "seconds": 0,
+   "checks": [
+    {
+     "name": "golden: no AI car stuck for more than 5 s",
+     "pass": true,
+     "detail": "[0,0,0,0,0,0]"
+    },
+    {
+     "name": "golden: no AI car off the track for more than 5 s",
+     "pass": true,
+     "detail": "[0,0,0,0,0]"
+    },
+    {
+     "name": "golden: at least one genuine AI overtake",
+     "pass": true,
+     "detail": "[{\"t\":22.2,\"by\":\"Okafor\",\"over\":\"Ibanez\",\"s\":1002,\"genuine\":true},{\"t\":28.8,\"by\":\"Lindqvist\",\"over\":\"Ibanez\",\"s\":1157,\"genuine\":true},{\"t\":61.9,\"by\":\"Lindqvist\",\"over\":\"Okafor\",\"s\":1982,\"genuine\":true}]"
+    },
+    {
+     "name": "night: no AI car stuck for more than 5 s",
+     "pass": true,
+     "detail": "[0,0,0,0,0,0]"
+    },
+    {
+     "name": "night: no AI car off the track for more than 5 s",
+     "pass": true,
+     "detail": "[0,0,0,0,0]"
+    },
+    {
+     "name": "night: at least one genuine AI overtake",
+     "pass": true,
+     "detail": "[{\"t\":26.5,\"by\":\"Lindqvist\",\"over\":\"Okafor\",\"s\":1112,\"genuine\":true},{\"t\":32.6,\"by\":\"Lindqvist\",\"over\":\"Ibanez\",\"s\":1266,\"genuine\":true},{\"t\":68.8,\"by\":\"Okafor\",\"over\":\"Ibanez\",\"s\":2110,\"genuine\":true}]"
+    }
+   ]
+  },
+  "7-world-integrity": {
+   "title": "World, physics and camera integrity",
+   "pass": true,
+   "seconds": 18,
+   "checks": [
+    {
+     "name": "validateWorld() reports 0 errors",
+     "pass": true,
+     "detail": "[]"
+    },
+    {
+     "name": "the driver camera keeps clear of roof, pillars and dash at every head position",
+     "pass": true,
+     "detail": "{\"coupe\":{\"nearest\":0.133,\"nearestInView\":0.164,\"headTravel\":0.087,\"nearPlane\":0.05},\"hatch\":{\"nearest\":0.153,\"nearestInView\":0.175,\"headTravel\":0.087,\"nearPlane\":0.05}}"
+    },
+    {
+     "name": "barrier stress: 2088 rams at 270 km/h with nitro around the whole circuit, nothing gets through",
+     "pass": true,
+     "detail": "{\"kmh\":270,\"runs\":2088,\"hits\":1776,\"kinds\":{\"wood\":271,\"rock\":198,\"post\":420,\"stone\":318,\"rail\":391,\"building\":178},\"deepest\":1.71,\"deepestCase\":\"Vento GT at s = 1150 m, coming down on the barrier out of a jump\",\"closest\":0.24,\"through\":[],\"belowGround\":[]}"
+    },
+    {
+     "name": "golden: zero safety resets, zero tunnelling",
+     "pass": true,
+     "detail": "{\"safetyResets\":0,\"autoResets\":0,\"maxWheelGap\":0.2272919071796764,\"minClearance\":0.4443171429727286,\"steps\":41370,\"tunnels\":0,\"maxWallPen\":0.012211512980220163,\"minCore\":0.9706776056124281}"
+    },
+    {
+     "name": "golden: wheels stay on a surface (gap ≤ 1.5 m) and the chassis above it",
+     "pass": true,
+     "detail": "{\"gap\":0.2272919071796764,\"clearance\":0.4443171429727286}"
+    },
+    {
+     "name": "golden: chase camera never inside geometry",
+     "pass": true,
+     "detail": "{\"frames\":1404,\"minGround\":2.188,\"minWall\":1.726,\"violations\":0,\"examples\":[]}"
+    },
+    {
+     "name": "golden: cockpit camera never below ground",
+     "pass": true,
+     "detail": "{\"frames\":1740,\"minGround\":1.051,\"minWall\":3.872,\"violations\":0,\"examples\":[]}"
+    },
+    {
+     "name": "golden: wheel hubs coincide with the chassis transform",
+     "pass": true,
+     "detail": "0"
+    },
+    {
+     "name": "night: zero safety resets, zero tunnelling",
+     "pass": true,
+     "detail": "{\"safetyResets\":0,\"autoResets\":0,\"maxWheelGap\":0.2528636746047894,\"minClearance\":0.44550593386160386,\"steps\":81009,\"tunnels\":0,\"maxWallPen\":0,\"minCore\":1.6667942739207866}"
+    },
+    {
+     "name": "night: wheels stay on a surface (gap ≤ 1.5 m) and the chassis above it",
+     "pass": true,
+     "detail": "{\"gap\":0.2528636746047894,\"clearance\":0.44550593386160386}"
+    },
+    {
+     "name": "night: chase camera never inside geometry",
+     "pass": true,
+     "detail": "{\"frames\":3509,\"minGround\":2.187,\"minWall\":1.813,\"violations\":0,\"examples\":[]}"
+    },
+    {
+     "name": "night: wheel hubs coincide with the chassis transform",
+     "pass": true,
+     "detail": "0"
+    }
+   ]
+  },
+  "8-scene-audit": {
+   "title": "Scene, asset and pipeline audit",
+   "pass": true,
+   "seconds": 39,
+   "checks": [
+    {
+     "name": "Low: every shader program links in all zones, day and night",
+     "pass": true,
+     "detail": "{\"golden 560\":{\"notLinked\":[],\"glError\":0,\"calls\":515,\"triangles\":1502801,\"cascades\":2},\"golden 980\":{\"notLinked\":[],\"glError\":0,\"calls\":473,\"triangles\":1456934,\"cascades\":2},\"golden 1840\":{\"notLinked\":[],\"glError\":0,\"calls\":769,\"triangles\":3675217,\"cascades\":2},\"golden 3260\":{\"notLinked\":[],\"glError\":0,\"calls\":457,\"triangles\":1236770,\"cascades\":2},\"night 560\":{\"notLinked\":[],\"glError\":0,\"calls\":523,\"triangles\":1502081,\"cascades\":2},\"night 980\":{\"notLinked\":[],\"glError\":0,\"calls\":488,\"triangles\":1617268,\"cascades\":2},\"night 1840\":{\"notLinked\":[],\"glError\":0,\"calls\":763,\"triangles\":3612257,\"cascades\":2},\"night 3260\":{\"notLinked\":[],\"glError\":0,\"calls\":467,\"triangles\":1255632,\"cascades\":2}}"
+    },
+    {
+     "name": "all conditions hold at Golden Hour",
+     "pass": true,
+     "detail": "[]"
+    },
+    {
+     "name": "all conditions hold at Night",
+     "pass": true,
+     "detail": "[]"
+    },
+    {
+     "name": "night: at least 2 SpotLights and the lamp grid are lit",
+     "pass": true,
+     "detail": "{\"lampRecords\":236,\"streetLamps\":152,\"spotLights\":4,\"spotLightsActive\":4,\"lampGridOn\":1}"
+    },
+    {
+     "name": "no console errors",
+     "pass": true,
+     "detail": "[]"
+    },
+    {
+     "name": "no request left the local server",
+     "pass": true,
+     "detail": "[]"
+    },
+    {
+     "name": "no failed request",
+     "pass": true,
+     "detail": "[]"
+    }
+   ]
+  }
+ },
+ "shared": {
+  "golden": {
+   "laps": 3,
+   "clock": 335.94166666652546,
+   "entries": [
+    {
+     "name": "You",
+     "laps": [
+      118.05,
+      107.05,
+      107.017
+     ],
+     "maxOffTrack": 0,
+     "crossed": 49
+    },
+    {
+     "name": "Marchetti",
+     "laps": [
+      122.058,
+      117.317
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Sorel",
+     "laps": [
+      122.925,
+      116.992
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Ibanez",
+     "laps": [
+      124.492,
+      117.158
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Okafor",
+     "laps": [
+      124.292,
+      115.967
+     ],
+     "maxOffTrack": 0,
+     "crossed": 45
+    },
+    {
+     "name": "Lindqvist",
+     "laps": [
+      122.825,
+      116.108
+     ],
+     "maxOffTrack": 0,
+     "crossed": 46
+    }
+   ],
+   "passes": [
+    {
+     "t": 11.4,
+     "by": "You",
+     "over": "Lindqvist",
+     "s": 679,
+     "genuine": true
+    },
+    {
+     "t": 19.8,
+     "by": "You",
+     "over": "Okafor",
+     "s": 940,
+     "genuine": true
+    },
+    {
+     "t": 21.7,
+     "by": "You",
+     "over": "Ibanez",
+     "s": 992,
+     "genuine": true
+    },
+    {
+     "t": 22.2,
+     "by": "Okafor",
+     "over": "Ibanez",
+     "s": 1002,
+     "genuine": true
+    },
+    {
+     "t": 28.8,
+     "by": "Lindqvist",
+     "over": "Ibanez",
+     "s": 1157,
+     "genuine": true
+    },
+    {
+     "t": 52.3,
+     "by": "You",
+     "over": "Sorel",
+     "s": 1775,
+     "genuine": true
+    },
+    {
+     "t": 61.9,
+     "by": "Lindqvist",
+     "over": "Okafor",
+     "s": 1982,
+     "genuine": true
+    },
+    {
+     "t": 70.8,
+     "by": "You",
+     "over": "Marchetti",
+     "s": 2234,
+     "genuine": true
+    },
+    {
+     "t": 97.9,
+     "by": "Lindqvist",
+     "over": "Sorel",
+     "s": 3009,
+     "genuine": true
+    },
+    {
+     "t": 222.2,
+     "by": "Lindqvist",
+     "over": "Marchetti",
+     "s": 3266,
+     "genuine": true
+    },
+    {
+     "t": 255.8,
+     "by": "Sorel",
+     "over": "Marchetti",
+     "s": 986,
+     "genuine": true
+    },
+    {
+     "t": 255.8,
+     "by": "Okafor",
+     "over": "Marchetti",
+     "s": 987,
+     "genuine": true
+    },
+    {
+     "t": 287,
+     "by": "Okafor",
+     "over": "Sorel",
+     "s": 1770,
+     "genuine": true
+    }
+   ],
+   "results": [
+    {
+     "pos": 1,
+     "name": "You",
+     "time": 332.117,
+     "best": 107.017,
+     "projected": false
+    },
+    {
+     "pos": 2,
+     "name": "Lindqvist",
+     "time": 356.735,
+     "best": 116.108,
+     "projected": true
+    },
+    {
+     "pos": 3,
+     "name": "Okafor",
+     "time": 360.198,
+     "best": 115.967,
+     "projected": true
+    },
+    {
+     "pos": 4,
+     "name": "Sorel",
+     "time": 362.485,
+     "best": 116.992,
+     "projected": true
+    },
+    {
+     "pos": 5,
+     "name": "Marchetti",
+     "time": 365.494,
+     "best": 117.317,
+     "projected": true
+    },
+    {
+     "pos": 6,
+     "name": "Ibanez",
+     "time": 365.752,
+     "best": 117.158,
+     "projected": true
+    }
+   ],
+   "table": [
+    " DRIVER TIME GAP BEST LAP",
+    "1 You 5:32.117 1:47.017",
+    "2 Lindqvist ≈ 5:56.735 ≈ +24.6 1:56.108",
+    "3 Okafor ≈ 6:00.198 ≈ +28.1 1:55.967",
+    "4 Sorel ≈ 6:02.485 ≈ +30.4 1:56.992",
+    "5 Marchetti ≈ 6:05.494 ≈ +33.4 1:57.317",
+    "6 Ibanez ≈ 6:05.752 ≈ +33.6 1:57.158"
+   ],
+   "resets": [],
+   "monitor": {
+    "chase": {
+     "frames": 1404,
+     "minGround": 2.188,
+     "minWall": 1.726,
+     "violations": 0,
+     "examples": []
+    },
+    "cockpit": {
+     "frames": 1740,
+     "minGround": 1.051,
+     "minWall": 3.872,
+     "violations": 0,
+     "examples": []
+    },
+    "maxStuckSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "maxOffTrackSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hubError": 0,
+    "physics": {
+     "safetyResets": 0,
+     "autoResets": 0,
+     "maxWheelGap": 0.2272919071796764,
+     "minClearance": 0.4443171429727286,
+     "steps": 41370,
+     "tunnels": 0,
+     "maxWallPen": 0.012211512980220163,
+     "minCore": 0.9706776056124281
+    },
+    "steps": 39853
+   }
+  },
+  "night": {
+   "laps": 6,
+   "clock": 666.2583333328918,
+   "entries": [
+    {
+     "name": "You",
+     "laps": [
+      117.092,
+      108.992,
+      109.017,
+      109.05,
+      109.167,
+      109.117
+     ],
+     "maxOffTrack": 0,
+     "crossed": 97
+    },
+    {
+     "name": "Marchetti",
+     "laps": [
+      122.325,
+      116.667,
+      117.883,
+      117.792,
+      116.308
+     ],
+     "maxOffTrack": 0,
+     "crossed": 90
+    },
+    {
+     "name": "Sorel",
+     "laps": [
+      123.133,
+      117.358,
+      116.483,
+      116.675,
+      113.917
+     ],
+     "maxOffTrack": 0,
+     "crossed": 91
+    },
+    {
+     "name": "Ibanez",
+     "laps": [
+      125.65,
+      116.45,
+      115.833,
+      117.625,
+      116.25
+     ],
+     "maxOffTrack": 0,
+     "crossed": 90
+    },
+    {
+     "name": "Okafor",
+     "laps": [
+      124.25,
+      115.142,
+      112.858,
+      112.858,
+      113.008
+     ],
+     "maxOffTrack": 0,
+     "crossed": 92
+    },
+    {
+     "name": "Lindqvist",
+     "laps": [
+      123.583,
+      115.033,
+      112.675,
+      112.708,
+      112.95
+     ],
+     "maxOffTrack": 0,
+     "crossed": 93
+    }
+   ],
+   "passes": [
+    {
+     "t": 8.4,
+     "by": "You",
+     "over": "Lindqvist",
+     "s": 565,
+     "genuine": true
+    },
+    {
+     "t": 15.1,
+     "by": "You",
+     "over": "Okafor",
+     "s": 822,
+     "genuine": true
+    },
+    {
+     "t": 23.4,
+     "by": "You",
+     "over": "Ibanez",
+     "s": 1039,
+     "genuine": true
+    },
+    {
+     "t": 26.5,
+     "by": "Lindqvist",
+     "over": "Okafor",
+     "s": 1112,
+     "genuine": true
+    },
+    {
+     "t": 28.8,
+     "by": "You",
+     "over": "Sorel",
+     "s": 1191,
+     "genuine": true
+    },
+    {
+     "t": 32.6,
+     "by": "Lindqvist",
+     "over": "Ibanez",
+     "s": 1266,
+     "genuine": true
+    },
+    {
+     "t": 45.1,
+     "by": "You",
+     "over": "Marchetti",
+     "s": 1604,
+     "genuine": true
+    },
+    {
+     "t": 68.8,
+     "by": "Okafor",
+     "over": "Ibanez",
+     "s": 2110,
+     "genuine": true
+    },
+    {
+     "t": 159.4,
+     "by": "Lindqvist",
+     "over": "Sorel",
+     "s": 1517,
+     "genuine": true
+    },
+    {
+     "t": 178.8,
+     "by": "Okafor",
+     "over": "Sorel",
+     "s": 1972,
+     "genuine": true
+    },
+    {
+     "t": 223,
+     "by": "Lindqvist",
+     "over": "Marchetti",
+     "s": 3289,
+     "genuine": true
+    },
+    {
+     "t": 253.6,
+     "by": "Okafor",
+     "over": "Marchetti",
+     "s": 956,
+     "genuine": true
+    },
+    {
+     "t": 464.9,
+     "by": "Sorel",
+     "over": "Marchetti",
+     "s": 41,
+     "genuine": true
+    }
+   ],
+   "results": [
+    {
+     "pos": 1,
+     "name": "You",
+     "time": 662.433,
+     "best": 108.992,
+     "projected": false
+    },
+    {
+     "pos": 2,
+     "name": "Lindqvist",
+     "time": 694.322,
+     "best": 112.675,
+     "projected": true
+    },
+    {
+     "pos": 3,
+     "name": "Okafor",
+     "time": 695.715,
+     "best": 112.858,
+     "projected": true
+    },
+    {
+     "pos": 4,
+     "name": "Sorel",
+     "time": 707.765,
+     "best": 113.917,
+     "projected": true
+    },
+    {
+     "pos": 5,
+     "name": "Marchetti",
+     "time": 714.139,
+     "best": 116.308,
+     "projected": true
+    },
+    {
+     "pos": 6,
+     "name": "Ibanez",
+     "time": 715.137,
+     "best": 115.833,
+     "projected": true
+    }
+   ],
+   "table": [
+    " DRIVER TIME GAP BEST LAP",
+    "1 You 11:02.433 1:48.992",
+    "2 Lindqvist ≈ 11:34.322 ≈ +31.9 1:52.675",
+    "3 Okafor ≈ 11:35.715 ≈ +33.3 1:52.858",
+    "4 Sorel ≈ 11:47.765 ≈ +45.3 1:53.917",
+    "5 Marchetti ≈ 11:54.139 ≈ +51.7 1:56.308",
+    "6 Ibanez ≈ 11:55.137 ≈ +52.7 1:55.833"
+   ],
+   "resets": [],
+   "monitor": {
+    "chase": {
+     "frames": 3509,
+     "minGround": 2.187,
+     "minWall": 1.813,
+     "violations": 0,
+     "examples": []
+    },
+    "cockpit": {
+     "frames": 0,
+     "minGround": 99,
+     "minWall": 99,
+     "violations": 0,
+     "examples": []
+    },
+    "maxStuckSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "maxOffTrackSeconds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hubError": 0,
+    "physics": {
+     "safetyResets": 0,
+     "autoResets": 0,
+     "maxWheelGap": 0.2528636746047894,
+     "minClearance": 0.44550593386160386,
+     "steps": 81009,
+     "tunnels": 0,
+     "maxWallPen": 0,
+     "minCore": 1.6667942739207866
+    },
+    "steps": 79491
+   }
+  },
+  "voices": {
+   "before": 65,
+   "afterThreeRestarts": 66,
+   "menu": 3
+  }
+ },
+ "shots": {
+  "s1": {
+   "id": "s1",
+   "file": "s1-reta-orla.png",
+   "title": "Waterfront straight at speed",
+   "refs": [
+    "01",
+    "02"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 543.2,
+   "lap": 2,
+   "pos": 6,
+   "kmh": 174,
+   "cam": [
+    -78.11,
+    6.66,
+    4.58
+   ],
+   "fov": 66.6
+  },
+  "s2": {
+   "id": "s2",
+   "file": "s2-grid-3-4.png",
+   "title": "Hero car on the grid",
+   "refs": [
+    "11"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 407.1,
+   "lap": 0,
+   "pos": 2,
+   "kmh": 0,
+   "cam": [
+    46.75,
+    4.75,
+    7.65
+   ],
+   "fov": 30
+  },
+  "s3": {
+   "id": "s3",
+   "file": "s3-praia-espuma.png",
+   "title": "Shoreline",
+   "refs": [
+    "02",
+    "04"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 196.6,
+   "lap": 2,
+   "pos": 6,
+   "kmh": 148,
+   "cam": [
+    272.95,
+    1.17,
+    51.69
+   ],
+   "fov": 56
+  },
+  "s4": {
+   "id": "s4",
+   "file": "s4-falesia-mirante.png",
+   "title": "Cliff road above the sea",
+   "refs": [
+    "02"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 966.2,
+   "lap": 1,
+   "pos": 6,
+   "kmh": 86,
+   "cam": [
+    -440.84,
+    21.68,
+    -169.76
+   ],
+   "fov": 60
+  },
+  "s5": {
+   "id": "s5",
+   "file": "s5-vila-rua.png",
+   "title": "Village street",
+   "refs": [
+    "05",
+    "06",
+    "07"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 1892.8,
+   "lap": 1,
+   "pos": 5,
+   "kmh": 108,
+   "cam": [
+    -163.37,
+    54.97,
+    -416.62
+   ],
+   "fov": 62.9
+  },
+  "s6": {
+   "id": "s6",
+   "file": "s6-bosque-luz.png",
+   "title": "Woods in grazing light",
+   "refs": [
+    "08",
+    "10"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 3267.6,
+   "lap": 1,
+   "pos": 5,
+   "kmh": 65,
+   "cam": [
+    629.85,
+    9.75,
+    92.68
+   ],
+   "fov": 60.6
+  },
+  "s7": {
+   "id": "s7",
+   "file": "s7-ponte-ou-tunel.png",
+   "title": "Viaduct",
+   "refs": [
+    "14"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 2896.5,
+   "lap": 1,
+   "pos": 4,
+   "kmh": 133,
+   "cam": [
+    525.2,
+    39.81,
+    -168.77
+   ],
+   "fov": 56
+  },
+  "s8": {
+   "id": "s8",
+   "file": "s8-disputa.png",
+   "title": "Pack battle",
+   "refs": [
+    "09",
+    "13"
+   ],
+   "tod": "golden",
+   "quality": "high",
+   "s": 973.2,
+   "lap": 1,
+   "pos": 6,
+   "kmh": 78,
+   "cam": [
+    -416.42,
+    15.05,
+    -138.5
+   ],
+   "fov": 61.4
+  },
+  "s9": {
+   "id": "s9",
+   "file": "s9-close-pista.png",
+   "title": "Road surface, kerb, verge and guardrail",
+   "refs": [],
+   "tod": "golden",
+   "quality": "high",
+   "s": 3322.4,
+   "lap": 1,
+   "pos": 6,
+   "kmh": 98,
+   "cam": [
+    594.9,
+    7.74,
+    99.63
+   ],
+   "fov": 54
+  },
+  "s10": {
+   "id": "s10",
+   "file": "s10-baixa-vila.png",
+   "title": "Pose of S5 on Low",
+   "refs": [],
+   "tod": "golden",
+   "quality": "low",
+   "s": 1892.8,
+   "lap": 1,
+   "pos": 5,
+   "kmh": 108,
+   "cam": [
+    -163.37,
+    54.97,
+    -416.62
+   ],
+   "fov": 62.9
+  },
+  "s11": {
+   "id": "s11",
+   "file": "s11-escala.png",
+   "title": "Scale: car beside a front door",
+   "refs": [],
+   "tod": "golden",
+   "quality": "high",
+   "s": 1678.1,
+   "lap": 0,
+   "pos": 6,
+   "kmh": 0,
+   "cam": [
+    -261.97,
+    50.89,
+    -286.42
+   ],
+   "fov": 52
+  },
+  "s12": {
+   "id": "s12",
+   "file": "s12-mapa.png",
+   "title": "Circuit from above",
+   "refs": [],
+   "tod": "golden",
+   "quality": "high",
+   "s": 375.1,
+   "lap": 0,
+   "pos": 6,
+   "kmh": 0,
+   "cam": [
+    62,
+    3050,
+    -170
+   ],
+   "fov": 15.6
+  },
+  "s13": {
+   "id": "s13",
+   "file": "s13-night-coast.png",
+   "title": "Night on the coast",
+   "refs": [],
+   "tod": "night",
+   "quality": "high",
+   "s": 822.3,
+   "lap": 1,
+   "pos": 5,
+   "kmh": 88,
+   "cam": [
+    -357.5,
+    8.68,
+    -9.26
+   ],
+   "fov": 62
+  },
+  "s14": {
+   "id": "s14",
+   "file": "s14-night-village.png",
+   "title": "Night in the village",
+   "refs": [],
+   "tod": "night",
+   "quality": "high",
+   "s": 1855.5,
+   "lap": 1,
+   "pos": 5,
+   "kmh": 99,
+   "cam": [
+    -200.64,
+    54.76,
+    -416.33
+   ],
+   "fov": 62.2
+  },
+  "s15": {
+   "id": "s15",
+   "file": "s15-cockpit.png",
+   "title": "Cockpit in mid-corner",
+   "refs": [],
+   "tod": "golden",
+   "quality": "high",
+   "s": 1800.2,
+   "lap": 1,
+   "pos": 5,
+   "kmh": 69,
+   "cam": [
+    -250.01,
+    53.21,
+    -408.47
+   ],
+   "fov": 60
+  }
+ },
+ "shotErrors": [],
+ "sweep": {
+  "high": [
+   {
+    "k": 0,
+    "s": 0,
+    "zone": "Z1",
+    "kmh": 141,
+    "name": "high-0000"
+   },
+   {
+    "k": 1,
+    "s": 25,
+    "zone": "Z1",
+    "kmh": 144,
+    "name": "high-0025"
+   },
+   {
+    "k": 2,
+    "s": 50,
+    "zone": "Z1",
+    "kmh": 147,
+    "name": "high-0050"
+   },
+   {
+    "k": 3,
+    "s": 75,
+    "zone": "Z1",
+    "kmh": 151,
+    "name": "high-0075"
+   },
+   {
+    "k": 4,
+    "s": 100,
+    "zone": "Z1",
+    "kmh": 149,
+    "name": "high-0100"
+   },
+   {
+    "k": 5,
+    "s": 125,
+    "zone": "Z1",
+    "kmh": 151,
+    "name": "high-0125"
+   },
+   {
+    "k": 6,
+    "s": 150,
+    "zone": "Z1",
+    "kmh": 154,
+    "name": "high-0150"
+   },
+   {
+    "k": 7,
+    "s": 175,
+    "zone": "Z1",
+    "kmh": 156,
+    "name": "high-0175"
+   },
+   {
+    "k": 8,
+    "s": 200,
+    "zone": "Z1",
+    "kmh": 158,
+    "name": "high-0200"
+   },
+   {
+    "k": 9,
+    "s": 225,
+    "zone": "Z1",
+    "kmh": 161,
+    "name": "high-0225"
+   },
+   {
+    "k": 10,
+    "s": 250,
+    "zone": "Z1",
+    "kmh": 165,
+    "name": "high-0250"
+   },
+   {
+    "k": 11,
+    "s": 275,
+    "zone": "Z1",
+    "kmh": 168,
+    "name": "high-0275"
+   },
+   {
+    "k": 12,
+    "s": 300,
+    "zone": "Z1",
+    "kmh": 169,
+    "name": "high-0300"
+   },
+   {
+    "k": 13,
+    "s": 325,
+    "zone": "Z1",
+    "kmh": 171,
+    "name": "high-0325"
+   },
+   {
+    "k": 14,
+    "s": 350,
+    "zone": "Z1",
+    "kmh": 172,
+    "name": "high-0350"
+   },
+   {
+    "k": 15,
+    "s": 375,
+    "zone": "Z1",
+    "kmh": 173,
+    "name": "high-0375"
+   },
+   {
+    "k": 16,
+    "s": 400,
+    "zone": "Z1",
+    "kmh": 174,
+    "name": "high-0400"
+   },
+   {
+    "k": 17,
+    "s": 425,
+    "zone": "Z1",
+    "kmh": 91,
+    "name": "high-0425"
+   },
+   {
+    "k": 18,
+    "s": 450,
+    "zone": "Z1",
+    "kmh": 102,
+    "name": "high-0450"
+   },
+   {
+    "k": 19,
+    "s": 475,
+    "zone": "Z1",
+    "kmh": 113,
+    "name": "high-0475"
+   },
+   {
+    "k": 20,
+    "s": 500,
+    "zone": "Z1",
+    "kmh": 119,
+    "name": "high-0500"
+   },
+   {
+    "k": 21,
+    "s": 525,
+    "zone": "Z1",
+    "kmh": 124,
+    "name": "high-0525"
+   },
+   {
+    "k": 22,
+    "s": 550,
+    "zone": "Z1",
+    "kmh": 128,
+    "name": "high-0550"
+   },
+   {
+    "k": 23,
+    "s": 575,
+    "zone": "Z1",
+    "kmh": 124,
+    "name": "high-0575"
+   },
+   {
+    "k": 24,
+    "s": 600,
+    "zone": "Z1",
+    "kmh": 129,
+    "name": "high-0600"
+   },
+   {
+    "k": 25,
+    "s": 625,
+    "zone": "Z1",
+    "kmh": 134,
+    "name": "high-0625"
+   },
+   {
+    "k": 26,
+    "s": 650,
+    "zone": "Z1",
+    "kmh": 139,
+    "name": "high-0650"
+   },
+   {
+    "k": 27,
+    "s": 675,
+    "zone": "Z1",
+    "kmh": 144,
+    "name": "high-0675"
+   },
+   {
+    "k": 28,
+    "s": 700,
+    "zone": "Z1",
+    "kmh": 148,
+    "name": "high-0700"
+   },
+   {
+    "k": 29,
+    "s": 725,
+    "zone": "Z1",
+    "kmh": 152,
+    "name": "high-0725"
+   },
+   {
+    "k": 30,
+    "s": 750,
+    "zone": "Z1",
+    "kmh": 150,
+    "name": "high-0750"
+   },
+   {
+    "k": 31,
+    "s": 775,
+    "zone": "Z1",
+    "kmh": 129,
+    "name": "high-0775"
+   },
+   {
+    "k": 32,
+    "s": 800,
+    "zone": "Z2",
+    "kmh": 109,
+    "name": "high-0800"
+   },
+   {
+    "k": 33,
+    "s": 825,
+    "zone": "Z2",
+    "kmh": 84,
+    "name": "high-0825"
+   },
+   {
+    "k": 34,
+    "s": 850,
+    "zone": "Z2",
+    "kmh": 77,
+    "name": "high-0850"
+   },
+   {
+    "k": 35,
+    "s": 875,
+    "zone": "Z2",
+    "kmh": 89,
+    "name": "high-0875"
+   },
+   {
+    "k": 36,
+    "s": 900,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "high-0900"
+   },
+   {
+    "k": 37,
+    "s": 925,
+    "zone": "Z2",
+    "kmh": 109,
+    "name": "high-0925"
+   },
+   {
+    "k": 38,
+    "s": 950,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "high-0950"
+   },
+   {
+    "k": 39,
+    "s": 975,
+    "zone": "Z2",
+    "kmh": 70,
+    "name": "high-0975"
+   },
+   {
+    "k": 40,
+    "s": 1000,
+    "zone": "Z2",
+    "kmh": 65,
+    "name": "high-1000"
+   },
+   {
+    "k": 41,
+    "s": 1025,
+    "zone": "Z2",
+    "kmh": 82,
+    "name": "high-1025"
+   },
+   {
+    "k": 42,
+    "s": 1050,
+    "zone": "Z2",
+    "kmh": 96,
+    "name": "high-1050"
+   },
+   {
+    "k": 43,
+    "s": 1075,
+    "zone": "Z2",
+    "kmh": 106,
+    "name": "high-1075"
+   },
+   {
+    "k": 44,
+    "s": 1100,
+    "zone": "Z2",
+    "kmh": 94,
+    "name": "high-1100"
+   },
+   {
+    "k": 45,
+    "s": 1125,
+    "zone": "Z2",
+    "kmh": 90,
+    "name": "high-1125"
+   },
+   {
+    "k": 46,
+    "s": 1150,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "high-1150"
+   },
+   {
+    "k": 47,
+    "s": 1175,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "high-1175"
+   },
+   {
+    "k": 48,
+    "s": 1200,
+    "zone": "Z2",
+    "kmh": 107,
+    "name": "high-1200"
+   },
+   {
+    "k": 49,
+    "s": 1225,
+    "zone": "Z2",
+    "kmh": 76,
+    "name": "high-1225"
+   },
+   {
+    "k": 50,
+    "s": 1250,
+    "zone": "Z2",
+    "kmh": 66,
+    "name": "high-1250"
+   },
+   {
+    "k": 51,
+    "s": 1275,
+    "zone": "Z2",
+    "kmh": 78,
+    "name": "high-1275"
+   },
+   {
+    "k": 52,
+    "s": 1300,
+    "zone": "Z2",
+    "kmh": 86,
+    "name": "high-1300"
+   },
+   {
+    "k": 53,
+    "s": 1325,
+    "zone": "Z2",
+    "kmh": 75,
+    "name": "high-1325"
+   },
+   {
+    "k": 54,
+    "s": 1350,
+    "zone": "Z2",
+    "kmh": 86,
+    "name": "high-1350"
+   },
+   {
+    "k": 55,
+    "s": 1375,
+    "zone": "Z2",
+    "kmh": 100,
+    "name": "high-1375"
+   },
+   {
+    "k": 56,
+    "s": 1400,
+    "zone": "Z2",
+    "kmh": 109,
+    "name": "high-1400"
+   },
+   {
+    "k": 57,
+    "s": 1425,
+    "zone": "Z2",
+    "kmh": 114,
+    "name": "high-1425"
+   },
+   {
+    "k": 58,
+    "s": 1450,
+    "zone": "Z2",
+    "kmh": 118,
+    "name": "high-1450"
+   },
+   {
+    "k": 59,
+    "s": 1475,
+    "zone": "Z2",
+    "kmh": 111,
+    "name": "high-1475"
+   },
+   {
+    "k": 60,
+    "s": 1500,
+    "zone": "Z2",
+    "kmh": 86,
+    "name": "high-1500"
+   },
+   {
+    "k": 61,
+    "s": 1525,
+    "zone": "Z2",
+    "kmh": 78,
+    "name": "high-1525"
+   },
+   {
+    "k": 62,
+    "s": 1550,
+    "zone": "Z2",
+    "kmh": 87,
+    "name": "high-1550"
+   },
+   {
+    "k": 63,
+    "s": 1575,
+    "zone": "Z2",
+    "kmh": 72,
+    "name": "high-1575"
+   },
+   {
+    "k": 64,
+    "s": 1600,
+    "zone": "Z2",
+    "kmh": 67,
+    "name": "high-1600"
+   },
+   {
+    "k": 65,
+    "s": 1625,
+    "zone": "Z2",
+    "kmh": 66,
+    "name": "high-1625"
+   },
+   {
+    "k": 66,
+    "s": 1650,
+    "zone": "Z2",
+    "kmh": 83,
+    "name": "high-1650"
+   },
+   {
+    "k": 67,
+    "s": 1675,
+    "zone": "Z3",
+    "kmh": 98,
+    "name": "high-1675"
+   },
+   {
+    "k": 68,
+    "s": 1700,
+    "zone": "Z3",
+    "kmh": 109,
+    "name": "high-1700"
+   },
+   {
+    "k": 69,
+    "s": 1725,
+    "zone": "Z3",
+    "kmh": 114,
+    "name": "high-1725"
+   },
+   {
+    "k": 70,
+    "s": 1750,
+    "zone": "Z3",
+    "kmh": 98,
+    "name": "high-1750"
+   },
+   {
+    "k": 71,
+    "s": 1775,
+    "zone": "Z3",
+    "kmh": 78,
+    "name": "high-1775"
+   },
+   {
+    "k": 72,
+    "s": 1800,
+    "zone": "Z3",
+    "kmh": 72,
+    "name": "high-1800"
+   },
+   {
+    "k": 73,
+    "s": 1825,
+    "zone": "Z3",
+    "kmh": 88,
+    "name": "high-1825"
+   },
+   {
+    "k": 74,
+    "s": 1850,
+    "zone": "Z3",
+    "kmh": 101,
+    "name": "high-1850"
+   },
+   {
+    "k": 75,
+    "s": 1875,
+    "zone": "Z3",
+    "kmh": 112,
+    "name": "high-1875"
+   },
+   {
+    "k": 76,
+    "s": 1900,
+    "zone": "Z3",
+    "kmh": 104,
+    "name": "high-1900"
+   },
+   {
+    "k": 77,
+    "s": 1925,
+    "zone": "Z3",
+    "kmh": 78,
+    "name": "high-1925"
+   },
+   {
+    "k": 78,
+    "s": 1950,
+    "zone": "Z3",
+    "kmh": 68,
+    "name": "high-1950"
+   },
+   {
+    "k": 79,
+    "s": 1975,
+    "zone": "Z3",
+    "kmh": 85,
+    "name": "high-1975"
+   },
+   {
+    "k": 80,
+    "s": 2000,
+    "zone": "Z3",
+    "kmh": 99,
+    "name": "high-2000"
+   },
+   {
+    "k": 81,
+    "s": 2025,
+    "zone": "Z3",
+    "kmh": 86,
+    "name": "high-2025"
+   },
+   {
+    "k": 82,
+    "s": 2050,
+    "zone": "Z3",
+    "kmh": 71,
+    "name": "high-2050"
+   },
+   {
+    "k": 83,
+    "s": 2075,
+    "zone": "Z3",
+    "kmh": 84,
+    "name": "high-2075"
+   },
+   {
+    "k": 84,
+    "s": 2100,
+    "zone": "Z3",
+    "kmh": 100,
+    "name": "high-2100"
+   },
+   {
+    "k": 85,
+    "s": 2125,
+    "zone": "Z3",
+    "kmh": 113,
+    "name": "high-2125"
+   },
+   {
+    "k": 86,
+    "s": 2150,
+    "zone": "Z3",
+    "kmh": 101,
+    "name": "high-2150"
+   },
+   {
+    "k": 87,
+    "s": 2175,
+    "zone": "Z3",
+    "kmh": 80,
+    "name": "high-2175"
+   },
+   {
+    "k": 88,
+    "s": 2200,
+    "zone": "Z3",
+    "kmh": 68,
+    "name": "high-2200"
+   },
+   {
+    "k": 89,
+    "s": 2225,
+    "zone": "Z3",
+    "kmh": 78,
+    "name": "high-2225"
+   },
+   {
+    "k": 90,
+    "s": 2250,
+    "zone": "Z3",
+    "kmh": 87,
+    "name": "high-2250"
+   },
+   {
+    "k": 91,
+    "s": 2275,
+    "zone": "Z3",
+    "kmh": 97,
+    "name": "high-2275"
+   },
+   {
+    "k": 92,
+    "s": 2300,
+    "zone": "Z3",
+    "kmh": 79,
+    "name": "high-2300"
+   },
+   {
+    "k": 93,
+    "s": 2325,
+    "zone": "Z3",
+    "kmh": 68,
+    "name": "high-2325"
+   },
+   {
+    "k": 94,
+    "s": 2350,
+    "zone": "Z3",
+    "kmh": 72,
+    "name": "high-2350"
+   },
+   {
+    "k": 95,
+    "s": 2375,
+    "zone": "Z3",
+    "kmh": 90,
+    "name": "high-2375"
+   },
+   {
+    "k": 96,
+    "s": 2400,
+    "zone": "Z3",
+    "kmh": 104,
+    "name": "high-2400"
+   },
+   {
+    "k": 97,
+    "s": 2425,
+    "zone": "Z3",
+    "kmh": 114,
+    "name": "high-2425"
+   },
+   {
+    "k": 98,
+    "s": 2450,
+    "zone": "Z3",
+    "kmh": 120,
+    "name": "high-2450"
+   },
+   {
+    "k": 99,
+    "s": 2475,
+    "zone": "Z3",
+    "kmh": 127,
+    "name": "high-2475"
+   },
+   {
+    "k": 100,
+    "s": 2500,
+    "zone": "Z3",
+    "kmh": 134,
+    "name": "high-2500"
+   },
+   {
+    "k": 101,
+    "s": 2525,
+    "zone": "Z3",
+    "kmh": 142,
+    "name": "high-2525"
+   },
+   {
+    "k": 102,
+    "s": 2550,
+    "zone": "Z4",
+    "kmh": 146,
+    "name": "high-2550"
+   },
+   {
+    "k": 103,
+    "s": 2575,
+    "zone": "Z4",
+    "kmh": 137,
+    "name": "high-2575"
+   },
+   {
+    "k": 104,
+    "s": 2600,
+    "zone": "Z4",
+    "kmh": 111,
+    "name": "high-2600"
+   },
+   {
+    "k": 105,
+    "s": 2625,
+    "zone": "Z4",
+    "kmh": 110,
+    "name": "high-2625"
+   },
+   {
+    "k": 106,
+    "s": 2650,
+    "zone": "Z4",
+    "kmh": 110,
+    "name": "high-2650"
+   },
+   {
+    "k": 107,
+    "s": 2675,
+    "zone": "Z4",
+    "kmh": 113,
+    "name": "high-2675"
+   },
+   {
+    "k": 108,
+    "s": 2700,
+    "zone": "Z4",
+    "kmh": 121,
+    "name": "high-2700"
+   },
+   {
+    "k": 109,
+    "s": 2725,
+    "zone": "Z4",
+    "kmh": 128,
+    "name": "high-2725"
+   },
+   {
+    "k": 110,
+    "s": 2750,
+    "zone": "Z4",
+    "kmh": 114,
+    "name": "high-2750"
+   },
+   {
+    "k": 111,
+    "s": 2775,
+    "zone": "Z4",
+    "kmh": 99,
+    "name": "high-2775"
+   },
+   {
+    "k": 112,
+    "s": 2800,
+    "zone": "Z4",
+    "kmh": 96,
+    "name": "high-2800"
+   },
+   {
+    "k": 113,
+    "s": 2825,
+    "zone": "Z4",
+    "kmh": 104,
+    "name": "high-2825"
+   },
+   {
+    "k": 114,
+    "s": 2850,
+    "zone": "Z4",
+    "kmh": 115,
+    "name": "high-2850"
+   },
+   {
+    "k": 115,
+    "s": 2875,
+    "zone": "Z4",
+    "kmh": 125,
+    "name": "high-2875"
+   },
+   {
+    "k": 116,
+    "s": 2900,
+    "zone": "Z4",
+    "kmh": 133,
+    "name": "high-2900"
+   },
+   {
+    "k": 117,
+    "s": 2925,
+    "zone": "Z4",
+    "kmh": 116,
+    "name": "high-2925"
+   },
+   {
+    "k": 118,
+    "s": 2950,
+    "zone": "Z4",
+    "kmh": 108,
+    "name": "high-2950"
+   },
+   {
+    "k": 119,
+    "s": 2975,
+    "zone": "Z4",
+    "kmh": 98,
+    "name": "high-2975"
+   },
+   {
+    "k": 120,
+    "s": 3000,
+    "zone": "Z4",
+    "kmh": 100,
+    "name": "high-3000"
+   },
+   {
+    "k": 121,
+    "s": 3025,
+    "zone": "Z4",
+    "kmh": 104,
+    "name": "high-3025"
+   },
+   {
+    "k": 122,
+    "s": 3050,
+    "zone": "Z4",
+    "kmh": 115,
+    "name": "high-3050"
+   },
+   {
+    "k": 123,
+    "s": 3075,
+    "zone": "Z4",
+    "kmh": 124,
+    "name": "high-3075"
+   },
+   {
+    "k": 124,
+    "s": 3100,
+    "zone": "Z4",
+    "kmh": 131,
+    "name": "high-3100"
+   },
+   {
+    "k": 125,
+    "s": 3125,
+    "zone": "Z4",
+    "kmh": 138,
+    "name": "high-3125"
+   },
+   {
+    "k": 126,
+    "s": 3150,
+    "zone": "Z4",
+    "kmh": 144,
+    "name": "high-3150"
+   },
+   {
+    "k": 127,
+    "s": 3175,
+    "zone": "Z4",
+    "kmh": 138,
+    "name": "high-3175"
+   },
+   {
+    "k": 128,
+    "s": 3200,
+    "zone": "Z4",
+    "kmh": 111,
+    "name": "high-3200"
+   },
+   {
+    "k": 129,
+    "s": 3225,
+    "zone": "Z4",
+    "kmh": 93,
+    "name": "high-3225"
+   },
+   {
+    "k": 130,
+    "s": 3250,
+    "zone": "Z4",
+    "kmh": 75,
+    "name": "high-3250"
+   },
+   {
+    "k": 131,
+    "s": 3275,
+    "zone": "Z4",
+    "kmh": 69,
+    "name": "high-3275"
+   },
+   {
+    "k": 132,
+    "s": 3300,
+    "zone": "Z4",
+    "kmh": 86,
+    "name": "high-3300"
+   },
+   {
+    "k": 133,
+    "s": 3325,
+    "zone": "Z4",
+    "kmh": 101,
+    "name": "high-3325"
+   },
+   {
+    "k": 134,
+    "s": 3350,
+    "zone": "Z4",
+    "kmh": 115,
+    "name": "high-3350"
+   },
+   {
+    "k": 135,
+    "s": 3375,
+    "zone": "Z4",
+    "kmh": 121,
+    "name": "high-3375"
+   },
+   {
+    "k": 136,
+    "s": 3400,
+    "zone": "Z4",
+    "kmh": 128,
+    "name": "high-3400"
+   },
+   {
+    "k": 137,
+    "s": 3425,
+    "zone": "Z1",
+    "kmh": 134,
+    "name": "high-3425"
+   }
+  ],
+  "low": [
+   {
+    "k": 0,
+    "s": 0,
+    "zone": "Z1",
+    "kmh": 141,
+    "name": "low-0000"
+   },
+   {
+    "k": 1,
+    "s": 25,
+    "zone": "Z1",
+    "kmh": 144,
+    "name": "low-0025"
+   },
+   {
+    "k": 2,
+    "s": 50,
+    "zone": "Z1",
+    "kmh": 147,
+    "name": "low-0050"
+   },
+   {
+    "k": 3,
+    "s": 75,
+    "zone": "Z1",
+    "kmh": 151,
+    "name": "low-0075"
+   },
+   {
+    "k": 4,
+    "s": 100,
+    "zone": "Z1",
+    "kmh": 149,
+    "name": "low-0100"
+   },
+   {
+    "k": 5,
+    "s": 125,
+    "zone": "Z1",
+    "kmh": 151,
+    "name": "low-0125"
+   },
+   {
+    "k": 6,
+    "s": 150,
+    "zone": "Z1",
+    "kmh": 154,
+    "name": "low-0150"
+   },
+   {
+    "k": 7,
+    "s": 175,
+    "zone": "Z1",
+    "kmh": 156,
+    "name": "low-0175"
+   },
+   {
+    "k": 8,
+    "s": 200,
+    "zone": "Z1",
+    "kmh": 158,
+    "name": "low-0200"
+   },
+   {
+    "k": 9,
+    "s": 225,
+    "zone": "Z1",
+    "kmh": 161,
+    "name": "low-0225"
+   },
+   {
+    "k": 10,
+    "s": 250,
+    "zone": "Z1",
+    "kmh": 165,
+    "name": "low-0250"
+   },
+   {
+    "k": 11,
+    "s": 275,
+    "zone": "Z1",
+    "kmh": 168,
+    "name": "low-0275"
+   },
+   {
+    "k": 12,
+    "s": 300,
+    "zone": "Z1",
+    "kmh": 169,
+    "name": "low-0300"
+   },
+   {
+    "k": 13,
+    "s": 325,
+    "zone": "Z1",
+    "kmh": 171,
+    "name": "low-0325"
+   },
+   {
+    "k": 14,
+    "s": 350,
+    "zone": "Z1",
+    "kmh": 172,
+    "name": "low-0350"
+   },
+   {
+    "k": 15,
+    "s": 375,
+    "zone": "Z1",
+    "kmh": 173,
+    "name": "low-0375"
+   },
+   {
+    "k": 16,
+    "s": 400,
+    "zone": "Z1",
+    "kmh": 174,
+    "name": "low-0400"
+   },
+   {
+    "k": 17,
+    "s": 425,
+    "zone": "Z1",
+    "kmh": 91,
+    "name": "low-0425"
+   },
+   {
+    "k": 18,
+    "s": 450,
+    "zone": "Z1",
+    "kmh": 102,
+    "name": "low-0450"
+   },
+   {
+    "k": 19,
+    "s": 475,
+    "zone": "Z1",
+    "kmh": 113,
+    "name": "low-0475"
+   },
+   {
+    "k": 20,
+    "s": 500,
+    "zone": "Z1",
+    "kmh": 119,
+    "name": "low-0500"
+   },
+   {
+    "k": 21,
+    "s": 525,
+    "zone": "Z1",
+    "kmh": 124,
+    "name": "low-0525"
+   },
+   {
+    "k": 22,
+    "s": 550,
+    "zone": "Z1",
+    "kmh": 128,
+    "name": "low-0550"
+   },
+   {
+    "k": 23,
+    "s": 575,
+    "zone": "Z1",
+    "kmh": 124,
+    "name": "low-0575"
+   },
+   {
+    "k": 24,
+    "s": 600,
+    "zone": "Z1",
+    "kmh": 129,
+    "name": "low-0600"
+   },
+   {
+    "k": 25,
+    "s": 625,
+    "zone": "Z1",
+    "kmh": 134,
+    "name": "low-0625"
+   },
+   {
+    "k": 26,
+    "s": 650,
+    "zone": "Z1",
+    "kmh": 139,
+    "name": "low-0650"
+   },
+   {
+    "k": 27,
+    "s": 675,
+    "zone": "Z1",
+    "kmh": 144,
+    "name": "low-0675"
+   },
+   {
+    "k": 28,
+    "s": 700,
+    "zone": "Z1",
+    "kmh": 148,
+    "name": "low-0700"
+   },
+   {
+    "k": 29,
+    "s": 725,
+    "zone": "Z1",
+    "kmh": 152,
+    "name": "low-0725"
+   },
+   {
+    "k": 30,
+    "s": 750,
+    "zone": "Z1",
+    "kmh": 150,
+    "name": "low-0750"
+   },
+   {
+    "k": 31,
+    "s": 775,
+    "zone": "Z1",
+    "kmh": 129,
+    "name": "low-0775"
+   },
+   {
+    "k": 32,
+    "s": 800,
+    "zone": "Z2",
+    "kmh": 109,
+    "name": "low-0800"
+   },
+   {
+    "k": 33,
+    "s": 825,
+    "zone": "Z2",
+    "kmh": 84,
+    "name": "low-0825"
+   },
+   {
+    "k": 34,
+    "s": 850,
+    "zone": "Z2",
+    "kmh": 77,
+    "name": "low-0850"
+   },
+   {
+    "k": 35,
+    "s": 875,
+    "zone": "Z2",
+    "kmh": 89,
+    "name": "low-0875"
+   },
+   {
+    "k": 36,
+    "s": 900,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "low-0900"
+   },
+   {
+    "k": 37,
+    "s": 925,
+    "zone": "Z2",
+    "kmh": 109,
+    "name": "low-0925"
+   },
+   {
+    "k": 38,
+    "s": 950,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "low-0950"
+   },
+   {
+    "k": 39,
+    "s": 975,
+    "zone": "Z2",
+    "kmh": 70,
+    "name": "low-0975"
+   },
+   {
+    "k": 40,
+    "s": 1000,
+    "zone": "Z2",
+    "kmh": 65,
+    "name": "low-1000"
+   },
+   {
+    "k": 41,
+    "s": 1025,
+    "zone": "Z2",
+    "kmh": 82,
+    "name": "low-1025"
+   },
+   {
+    "k": 42,
+    "s": 1050,
+    "zone": "Z2",
+    "kmh": 96,
+    "name": "low-1050"
+   },
+   {
+    "k": 43,
+    "s": 1075,
+    "zone": "Z2",
+    "kmh": 106,
+    "name": "low-1075"
+   },
+   {
+    "k": 44,
+    "s": 1100,
+    "zone": "Z2",
+    "kmh": 94,
+    "name": "low-1100"
+   },
+   {
+    "k": 45,
+    "s": 1125,
+    "zone": "Z2",
+    "kmh": 90,
+    "name": "low-1125"
+   },
+   {
+    "k": 46,
+    "s": 1150,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "low-1150"
+   },
+   {
+    "k": 47,
+    "s": 1175,
+    "zone": "Z2",
+    "kmh": 101,
+    "name": "low-1175"
+   },
+   {
+    "k": 48,
+    "s": 1200,
+    "zone": "Z2",
+    "kmh": 107,
+    "name": "low-1200"
+   },
+   {
+    "k": 49,
+    "s": 1225,
+    "zone": "Z2",
+    "kmh": 76,
+    "name": "low-1225"
+   },
+   {
+    "k": 50,
+    "s": 1250,
+    "zone": "Z2",
+    "kmh": 66,
+    "name": "low-1250"
+   },
+   {
+    "k": 51,
+    "s": 1275,
+    "zone": "Z2",
+    "kmh": 78,
+    "name": "low-1275"
+   },
+   {
+    "k": 52,
+    "s": 1300,
+    "zone": "Z2",
+    "kmh": 86,
+    "name": "low-1300"
+   },
+   {
+    "k": 53,
+    "s": 1325,
+    "zone": "Z2",
+    "kmh": 75,
+    "name": "low-1325"
+   },
+   {
+    "k": 54,
+    "s": 1350,
+    "zone": "Z2",
+    "kmh": 86,
+    "name": "low-1350"
+   },
+   {
+    "k": 55,
+    "s": 1375,
+    "zone": "Z2",
+    "kmh": 100,
+    "name": "low-1375"
+   },
+   {
+    "k": 56,
+    "s": 1400,
+    "zone": "Z2",
+    "kmh": 109,
+    "name": "low-1400"
+   },
+   {
+    "k": 57,
+    "s": 1425,
+    "zone": "Z2",
+    "kmh": 114,
+    "name": "low-1425"
+   },
+   {
+    "k": 58,
+    "s": 1450,
+    "zone": "Z2",
+    "kmh": 118,
+    "name": "low-1450"
+   },
+   {
+    "k": 59,
+    "s": 1475,
+    "zone": "Z2",
+    "kmh": 111,
+    "name": "low-1475"
+   },
+   {
+    "k": 60,
+    "s": 1500,
+    "zone": "Z2",
+    "kmh": 86,
+    "name": "low-1500"
+   },
+   {
+    "k": 61,
+    "s": 1525,
+    "zone": "Z2",
+    "kmh": 78,
+    "name": "low-1525"
+   },
+   {
+    "k": 62,
+    "s": 1550,
+    "zone": "Z2",
+    "kmh": 87,
+    "name": "low-1550"
+   },
+   {
+    "k": 63,
+    "s": 1575,
+    "zone": "Z2",
+    "kmh": 72,
+    "name": "low-1575"
+   },
+   {
+    "k": 64,
+    "s": 1600,
+    "zone": "Z2",
+    "kmh": 67,
+    "name": "low-1600"
+   },
+   {
+    "k": 65,
+    "s": 1625,
+    "zone": "Z2",
+    "kmh": 66,
+    "name": "low-1625"
+   },
+   {
+    "k": 66,
+    "s": 1650,
+    "zone": "Z2",
+    "kmh": 83,
+    "name": "low-1650"
+   },
+   {
+    "k": 67,
+    "s": 1675,
+    "zone": "Z3",
+    "kmh": 98,
+    "name": "low-1675"
+   },
+   {
+    "k": 68,
+    "s": 1700,
+    "zone": "Z3",
+    "kmh": 109,
+    "name": "low-1700"
+   },
+   {
+    "k": 69,
+    "s": 1725,
+    "zone": "Z3",
+    "kmh": 114,
+    "name": "low-1725"
+   },
+   {
+    "k": 70,
+    "s": 1750,
+    "zone": "Z3",
+    "kmh": 98,
+    "name": "low-1750"
+   },
+   {
+    "k": 71,
+    "s": 1775,
+    "zone": "Z3",
+    "kmh": 78,
+    "name": "low-1775"
+   },
+   {
+    "k": 72,
+    "s": 1800,
+    "zone": "Z3",
+    "kmh": 72,
+    "name": "low-1800"
+   },
+   {
+    "k": 73,
+    "s": 1825,
+    "zone": "Z3",
+    "kmh": 88,
+    "name": "low-1825"
+   },
+   {
+    "k": 74,
+    "s": 1850,
+    "zone": "Z3",
+    "kmh": 101,
+    "name": "low-1850"
+   },
+   {
+    "k": 75,
+    "s": 1875,
+    "zone": "Z3",
+    "kmh": 112,
+    "name": "low-1875"
+   },
+   {
+    "k": 76,
+    "s": 1900,
+    "zone": "Z3",
+    "kmh": 104,
+    "name": "low-1900"
+   },
+   {
+    "k": 77,
+    "s": 1925,
+    "zone": "Z3",
+    "kmh": 78,
+    "name": "low-1925"
+   },
+   {
+    "k": 78,
+    "s": 1950,
+    "zone": "Z3",
+    "kmh": 68,
+    "name": "low-1950"
+   },
+   {
+    "k": 79,
+    "s": 1975,
+    "zone": "Z3",
+    "kmh": 85,
+    "name": "low-1975"
+   },
+   {
+    "k": 80,
+    "s": 2000,
+    "zone": "Z3",
+    "kmh": 99,
+    "name": "low-2000"
+   },
+   {
+    "k": 81,
+    "s": 2025,
+    "zone": "Z3",
+    "kmh": 86,
+    "name": "low-2025"
+   },
+   {
+    "k": 82,
+    "s": 2050,
+    "zone": "Z3",
+    "kmh": 71,
+    "name": "low-2050"
+   },
+   {
+    "k": 83,
+    "s": 2075,
+    "zone": "Z3",
+    "kmh": 84,
+    "name": "low-2075"
+   },
+   {
+    "k": 84,
+    "s": 2100,
+    "zone": "Z3",
+    "kmh": 100,
+    "name": "low-2100"
+   },
+   {
+    "k": 85,
+    "s": 2125,
+    "zone": "Z3",
+    "kmh": 113,
+    "name": "low-2125"
+   },
+   {
+    "k": 86,
+    "s": 2150,
+    "zone": "Z3",
+    "kmh": 101,
+    "name": "low-2150"
+   },
+   {
+    "k": 87,
+    "s": 2175,
+    "zone": "Z3",
+    "kmh": 80,
+    "name": "low-2175"
+   },
+   {
+    "k": 88,
+    "s": 2200,
+    "zone": "Z3",
+    "kmh": 68,
+    "name": "low-2200"
+   },
+   {
+    "k": 89,
+    "s": 2225,
+    "zone": "Z3",
+    "kmh": 78,
+    "name": "low-2225"
+   },
+   {
+    "k": 90,
+    "s": 2250,
+    "zone": "Z3",
+    "kmh": 87,
+    "name": "low-2250"
+   },
+   {
+    "k": 91,
+    "s": 2275,
+    "zone": "Z3",
+    "kmh": 97,
+    "name": "low-2275"
+   },
+   {
+    "k": 92,
+    "s": 2300,
+    "zone": "Z3",
+    "kmh": 79,
+    "name": "low-2300"
+   },
+   {
+    "k": 93,
+    "s": 2325,
+    "zone": "Z3",
+    "kmh": 68,
+    "name": "low-2325"
+   },
+   {
+    "k": 94,
+    "s": 2350,
+    "zone": "Z3",
+    "kmh": 72,
+    "name": "low-2350"
+   },
+   {
+    "k": 95,
+    "s": 2375,
+    "zone": "Z3",
+    "kmh": 90,
+    "name": "low-2375"
+   },
+   {
+    "k": 96,
+    "s": 2400,
+    "zone": "Z3",
+    "kmh": 104,
+    "name": "low-2400"
+   },
+   {
+    "k": 97,
+    "s": 2425,
+    "zone": "Z3",
+    "kmh": 114,
+    "name": "low-2425"
+   },
+   {
+    "k": 98,
+    "s": 2450,
+    "zone": "Z3",
+    "kmh": 120,
+    "name": "low-2450"
+   },
+   {
+    "k": 99,
+    "s": 2475,
+    "zone": "Z3",
+    "kmh": 127,
+    "name": "low-2475"
+   },
+   {
+    "k": 100,
+    "s": 2500,
+    "zone": "Z3",
+    "kmh": 134,
+    "name": "low-2500"
+   },
+   {
+    "k": 101,
+    "s": 2525,
+    "zone": "Z3",
+    "kmh": 142,
+    "name": "low-2525"
+   },
+   {
+    "k": 102,
+    "s": 2550,
+    "zone": "Z4",
+    "kmh": 146,
+    "name": "low-2550"
+   },
+   {
+    "k": 103,
+    "s": 2575,
+    "zone": "Z4",
+    "kmh": 137,
+    "name": "low-2575"
+   },
+   {
+    "k": 104,
+    "s": 2600,
+    "zone": "Z4",
+    "kmh": 111,
+    "name": "low-2600"
+   },
+   {
+    "k": 105,
+    "s": 2625,
+    "zone": "Z4",
+    "kmh": 110,
+    "name": "low-2625"
+   },
+   {
+    "k": 106,
+    "s": 2650,
+    "zone": "Z4",
+    "kmh": 110,
+    "name": "low-2650"
+   },
+   {
+    "k": 107,
+    "s": 2675,
+    "zone": "Z4",
+    "kmh": 113,
+    "name": "low-2675"
+   },
+   {
+    "k": 108,
+    "s": 2700,
+    "zone": "Z4",
+    "kmh": 121,
+    "name": "low-2700"
+   },
+   {
+    "k": 109,
+    "s": 2725,
+    "zone": "Z4",
+    "kmh": 128,
+    "name": "low-2725"
+   },
+   {
+    "k": 110,
+    "s": 2750,
+    "zone": "Z4",
+    "kmh": 114,
+    "name": "low-2750"
+   },
+   {
+    "k": 111,
+    "s": 2775,
+    "zone": "Z4",
+    "kmh": 99,
+    "name": "low-2775"
+   },
+   {
+    "k": 112,
+    "s": 2800,
+    "zone": "Z4",
+    "kmh": 96,
+    "name": "low-2800"
+   },
+   {
+    "k": 113,
+    "s": 2825,
+    "zone": "Z4",
+    "kmh": 104,
+    "name": "low-2825"
+   },
+   {
+    "k": 114,
+    "s": 2850,
+    "zone": "Z4",
+    "kmh": 115,
+    "name": "low-2850"
+   },
+   {
+    "k": 115,
+    "s": 2875,
+    "zone": "Z4",
+    "kmh": 125,
+    "name": "low-2875"
+   },
+   {
+    "k": 116,
+    "s": 2900,
+    "zone": "Z4",
+    "kmh": 133,
+    "name": "low-2900"
+   },
+   {
+    "k": 117,
+    "s": 2925,
+    "zone": "Z4",
+    "kmh": 116,
+    "name": "low-2925"
+   },
+   {
+    "k": 118,
+    "s": 2950,
+    "zone": "Z4",
+    "kmh": 108,
+    "name": "low-2950"
+   },
+   {
+    "k": 119,
+    "s": 2975,
+    "zone": "Z4",
+    "kmh": 98,
+    "name": "low-2975"
+   },
+   {
+    "k": 120,
+    "s": 3000,
+    "zone": "Z4",
+    "kmh": 100,
+    "name": "low-3000"
+   },
+   {
+    "k": 121,
+    "s": 3025,
+    "zone": "Z4",
+    "kmh": 104,
+    "name": "low-3025"
+   },
+   {
+    "k": 122,
+    "s": 3050,
+    "zone": "Z4",
+    "kmh": 115,
+    "name": "low-3050"
+   },
+   {
+    "k": 123,
+    "s": 3075,
+    "zone": "Z4",
+    "kmh": 124,
+    "name": "low-3075"
+   },
+   {
+    "k": 124,
+    "s": 3100,
+    "zone": "Z4",
+    "kmh": 131,
+    "name": "low-3100"
+   },
+   {
+    "k": 125,
+    "s": 3125,
+    "zone": "Z4",
+    "kmh": 138,
+    "name": "low-3125"
+   },
+   {
+    "k": 126,
+    "s": 3150,
+    "zone": "Z4",
+    "kmh": 144,
+    "name": "low-3150"
+   },
+   {
+    "k": 127,
+    "s": 3175,
+    "zone": "Z4",
+    "kmh": 138,
+    "name": "low-3175"
+   },
+   {
+    "k": 128,
+    "s": 3200,
+    "zone": "Z4",
+    "kmh": 111,
+    "name": "low-3200"
+   },
+   {
+    "k": 129,
+    "s": 3225,
+    "zone": "Z4",
+    "kmh": 93,
+    "name": "low-3225"
+   },
+   {
+    "k": 130,
+    "s": 3250,
+    "zone": "Z4",
+    "kmh": 75,
+    "name": "low-3250"
+   },
+   {
+    "k": 131,
+    "s": 3275,
+    "zone": "Z4",
+    "kmh": 69,
+    "name": "low-3275"
+   },
+   {
+    "k": 132,
+    "s": 3300,
+    "zone": "Z4",
+    "kmh": 86,
+    "name": "low-3300"
+   },
+   {
+    "k": 133,
+    "s": 3325,
+    "zone": "Z4",
+    "kmh": 101,
+    "name": "low-3325"
+   },
+   {
+    "k": 134,
+    "s": 3350,
+    "zone": "Z4",
+    "kmh": 115,
+    "name": "low-3350"
+   },
+   {
+    "k": 135,
+    "s": 3375,
+    "zone": "Z4",
+    "kmh": 121,
+    "name": "low-3375"
+   },
+   {
+    "k": 136,
+    "s": 3400,
+    "zone": "Z4",
+    "kmh": 128,
+    "name": "low-3400"
+   },
+   {
+    "k": 137,
+    "s": 3425,
+    "zone": "Z1",
+    "kmh": 134,
+    "name": "low-3425"
+   }
+  ]
+ },
+ "lap": {
+  "video": {
+   "type": "video/webm;codecs=vp9,opus",
+   "width": 1920,
+   "height": 1080,
+   "fps": 60,
+   "seconds": 126.9,
+   "megabytes": 116.9,
+   "renderFpsWhileRecording": 59.4
+  },
+  "lapTime": 121.475,
+  "position": 2,
+  "passes": 7,
+  "othersCores": 3.44,
+  "errors": []
+ },
+ "audio": {
+  "peakDbfs": -1.51,
+  "rmsDbfs": -17.12,
+  "seconds": 126.9,
+  "sampleRate": 48000,
+  "longestSilenceMs": 0,
+  "maxVoices": 70,
+  "engineBands": 8,
+  "limiterInputPeak": 0.47,
+  "nonFiniteSamples": 0,
+  "events": {
+   "gear shift": [
+    6.8,
+    9.5,
+    16.6,
+    18.5,
+    19.4,
+    23.2
+   ],
+   "nitro boost": [
+    5.9,
+    21.5,
+    42.9,
+    59.7
+   ],
+   "tyre slip": [
+    36.4,
+    36.4,
+    45.6,
+    51.6
+   ],
+   "impact": [
+    12.6,
+    19.3,
+    23.2,
+    28
+   ],
+   "bridge entry": [
+    96.9
+   ],
+   "bridge exit": [
+    98.6
+   ],
+   "AI pass-by": [
+    17.8,
+    19.5,
+    21.5,
+    29.1
+   ]
+  },
+  "pass": true
+ },
+ "network": {
+  "perf": {
+   "pages": 1,
+   "foreign": []
+  }
+ },
+ "perf": {
+  "note": "real-time drive through all of Z3 (s 1663-2535), chase camera, autopilot, five AI cars in the race, vsync off, 1920x1080",
+  "runs": [
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 4117,
+    "avg": 121.5,
+    "low1": 75.5,
+    "median": 122,
+    "worstMs": 15.1,
+    "scriptMs": 7.7,
+    "cars": 6,
+    "othersCores": 1.59,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 4090,
+    "avg": 120.7,
+    "low1": 85.3,
+    "median": 119,
+    "worstMs": 14.7,
+    "scriptMs": 7.8,
+    "cars": 6,
+    "othersCores": 1.45,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 4386,
+    "avg": 129.4,
+    "low1": 84.3,
+    "median": 129.9,
+    "worstMs": 16.3,
+    "scriptMs": 7.2,
+    "cars": 6,
+    "othersCores": 0.93,
+    "disturbed": false
+   },
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 3922,
+    "avg": 115.8,
+    "low1": 30.7,
+    "median": 120.5,
+    "worstMs": 83,
+    "scriptMs": 8,
+    "cars": 6,
+    "othersCores": 3,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 4423,
+    "avg": 130.5,
+    "low1": 95.1,
+    "median": 129.9,
+    "worstMs": 14.3,
+    "scriptMs": 7.2,
+    "cars": 6,
+    "othersCores": 1.16,
+    "disturbed": false
+   },
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 4276,
+    "avg": 126.2,
+    "low1": 82.7,
+    "median": 126.6,
+    "worstMs": 15.4,
+    "scriptMs": 7.4,
+    "cars": 6,
+    "othersCores": 1.55,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "golden",
+    "frames": 4278,
+    "avg": 126.2,
+    "low1": 68.3,
+    "median": 126.6,
+    "worstMs": 29.2,
+    "scriptMs": 7.4,
+    "cars": 6,
+    "othersCores": 1.18,
+    "disturbed": false
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 4088,
+    "avg": 120.6,
+    "low1": 87,
+    "median": 120.5,
+    "worstMs": 12.6,
+    "scriptMs": 7.8,
+    "cars": 6,
+    "othersCores": 0.75,
+    "disturbed": false
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3697,
+    "avg": 109.1,
+    "low1": 50.3,
+    "median": 109.9,
+    "worstMs": 34.8,
+    "scriptMs": 8.6,
+    "cars": 6,
+    "othersCores": 1.91,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3848,
+    "avg": 113.6,
+    "low1": 44.6,
+    "median": 113.6,
+    "worstMs": 76.4,
+    "scriptMs": 8.5,
+    "cars": 6,
+    "othersCores": 1.29,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3813,
+    "avg": 112,
+    "low1": 28.2,
+    "median": 116.3,
+    "worstMs": 218.7,
+    "scriptMs": 8.3,
+    "cars": 6,
+    "othersCores": 1.7,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 4208,
+    "avg": 124.2,
+    "low1": 84.6,
+    "median": 125,
+    "worstMs": 13,
+    "scriptMs": 7.5,
+    "cars": 6,
+    "othersCores": 1.48,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3970,
+    "avg": 117.2,
+    "low1": 64.1,
+    "median": 116.3,
+    "worstMs": 32.3,
+    "scriptMs": 8.1,
+    "cars": 6,
+    "othersCores": 1.71,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3493,
+    "avg": 103.1,
+    "low1": 25.9,
+    "median": 109.9,
+    "worstMs": 115.4,
+    "scriptMs": 8.8,
+    "cars": 6,
+    "othersCores": 2.55,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3806,
+    "avg": 112.3,
+    "low1": 43.8,
+    "median": 112.4,
+    "worstMs": 49.8,
+    "scriptMs": 8.3,
+    "cars": 6,
+    "othersCores": 3.49,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3547,
+    "avg": 104.7,
+    "low1": 30.8,
+    "median": 108.7,
+    "worstMs": 50.2,
+    "scriptMs": 8.9,
+    "cars": 6,
+    "othersCores": 3.21,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3726,
+    "avg": 110,
+    "low1": 65.8,
+    "median": 109.9,
+    "worstMs": 31.9,
+    "scriptMs": 8.8,
+    "cars": 6,
+    "othersCores": 1.69,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3728,
+    "avg": 110,
+    "low1": 49.7,
+    "median": 109.9,
+    "worstMs": 35.5,
+    "scriptMs": 8.7,
+    "cars": 6,
+    "othersCores": 1.6,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3772,
+    "avg": 111.3,
+    "low1": 39.8,
+    "median": 113.6,
+    "worstMs": 47.8,
+    "scriptMs": 8.2,
+    "cars": 6,
+    "othersCores": 2,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3549,
+    "avg": 104.7,
+    "low1": 31.7,
+    "median": 108.7,
+    "worstMs": 49.6,
+    "scriptMs": 8.9,
+    "cars": 6,
+    "othersCores": 2.97,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3367,
+    "avg": 99.4,
+    "low1": 27.5,
+    "median": 105.3,
+    "worstMs": 69.6,
+    "scriptMs": 9.2,
+    "cars": 6,
+    "othersCores": 3.86,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3518,
+    "avg": 103.8,
+    "low1": 34.3,
+    "median": 106.4,
+    "worstMs": 52,
+    "scriptMs": 9.1,
+    "cars": 6,
+    "othersCores": 2.75,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3512,
+    "avg": 103.5,
+    "low1": 29.9,
+    "median": 107.5,
+    "worstMs": 139,
+    "scriptMs": 9,
+    "cars": 6,
+    "othersCores": 3.09,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3121,
+    "avg": 91.7,
+    "low1": 18.2,
+    "median": 103.1,
+    "worstMs": 198.8,
+    "scriptMs": 9.5,
+    "cars": 6,
+    "othersCores": 3.13,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3416,
+    "avg": 100.1,
+    "low1": 21.1,
+    "median": 107.5,
+    "worstMs": 237.9,
+    "scriptMs": 9,
+    "cars": 6,
+    "othersCores": 3.39,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3405,
+    "avg": 99.4,
+    "low1": 18.9,
+    "median": 105.3,
+    "worstMs": 372.4,
+    "scriptMs": 9.2,
+    "cars": 6,
+    "othersCores": 3.47,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3537,
+    "avg": 104.4,
+    "low1": 33.2,
+    "median": 106.4,
+    "worstMs": 102.5,
+    "scriptMs": 9,
+    "cars": 6,
+    "othersCores": 2.66,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3024,
+    "avg": 88.5,
+    "low1": 17.5,
+    "median": 100,
+    "worstMs": 237.1,
+    "scriptMs": 9.8,
+    "cars": 6,
+    "othersCores": 3.39,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3254,
+    "avg": 96,
+    "low1": 28.8,
+    "median": 102,
+    "worstMs": 44.5,
+    "scriptMs": 9.5,
+    "cars": 6,
+    "othersCores": 3.98,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3727,
+    "avg": 110,
+    "low1": 47.5,
+    "median": 109.9,
+    "worstMs": 34.8,
+    "scriptMs": 8.7,
+    "cars": 6,
+    "othersCores": 1.66,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3780,
+    "avg": 111.6,
+    "low1": 51.2,
+    "median": 112.4,
+    "worstMs": 34,
+    "scriptMs": 8.5,
+    "cars": 6,
+    "othersCores": 1.42,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3614,
+    "avg": 106.5,
+    "low1": 44,
+    "median": 107.5,
+    "worstMs": 131,
+    "scriptMs": 9,
+    "cars": 6,
+    "othersCores": 1.87,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3505,
+    "avg": 103.4,
+    "low1": 32,
+    "median": 106.4,
+    "worstMs": 43.4,
+    "scriptMs": 9,
+    "cars": 6,
+    "othersCores": 2.76,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3668,
+    "avg": 108.3,
+    "low1": 37.2,
+    "median": 109.9,
+    "worstMs": 49.6,
+    "scriptMs": 8.6,
+    "cars": 6,
+    "othersCores": 2.47,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3425,
+    "avg": 101.1,
+    "low1": 34.1,
+    "median": 104.2,
+    "worstMs": 62.8,
+    "scriptMs": 9.3,
+    "cars": 6,
+    "othersCores": 2.9,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3568,
+    "avg": 104.6,
+    "low1": 24.8,
+    "median": 108.7,
+    "worstMs": 183.5,
+    "scriptMs": 8.8,
+    "cars": 6,
+    "othersCores": 1.43,
+    "disturbed": true
+   },
+   {
+    "quality": "high",
+    "tod": "night",
+    "frames": 3321,
+    "avg": 97.4,
+    "low1": 22.9,
+    "median": 102,
+    "worstMs": 251.3,
+    "scriptMs": 9.4,
+    "cars": 6,
+    "othersCores": 3.4,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4973,
+    "avg": 146.7,
+    "low1": 51.1,
+    "median": 153.8,
+    "worstMs": 36.2,
+    "scriptMs": 6.2,
+    "cars": 6,
+    "othersCores": 3.51,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5195,
+    "avg": 153.3,
+    "low1": 60.4,
+    "median": 156.2,
+    "worstMs": 42.5,
+    "scriptMs": 6,
+    "cars": 6,
+    "othersCores": 2.98,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5305,
+    "avg": 156.5,
+    "low1": 62,
+    "median": 158.7,
+    "worstMs": 49.2,
+    "scriptMs": 5.9,
+    "cars": 6,
+    "othersCores": 2.87,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5396,
+    "avg": 159.2,
+    "low1": 64.7,
+    "median": 163.9,
+    "worstMs": 39.1,
+    "scriptMs": 5.6,
+    "cars": 6,
+    "othersCores": 2.5,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5267,
+    "avg": 155.4,
+    "low1": 77.1,
+    "median": 156.3,
+    "worstMs": 26.7,
+    "scriptMs": 6,
+    "cars": 6,
+    "othersCores": 2.53,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5067,
+    "avg": 149.5,
+    "low1": 52.8,
+    "median": 153.8,
+    "worstMs": 105.5,
+    "scriptMs": 6.2,
+    "cars": 6,
+    "othersCores": 3.02,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5218,
+    "avg": 154,
+    "low1": 50.5,
+    "median": 161.3,
+    "worstMs": 86.4,
+    "scriptMs": 5.9,
+    "cars": 6,
+    "othersCores": 2.79,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5212,
+    "avg": 153.7,
+    "low1": 63.5,
+    "median": 156.2,
+    "worstMs": 36.9,
+    "scriptMs": 6.1,
+    "cars": 6,
+    "othersCores": 2.41,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5538,
+    "avg": 163.4,
+    "low1": 103.9,
+    "median": 163.9,
+    "worstMs": 11.1,
+    "scriptMs": 5.6,
+    "cars": 6,
+    "othersCores": 2.17,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5499,
+    "avg": 162.3,
+    "low1": 78,
+    "median": 163.9,
+    "worstMs": 17.5,
+    "scriptMs": 5.8,
+    "cars": 6,
+    "othersCores": 1.71,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5028,
+    "avg": 148.4,
+    "low1": 54.9,
+    "median": 149.3,
+    "worstMs": 67.5,
+    "scriptMs": 6.3,
+    "cars": 6,
+    "othersCores": 3.85,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5420,
+    "avg": 159.9,
+    "low1": 60.8,
+    "median": 161.3,
+    "worstMs": 33.8,
+    "scriptMs": 5.7,
+    "cars": 6,
+    "othersCores": 2.45,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5353,
+    "avg": 158,
+    "low1": 92.2,
+    "median": 163.9,
+    "worstMs": 13,
+    "scriptMs": 5.7,
+    "cars": 6,
+    "othersCores": 2.86,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5860,
+    "avg": 172.9,
+    "low1": 115.3,
+    "median": 172.4,
+    "worstMs": 11,
+    "scriptMs": 5.3,
+    "cars": 6,
+    "othersCores": 1.02,
+    "disturbed": false
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5128,
+    "avg": 151.3,
+    "low1": 55.8,
+    "median": 153.8,
+    "worstMs": 50.7,
+    "scriptMs": 6.1,
+    "cars": 6,
+    "othersCores": 3.15,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4921,
+    "avg": 145.2,
+    "low1": 92.3,
+    "median": 147.1,
+    "worstMs": 12.9,
+    "scriptMs": 6.2,
+    "cars": 6,
+    "othersCores": 4.75,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5466,
+    "avg": 161.3,
+    "low1": 65,
+    "median": 161.3,
+    "worstMs": 48.2,
+    "scriptMs": 5.8,
+    "cars": 6,
+    "othersCores": 2.93,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4919,
+    "avg": 145.2,
+    "low1": 91.3,
+    "median": 144.9,
+    "worstMs": 13.5,
+    "scriptMs": 6.3,
+    "cars": 6,
+    "othersCores": 3.78,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4964,
+    "avg": 146.5,
+    "low1": 52.8,
+    "median": 151.5,
+    "worstMs": 42.2,
+    "scriptMs": 6.3,
+    "cars": 6,
+    "othersCores": 3.66,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4899,
+    "avg": 144.6,
+    "low1": 81.5,
+    "median": 147.1,
+    "worstMs": 15.7,
+    "scriptMs": 6.3,
+    "cars": 6,
+    "othersCores": 4.55,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4877,
+    "avg": 143.9,
+    "low1": 95.3,
+    "median": 144.9,
+    "worstMs": 11.8,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 4.18,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4893,
+    "avg": 144.4,
+    "low1": 84.6,
+    "median": 144.9,
+    "worstMs": 13,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 4,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4745,
+    "avg": 140,
+    "low1": 87.1,
+    "median": 140.8,
+    "worstMs": 13,
+    "scriptMs": 6.5,
+    "cars": 6,
+    "othersCores": 4.03,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4848,
+    "avg": 143,
+    "low1": 90.9,
+    "median": 142.9,
+    "worstMs": 12.8,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 3.98,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4936,
+    "avg": 145.7,
+    "low1": 64.3,
+    "median": 151.5,
+    "worstMs": 32.6,
+    "scriptMs": 6.3,
+    "cars": 6,
+    "othersCores": 3.29,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5254,
+    "avg": 155,
+    "low1": 60.6,
+    "median": 156.3,
+    "worstMs": 33.3,
+    "scriptMs": 6,
+    "cars": 6,
+    "othersCores": 2.81,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4841,
+    "avg": 142.9,
+    "low1": 83,
+    "median": 144.9,
+    "worstMs": 13.8,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 3.44,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 4966,
+    "avg": 146.6,
+    "low1": 97,
+    "median": 147.1,
+    "worstMs": 11.9,
+    "scriptMs": 6.2,
+    "cars": 6,
+    "othersCores": 3.07,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5078,
+    "avg": 149.9,
+    "low1": 57.6,
+    "median": 153.8,
+    "worstMs": 35.4,
+    "scriptMs": 6.1,
+    "cars": 6,
+    "othersCores": 3.54,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "golden",
+    "frames": 5002,
+    "avg": 147.6,
+    "low1": 95.7,
+    "median": 149.3,
+    "worstMs": 11.6,
+    "scriptMs": 6.2,
+    "cars": 6,
+    "othersCores": 3.43,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4594,
+    "avg": 135.6,
+    "low1": 61.6,
+    "median": 138.9,
+    "worstMs": 34.2,
+    "scriptMs": 6.7,
+    "cars": 6,
+    "othersCores": 4.62,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5296,
+    "avg": 156.3,
+    "low1": 88.3,
+    "median": 158.7,
+    "worstMs": 14.8,
+    "scriptMs": 5.8,
+    "cars": 6,
+    "othersCores": 2.22,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4385,
+    "avg": 129.4,
+    "low1": 63.8,
+    "median": 138.9,
+    "worstMs": 34.8,
+    "scriptMs": 6.7,
+    "cars": 6,
+    "othersCores": 5.18,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4840,
+    "avg": 142.8,
+    "low1": 60.7,
+    "median": 147.1,
+    "worstMs": 44.6,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 3.81,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5244,
+    "avg": 154.7,
+    "low1": 89.1,
+    "median": 158.7,
+    "worstMs": 13.6,
+    "scriptMs": 5.8,
+    "cars": 6,
+    "othersCores": 2.46,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4879,
+    "avg": 144,
+    "low1": 53.2,
+    "median": 144.9,
+    "worstMs": 35.9,
+    "scriptMs": 6.5,
+    "cars": 6,
+    "othersCores": 3.57,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4752,
+    "avg": 140.2,
+    "low1": 74.3,
+    "median": 144.9,
+    "worstMs": 16.5,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 4.09,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5289,
+    "avg": 156.1,
+    "low1": 76.1,
+    "median": 156.2,
+    "worstMs": 33.4,
+    "scriptMs": 6,
+    "cars": 6,
+    "othersCores": 1.77,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5268,
+    "avg": 155.5,
+    "low1": 78.6,
+    "median": 156.2,
+    "worstMs": 17.1,
+    "scriptMs": 6.1,
+    "cars": 6,
+    "othersCores": 1.57,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5422,
+    "avg": 160,
+    "low1": 94,
+    "median": 158.7,
+    "worstMs": 13.8,
+    "scriptMs": 5.8,
+    "cars": 6,
+    "othersCores": 1.75,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4849,
+    "avg": 143.1,
+    "low1": 53,
+    "median": 147.1,
+    "worstMs": 45.6,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 3.65,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5220,
+    "avg": 154,
+    "low1": 96.9,
+    "median": 153.8,
+    "worstMs": 16.8,
+    "scriptMs": 6.1,
+    "cars": 6,
+    "othersCores": 2.01,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5024,
+    "avg": 148.2,
+    "low1": 47.3,
+    "median": 153.8,
+    "worstMs": 116.9,
+    "scriptMs": 6.2,
+    "cars": 6,
+    "othersCores": 3.35,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5617,
+    "avg": 165.8,
+    "low1": 109.1,
+    "median": 163.9,
+    "worstMs": 10.9,
+    "scriptMs": 5.6,
+    "cars": 6,
+    "othersCores": 1.43,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5651,
+    "avg": 166.8,
+    "low1": 92.3,
+    "median": 166.7,
+    "worstMs": 14.6,
+    "scriptMs": 5.6,
+    "cars": 6,
+    "othersCores": 1.58,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4814,
+    "avg": 142.1,
+    "low1": 78.1,
+    "median": 142.9,
+    "worstMs": 34.3,
+    "scriptMs": 6.6,
+    "cars": 6,
+    "othersCores": 3.25,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5157,
+    "avg": 152.2,
+    "low1": 56.7,
+    "median": 156.2,
+    "worstMs": 89.5,
+    "scriptMs": 5.9,
+    "cars": 6,
+    "othersCores": 2.46,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5177,
+    "avg": 152.8,
+    "low1": 77.8,
+    "median": 156.2,
+    "worstMs": 16.9,
+    "scriptMs": 6,
+    "cars": 6,
+    "othersCores": 1.93,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5293,
+    "avg": 156.2,
+    "low1": 59.5,
+    "median": 156.3,
+    "worstMs": 31.7,
+    "scriptMs": 5.9,
+    "cars": 6,
+    "othersCores": 2.17,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4996,
+    "avg": 147.5,
+    "low1": 62.6,
+    "median": 151.5,
+    "worstMs": 34.3,
+    "scriptMs": 6.3,
+    "cars": 6,
+    "othersCores": 2.16,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 5336,
+    "avg": 157.5,
+    "low1": 75.4,
+    "median": 156.3,
+    "worstMs": 27.5,
+    "scriptMs": 5.9,
+    "cars": 6,
+    "othersCores": 1.76,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4444,
+    "avg": 131.1,
+    "low1": 52.1,
+    "median": 133.3,
+    "worstMs": 72.1,
+    "scriptMs": 7.1,
+    "cars": 6,
+    "othersCores": 4.46,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4605,
+    "avg": 135.9,
+    "low1": 61.2,
+    "median": 142.9,
+    "worstMs": 33.7,
+    "scriptMs": 6.4,
+    "cars": 6,
+    "othersCores": 4.78,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4791,
+    "avg": 141.4,
+    "low1": 89.9,
+    "median": 142.9,
+    "worstMs": 12.7,
+    "scriptMs": 6.5,
+    "cars": 6,
+    "othersCores": 3.65,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 3800,
+    "avg": 110.4,
+    "low1": 18.4,
+    "median": 125,
+    "worstMs": 341.3,
+    "scriptMs": 7.6,
+    "cars": 6,
+    "othersCores": 5.04,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 3781,
+    "avg": 109.1,
+    "low1": 14.8,
+    "median": 123.5,
+    "worstMs": 336.9,
+    "scriptMs": 7.7,
+    "cars": 6,
+    "othersCores": 4.68,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4030,
+    "avg": 118.9,
+    "low1": 39.3,
+    "median": 120.5,
+    "worstMs": 110.9,
+    "scriptMs": 7.9,
+    "cars": 6,
+    "othersCores": 5.25,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 3888,
+    "avg": 112.9,
+    "low1": 19,
+    "median": 120.5,
+    "worstMs": 283.8,
+    "scriptMs": 7.9,
+    "cars": 6,
+    "othersCores": 4.63,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 3817,
+    "avg": 110.9,
+    "low1": 17.8,
+    "median": 116.3,
+    "worstMs": 320.9,
+    "scriptMs": 8.2,
+    "cars": 6,
+    "othersCores": 5.61,
+    "disturbed": true
+   },
+   {
+    "quality": "low",
+    "tod": "night",
+    "frames": 4370,
+    "avg": 128,
+    "low1": 26.4,
+    "median": 140.8,
+    "worstMs": 193.7,
+    "scriptMs": 6.8,
+    "cars": 6,
+    "othersCores": 2.81,
+    "disturbed": true
+   }
+  ],
+  "summary": {
+   "high-golden": {
+    "avg": 129.4,
+    "low1": 84.3,
+    "best": 130.5,
+    "worst": 126.2,
+    "slowestOfAll": 115.8,
+    "scriptMs": 7.2,
+    "gpu": {
+     "ms": 4.68,
+     "samples": 1
+    },
+    "runs": 7,
+    "calm": 3,
+    "outside": [
+     0.93,
+     1.18
+    ]
+   },
+   "high-night": {
+    "avg": 113.6,
+    "low1": 44.6,
+    "best": 120.6,
+    "worst": 111.6,
+    "slowestOfAll": 88.5,
+    "scriptMs": 8.5,
+    "gpu": {
+     "ms": 6.65,
+     "samples": 1
+    },
+    "runs": 30,
+    "calm": 1,
+    "outside": [
+     0.75,
+     1.42
+    ]
+   },
+   "low-golden": {
+    "avg": 163.4,
+    "low1": 103.9,
+    "best": 172.9,
+    "worst": 162.3,
+    "slowestOfAll": 140,
+    "scriptMs": 5.6,
+    "gpu": {
+     "ms": 5.41,
+     "samples": 1
+    },
+    "runs": 30,
+    "calm": 1,
+    "outside": [
+     1.02,
+     2.17
+    ]
+   },
+   "low-night": {
+    "avg": 165.8,
+    "low1": 109.1,
+    "best": 166.8,
+    "worst": 155.5,
+    "slowestOfAll": 109.1,
+    "scriptMs": 5.6,
+    "gpu": {
+     "ms": 6.24,
+     "samples": 1
+    },
+    "runs": 30,
+    "calm": 0,
+    "outside": [
+     1.43,
+     1.58
+    ]
+   }
+  },
+  "pass": true,
+  "gpu": {
+   "high-golden": {
+    "ms": 4.68,
+    "samples": 1
+   },
+   "high-night": {
+    "ms": 6.65,
+    "samples": 1
+   },
+   "low-golden": {
+    "ms": 5.41,
+    "samples": 1
+   },
+   "low-night": {
+    "ms": 6.24,
+    "samples": 1
+   }
+  }
+ },
+ "remarks": [
+  "These results come from a fresh copy of the project with `npm ci`, on the development computer itself, not on a second one. Build, tests, pictures, sweep and lap were made in one go; frame rates, comparisons and report were added with separate calls of the same script (`--only=…`). Shortly before, `npm ci && npm run verify` had passed in a single run with exit code 0; the game has changed in one detail since then (the field of view at the start of a staged race).",
+  "Another project ran its own simulations and browser tests on this computer all the time. The frame-rate series took 2 hours 39 minutes and 97 runs, 5 of them undisturbed.",
+  "A second series was interrupted after 18 runs and is not part of these numbers. Its only undisturbed run gave 124.6 FPS (1 % low 53) for High at Golden Hour. Its slowest run, High at Night next to a busy program, gave 65.1 FPS (1 % low 8.7), the lowest average of all series.",
+  "The graphics times in the table are upper limits (≤): each was taken only once, while the other project used the graphics card as well. Undisturbed measurements during development gave 4.0 and 5.3 ms for High and 1.3 and 1.6 ms for Low (Golden Hour and Night) before the last changes to leaves, beach and ravine, and 1.35 ms for Low at Golden Hour after them.",
+  "The hitches behind the 1 % lows are not tied to places on the circuit. In four logged runs through the village the slow frames came at different spots every time, and none of them coincided with a new shader, texture or mesh."
+ ],
+ "compare": {
+  "made": [
+   "s1.png",
+   "s2.png",
+   "s3.png",
+   "s4.png",
+   "s5.png",
+   "s6.png",
+   "s7.png",
+   "s8.png"
+  ]
+ },
+ "finished": "2026-12-22T13:19:58.391Z",
+ "minutes": 0
+}

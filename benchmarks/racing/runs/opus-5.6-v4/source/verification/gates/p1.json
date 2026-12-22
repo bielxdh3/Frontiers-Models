@@ -1,0 +1,54 @@
+{
+ "D": {
+  "speedKmh": 85.8,
+  "lateralDisplacement": 3.57,
+  "yawDegClockwise": 24.7
+ },
+ "A": {
+  "speedKmh": 85.8,
+  "lateralDisplacement": -3.57,
+  "yawDegClockwise": -24.7
+ },
+ "accelPlain": {
+  "kmh": 108.3,
+  "meter": 1
+ },
+ "accelNitro": {
+  "kmh": 114.5,
+  "meter": 0.41
+ },
+ "gainPercent": 17.1,
+ "lapsAt95PercentPace": [
+  104.35,
+  101.54
+ ],
+ "invariants": {
+  "safetyResets": 0,
+  "autoResets": 0,
+  "maxWheelGap": 0,
+  "minClearance": 0.4437874527364585,
+  "steps": 24917,
+  "tunnels": 0
+ },
+ "validate": {
+  "ok": true,
+  "errors": [],
+  "metrics": {
+   "terrainAboveRoad": -0.271,
+   "edgeStep": 0.128,
+   "maxBankDeg": 5.29,
+   "maxGrade": 0.076,
+   "minRadius": 30.112,
+   "length": 3462.035,
+   "minRigidClearance": null,
+   "maxBaseOffset": 0,
+   "overlappingBuildings": 0
+  },
+  "checked": {
+   "roadSamples": 60021,
+   "objects": 0,
+   "buildings": 0,
+   "checkpoints": 16
+  }
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "title": "Pause, restart and menu, three cycles",
+ "pass": true,
+ "seconds": 66,
+ "checks": [
+  {
+   "name": "pausing freezes the simulation and resuming continues it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "pausing mutes the race buses",
+   "pass": true,
+   "detail": "[0,0,0]"
+  },
+  {
+   "name": "a restart carries nothing over",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "voices do not pile up",
+   "pass": true,
+   "detail": "[[65,66,3],[66,66,3],[67,66,3]]"
+  },
+  {
+   "name": "JS heap is stable (cycle 3 against cycle 1, after GC)",
+   "pass": true,
+   "detail": "[579.8,580.1,580.3]"
+  },
+  {
+   "name": "nothing stays on the graphics card that no object uses any more",
+   "pass": true,
+   "detail": "{\"uploadedSinceStart\":62,\"unused\":[]}"
+  },
+  {
+   "name": "scene graph, textures and shadow casters are the same after every cycle",
+   "pass": true,
+   "detail": "[{\"geometries\":1305,\"textures\":87,\"objects\":1325,\"casters\":936},{\"geometries\":1309,\"textures\":87,\"objects\":1325,\"casters\":936},{\"geometries\":1309,\"textures\":87,\"objects\":1325,\"casters\":936}]"
+  },
+  {
+   "name": "no frame hooks leak",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "data": {
+  "cycles": [
+   {
+    "cycle": 1,
+    "frozen": true,
+    "sfxBusPaused": 0,
+    "resumed": true,
+    "restartClock": 0,
+    "restartLaps": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "before": {
+     "voices": 65,
+     "heapMB": 585.9,
+     "geometries": 1297,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    },
+    "after": {
+     "voices": 66,
+     "heapMB": 579.9,
+     "geometries": 1305,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    },
+    "menu": {
+     "voices": 3,
+     "heapMB": 579.8,
+     "geometries": 1305,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    }
+   },
+   {
+    "cycle": 2,
+    "frozen": true,
+    "sfxBusPaused": 0,
+    "resumed": true,
+    "restartClock": 0,
+    "restartLaps": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "before": {
+     "voices": 66,
+     "heapMB": 580,
+     "geometries": 1309,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    },
+    "after": {
+     "voices": 66,
+     "heapMB": 580.1,
+     "geometries": 1309,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    },
+    "menu": {
+     "voices": 3,
+     "heapMB": 580.1,
+     "geometries": 1309,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    }
+   },
+   {
+    "cycle": 3,
+    "frozen": true,
+    "sfxBusPaused": 0,
+    "resumed": true,
+    "restartClock": 0,
+    "restartLaps": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "before": {
+     "voices": 67,
+     "heapMB": 580.2,
+     "geometries": 1309,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    },
+    "after": {
+     "voices": 66,
+     "heapMB": 580.2,
+     "geometries": 1309,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    },
+    "menu": {
+     "voices": 3,
+     "heapMB": 580.3,
+     "geometries": 1309,
+     "textures": 87,
+     "objects": 1325,
+     "casters": 936,
+     "hooks": 2,
+     "cars": 6
+    }
+   }
+  ],
+  "graphics": {
+   "uploadedSinceStart": 62,
+   "unused": []
+  }
+ },
+ "console": []
+}

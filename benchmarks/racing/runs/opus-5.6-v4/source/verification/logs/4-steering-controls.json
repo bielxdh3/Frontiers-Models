@@ -1,0 +1,104 @@
+{
+ "title": "Steering and control integrity on the Z1 straight",
+ "pass": true,
+ "seconds": 80,
+ "checks": [
+  {
+   "name": "D steers right: positive lateral displacement and clockwise yaw",
+   "pass": true,
+   "detail": "{\"kmh\":83.5,\"heldSeconds\":0.608,\"lateral\":3.81,\"yaw\":19.25}"
+  },
+  {
+   "name": "A steers left: negative lateral displacement and counter-clockwise yaw",
+   "pass": true,
+   "detail": "{\"kmh\":83.3,\"heldSeconds\":0.6,\"lateral\":-3.54,\"yaw\":-18.74}"
+  },
+  {
+   "name": "arrow keys agree with D and A",
+   "pass": true,
+   "detail": "{\"R\":{\"kmh\":83.5,\"heldSeconds\":0.6,\"lateral\":3.72,\"yaw\":19.04},\"L\":{\"kmh\":82.9,\"heldSeconds\":0.6,\"lateral\":-3.76,\"yaw\":-18.74}}"
+  },
+  {
+   "name": "Shift raises acceleration",
+   "pass": true,
+   "detail": "{\"without\":{\"seconds\":2.017,\"from\":90.7,\"to\":115.2,\"accel\":3.368,\"meter\":[0.512,0.561]},\"with\":{\"seconds\":2.017,\"from\":90.2,\"to\":119.5,\"accel\":4.027,\"meter\":[0.511,0.031]},\"gainPercent\":19.6}"
+  },
+  {
+   "name": "Shift drains the nitro meter",
+   "pass": true,
+   "detail": "{\"without\":{\"seconds\":2.017,\"from\":90.7,\"to\":115.2,\"accel\":3.368,\"meter\":[0.512,0.561]},\"with\":{\"seconds\":2.017,\"from\":90.2,\"to\":119.5,\"accel\":4.027,\"meter\":[0.511,0.031]},\"gainPercent\":19.6}"
+  },
+  {
+   "name": "gamepad: RT, LT, stick, A, RB, Y and Start do what the table says",
+   "pass": true,
+   "detail": "{\"rt\":1,\"stickRight\":0.7060499469820307,\"stickLeft\":-0.7060499469820307,\"rb\":true,\"a\":true,\"lt\":1,\"y\":true,\"start\":\"paused\"}"
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "data": {
+  "steering": {
+   "KeyD": {
+    "kmh": 83.5,
+    "heldSeconds": 0.608,
+    "lateral": 3.81,
+    "yaw": 19.25
+   },
+   "KeyA": {
+    "kmh": 83.3,
+    "heldSeconds": 0.6,
+    "lateral": -3.54,
+    "yaw": -18.74
+   },
+   "ArrowRight": {
+    "kmh": 83.5,
+    "heldSeconds": 0.6,
+    "lateral": 3.72,
+    "yaw": 19.04
+   },
+   "ArrowLeft": {
+    "kmh": 82.9,
+    "heldSeconds": 0.6,
+    "lateral": -3.76,
+    "yaw": -18.74
+   }
+  },
+  "nitro": {
+   "without": {
+    "seconds": 2.017,
+    "from": 90.7,
+    "to": 115.2,
+    "accel": 3.368,
+    "meter": [
+     0.512,
+     0.561
+    ]
+   },
+   "with": {
+    "seconds": 2.017,
+    "from": 90.2,
+    "to": 119.5,
+    "accel": 4.027,
+    "meter": [
+     0.511,
+     0.031
+    ]
+   },
+   "gainPercent": 19.6
+  },
+  "gamepad": {
+   "rt": 1,
+   "stickRight": 0.7060499469820307,
+   "stickLeft": -0.7060499469820307,
+   "rb": true,
+   "a": true,
+   "lt": 1,
+   "y": true,
+   "start": "paused"
+  }
+ },
+ "console": []
+}

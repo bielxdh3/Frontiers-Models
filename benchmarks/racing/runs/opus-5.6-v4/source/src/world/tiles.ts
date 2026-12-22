@@ -1,0 +1,3 @@
+// Physical size in metres covered by one repeat of each scan (published by Poly Haven); see tools/assets.manifest.mjs.
+export const TERRAIN_TILES: Record<string, number> = { sandDry: 1.8, sandWet: 2.0, sandRipple: 30, gravel: 2.0, scree: 2.0, grassDry: 2.0, grassSoil: 1.0, forestFloor: 1.3 };
+export const PBR_TILE: Record<string, number> = { asphalt: 2, asphaltCrack: 3, asphaltMacro: 30, cliffA: 8.14, cliffB: 5.75, boulder: 2.7, plasterA: 2, plasterB: 1, plasterC: 1.5, plasterStone: 2.3, stoneCream: 1.91, stoneBlock: 3, stoneDry: 2, roofTile: 2.5, paving: 3, cobble: 2, concrete: 2.71, woodPaint: 1.6, woodRaw: 2, metalPaint: 1, fabric: 0.4, barkPine: 2, barkOlive: 1, barkPalm: 1.86, barkCypress: 1, leather: 0.3, suede: 0.29 };

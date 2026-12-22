@@ -1,0 +1,23 @@
+// MediaRecorder writes live WebM files: unknown sizes, no duration, no index. This turns one into a normal, seekable file without touching the media data:
+// Segment and Cluster sizes are filled in, Duration is added, a Cues index of all key frames is appended and a SeekHead points to it.
+const vint = (b, o) => { let n = 1, m = 0x80; while (n < 9 && !(b[o] & m)) { n++; m >>= 1; } let v = b[o] & (m - 1), all = v === m - 1; for (let i = 1; i < n; i++) { v = v * 256 + b[o + i]; if (b[o + i] !== 255) all = false; } return { n, v, unknown: all }; };
+const ident = (b, o) => { let n = 1, m = 0x80; while (n < 5 && !(b[o] & m)) { n++; m >>= 1; } let v = 0; for (let i = 0; i < n; i++) v = v * 256 + b[o + i]; return { n, v }; };
+const uint = (b, o, n) => { let v = 0; for (let i = 0; i < n; i++) v = v * 256 + b[o + i]; return v; };
+const idBytes = v => { const h = v.toString(16); return Buffer.from(h.length % 2 ? '0' + h : h, 'hex'); };
+const size8 = v => { const b = Buffer.alloc(8); b.writeBigUInt64BE(BigInt(v) | (1n << 56n)); return b; };
+const num = (v, n = 8) => { const b = Buffer.alloc(8); b.writeBigUInt64BE(BigInt(v)); return b.subarray(8 - n); };
+const el = (id, body) => Buffer.concat([idBytes(id), size8(body.length), body]);
+const ID = { EBML: 0x1A45DFA3, SEGMENT: 0x18538067, INFO: 0x1549A966, TRACKS: 0x1654AE6B, CLUSTER: 0x1F43B675, TIME: 0xE7, SIMPLE: 0xA3, GROUP: 0xA0, SCALE: 0x2AD7B1, DURATION: 0x4489, ENTRY: 0xAE, TNUM: 0xD7, TTYPE: 0x83 }, LEVEL1 = new Set([ID.CLUSTER, ID.INFO, ID.TRACKS, 0x114D9B74, 0x1C53BB6B, 0x1254C367, 0x1043A770, 0x1941A469]);
+
+export function finalize(b, seconds) {
+  let o = 0; const h = ident(b, 0); if (h.v !== ID.EBML) throw new Error('not a WebM file'); const hs = vint(b, h.n); o = h.n + hs.n + hs.v; const head = b.subarray(0, o), seg = ident(b, o); if (seg.v !== ID.SEGMENT) throw new Error('no segment'); o += seg.n + vint(b, o + seg.n).n;
+  let info = null, tracks = null, video = 1, scale = 1e6; const clusters = []; while (o < b.length) {
+    const e = ident(b, o), z = vint(b, o + e.n), body = o + e.n + z.n; if (e.v === ID.CLUSTER) { // walk the blocks: the size is usually unknown
+      let q = body, time = 0, key = null; const end = z.unknown ? b.length : body + z.v; while (q < end) { const c = ident(b, q); if (z.unknown && LEVEL1.has(c.v)) break; const y = vint(b, q + c.n), d = q + c.n + y.n; if (d + y.v > b.length) { q = b.length; break; } if (c.v === ID.TIME) time = uint(b, d, y.v); else if (c.v === ID.SIMPLE && key === null) { const t = vint(b, d); if (t.v === video && (b[d + t.n + 2] & 0x80)) key = time + b.readInt16BE(d + t.n); } q = d + y.v; } clusters.push({ data: b.subarray(body, q), key }); o = q; continue; }
+    if (e.v === ID.INFO) { let q = body; const parts = []; while (q < body + z.v) { const c = ident(b, q), y = vint(b, q + c.n), d = q + c.n + y.n; if (c.v === ID.SCALE) scale = uint(b, d, y.v); if (c.v !== ID.DURATION) parts.push(b.subarray(q, d + y.v)); q = d + y.v; } info = parts; }
+    else if (e.v === ID.TRACKS) { tracks = b.subarray(body, body + z.v); let q = body; while (q < body + z.v) { const c = ident(b, q), y = vint(b, q + c.n), d = q + c.n + y.n; if (c.v === ID.ENTRY) { let r = d, n = 0, type = 0; while (r < d + y.v) { const f = ident(b, r), g = vint(b, r + f.n), k = r + f.n + g.n; if (f.v === ID.TNUM) n = uint(b, k, g.v); if (f.v === ID.TTYPE) type = uint(b, k, g.v); r = k + g.v; } if (type === 1) video = n; } q = d + y.v; } }
+    if (z.unknown) break; o = body + z.v; }
+  if (!info || !tracks || !clusters.length) throw new Error('incomplete WebM file'); const D = Buffer.alloc(8); D.writeDoubleBE(seconds * 1e9 / scale); const I = el(ID.INFO, Buffer.concat([...info, el(ID.DURATION, D)])), T = el(ID.TRACKS, tracks), seek = (id, pos) => el(0x4DBB, Buffer.concat([el(0x53AB, idBytes(id)), el(0x53AC, num(pos))])), headLen = el(0x114D9B74, Buffer.concat([seek(ID.INFO, 0), seek(ID.TRACKS, 0), seek(0x1C53BB6B, 0)])).length;
+  let pos = headLen + I.length + T.length; const C = [], cues = []; for (const c of clusters) { if (c.key !== null) cues.push(el(0xBB, Buffer.concat([el(0xB3, num(Math.max(0, c.key), 4)), el(0xB7, Buffer.concat([el(0xF7, num(video, 1)), el(0xF1, num(pos))]))]))); const H = Buffer.concat([idBytes(ID.CLUSTER), size8(c.data.length)]); C.push(H, c.data); pos += H.length + c.data.length; }
+  const Q = el(0x1C53BB6B, Buffer.concat(cues)), S = el(0x114D9B74, Buffer.concat([seek(ID.INFO, headLen), seek(ID.TRACKS, headLen + I.length), seek(0x1C53BB6B, pos)])), body = [S, I, T, ...C, Q], total = body.reduce((a, x) => a + x.length, 0); return Buffer.concat([head, idBytes(ID.SEGMENT), size8(total), ...body]);
+}

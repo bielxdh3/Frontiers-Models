@@ -1,0 +1,49 @@
+{
+ "title": "Scene, asset and pipeline audit",
+ "pass": true,
+ "seconds": 39,
+ "checks": [
+  {
+   "name": "Low: every shader program links in all zones, day and night",
+   "pass": true,
+   "detail": "{\"golden 560\":{\"notLinked\":[],\"glError\":0,\"calls\":515,\"triangles\":1502801,\"cascades\":2},\"golden 980\":{\"notLinked\":[],\"glError\":0,\"calls\":473,\"triangles\":1456934,\"cascades\":2},\"golden 1840\":{\"notLinked\":[],\"glError\":0,\"calls\":769,\"triangles\":3675217,\"cascades\":2},\"golden 3260\":{\"notLinked\":[],\"glError\":0,\"calls\":457,\"triangles\":1236770,\"cascades\":2},\"night 560\":{\"notLinked\":[],\"glError\":0,\"calls\":523,\"triangles\":1502081,\"cascades\":2},\"night 980\":{\"notLinked\":[],\"glError\":0,\"calls\":488,\"triangles\":1617268,\"cascades\":2},\"night 1840\":{\"notLinked\":[],\"glError\":0,\"calls\":763,\"triangles\":3612257,\"cascades\":2},\"night 3260\":{\"notLinked\":[],\"glError\":0,\"calls\":467,\"triangles\":1255632,\"cascades\":2}}"
+  },
+  {
+   "name": "all conditions hold at Golden Hour",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "all conditions hold at Night",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "night: at least 2 SpotLights and the lamp grid are lit",
+   "pass": true,
+   "detail": "{\"lampRecords\":236,\"streetLamps\":152,\"spotLights\":4,\"spotLightsActive\":4,\"lampGridOn\":1}"
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no request left the local server",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no failed request",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "data": {
+  "violations": {
+   "golden": [],
+   "night": []
+  }
+ },
+ "console": []
+}

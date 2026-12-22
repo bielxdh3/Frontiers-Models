@@ -1,0 +1,1980 @@
+{
+ "golden": {
+  "generatedBy": "live runtime",
+  "time": 8.35976666666816,
+  "renderer": {
+   "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+   "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+   "size": [
+    1920,
+    1080
+   ],
+   "calls": 885,
+   "triangles": 3593791,
+   "geometries": 1305,
+   "textures": 87,
+   "programs": 66,
+   "programsNotLinked": [],
+   "glError": 0
+  },
+  "cars": [
+   {
+    "id": "coupe",
+    "name": "Vento GT",
+    "lod0Triangles": 205840,
+    "exteriorTriangles": 173956,
+    "materials": [
+     "carPaint",
+     "carTrim",
+     "carLamps",
+     "carWindshield",
+     "carGlass",
+     "carLens",
+     "carTailLens",
+     "tyre",
+     "cabin",
+     "cluster",
+     "centreScreen"
+    ],
+    "materialCount": 11,
+    "wheelHubs": [
+     {
+      "name": "hub_FL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_FR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     }
+    ],
+    "wheelNodes": [
+     "wheel_FL",
+     "wheel_FR",
+     "wheel_RL",
+     "wheel_RR"
+    ],
+    "cockpit": {
+     "present": true,
+     "triangles": 28284,
+     "steeringWheelNode": "steeringWheel",
+     "steeringWheelAngle": 0.030716768547495436,
+     "instrumentCluster": true
+    }
+   },
+   {
+    "id": "hatch",
+    "name": "Rana RS",
+    "lod0Triangles": 218044,
+    "exteriorTriangles": 183912,
+    "materials": [
+     "carPaint",
+     "carTrim",
+     "carLamps",
+     "carWindshield",
+     "carGlass",
+     "carLens",
+     "carTailLens",
+     "tyre",
+     "cabin",
+     "cluster",
+     "centreScreen"
+    ],
+    "materialCount": 11,
+    "wheelHubs": [
+     {
+      "name": "hub_FL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_FR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     }
+    ],
+    "wheelNodes": [
+     "wheel_FL",
+     "wheel_FR",
+     "wheel_RL",
+     "wheel_RR"
+    ],
+    "cockpit": {
+     "present": true,
+     "triangles": 30532,
+     "steeringWheelNode": "steeringWheel",
+     "steeringWheelAngle": 0.2508261194856791,
+     "instrumentCluster": true
+    }
+   }
+  ],
+  "pipeline": {
+   "quality": "high",
+   "timeOfDay": "golden",
+   "csm": {
+    "cascades": 3,
+    "splits": [
+     20,
+     80,
+     250
+    ],
+    "plusStaticCascade": true,
+    "mapSizePerCascade": 2048,
+    "atlas": 4096,
+    "drawCalls": 215,
+    "bound": true
+   },
+   "ambientOcclusion": {
+    "type": "GTAO",
+    "active": true,
+    "slices": 2,
+    "resolution": [
+     960,
+     540
+    ]
+   },
+   "toneMapping": "AgX",
+   "antiAliasing": {
+    "msaaSamples": 4,
+    "smaa": true
+   },
+   "motionBlur": true,
+   "bloomLevels": 6,
+   "sunShafts": true,
+   "anisotropy": {
+    "max": 16,
+    "road": 16,
+    "terrain": 8,
+    "cliff": 16
+   },
+   "triplanarCliffs": {
+    "shader": "triRock",
+    "onTerrain": true,
+    "claddingMeshes": 18
+   },
+   "foliageTranslucency": true,
+   "colorSpace": "srgb",
+   "reversedDepth": true,
+   "liveReflections": true
+  },
+  "surfaces": [
+   {
+    "use": "road asphalt",
+    "albedo": "asphalt_c",
+    "normal": "asphalt_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "road cracks",
+    "albedo": "asphaltCrack_c",
+    "normal": "asphaltCrack_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "cliffs A",
+    "albedo": "cliffA_c",
+    "normal": "cliffA_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "cliffs B",
+    "albedo": "cliffB_c",
+    "normal": "cliffB_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain sandDry",
+    "albedo": "terrain/sandDry_ch",
+    "normal": "terrain/sandDry_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain sandWet",
+    "albedo": "terrain/sandWet_ch",
+    "normal": "terrain/sandWet_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain gravel",
+    "albedo": "terrain/gravel_ch",
+    "normal": "terrain/gravel_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain scree",
+    "albedo": "terrain/scree_ch",
+    "normal": "terrain/scree_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain grassDry",
+    "albedo": "terrain/grassDry_ch",
+    "normal": "terrain/grassDry_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain grassSoil",
+    "albedo": "terrain/grassSoil_ch",
+    "normal": "terrain/grassSoil_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain forestFloor",
+    "albedo": "terrain/forestFloor_ch",
+    "normal": "terrain/forestFloor_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterA",
+    "albedo": "plasterA_c",
+    "normal": "plasterA_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterB",
+    "albedo": "plasterB_c",
+    "normal": "plasterB_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterC",
+    "albedo": "plasterC_c",
+    "normal": "plasterC_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterStone",
+    "albedo": "plasterStone_c",
+    "normal": "plasterStone_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture stoneCream",
+    "albedo": "stoneCream_k",
+    "normal": "stoneCream_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture stoneBlock",
+    "albedo": "stoneBlock_c",
+    "normal": "stoneBlock_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture stoneDry",
+    "albedo": "stoneDry_c",
+    "normal": "stoneDry_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture roofTile",
+    "albedo": "roofTile_k",
+    "normal": "roofTile_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture paving",
+    "albedo": "paving_c",
+    "normal": "paving_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture cobble",
+    "albedo": "cobble_c",
+    "normal": "cobble_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture concrete",
+    "albedo": "concrete_c",
+    "normal": "concrete_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture woodPaint",
+    "albedo": "woodPaint_c",
+    "normal": "woodPaint_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture woodRaw",
+    "albedo": "woodRaw_c",
+    "normal": "woodRaw_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture metalPaint",
+    "albedo": "metalPaint_c",
+    "normal": "metalPaint_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture fabric",
+    "albedo": "fabric_c",
+    "normal": "fabric_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture boulder",
+    "albedo": "boulder_c",
+    "normal": "boulder_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "sidewalk",
+    "albedo": "paving_c",
+    "normal": "paving_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "promenade",
+    "albedo": "stoneCream_c",
+    "normal": "stoneCream_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "foliage atlas",
+    "albedo": "foliage_c",
+    "normal": "foliage_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkPine",
+    "albedo": "barkPine_c",
+    "normal": "barkPine_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkOlive",
+    "albedo": "barkOlive_c",
+    "normal": "barkOlive_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkPalm",
+    "albedo": "barkPalm_c",
+    "normal": "barkPalm_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkCypress",
+    "albedo": "barkCypress_c",
+    "normal": "barkCypress_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   }
+  ],
+  "proceduralPrimaryTextures": {
+   "canvas": [],
+   "dataTexture": []
+  },
+  "textureFiles": 156,
+  "village": {
+   "units": 313,
+   "archetypes": {
+    "church": 1,
+    "municipio": 1,
+    "shop": 30,
+    "townhouse": 95,
+    "stonehouse": 67,
+    "albergo": 5,
+    "terrace": 42,
+    "workshop": 13,
+    "palazzo": 9,
+    "tower": 17,
+    "villa": 33
+   },
+   "layers": [
+    144,
+    107,
+    62
+   ],
+   "distinctUnits": 314,
+   "archetypeCount": 11,
+   "depthRows": 3,
+   "streetLength": 872,
+   "alleys": 16,
+   "plaza": true,
+   "landmark": "church with bell tower"
+  },
+  "woods": {
+   "trees": {
+    "holm": 1765,
+    "oak": 1366,
+    "pine": 2850,
+    "cypress": 544,
+    "olive": 512,
+    "palm": 86
+   },
+   "treeSpecies": 6,
+   "shrubs": {
+    "maquis": 5897,
+    "agave": 313
+   },
+   "groundcoverTufts": {
+    "grassDry": 5976,
+    "grassGreen": 4341,
+    "ground": 2032
+   },
+   "strata": [
+    "tree",
+    "shrub",
+    "groundcover"
+   ]
+  },
+  "props": {
+   "per100m": [
+    43,
+    63,
+    71,
+    78,
+    91,
+    112,
+    107,
+    99,
+    83,
+    49,
+    56,
+    58,
+    87,
+    111,
+    97,
+    96,
+    69,
+    74,
+    93,
+    93,
+    91,
+    66,
+    57,
+    65,
+    67,
+    63,
+    54,
+    44,
+    39,
+    44,
+    65,
+    76,
+    71,
+    60,
+    39,
+    28,
+    49,
+    53,
+    47,
+    44,
+    27,
+    45,
+    55,
+    56,
+    63,
+    52,
+    68,
+    87,
+    76,
+    91,
+    95,
+    76,
+    78,
+    55,
+    27,
+    28,
+    28,
+    34,
+    43,
+    53,
+    86,
+    98,
+    87,
+    73,
+    42,
+    30,
+    37,
+    42,
+    43,
+    42,
+    51,
+    55,
+    54,
+    52,
+    56,
+    63,
+    72,
+    69,
+    58,
+    57,
+    87,
+    113,
+    147,
+    141,
+    106,
+    83,
+    49,
+    48,
+    45,
+    41,
+    39,
+    34,
+    46,
+    53,
+    49,
+    52,
+    43,
+    36,
+    31,
+    35,
+    32,
+    37,
+    40,
+    30,
+    25,
+    24,
+    33,
+    35,
+    35,
+    37,
+    27,
+    25,
+    31,
+    28,
+    28,
+    31,
+    35,
+    34,
+    34,
+    31,
+    28,
+    31,
+    31,
+    31,
+    25,
+    19,
+    35,
+    56,
+    74,
+    73,
+    57,
+    41,
+    32,
+    33,
+    33,
+    28,
+    21,
+    30,
+    37
+   ],
+   "minimum": 19,
+   "note": "non-flora props within 50 m of the centre line in a 100 m window that moves in 25 m steps; house parts, walls and guardrail posts not counted"
+  },
+  "lights": {
+   "lampRecords": 236,
+   "streetLamps": 152,
+   "spotLights": 4,
+   "spotLightsActive": 0,
+   "lampGridOn": 0
+  },
+  "track": {
+   "length": 3462,
+   "zones": [
+    "Z1 Waterfront",
+    "Z2 Cliffside",
+    "Z3 Village",
+    "Z4 Coastal Woods"
+   ],
+   "bridge": {
+    "from": 2871.514258232584,
+    "to": 2934.495909299241
+   },
+   "elevation": [
+    4.3,
+    53.3
+   ]
+  },
+  "batch": {
+   "triangles": 1880238,
+   "ofWhichDetail": 996900,
+   "chunks": 165
+  },
+  "scene": {
+   "visibleMeshes": 791,
+   "trianglesInGraph": 6459292
+  },
+  "validateWorld": {
+   "ok": true,
+   "errors": [],
+   "metrics": {
+    "terrainAboveRoad": -0.271,
+    "edgeStep": 0.128,
+    "maxBankDeg": 5.29,
+    "maxGrade": 0.076,
+    "minRadius": 30.112,
+    "length": 3462.035,
+    "minRigidClearance": 3.084,
+    "maxBaseOffset": 0.26,
+    "overlappingBuildings": 0
+   },
+   "checked": {
+    "roadSamples": 60021,
+    "objects": 22519,
+    "buildings": 314,
+    "checkpoints": 16
+   }
+  },
+  "audio": {
+   "context": "running",
+   "engineBands": 8,
+   "engineBuffers": {
+    "coupe": {
+     "on": 8,
+     "off": 5,
+     "isAudioBuffer": true,
+     "seconds": [
+      2.1,
+      1.39,
+      2.08,
+      2.1,
+      2.11,
+      2.1,
+      2.1,
+      2.09
+     ]
+    },
+    "hatch": {
+     "on": 9,
+     "off": 4,
+     "isAudioBuffer": true,
+     "seconds": [
+      1.86,
+      1.39,
+      1.79,
+      1.09,
+      1.09,
+      1.08,
+      1.09,
+      1.08,
+      1.09
+     ]
+    }
+   },
+   "voices": 68,
+   "limiter": {
+    "in": 0.7306744456291199,
+    "out": 0.7306744456291199,
+    "gain": 1,
+    "bad": 0
+   }
+  },
+  "violations": []
+ },
+ "night": {
+  "generatedBy": "live runtime",
+  "time": 8.708900000001508,
+  "renderer": {
+   "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+   "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+   "size": [
+    1920,
+    1080
+   ],
+   "calls": 1231,
+   "triangles": 6803778,
+   "geometries": 1351,
+   "textures": 90,
+   "programs": 99,
+   "programsNotLinked": [],
+   "glError": 0
+  },
+  "cars": [
+   {
+    "id": "hatch",
+    "name": "Rana RS",
+    "lod0Triangles": 218044,
+    "exteriorTriangles": 183912,
+    "materials": [
+     "carPaint",
+     "carTrim",
+     "carLamps",
+     "carWindshield",
+     "carGlass",
+     "carLens",
+     "carTailLens",
+     "tyre",
+     "cabin",
+     "cluster",
+     "centreScreen"
+    ],
+    "materialCount": 11,
+    "wheelHubs": [
+     {
+      "name": "hub_FL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_FR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     }
+    ],
+    "wheelNodes": [
+     "wheel_FL",
+     "wheel_FR",
+     "wheel_RL",
+     "wheel_RR"
+    ],
+    "cockpit": {
+     "present": true,
+     "triangles": 30532,
+     "steeringWheelNode": "steeringWheel",
+     "steeringWheelAngle": -0.08556872982179682,
+     "instrumentCluster": true
+    }
+   },
+   {
+    "id": "coupe",
+    "name": "Vento GT",
+    "lod0Triangles": 205840,
+    "exteriorTriangles": 173956,
+    "materials": [
+     "carPaint",
+     "carTrim",
+     "carLamps",
+     "carWindshield",
+     "carGlass",
+     "carLens",
+     "carTailLens",
+     "tyre",
+     "cabin",
+     "cluster",
+     "centreScreen"
+    ],
+    "materialCount": 11,
+    "wheelHubs": [
+     {
+      "name": "hub_FL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_FR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RL",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     },
+     {
+      "name": "hub_RR",
+      "parent": "chassis",
+      "directChildOfChassis": true
+     }
+    ],
+    "wheelNodes": [
+     "wheel_FL",
+     "wheel_FR",
+     "wheel_RL",
+     "wheel_RR"
+    ],
+    "cockpit": {
+     "present": true,
+     "triangles": 28284,
+     "steeringWheelNode": "steeringWheel",
+     "steeringWheelAngle": -0.09377658563870724,
+     "instrumentCluster": true
+    }
+   }
+  ],
+  "pipeline": {
+   "quality": "high",
+   "timeOfDay": "night",
+   "csm": {
+    "cascades": 3,
+    "splits": [
+     20,
+     80,
+     250
+    ],
+    "plusStaticCascade": true,
+    "mapSizePerCascade": 2048,
+    "atlas": 4096,
+    "drawCalls": 450,
+    "bound": true
+   },
+   "ambientOcclusion": {
+    "type": "GTAO",
+    "active": true,
+    "slices": 2,
+    "resolution": [
+     960,
+     540
+    ]
+   },
+   "toneMapping": "AgX",
+   "antiAliasing": {
+    "msaaSamples": 4,
+    "smaa": true
+   },
+   "motionBlur": true,
+   "bloomLevels": 6,
+   "sunShafts": true,
+   "anisotropy": {
+    "max": 16,
+    "road": 16,
+    "terrain": 8,
+    "cliff": 16
+   },
+   "triplanarCliffs": {
+    "shader": "triRock",
+    "onTerrain": true,
+    "claddingMeshes": 18
+   },
+   "foliageTranslucency": true,
+   "colorSpace": "srgb",
+   "reversedDepth": true,
+   "liveReflections": true
+  },
+  "surfaces": [
+   {
+    "use": "road asphalt",
+    "albedo": "asphalt_c",
+    "normal": "asphalt_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "road cracks",
+    "albedo": "asphaltCrack_c",
+    "normal": "asphaltCrack_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "cliffs A",
+    "albedo": "cliffA_c",
+    "normal": "cliffA_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "cliffs B",
+    "albedo": "cliffB_c",
+    "normal": "cliffB_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain sandDry",
+    "albedo": "terrain/sandDry_ch",
+    "normal": "terrain/sandDry_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain sandWet",
+    "albedo": "terrain/sandWet_ch",
+    "normal": "terrain/sandWet_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain gravel",
+    "albedo": "terrain/gravel_ch",
+    "normal": "terrain/gravel_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain scree",
+    "albedo": "terrain/scree_ch",
+    "normal": "terrain/scree_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain grassDry",
+    "albedo": "terrain/grassDry_ch",
+    "normal": "terrain/grassDry_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain grassSoil",
+    "albedo": "terrain/grassSoil_ch",
+    "normal": "terrain/grassSoil_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "terrain forestFloor",
+    "albedo": "terrain/forestFloor_ch",
+    "normal": "terrain/forestFloor_nra",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterA",
+    "albedo": "plasterA_c",
+    "normal": "plasterA_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterB",
+    "albedo": "plasterB_c",
+    "normal": "plasterB_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterC",
+    "albedo": "plasterC_c",
+    "normal": "plasterC_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture plasterStone",
+    "albedo": "plasterStone_c",
+    "normal": "plasterStone_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture stoneCream",
+    "albedo": "stoneCream_k",
+    "normal": "stoneCream_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture stoneBlock",
+    "albedo": "stoneBlock_c",
+    "normal": "stoneBlock_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture stoneDry",
+    "albedo": "stoneDry_c",
+    "normal": "stoneDry_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture roofTile",
+    "albedo": "roofTile_k",
+    "normal": "roofTile_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture paving",
+    "albedo": "paving_c",
+    "normal": "paving_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture cobble",
+    "albedo": "cobble_c",
+    "normal": "cobble_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture concrete",
+    "albedo": "concrete_c",
+    "normal": "concrete_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture woodPaint",
+    "albedo": "woodPaint_c",
+    "normal": "woodPaint_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture woodRaw",
+    "albedo": "woodRaw_c",
+    "normal": "woodRaw_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture metalPaint",
+    "albedo": "metalPaint_c",
+    "normal": "metalPaint_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture fabric",
+    "albedo": "fabric_c",
+    "normal": "fabric_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "architecture boulder",
+    "albedo": "boulder_c",
+    "normal": "boulder_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "sidewalk",
+    "albedo": "paving_c",
+    "normal": "paving_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "promenade",
+    "albedo": "stoneCream_c",
+    "normal": "stoneCream_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "foliage atlas",
+    "albedo": "foliage_c",
+    "normal": "foliage_n",
+    "albedoSize": [
+     2048,
+     2048
+    ],
+    "normalSize": [
+     2048,
+     2048
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkPine",
+    "albedo": "barkPine_c",
+    "normal": "barkPine_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkOlive",
+    "albedo": "barkOlive_c",
+    "normal": "barkOlive_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkPalm",
+    "albedo": "barkPalm_c",
+    "normal": "barkPalm_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   },
+   {
+    "use": "barkCypress",
+    "albedo": "barkCypress_c",
+    "normal": "barkCypress_n",
+    "albedoSize": [
+     1024,
+     1024
+    ],
+    "normalSize": [
+     1024,
+     1024
+    ],
+    "fileBacked": true
+   }
+  ],
+  "proceduralPrimaryTextures": {
+   "canvas": [],
+   "dataTexture": []
+  },
+  "textureFiles": 164,
+  "village": {
+   "units": 313,
+   "archetypes": {
+    "church": 1,
+    "municipio": 1,
+    "shop": 30,
+    "townhouse": 95,
+    "stonehouse": 67,
+    "albergo": 5,
+    "terrace": 42,
+    "workshop": 13,
+    "palazzo": 9,
+    "tower": 17,
+    "villa": 33
+   },
+   "layers": [
+    144,
+    107,
+    62
+   ],
+   "distinctUnits": 314,
+   "archetypeCount": 11,
+   "depthRows": 3,
+   "streetLength": 872,
+   "alleys": 16,
+   "plaza": true,
+   "landmark": "church with bell tower"
+  },
+  "woods": {
+   "trees": {
+    "holm": 1765,
+    "oak": 1366,
+    "pine": 2850,
+    "cypress": 544,
+    "olive": 512,
+    "palm": 86
+   },
+   "treeSpecies": 6,
+   "shrubs": {
+    "maquis": 5897,
+    "agave": 313
+   },
+   "groundcoverTufts": {
+    "grassDry": 5976,
+    "grassGreen": 4341,
+    "ground": 2032
+   },
+   "strata": [
+    "tree",
+    "shrub",
+    "groundcover"
+   ]
+  },
+  "props": {
+   "per100m": [
+    43,
+    63,
+    71,
+    78,
+    91,
+    112,
+    107,
+    99,
+    83,
+    49,
+    56,
+    58,
+    87,
+    111,
+    97,
+    96,
+    69,
+    74,
+    93,
+    93,
+    91,
+    66,
+    57,
+    65,
+    67,
+    63,
+    54,
+    44,
+    39,
+    44,
+    65,
+    76,
+    71,
+    60,
+    39,
+    28,
+    49,
+    53,
+    47,
+    44,
+    27,
+    45,
+    55,
+    56,
+    63,
+    52,
+    68,
+    87,
+    76,
+    91,
+    95,
+    76,
+    78,
+    55,
+    27,
+    28,
+    28,
+    34,
+    43,
+    53,
+    86,
+    98,
+    87,
+    73,
+    42,
+    30,
+    37,
+    42,
+    43,
+    42,
+    51,
+    55,
+    54,
+    52,
+    56,
+    63,
+    72,
+    69,
+    58,
+    57,
+    87,
+    113,
+    147,
+    141,
+    106,
+    83,
+    49,
+    48,
+    45,
+    41,
+    39,
+    34,
+    46,
+    53,
+    49,
+    52,
+    43,
+    36,
+    31,
+    35,
+    32,
+    37,
+    40,
+    30,
+    25,
+    24,
+    33,
+    35,
+    35,
+    37,
+    27,
+    25,
+    31,
+    28,
+    28,
+    31,
+    35,
+    34,
+    34,
+    31,
+    28,
+    31,
+    31,
+    31,
+    25,
+    19,
+    35,
+    56,
+    74,
+    73,
+    57,
+    41,
+    32,
+    33,
+    33,
+    28,
+    21,
+    30,
+    37
+   ],
+   "minimum": 19,
+   "note": "non-flora props within 50 m of the centre line in a 100 m window that moves in 25 m steps; house parts, walls and guardrail posts not counted"
+  },
+  "lights": {
+   "lampRecords": 236,
+   "streetLamps": 152,
+   "spotLights": 4,
+   "spotLightsActive": 4,
+   "lampGridOn": 1
+  },
+  "track": {
+   "length": 3462,
+   "zones": [
+    "Z1 Waterfront",
+    "Z2 Cliffside",
+    "Z3 Village",
+    "Z4 Coastal Woods"
+   ],
+   "bridge": {
+    "from": 2871.514258232584,
+    "to": 2934.495909299241
+   },
+   "elevation": [
+    4.3,
+    53.3
+   ]
+  },
+  "batch": {
+   "triangles": 1880238,
+   "ofWhichDetail": 996900,
+   "chunks": 165
+  },
+  "scene": {
+   "visibleMeshes": 813,
+   "trianglesInGraph": 6371868
+  },
+  "validateWorld": {
+   "ok": true,
+   "errors": [],
+   "metrics": {
+    "terrainAboveRoad": -0.271,
+    "edgeStep": 0.128,
+    "maxBankDeg": 5.29,
+    "maxGrade": 0.076,
+    "minRadius": 30.112,
+    "length": 3462.035,
+    "minRigidClearance": 3.084,
+    "maxBaseOffset": 0.26,
+    "overlappingBuildings": 0
+   },
+   "checked": {
+    "roadSamples": 60021,
+    "objects": 22519,
+    "buildings": 314,
+    "checkpoints": 16
+   }
+  },
+  "audio": {
+   "context": "running",
+   "engineBands": 9,
+   "engineBuffers": {
+    "coupe": {
+     "on": 8,
+     "off": 5,
+     "isAudioBuffer": true,
+     "seconds": [
+      2.1,
+      1.39,
+      2.08,
+      2.1,
+      2.11,
+      2.1,
+      2.1,
+      2.09
+     ]
+    },
+    "hatch": {
+     "on": 9,
+     "off": 4,
+     "isAudioBuffer": true,
+     "seconds": [
+      1.86,
+      1.39,
+      1.79,
+      1.09,
+      1.09,
+      1.08,
+      1.09,
+      1.08,
+      1.09
+     ]
+    }
+   },
+   "voices": 110,
+   "limiter": {
+    "in": 0.708462655544281,
+    "out": 0.8087970018386841,
+    "gain": 1,
+    "bad": 0
+   }
+  },
+  "violations": []
+ },
+ "low": {
+  "golden 560": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 515,
+   "triangles": 1502801,
+   "cascades": 2
+  },
+  "golden 980": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 473,
+   "triangles": 1456934,
+   "cascades": 2
+  },
+  "golden 1840": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 769,
+   "triangles": 3675217,
+   "cascades": 2
+  },
+  "golden 3260": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 457,
+   "triangles": 1236770,
+   "cascades": 2
+  },
+  "night 560": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 523,
+   "triangles": 1502081,
+   "cascades": 2
+  },
+  "night 980": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 488,
+   "triangles": 1617268,
+   "cascades": 2
+  },
+  "night 1840": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 763,
+   "triangles": 3612257,
+   "cascades": 2
+  },
+  "night 3260": {
+   "notLinked": [],
+   "glError": 0,
+   "calls": 467,
+   "triangles": 1255632,
+   "cascades": 2
+  }
+ }
+}
