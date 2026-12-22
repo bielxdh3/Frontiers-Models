@@ -187,7 +187,7 @@ test('GPT-6 Astra V3.4: all 1,183 upstream Git blobs archived with byte-exact pr
 
 test('Opus 5.5 V3.4: all 2,100 upstream Git blobs archived byte-exactly with owner-provided site', () => {
   const run = registry.runs.find(run => run.id === 'opus-5.5-v3.4');
-  assert.ok(run && registry.current_arena.includes(run.id));
+  assert.ok(run && registry.superseded_runs.includes(run.id) && !registry.current_arena.includes(run.id));
   assert.equal(run.model, 'Opus 5.5');
   assert.equal(run.live_url, 'https://racing-opus-5.5.biel.dev.br/');
   assert.equal(run.site_url, run.live_url);

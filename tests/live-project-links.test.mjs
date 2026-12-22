@@ -16,11 +16,13 @@ const orbitariumSites = new Map([
   ['grok-4.7-solar-source', 'https://orbitarium-grok-4.7.biel.dev.br'],
   ['gemini-4-argon-source', 'https://orbitarium-gemini-4-argon.biel.dev.br'],
   ['fable-5.2-source', 'https://orbitarium-fable-5.2.biel.dev.br/'],
+  ['opus-5.6-source', 'https://orbitarium-opus-5.6.biel.dev.br/'],
+  ['sonnet-5.6-source', 'https://orbitarium-sonnet-5.6.biel.dev.br/'],
   ['gpt-6.3-astra-max-source', 'https://orbitarium-gpt-6.3-astra-max.biel.dev.br/'],
   ['gpt-6.3-astra-persistent-source', 'https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/']
 ]);
 
-test('all eight indexed Orbitarium sites retain their owner-provided links', () => {
+test('all ten indexed Orbitarium sites retain their owner-provided links', () => {
   for (const [id, url] of orbitariumSites) {
     const run = orbitarium.find(run => run.id === id);
     assert.equal(run?.live_url, url, id);
@@ -37,6 +39,8 @@ test('all eight indexed Orbitarium sites retain their owner-provided links', () 
 
 test('new Racing V4 sites are registered and linked from all four homepages', () => {
   const sites = new Map([
+    ['opus-5.6-v4', 'https://racing-opus-5.6.biel.dev.br/'],
+    ['sonnet-5.6-v4', 'https://racing-sonnet-5.6.biel.dev.br/'],
     ['fable-5.2-v4', 'https://racing-fable-5.2-v4.biel.dev.br/'],
     ['gpt-6.3-astra-persistent-v4', 'https://racing-gpt-6.3-astra-persistent.biel.dev.br/'],
     ['gpt-6.3-astra-max-v4', 'https://racing-gpt-6.3-astra-max.biel.dev.br/']
@@ -55,8 +59,8 @@ test('new Racing V4 sites are registered and linked from all four homepages', ()
 
 test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provided URLs', () => {
   assert.equal(racing.current_prompt, 'racing-v4');
-  assert.deepEqual(racing.current_arena, ['opus-5.5-v3.4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
-  assert.deepEqual(racing.superseded_runs, ['fable-5.2-v3.4.1', 'gpt-astra-6.2-v3.4.1', 'gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4', 'gemini-4-hydrogen-v3.4']);
+  assert.deepEqual(racing.current_arena, ['opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
+  assert.deepEqual(racing.superseded_runs, ['opus-5.5-v3.4', 'fable-5.2-v3.4.1', 'gpt-astra-6.2-v3.4.1', 'gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4', 'gemini-4-hydrogen-v3.4']);
   const fableV4 = racing.runs.find(run => run.id === 'fable-5.2-v4');
   assert.equal(fableV4.display_label, 'Fable 5.2');
   assert.equal(fableV4.source_repository, null);

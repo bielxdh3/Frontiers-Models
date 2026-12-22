@@ -12,8 +12,12 @@
 
 ## 🌟 Current projects
 
+Runs marked V3 use the current prompt; the others came before it.
+
 | Model | Website | Source / record | Tokens | Time | Estimated cost |
 | --- | --- | --- | ---: | ---: | ---: |
+| ♬ **Opus 5.6 (V3)** | [Open](https://orbitarium-opus-5.6.biel.dev.br/) | [Code](./runs/opus-5.6/source/) | ~330.5M | 11h 11m (elapsed) | $137.58 |
+| ✧ **Sonnet 5.6 (V3)** | [Open](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Code](./runs/sonnet-5.6/source/) | ~452.2M | 10h 48m (elapsed) | $123.69 |
 | ☀️ **GPT-6.1 Sol** | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) | — | — | — |
 | 𝕏 **Grok 4.7** | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Open](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code](./runs/gemini-4-argon/source/) | — | — | — |
@@ -33,7 +37,7 @@
 | ✦ **GPT-6 Astra** | Outdated | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./runs/gpt-6-astra-max/frontier-v2/) |
 | ◆ **Fable 5.1** | Outdated | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) |
 
-## Next edition: Orbitarium V3
+## Current edition: Orbitarium V3
 
 A Solar System made to be admired, and then broken. V3 opens in a cinematic observation mode and leads to a physics sandbox: twenty tools, two scales, and planets that stretch, melt and shatter as simulated matter.
 

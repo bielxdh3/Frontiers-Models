@@ -6,6 +6,8 @@
 
 | Model | Source revision | Classification | Source status |
 | --- | --- | --- | --- |
+| **Opus 5.6** | Git `65b2804dc6…` | Current | Archived |
+| **Sonnet 5.6** | Git `22d3227623…` | Current | Archived |
 | **GPT-6.1 Sol** | Git `7caaccc7f4…` | Current | Archived |
 | **Grok 4.7** | Git `bcb1e82012…` | Current | Archived |
 | **Gemini 4 Argon** | Git `318aa80bb5…` | Current | Archived |
@@ -24,7 +26,7 @@
 
 The exact shared Frontier V2 prompt is [`frontier-v2.md`](./prompts/frontier-v2.md), SHA-256 `7c2833a0486938c38671139807bd4a8c16371c3740175376ad02a6c0c3c06d65`.
 
-Upcoming runs use the V3 package: [`orbitarium-v3.md`](./prompts/orbitarium-v3/orbitarium-v3.md), SHA-256 `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81`, with its 42 reference images. No run in this table used it.
+Opus 5.6 and Sonnet 5.6 used the V3 package: [`orbitarium-v3.md`](./prompts/orbitarium-v3/orbitarium-v3.md), SHA-256 `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81`, with its 42 reference images. No other run in this table used it.
 
 ## Português
 
@@ -32,6 +34,8 @@ Upcoming runs use the V3 package: [`orbitarium-v3.md`](./prompts/orbitarium-v3/o
 
 | Modelo | Revisão da fonte | Classificação | Status da fonte |
 | --- | --- | --- | --- |
+| **Opus 5.6** | Git `65b2804dc6…` | Atual | Arquivado |
+| **Sonnet 5.6** | Git `22d3227623…` | Atual | Arquivado |
 | **GPT-6.1 Sol** | Git `7caaccc7f4…` | Atual | Arquivado |
 | **Grok 4.7** | Git `bcb1e82012…` | Atual | Arquivado |
 | **Gemini 4 Argon** | Git `318aa80bb5…` | Atual | Arquivado |
@@ -50,7 +54,7 @@ Upcoming runs use the V3 package: [`orbitarium-v3.md`](./prompts/orbitarium-v3/o
 
 O prompt compartilhado exato do Frontier V2 é [`frontier-v2.md`](./prompts/frontier-v2.md), SHA-256 `7c2833a0486938c38671139807bd4a8c16371c3740175376ad02a6c0c3c06d65`.
 
-As próximas execuções usam o pacote V3: [`orbitarium-v3.md`](./prompts/orbitarium-v3/orbitarium-v3.md), SHA-256 `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81`, com as 42 imagens de referência. Nenhuma execução desta tabela o utilizou.
+Opus 5.6 e Sonnet 5.6 usaram o pacote V3: [`orbitarium-v3.md`](./prompts/orbitarium-v3/orbitarium-v3.md), SHA-256 `4a204719e1b9ea4c6b621a0ea62fabe08d0c1a60c368fd3ee6b972eebe63bb81`, com as 42 imagens de referência. Nenhuma outra execução desta tabela o utilizou.
 
 
 Details for GPT-6.3 Astra Persistent: [source provenance](./runs/gpt-6.3-astra-persistent/SOURCE-PROVENANCE.md) and [file manifest](./runs/gpt-6.3-astra-persistent/SOURCE-FILES.json).
