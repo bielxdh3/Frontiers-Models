@@ -1,0 +1,30 @@
+{
+  "name": "orbitarium",
+  "version": "1.0.0",
+  "description": "Orbitarium: a living observatory and physics sandbox on WebGPU",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --serve",
+    "serve": "node tools/serve.mjs dist 5173",
+    "check": "tsc -p tsconfig.json",
+    "assets:fetch": "node tools/fetch-assets.mjs",
+    "assets:build": "node tools/build-assets.mjs",
+    "assets:thumbs": "node tools/build-thumbs.mjs",
+    "assets:templates": "node tools/settle-templates.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@webgpu/types": "^0.1.74",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2"
+  },
+  "private": true
+}
