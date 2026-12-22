@@ -292,13 +292,13 @@
     {
       "id": "gpt-6.3-astra-persistent-source",
       "model": "GPT-6.3 Astra Persistent",
-      "role": "frontier-reference",
+      "role": "outdated-frontier-run",
       "source_commit": "0c94995ee3cff6adfaee38c4cbd5153ad10e6128",
       "source_tree": "cf6b3ee37136039b398af5d764f180d847fba2e7",
       "prompt": null,
       "target_path": "runs/gpt-6.3-astra-persistent/source",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/",
       "notes": "Curated byte-exact application snapshot includes source, production build, public assets, scripts, tests, package metadata and standalone Observatorio.html. .workspace/, node_modules/ and verification/ are excluded as local workspace, reproducible dependencies and generated verification artifacts. Exact generating prompt not independently established.",
       "archive_status": "self-contained",
@@ -535,17 +535,95 @@
         },
         "details": "EXECUTION-METRICS.md"
       }
+    },
+    {
+      "id": "gpt-6.3-astra-persistent-v3-source",
+      "model": "GPT-6.3 Astra Persistent",
+      "display_label": "GPT-6.3 Astra Persistent (V3)",
+      "role": "frontier-reference",
+      "source_commit": "af18ded594f838a00bf0c492d474657870d2de5f",
+      "source_tree": "b9d0142dc3e44887452b8eaa7061d8fd1c888283",
+      "prompt": "prompts/orbitarium-v3/orbitarium-v3.md",
+      "target_path": "runs/gpt-6.3-astra-persistent-v3/source",
+      "status": "imported",
+      "arena_visibility": "current",
+      "live_url": "https://orbitarium-astra-6.3-persistent.biel.dev.br/",
+      "site_status": "owner-provided-url-reachability-not-independently-verified",
+      "notes": "Complete run folder. The supplied V3 package inside it matches the archived prompt by SHA-256.",
+      "archive_status": "self-contained",
+      "source_file_count": 589,
+      "source_bytes": 1211654848,
+      "manifest": "runs/gpt-6.3-astra-persistent-v3/SOURCE-FILES.json",
+      "provenance": "runs/gpt-6.3-astra-persistent-v3/SOURCE-PROVENANCE.md",
+      "execution_metrics": {
+        "status": "local-session-log-not-independently-verified",
+        "scope": "both build turns",
+        "client": "Codex Desktop 0.180.0-alpha.5",
+        "model_id": "gpt-6.3-astra",
+        "reasoning_effort": "persistent",
+        "source": "local Codex session log",
+        "date_local": "2026-12-22",
+        "utc_offset": "-04:00",
+        "tokens": {
+          "input_uncached": 949402,
+          "cache_read": 94340245,
+          "cache_write": 0,
+          "output": 235504,
+          "total": 95525151
+        },
+        "input_total_including_cache": 95289647,
+        "reasoning_tokens_included_in_output": 59849,
+        "turn_duration_seconds": [
+          5142.582,
+          2205.984
+        ],
+        "project_elapsed_seconds": 7348.566,
+        "first_prompt_to_delivery_seconds": 7455.077,
+        "active_minutes_estimate": null,
+        "primary_time_metric": "project_elapsed_seconds",
+        "estimated_cost_usd": null,
+        "cost_status": "not reported by Codex",
+        "quota_plan": "Business",
+        "quota_readings": {
+          "five_hour": [
+            {
+              "turn": 1,
+              "initial_percent": 12,
+              "final_percent": 100
+            },
+            {
+              "turn": 2,
+              "initial_percent": 0,
+              "final_percent": 70
+            }
+          ],
+          "weekly": [
+            {
+              "turn": 1,
+              "initial_percent": 69,
+              "final_percent": 82
+            },
+            {
+              "turn": 2,
+              "initial_percent": 66,
+              "final_percent": 77
+            }
+          ],
+          "attribution": "Readings in the session log; the second turn used a separate quota, and concurrent sessions may contribute."
+        },
+        "details": "EXECUTION-METRICS.md"
+      }
     }
   ],
   "current_arena": [
     "opus-5.6-source",
     "sonnet-5.6-source",
     "gpt-6.3-astra-max-v3-source",
+    "gpt-6.3-astra-persistent-v3-source",
     "gpt-6.1-sol-source",
     "grok-4.7-solar-source",
     "gemini-4-argon-source",
-    "fable-5.2-source",
-    "gpt-6.3-astra-persistent-source"
+    "fable-5.2-source"
   ],
   "repository_mode": "hybrid-pinned",
   "external_source_dependency": true,
@@ -556,6 +634,7 @@
     "gemini-3.8-flash-high-frontier-v2",
     "gpt-6-astra-max-frontier-v2",
     "fable-5.1-frontier-v2",
-    "gpt-6.3-astra-max-source"
+    "gpt-6.3-astra-max-source",
+    "gpt-6.3-astra-persistent-source"
   ]
 }

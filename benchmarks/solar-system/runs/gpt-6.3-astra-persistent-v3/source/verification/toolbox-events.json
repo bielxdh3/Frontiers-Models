@@ -1,0 +1,142 @@
+[
+  {
+    "seconds": 3.44,
+    "action": "hand",
+    "extra": ""
+  },
+  {
+    "seconds": 9.3,
+    "action": "launch",
+    "extra": ""
+  },
+  {
+    "seconds": 17.43,
+    "action": "pull",
+    "extra": ""
+  },
+  {
+    "seconds": 23.73,
+    "action": "spin",
+    "extra": ""
+  },
+  {
+    "seconds": 29.88,
+    "action": "bodies",
+    "extra": ""
+  },
+  {
+    "seconds": 35.63,
+    "action": "swarm",
+    "extra": ""
+  },
+  {
+    "seconds": 42.31,
+    "action": "ring",
+    "extra": ""
+  },
+  {
+    "seconds": 44.64,
+    "action": "P",
+    "extra": "18,500 particles\n60 fps"
+  },
+  {
+    "seconds": 49.03,
+    "action": "sculpt",
+    "extra": ""
+  },
+  {
+    "seconds": 53.12,
+    "action": "P",
+    "extra": "2,033 particles\n60 fps"
+  },
+  {
+    "seconds": 57.2,
+    "action": "laser",
+    "extra": ""
+  },
+  {
+    "seconds": 58.84,
+    "action": "P",
+    "extra": "7,011 particles\n60 fps"
+  },
+  {
+    "seconds": 63.62,
+    "action": "slice",
+    "extra": ""
+  },
+  {
+    "seconds": 65.73,
+    "action": "P",
+    "extra": "7,011 particles\n60 fps"
+  },
+  {
+    "seconds": 70.27,
+    "action": "bomb",
+    "extra": ""
+  },
+  {
+    "seconds": 72.24,
+    "action": "P",
+    "extra": "7,011 particles\n60 fps"
+  },
+  {
+    "seconds": 76.92,
+    "action": "hole",
+    "extra": ""
+  },
+  {
+    "seconds": 84.67,
+    "action": "mass",
+    "extra": ""
+  },
+  {
+    "seconds": 90.58,
+    "action": "heat",
+    "extra": ""
+  },
+  {
+    "seconds": 96.5,
+    "action": "material",
+    "extra": ""
+  },
+  {
+    "seconds": 102.88,
+    "action": "clone",
+    "extra": ""
+  },
+  {
+    "seconds": 109.58,
+    "action": "gravity",
+    "extra": ""
+  },
+  {
+    "seconds": 116.34,
+    "action": "supernova",
+    "extra": ""
+  },
+  {
+    "seconds": 119.7,
+    "action": "P",
+    "extra": "23,800 particles\n48 fps"
+  },
+  {
+    "seconds": 124.31,
+    "action": "anti",
+    "extra": ""
+  },
+  {
+    "seconds": 125.42,
+    "action": "P",
+    "extra": "7,003 particles\n60 fps"
+  },
+  {
+    "seconds": 130.97,
+    "action": "xray",
+    "extra": ""
+  },
+  {
+    "seconds": 137.2,
+    "action": "finished",
+    "extra": ""
+  }
+]

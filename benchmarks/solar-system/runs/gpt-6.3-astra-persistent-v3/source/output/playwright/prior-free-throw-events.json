@@ -1,0 +1,32 @@
+[
+  {
+    "seconds": 2.69,
+    "action": "pause and place Earth",
+    "extra": ""
+  },
+  {
+    "seconds": 4.49,
+    "action": "place Mars",
+    "extra": ""
+  },
+  {
+    "seconds": 4.73,
+    "action": "hand",
+    "extra": ""
+  },
+  {
+    "seconds": 6.53,
+    "action": "release Mars",
+    "extra": ""
+  },
+  {
+    "seconds": 15.08,
+    "action": "P",
+    "extra": "8,072 particles\n60 fps"
+  },
+  {
+    "seconds": 23.71,
+    "action": "finished",
+    "extra": ""
+  }
+]

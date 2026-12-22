@@ -1,0 +1,93 @@
+import { session } from './session.js'
+import assert from 'node:assert/strict'
+import sharp from 'sharp'
+const capture = (p) => p.locator('#space').screenshot()
+async function compare(a, b) {
+  const aa = await sharp(a).raw().toBuffer()
+  const bb = await sharp(b).raw().toBuffer()
+  let changed = 0,
+    abs = 0
+  for (let i = 0; i < aa.length; i++) {
+    const d = Math.abs(aa[i] - bb[i])
+    if (d > 6) changed++
+    abs += d
+  }
+  return { changed: changed / aa.length, error: abs / aa.length }
+}
+await session(
+  async ({ p, key, click, wait, away, shot, errors }) => {
+    const m = p.mouse
+    await key('Enter')
+    await p.locator('#hud').waitFor({ state: 'visible' })
+    await key('Space')
+    await p.getByRole('button', { name: 'Earth', exact: true }).click()
+    await wait(2970)
+    await away()
+    await key('h')
+    await wait(300)
+    const obs = await capture(p)
+    await key('h')
+    await wait(370)
+    await click('#sandbox')
+    await click('#lesson .flat')
+    await away()
+    await wait(1230)
+    await key('h')
+    await wait(300)
+    const first = await capture(p)
+    await key('h')
+    await wait(395)
+    await click('#scenarios')
+    await click('[data-scene="3"]')
+    await away()
+    await wait(5820)
+    await key('Space')
+    await wait(370)
+    await key('h')
+    await wait(180)
+    const live = await capture(p)
+    await key('h')
+    await wait(390)
+    await click('#replay')
+    await wait(492)
+    await m.move(750, 389)
+    await m.down({ button: 'right' })
+    await m.move(1030, 505, { steps: 14 })
+    await m.up({ button: 'right' })
+    await wait(490)
+    await shot('replay-camera')
+    await click('#replay')
+    await away()
+    await wait(525)
+    await key('h')
+    await wait(210)
+    const returned = await capture(p)
+    await key('h')
+    await wait(410)
+    const replay = await compare(live, returned)
+    console.log('Return from replay', replay)
+    await click('#restart')
+    await wait(1190)
+    await away()
+    await key('h')
+    await wait(250)
+    const second = await capture(p)
+    await key('h')
+    await wait(390)
+    const restart = await compare(first, second)
+    console.log('Restart', restart)
+    await click('#leave')
+    await wait(1200)
+    await away()
+    await key('h')
+    await wait(190)
+    const untouched = await capture(p)
+    await key('h')
+    await wait(480)
+    const original = await compare(obs, untouched)
+    console.log('Untouched observation', original)
+    assert.ok(replay.changed < 0.002 && restart.changed < 0.002 && original.changed < 0.002)
+    assert.equal(errors.length, 0)
+  },
+  { dir: 'dist', offline: true, width: 1440, height: 810 },
+)

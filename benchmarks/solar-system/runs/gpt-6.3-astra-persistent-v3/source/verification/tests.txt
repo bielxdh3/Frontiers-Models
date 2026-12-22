@@ -1,0 +1,26 @@
+✔ contact energy and angular momentum 1 ×, 0 deg (5.0522ms)
+✔ contact energy and angular momentum 2 ×, 55 deg (1.7033ms)
+✔ contact energy and angular momentum 5 ×, 0 deg (0.4691ms)
+✔ contact energy and angular momentum 1 ×, 45 deg (1.4525ms)
+✔ the parabolic encounter reaches the specified periapsis (0.3331ms)
+✔ a year with all pair forces keeps the named satellites bound (506.5427ms)
+✔ changing the chart never changes any physical state (4.4388ms)
+✔ projection inverse for large and small orbits (0.2876ms)
+✔ zero gravity keeps a freely launched moon on a straight line (0.555ms)
+✔ mass and volume are conserved by particle scaling and material density (2.72ms)
+✔ a cut deposits heat locally and gives opposite signed momentum (2.8806ms)
+✔ rigid angular fit retains the sign and orientation of spin (3.2444ms)
+✔ a long throw reaches an offset intercept with no guidance after launch (241.6101ms)
+✔ subdividing falling material adds its impulse and energy without a second explosion (3.482ms)
+✔ at close range both scales preserve pre-contact radii (0.3388ms)
+✔ ballistic grains can be selected, copied and returned to the pressure solver (1.5098ms)
+✔ the mass-weighted solver template uses the requested gravitational parameter (1.3586ms)
+✔ destinations stay on screen through the entire chart transition (39.2076ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 911.7488

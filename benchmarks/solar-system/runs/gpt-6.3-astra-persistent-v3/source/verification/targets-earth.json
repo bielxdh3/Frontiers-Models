@@ -1,0 +1,102 @@
+[
+  {
+    "target": "earth",
+    "name": "hand",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "launch",
+    "state": "8,072 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "pull",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "spin",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "bodies",
+    "state": "7,470 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "swarm",
+    "state": "129 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "ring",
+    "state": "18,500 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "sculpt",
+    "state": "3,324 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "laser",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "slice",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "bomb",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "hole",
+    "state": "55 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "mass",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "heat",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "material",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "clone",
+    "state": "9,790 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "gravity",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "supernova",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "anti",
+    "state": "7,003 particles  60 fps"
+  },
+  {
+    "target": "earth",
+    "name": "xray",
+    "state": "7,011 particles  60 fps"
+  }
+]

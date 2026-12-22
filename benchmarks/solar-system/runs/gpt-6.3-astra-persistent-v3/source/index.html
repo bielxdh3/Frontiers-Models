@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050609">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="./assets/mark.svg">
+
+<link rel="stylesheet" href="./src/style.css">
+<title>Orbitarium</title>
+</head>
+<body>
+<main id="app">
+<canvas id="space" tabindex="0" aria-label="Orbitarium"></canvas>
+<div id="hud" hidden>
+  <div id="places"></div>
+  <svg id="guide" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+  <div id="readout" hidden></div>
+  <header>
+    <div class="left"><button id="home"></button><button id="help" class="small" hidden></button></div>
+    <div class="right">
+      <nav class="cluster" id="actions" hidden><button id="clear"></button><button id="restart"></button><button id="leave"></button></nav>
+      <nav class="cluster" id="scale"><button id="explore"></button><button id="true"></button></nav>
+    </div>
+  </header>
+  <aside id="info" hidden></aside>
+  <aside id="panel" hidden></aside>
+  <aside id="lesson" hidden></aside>
+  <div id="meter" hidden></div>
+  <div id="notice" role="status" hidden></div>
+  <footer>
+    <div id="presets" hidden></div>
+    <div class="clock cluster">
+      <button id="replay" hidden></button>
+      <label id="clockLabel" for="speed"><span id="rate"></span><input type="range" min="0" max="14" step="1" id="speed" value="10"></label>
+      <button id="play" class="play"></button>
+      <button id="sandbox" class="accent"></button>
+      <button id="scenarios" hidden></button>
+    </div>
+    <nav id="tools" hidden></nav>
+  </footer>
+  <div id="tip" role="tooltip" hidden></div>
+</div>
+<div id="loading">
+  <div class="loadblock">
+    <img alt="" src="./assets/mark.svg" width="80" height="80">
+    <h1>Orbitarium</h1>
+    <div class="progress"><i></i></div>
+    <div class="status"><span></span><output>0%</output></div>
+    <button id="retry" hidden></button>
+  </div>
+</div>
+</main>
+<script data-entry>
+  if (location.protocol === 'file:') location.replace('./dist/index.html')
+  else import('./src/main.js')
+</script>
+</body>
+</html>

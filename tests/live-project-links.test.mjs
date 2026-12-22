@@ -20,10 +20,11 @@ const orbitariumSites = new Map([
   ['sonnet-5.6-source', 'https://orbitarium-sonnet-5.6.biel.dev.br/'],
   ['gpt-6.3-astra-max-v3-source', 'https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/'],
   ['gpt-6.3-astra-max-source', 'https://orbitarium-gpt-6.3-astra-max.biel.dev.br/'],
+  ['gpt-6.3-astra-persistent-v3-source', 'https://orbitarium-astra-6.3-persistent.biel.dev.br/'],
   ['gpt-6.3-astra-persistent-source', 'https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/']
 ]);
 
-test('all eleven indexed Orbitarium sites retain their owner-provided links', () => {
+test('all twelve indexed Orbitarium sites retain their owner-provided links', () => {
   for (const [id, url] of orbitariumSites) {
     const run = orbitarium.find(run => run.id === id);
     assert.equal(run?.live_url, url, id);

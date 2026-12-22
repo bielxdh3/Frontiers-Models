@@ -1,0 +1,428 @@
+{
+  "captures": {
+    "01-opening.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "02-overview.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "03-sun-close.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "04-earth-terminator.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "05-jupiter.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "06-saturn.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "07-inside-rings.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "08-io.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "09-proportional.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "10-sandbox.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "11-before-contact.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "12-contact.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "13-debris-disc.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "14-particles.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "15-grazing.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "16-shattered.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "17-black-hole.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "18-laser.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "19-empty-space.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "20-ui-1280.png": {
+      "width": 1280,
+      "height": 720
+    },
+    "21-ui-2560.png": {
+      "width": 2560,
+      "height": 1440
+    },
+    "22-sculpt.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "23-supernova.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "24-xray.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "25-mars.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "26-enceladus.png": {
+      "width": 1920,
+      "height": 1080
+    },
+    "free-throw.webm": {
+      "width": 1920,
+      "height": 1080,
+      "duration": 28.2
+    },
+    "toolbox.webm": {
+      "width": 1920,
+      "height": 1080,
+      "duration": 141.48
+    }
+  },
+  "manifest": {
+    "dist/index.html": {
+      "bytes": 50488,
+      "sha256": "764f09a7d013ffd7624ca9fff83c4b13d647853bb896a5838ee27742407ab372"
+    },
+    "dist/orbitarium.js": {
+      "bytes": 225521,
+      "sha256": "f7477a35bfa5d09f0dbdd11a3ab0c6db4e30b08b59372963285dd1b9f0fb1d4a"
+    },
+    "dist/assets/2k_mercury.jpg.js": {
+      "bytes": 1163457,
+      "sha256": "e8bbe69fa779595e6e9584b16d1b8970b302e35080c8c1c255373ce01020c1d5"
+    },
+    "dist/assets/2k_neptune.jpg.js": {
+      "bytes": 322157,
+      "sha256": "f1f2d40172fb36713092f06cc5fb200b43205611f5889a77f9d78ca6d25fa619"
+    },
+    "dist/assets/2k_saturn.jpg.js": {
+      "bytes": 266604,
+      "sha256": "8c1f19f2a58aef1e35f4410d8c9d10ff24d96f5740d242c22f8d95f5dfc6343e"
+    },
+    "dist/assets/2k_saturn_ring_alpha.png.js": {
+      "bytes": 16219,
+      "sha256": "2c2070a195d50974f7fb18151764ff3172741cc01ca217397efd2be94021cf98"
+    },
+    "dist/assets/2k_sun.jpg.js": {
+      "bytes": 1096617,
+      "sha256": "dceb3b6e8c1edb32c6553123b6f7e7ca68687a42659087db0de91f29efc1227e"
+    },
+    "dist/assets/2k_uranus.jpg.js": {
+      "bytes": 103716,
+      "sha256": "6382e42b9548f361a459a82026b70dc349177da97c8336dfca2601ac78852444"
+    },
+    "dist/assets/4k_venus_atmosphere.jpg.js": {
+      "bytes": 2061586,
+      "sha256": "e0af0b8575385b0d09e72e315f8ca1fd7806a691d0cb26737dc560e730a34892"
+    },
+    "dist/assets/8k_earth_clouds.jpg.js": {
+      "bytes": 15492302,
+      "sha256": "c35a81fef46babf907e8e03a56210aa88bd8a7b6cfffd7bd4d2d944f69bfd206"
+    },
+    "dist/assets/8k_earth_daymap.jpg.js": {
+      "bytes": 6086822,
+      "sha256": "171ae85917b80bfc18c6fa6058d1f2bb9d30b223ea2ed2675631d447bdc792b2"
+    },
+    "dist/assets/8k_earth_nightmap.jpg.js": {
+      "bytes": 4192680,
+      "sha256": "62325a12a34e8ad8e98df915d35163626b355edf8f6a554a6d5ede3db6a2584f"
+    },
+    "dist/assets/8k_jupiter.jpg.js": {
+      "bytes": 4108025,
+      "sha256": "89304f89273e9052787220bf724a4baa4ff9dd8835fe1782cf6e0a45ce3f05af"
+    },
+    "dist/assets/8k_mars.jpg.js": {
+      "bytes": 11195982,
+      "sha256": "30e37ea930af84ecbb26149abbe73bbe3771b3db92e2272e340aa5e1a020601d"
+    },
+    "dist/assets/8k_moon.jpg.js": {
+      "bytes": 20040522,
+      "sha256": "77f97f42907d8f80f2ac01841e9c9f601a8b5714289b9c29fa915777423c5271"
+    },
+    "dist/assets/OFL.txt": {
+      "bytes": 4386,
+      "sha256": "638bcd49dc65d44e9b7c427147ace7929dce7f1b51ea36c841c00c1fd500df21"
+    },
+    "dist/assets/callisto.jpg.js": {
+      "bytes": 847523,
+      "sha256": "85c4b9faf0b515034f5b99bc0d838555c48efda3a879105cf67bfdd91565bf71"
+    },
+    "dist/assets/ceres.jpg.js": {
+      "bytes": 1318980,
+      "sha256": "341a0d7332113faa8d2796275905a5cd146c28d792f5deff00d1e3f5fea2b026"
+    },
+    "dist/assets/charon.jpg.js": {
+      "bytes": 300689,
+      "sha256": "0a0200eb486ddbeadd641f3b9425e60a782480431ca83830f944634d1a7b9b55"
+    },
+    "dist/assets/enceladus.jpg.js": {
+      "bytes": 1368884,
+      "sha256": "ba40c269d9721d58aa2bd223ce7015f31eda709a8693d51a29594613787c1d2b"
+    },
+    "dist/assets/europa.jpg.js": {
+      "bytes": 3420561,
+      "sha256": "4452a80cc041af28e38e41b46c254433ed1eb594ed86b3aba1a9aee9d825be46"
+    },
+    "dist/assets/ganymede.jpg.js": {
+      "bytes": 799627,
+      "sha256": "2218dec2b05803158b11bcc6b85d1a91d9221856b945db8e13289c4b9d7005b4"
+    },
+    "dist/assets/io.jpg.js": {
+      "bytes": 2067113,
+      "sha256": "4f0f3933a3d4ba2fb06e7cdc85a8b6fd09092a6514013bfda75463c976cdb1a6"
+    },
+    "dist/assets/mark.svg": {
+      "bytes": 318,
+      "sha256": "a6ca98a5dfedf5d5eebb8564d54d97bb405e17a773655335671be4a0ba1a5704"
+    },
+    "dist/assets/mola.png.js": {
+      "bytes": 5831351,
+      "sha256": "f446c867e7afa261fc62e0f2a49565274e6dbdbdaf04b8bb216d73607b1e25b3"
+    },
+    "dist/assets/pluto.jpg.js": {
+      "bytes": 594216,
+      "sha256": "7d1c6b18610df0c6710a06294abfee928b1e3ffe17f9392233cf47362e2451ac"
+    },
+    "dist/assets/sky.jpg.js": {
+      "bytes": 663894,
+      "sha256": "28fe1629cf1af2309b9f71b4aed1e0fc3ec30b0cdb4e55bf0cdc182c5a4f9e89"
+    },
+    "dist/assets/triton.jpg.js": {
+      "bytes": 481121,
+      "sha256": "6356700ba959f20f996cac960ffdc2c045eb38b76e512ba9446ef983c7fca513"
+    },
+    "dist/assets/vesta.jpg.js": {
+      "bytes": 181620,
+      "sha256": "2d383fb4edca4aa0632e4bf09127c9c9527279a93af7aa4902684752ea7a305b"
+    },
+    "dist/ASSET-LICENSES.md": {
+      "bytes": 6981,
+      "sha256": "7ceb9d57175ed7715c2147017aa6020ad060be493c59a4c0007b2ecc19d8b4e8"
+    },
+    "verification/01-opening.png": {
+      "bytes": 1658307,
+      "sha256": "2565ebb4fd72d87e94cd7e6cf44ae3a75df43a935e7db9013c229b9c8b9a956a"
+    },
+    "verification/02-overview.png": {
+      "bytes": 1135594,
+      "sha256": "637becbd2800c2cc62c8e0a7e24989a74fc3793ba9cbd6f9a1fd8c16b86aeaa0"
+    },
+    "verification/03-sun-close.png": {
+      "bytes": 1729289,
+      "sha256": "a83c6d5eb23b0ee3eb371cef269f9871704734e1eb7ccc991dc547bdd18b82a4"
+    },
+    "verification/04-earth-terminator.png": {
+      "bytes": 1493097,
+      "sha256": "948f9f75839c28120b571f37ef0f148ca6b7732ac5e9a9a5c1394d0c6c54262c"
+    },
+    "verification/05-jupiter.png": {
+      "bytes": 1467047,
+      "sha256": "861dcacfc05691b0c10d2561b9da342dd4fedbea810209073b3e1201e06c7c80"
+    },
+    "verification/06-saturn.png": {
+      "bytes": 1535959,
+      "sha256": "16122cf1112c842cc4f8d3ae50f58a46c20ce89267de6afc552dd305e0cd573e"
+    },
+    "verification/07-inside-rings.png": {
+      "bytes": 1763628,
+      "sha256": "c304ff628778913cfc6a0ea6d785d2c76759ee03f7b3e7efbf3ab0de5f4de6ad"
+    },
+    "verification/08-io.png": {
+      "bytes": 1650339,
+      "sha256": "5a8242ef75afb98a18c19f40244ba10091df447ccb9439d9ec4dc26b9f605654"
+    },
+    "verification/09-proportional.png": {
+      "bytes": 778691,
+      "sha256": "70e8bbecd4850f80eb5e954e8d1f532a445075fee68ce372f4ab6ec72844c531"
+    },
+    "verification/10-sandbox.png": {
+      "bytes": 1099297,
+      "sha256": "73cec10ebd8b3cbe86ede2b3accded87ec9eb132013e6506c34ca84eadfbc013"
+    },
+    "verification/11-before-contact.png": {
+      "bytes": 1127360,
+      "sha256": "7b71185c584d6a81415a673bd5fee6ab3c17d8ba3b60a9e06b147061cb72179b"
+    },
+    "verification/12-contact.png": {
+      "bytes": 1037616,
+      "sha256": "39213a92ceb35e0ac02ae632197b0afe03a828a3cd209c0223d4d34d2502209b"
+    },
+    "verification/13-debris-disc.png": {
+      "bytes": 920320,
+      "sha256": "ab09a4da8cfaac585625d7b2980dc6894d0425c19cb6e67a832e87187fed86fb"
+    },
+    "verification/14-particles.png": {
+      "bytes": 269687,
+      "sha256": "3fd5f674b1726f77d794b9f73016d276466086ed615f5a0303e4ee0c8ae349d2"
+    },
+    "verification/15-grazing.png": {
+      "bytes": 1141284,
+      "sha256": "37b6ddedf4677b2770aee2766bc8c27d6b8b7bf42a10eb5d2ec7c338bc98253a"
+    },
+    "verification/16-shattered.png": {
+      "bytes": 1244515,
+      "sha256": "936e025cdf1c9684f1110632084e8ea1bdbfe09720f3eda0d38d7fba61918498"
+    },
+    "verification/17-black-hole.png": {
+      "bytes": 1330259,
+      "sha256": "7782e688e767c197561624259284d37ef813a30512a321cb452725b1baf4ce5b"
+    },
+    "verification/18-laser.png": {
+      "bytes": 985746,
+      "sha256": "7f4ff772e0418e92c09de38113da6a8e9612fdc24f865a12187c7581e9998cfd"
+    },
+    "verification/19-empty-space.png": {
+      "bytes": 972080,
+      "sha256": "c733a5eaac0cda7c60a08f0790ad5cbd4aec46d841f4a92a9a6fd16a3207dc0b"
+    },
+    "verification/20-ui-1280.png": {
+      "bytes": 577065,
+      "sha256": "cde1a2b638eb35f8a48e1d4fa0c71b2e1642462f5f890c5e1d730a404690f709"
+    },
+    "verification/21-ui-2560.png": {
+      "bytes": 1767352,
+      "sha256": "b184329f4476f67123b4407d183a079a43222ebba4c727cf4bd3b1ebc5d727c7"
+    },
+    "verification/22-sculpt.png": {
+      "bytes": 863141,
+      "sha256": "832e98323d024ee3cee7150aaf8379f50b920f164c6d36cf78016e91d3850f6e"
+    },
+    "verification/23-supernova.png": {
+      "bytes": 1351069,
+      "sha256": "818a30a4d0287c79f1c23c8e66a86a7cedb2b2501a81170292ccda6b31fb0ffb"
+    },
+    "verification/24-xray.png": {
+      "bytes": 990168,
+      "sha256": "30e1a914befaaae19ece1732241548f4510c6cc0c7f8566d26862dcd168a24af"
+    },
+    "verification/25-mars.png": {
+      "bytes": 1417366,
+      "sha256": "6e5a68e58f6fb23b4b7777295b5fa905585bf2f06ae47e2964ca9af799344a71"
+    },
+    "verification/26-enceladus.png": {
+      "bytes": 1842708,
+      "sha256": "ac3b26747b5b4bccbaba85170ba67f0d617dba47adce9ee6677cd6ef5b5cb042"
+    },
+    "verification/equilibrium.json": {
+      "bytes": 997,
+      "sha256": "268bdfea4016fa28519febaf452cc1561742ad2971a12a2fddb58282d104cfbd"
+    },
+    "verification/frame-times.json": {
+      "bytes": 11911,
+      "sha256": "8cffd15c3a1e41081148742e293544e26a010cb30a8627d086ee6318be4443d1"
+    },
+    "verification/free-throw-events.json": {
+      "bytes": 467,
+      "sha256": "18831767d7ba8c223b5c88ac6ebe753ac5a9ede1f82ba4bac5135a3589c7668e"
+    },
+    "verification/free-throw.jpg": {
+      "bytes": 46417,
+      "sha256": "fd571da7d14b0299baec73b44ae5188a75840e4130e8eacd01c5ebc0b4ce9ca5"
+    },
+    "verification/free-throw.webm": {
+      "bytes": 13623714,
+      "sha256": "7b45c6bc512a3937813962d9843ccf643cf9d191be6c3915f1367861162368ec"
+    },
+    "verification/index.html": {
+      "bytes": 11406,
+      "sha256": "bf51b6be329c116750b2aba96dcc2643d6eb2dbd5dc6d921e93d31a3a67e5d13"
+    },
+    "verification/NOTES.md": {
+      "bytes": 4975,
+      "sha256": "55e68a239cbaf0c8af36b0a36e859ecb65ab1a41a6ae1cefaa5e18c168e088c6"
+    },
+    "verification/offline.txt": {
+      "bytes": 322,
+      "sha256": "622ffdfcd0d464e5fb53515b2ee1545b2381f63f742af1eb8ed00f7ffbf75b6d"
+    },
+    "verification/parabolic-stream.png": {
+      "bytes": 1139066,
+      "sha256": "9b5b47de0c418fe1a11500fc30fdac3581fbb7a555f5632ece91b0627925e052"
+    },
+    "verification/repeat-impact.json": {
+      "bytes": 718,
+      "sha256": "6e314a6962a6b01059c05581cfb3b7148186f4d05d777341e9c941a28386f797"
+    },
+    "verification/return-stream.png": {
+      "bytes": 985440,
+      "sha256": "8496f56b37695e9a635b288d6210cce6661059117b0703c3e23b367923c4c94f"
+    },
+    "verification/shell.json": {
+      "bytes": 1410,
+      "sha256": "7e7e1ccf30220a21a576ceca3888726634f96d347f1cb5cb1436768ec2ee6692"
+    },
+    "verification/targets-earth.json": {
+      "bytes": 1820,
+      "sha256": "b58e58f9279b48ceae211736bee19798ec53f405e50c3eb5363efd9c3c1d8aaa"
+    },
+    "verification/targets-fragments.json": {
+      "bytes": 2468,
+      "sha256": "f105f518359dd02a5b37daa80cfe427bb35c27fa8910d8481ae7f2409c571ad7"
+    },
+    "verification/targets-jupiter.json": {
+      "bytes": 1863,
+      "sha256": "f578f928818a915086f65ec9909c706e454c480262a05c95922faf25d33e47d9"
+    },
+    "verification/targets-moon.json": {
+      "bytes": 1791,
+      "sha256": "80b5f5b2cf57e560b3cc73fc9a2985ac905cfa9f36c0d3d0e886893789195610"
+    },
+    "verification/tests.txt": {
+      "bytes": 1502,
+      "sha256": "17597360612fcccdfb7279f5a5f7e2e0bdee407a17dd956e619ec7b194101494"
+    },
+    "verification/toolbox-events.json": {
+      "bytes": 2103,
+      "sha256": "963e4111b58d9144cefdbdb020b2e08ea742087b7285073381c3f82be3032a66"
+    },
+    "verification/toolbox.jpg": {
+      "bytes": 54026,
+      "sha256": "1ece53f022e248e3822eac9bbedfcc5715ec40f399fc0262e5611bd6f9adeef3"
+    },
+    "verification/toolbox.webm": {
+      "bytes": 73548219,
+      "sha256": "6ac72b2e602e5879d612210b3c977e4f5b9406ff519808eb404092b56c73b7b6"
+    },
+    "verification/trajectories.json": {
+      "bytes": 12259,
+      "sha256": "78f852d3d120a12135274836fd227961963eb2ed1374a93c75a5a4c61999bce1"
+    }
+  }
+}

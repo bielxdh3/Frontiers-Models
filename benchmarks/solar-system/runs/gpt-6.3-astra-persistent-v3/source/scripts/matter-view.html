@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><title>Orbitarium · material study</title>
+<link rel="icon" href="data:,"><style>body{margin:0}canvas{display:block;width:100vw;height:100vh}</style><canvas></canvas>
+<script type="module">
+import {device} from '../src/gpu.js'
+import {Solver,settle} from '../src/matter.js'
+import {Renderer} from '../src/render.js'
+import {Fluid} from '../src/fluid.js'
+import {Camera} from '../src/camera.js'
+import {activate,evolve,encounter} from '../src/dynamics.js'
+import {norm} from '../src/math.js'
+const g=await device()
+g.addEventListener("uncapturederror",e=>console.error(e.error.message))
+const r=await new Renderer(g,document.querySelector('canvas')).init()
+r.effects=await new Fluid(r).init()
+const solver=await new Solver(g).init(),templates={15:await settle(solver,15),8:await settle(solver,8)}
+const cam=new Camera();cam.skip()
+let world
+window.still=async(t,option)=>{
+ if(t===0){
+   world=encounter(1,45)
+   for(let i=0;i<2;i++)activate(world.bodies[i],templates,[15,8][i])
+ }
+ let h=t-world.time
+ while(h>.001){let s=Math.min(h,240);await evolve(world,solver,s/Math.ceil(s/6),Math.ceil(s/6));h-=s}
+ cam.set([t===0?9200:1000,0,-2100],norm([-.24,1,.41]),t===0?34500:t<4200?30500:43700)
+ cam.update(0,world,r.width,r.height,true)
+ const start=performance.now()
+ const opts={seconds:6,xray:option==='x'?1:0,cut:[0,0,-1],debug:option==='p'}
+ for(let i=0;i<5;i++)r.draw(cam,world,opts)
+ await g.queue.onSubmittedWorkDone()
+ return {ms:(performance.now()-start)/5,avgE:world.bodies.map(b=>b.thermal)}
+}
+</script>

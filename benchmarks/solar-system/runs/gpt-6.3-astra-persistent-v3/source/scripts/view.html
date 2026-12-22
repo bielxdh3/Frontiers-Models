@@ -1,0 +1,28 @@
+<!DOCTYPE html><meta charset="utf-8"><link rel="icon" href="data:,"><title>Orbitarium — optical test</title>
+<style>body{margin:0;background:black}canvas{width:100vw;height:100vh;display:block}</style><canvas></canvas>
+<script type="module">
+import {device} from '../src/gpu.js'
+import {Renderer} from '../src/render.js'
+import {Camera,arrival} from '../src/camera.js'
+import {solarSystem,observe} from '../src/catalog.js'
+const g=await device()
+g.addEventListener("uncapturederror",e=>console.error(e.error.message))
+const r=await new Renderer(g,document.querySelector('canvas')).init()
+const cam=new Camera()
+window.look=async(name,time=0,turn=0,dist=0,epoch=3269*86400)=>{
+  const sys=solarSystem(epoch)
+  sys.time=time
+  observe(sys)
+  cam.skip()
+  const b=sys.bodies.find(b=>b.key===name)
+  if(b){
+    const dest=arrival(b,sys)
+    b.angle+=turn
+    cam.set(b.p,dest.dir,dist?b.r*dist:dest.range,b.id)
+  }else if(Number(name)>=0){cam.intro=+name}
+  cam.update(0,sys,r.width,r.height)
+  r.draw(cam,sys,{seconds:cam.wide?1700:10})
+  await g.queue.onSubmittedWorkDone()
+  return cam.frames.filter(f=>f.visible).map(f=>[f.body.key,Math.round(f.x),Math.round(f.y),+f.rad.toFixed(2)])
+}
+</script>

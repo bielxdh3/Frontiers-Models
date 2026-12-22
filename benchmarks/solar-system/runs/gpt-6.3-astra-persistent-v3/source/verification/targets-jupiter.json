@@ -1,0 +1,102 @@
+[
+  {
+    "target": "jupiter",
+    "name": "hand",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "launch",
+    "state": "7,470 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "pull",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "spin",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "bodies",
+    "state": "7,470 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "swarm",
+    "state": "121 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "ring",
+    "state": "18,500 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "sculpt",
+    "state": "8,398 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "laser",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "slice",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "bomb",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "hole",
+    "state": "6,923 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "mass",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "heat",
+    "state": "7,011 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "material",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "clone",
+    "state": "9,790 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "gravity",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "supernova",
+    "state": "0 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "anti",
+    "state": "7,003 particles  60 fps"
+  },
+  {
+    "target": "jupiter",
+    "name": "xray",
+    "state": "7,011 particles  60 fps"
+  }
+]

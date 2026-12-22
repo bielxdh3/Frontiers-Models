@@ -120,6 +120,29 @@ Source: owner-provided Claude Code usage report, with rounded token figures; Hai
 
 Source: local Codex session log, December 22, 2026 (UTC−4), Business plan, effort MAX. Reasoning is included in output and is not counted twice. An interrupted 13-second start and a later readiness question (about 1.5M tokens) are excluded. The third turn used a separate quota. Quota readings are raw and may include concurrent sessions. Codex reports no cost, and none is inferred.
 
+### GPT-6.3 Astra Persistent (V3.0)
+
+| Measurement | Logged value |
+| --- | ---: |
+| **Total tokens including cache** | **95,525,151** |
+| Input including cache | 95,289,647 |
+| Uncached input | 949,402 |
+| Cache read | 94,340,245 |
+| Cache write | 0 |
+| Output | 235,504 |
+| Reasoning (included in output) | 59,849 |
+| First turn | 1h 25m 42.582s |
+| Second turn | 36m 45.984s |
+| Total effective duration | 2h 02m 28.566s |
+| First prompt to delivery | 2h 04m 15.077s |
+| Five-hour quota (first turn) | 12% → 100% |
+| Five-hour quota (second turn) | 0% → 70% |
+| Weekly quota (first turn) | 69% → 82% |
+| Weekly quota (second turn) | 66% → 77% |
+| Estimated cost | Not reported |
+
+Source: local Codex session log, December 22, 2026 (UTC−4), Business plan, effort Persistent. Reasoning is included in output and is not counted twice. The second turn used a separate quota. Quota readings are raw and may include concurrent sessions. Codex reports no cost, and none is inferred.
+
 ## Português
 
 **Normalização de cotas (somente a execução anterior do GPT-6.3 Astra MAX):** O mantenedor informa que a execução anterior do Astra MAX utilizou Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas. Nenhum plano ou fator de capacidade foi informado para o Astra Persistent; suas leituras brutas de cota são registradas separadamente, sem normalização.
@@ -239,3 +262,26 @@ Fonte: relatório de uso do Claude Code fornecido pelo mantenedor, com tokens ar
 | Custo estimado | Não informado |
 
 Fonte: registro local da sessão do Codex, 22/12/2026 (UTC−4), plano Business, esforço MAX. O reasoning já está incluído na saída, sem dupla contagem. Ficam de fora um início interrompido de 13 segundos e uma pergunta posterior sobre a entrega (cerca de 1,5 M de tokens). A terceira rodada usou uma cota separada. As leituras de cota são brutas e podem incluir sessões simultâneas. O Codex não informa custo, e nenhum valor é inferido.
+
+### GPT-6.3 Astra Persistent (V3.0)
+
+| Medida | Valor registrado |
+| --- | ---: |
+| **Total de tokens incluindo cache** | **95.525.151** |
+| Entrada incluindo cache | 95.289.647 |
+| Entrada sem cache | 949.402 |
+| Leitura de cache | 94.340.245 |
+| Gravação de cache | 0 |
+| Saída | 235.504 |
+| Reasoning (incluído na saída) | 59.849 |
+| Primeira rodada | 1h 25min 42,582s |
+| Segunda rodada | 36min 45,984s |
+| Duração efetiva total | 2h 02min 28,566s |
+| Primeiro prompt até a entrega | 2h 04min 15,077s |
+| Cota de cinco horas (primeira rodada) | 12% → 100% |
+| Cota de cinco horas (segunda rodada) | 0% → 70% |
+| Cota semanal (primeira rodada) | 69% → 82% |
+| Cota semanal (segunda rodada) | 66% → 77% |
+| Custo estimado | Não informado |
+
+Fonte: registro local da sessão do Codex, 22/12/2026 (UTC−4), plano Business, esforço Persistent. O reasoning já está incluído na saída, sem dupla contagem. A segunda rodada usou uma cota separada. As leituras são brutas e podem incluir sessões simultâneas. O Codex não informa custo, e nenhum valor é inferido.
