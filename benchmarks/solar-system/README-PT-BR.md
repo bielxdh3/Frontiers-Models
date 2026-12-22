@@ -41,7 +41,7 @@ Um Sistema Solar feito para ser admirado e depois quebrado. O V3 abre num modo d
 
 <sub>Esboço de interface que acompanha o prompt.</sub>
 
-[Prompt V3](./prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./prompts/orbitarium-v3/refs/) · [Créditos das imagens](./prompts/orbitarium-v3/refs/CREDITS.md)
+[Prompt V3](./prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./prompts/orbitarium-v3/refs/) · [Anexo operacional](./EXECUTION-ADDENDUM.md) · [Créditos das imagens](./prompts/orbitarium-v3/refs/CREDITS.md)
 
 ## O que este benchmark testa
 

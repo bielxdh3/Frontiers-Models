@@ -21,6 +21,7 @@ Frontiers-Models/
    ├─ solar-system/
    │  ├─ README.md
    │  ├─ README-PT-BR.md
+   │  ├─ EXECUTION-ADDENDUM.md  (Orbitarium V3)
    │  ├─ RUNS.json
    │  ├─ *-PROVENANCE.md
    │  ├─ *-FILES.json

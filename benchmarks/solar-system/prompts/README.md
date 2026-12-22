@@ -21,9 +21,10 @@ V3 is a new prompt, not a revision of Frontier V2. It asks for a cinematic obser
 | First heading | `Orbitarium-bench V3.0 — Living Observatory & Physics Sandbox` |
 | Reference images | 42: 6 in `inspiration/`, 34 in `open/`, 2 in `ui/` |
 | Image credits | [`refs/CREDITS.md`](./orbitarium-v3/refs/CREDITS.md) |
+| Operational addendum | [`EXECUTION-ADDENDUM.md`](../EXECUTION-ADDENDUM.md), 703 bytes, SHA-256 `db3b5cd1aa072d9ccfada53b3ec6273f1eafa0e88e6b2170e029c818c78f89ca` |
 | Current consumers | None yet |
 
-**For a V3 run, provide exactly this package:** the prompt and its complete `refs/` folder, in an empty project folder, with no other context. Images in `inspiration/` are look-only and must not appear in a submission. The package is stored without line-ending conversion, so its checksum holds on every platform. Any later change is a new version.
+**For a V3 run, provide exactly this:** the prompt and its complete `refs/` folder, in an empty project folder, plus the three-paragraph [operational addendum](../EXECUTION-ADDENDUM.md). Supply no other context. Images in `inspiration/` are look-only and must not appear in a submission. The package is stored without line-ending conversion, so its checksum holds on every platform. Any later change is a new version.
 
 ## Frontier V2 integrity record
 

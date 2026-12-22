@@ -25,7 +25,11 @@
       "reference_directory": "prompts/orbitarium-v3/refs",
       "reference_images": 42,
       "reference_credits": "prompts/orbitarium-v3/refs/CREDITS.md",
-      "required_input": "prompt-plus-42-visual-references"
+      "required_input": "prompt-plus-42-visual-references",
+      "required_attachment": "EXECUTION-ADDENDUM.md",
+      "attachment_purpose": "narrow operational tools-only clarification",
+      "attachment_sha256": "db3b5cd1aa072d9ccfada53b3ec6273f1eafa0e88e6b2170e029c818c78f89ca",
+      "attachment_bytes": 703
     }
   },
   "runs": [

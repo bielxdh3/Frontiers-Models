@@ -41,7 +41,7 @@ A Solar System made to be admired, and then broken. V3 opens in a cinematic obse
 
 <sub>Interface sketch from the prompt package.</sub>
 
-[V3 prompt](./prompts/orbitarium-v3/orbitarium-v3.md) · [42 reference images](./prompts/orbitarium-v3/refs/) · [Image credits](./prompts/orbitarium-v3/refs/CREDITS.md)
+[V3 prompt](./prompts/orbitarium-v3/orbitarium-v3.md) · [42 reference images](./prompts/orbitarium-v3/refs/) · [Operational addendum](./EXECUTION-ADDENDUM.md) · [Image credits](./prompts/orbitarium-v3/refs/CREDITS.md)
 
 ## What this benchmark tests
 

@@ -55,3 +55,13 @@ test('Orbitarium V3 is discoverable without changing earlier prompt associations
     assert.equal(registry.runs.find(run => run.id === id).prompt, 'prompts/frontier-v2.md', id);
   }
 });
+
+test('Orbitarium V3 operational addendum is pinned and differs from Racing only by name', () => {
+  const text = read(bench + 'EXECUTION-ADDENDUM.md').replace(/\r\n/g, '\n');
+  assert.equal(entry.required_attachment, 'EXECUTION-ADDENDUM.md');
+  assert.equal(Buffer.byteLength(text), entry.attachment_bytes);
+  assert.equal(createHash('sha256').update(text).digest('hex'), entry.attachment_sha256);
+  assert.equal(text.replace('Orbitarium-bench', 'Racing-bench'),
+    read('benchmarks/racing/EXECUTION-ADDENDUM.md').replace(/\r\n/g, '\n'));
+  assert.equal(registry.prompts['frontier-v2'].required_attachment, undefined);
+});
