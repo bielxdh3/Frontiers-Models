@@ -97,7 +97,7 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       }
     } else {
-      assert.ok(registry.current_arena.includes(run.id));
+      assert.equal(registry.current_arena.includes(run.id), run.id !== 'kimi-k3.1-pro-v4');
       if (run.id === 'gpt-astra-6.2-v3.4.1') {
         assert.equal(run.source_repository, null);
         assert.equal(run.live_url, 'https://racing-gpt-6.2-astra.biel.dev.br/');
@@ -145,6 +145,9 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       } else if (run.id === 'kimi-k3.1-pro-v4') {
         assert.equal(run.model, 'Kimi K3.1 Pro');
+        assert.ok(registry.open_weight_leader_runs.includes(run.id));
+        assert.equal(run.role, 'open-weight-leader-run');
+        assert.equal(run.display_status, 'open-weight-leader-archived-source-site-owner-provided');
         assert.equal(run.source_repository, null);
         assert.equal(run.source_commit, '9bf6c93c9ad6bd1b3819dc408ffcba5b43674561');
         assert.equal(run.source_tree, '0d707e213d401f307f3c1bae15bd68a61ed1e123');
@@ -274,7 +277,7 @@ test('Racing V3.4 prompt and 14 reference assets are present and pinned', () => 
   const refDir=resolve(root,'benchmarks/racing',p.reference_directory);
   assert.ok(existsSync(refDir));
   assert.equal(readdirSync(refDir).filter(x=>x.endsWith('.jpg')).length,14);
-  assert.deepEqual(registry.current_arena,['opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
+  assert.deepEqual(registry.current_arena,['opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4']);
 });
 
 test('Racing V3.4.1 candidate pins continuous urban/forest density without rewriting V3.4', () => {

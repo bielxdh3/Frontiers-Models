@@ -20,19 +20,19 @@ const racingRuns = racing.current_arena.map(id => {
   return run;
 });
 const currentRunCount = racingRuns.length + orbitRuns.length;
-const expectedRacing = ['opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'];
-const expectedOrbitarium = ['opus-5.6-source', 'sonnet-5.6-source', 'gpt-6.3-astra-max-v3-source', 'gpt-6.3-astra-persistent-v3-source', 'gpt-6.1-sol-source', 'grok-4.7-solar-source', 'gemini-4-argon-source', 'fable-5.2-source'];
+const expectedRacing = ['opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4', 'gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'];
+const expectedOrbitarium = ['opus-5.6-source', 'sonnet-5.6-source', 'gpt-6.3-astra-max-v3-source', 'gpt-6.3-astra-persistent-v3-source', 'gemini-4-argon-source', 'fable-5.2-source'];
 if (JSON.stringify(racing.current_arena) !== JSON.stringify(expectedRacing) ||
     JSON.stringify(orbitarium.current_arena) !== JSON.stringify(expectedOrbitarium) ||
     racing.current_prompt !== 'racing-v4' ||
     racing.legacy_runs.length !== 3 ||
     racingRuns.some(run => !run.display_status.startsWith('current-') ||
-      [...racing.legacy_runs, ...racing.superseded_runs, ...racing.non_frontier_runs].includes(run.id) ||
+      [...racing.legacy_runs, ...racing.superseded_runs, ...racing.open_weight_leader_runs, ...racing.non_frontier_runs].includes(run.id) ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')) ||
       run.live_url !== run.site_url) ||
     orbitRuns.some(run => orbitarium.non_frontier_or_outdated.includes(run.id) ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')))) {
-  throw new Error('Hero expects eight current Racing runs and eight current Orbitarium references');
+  throw new Error('Hero expects seven current Racing runs and six current Orbitarium references');
 }
 
 const escape = value => String(value).replaceAll('&', '&amp;')
@@ -62,7 +62,7 @@ const orbitBadges = orbitRuns.map((run, i) =>
     width: 225, accent: ['#facc6b', '#aaa7ff', '#d2a2ff', '#72dfbd', '#83caff', '#f4a1ed', '#ffcf91', '#a2f7b6'][i], benchmark: 'orbitarium' })
 ).join('\n    ');
 
-const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 712" role="img" aria-labelledby="title desc">
+const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 650" role="img" aria-labelledby="title desc">
   <title id="title">Frontier Models — Racing and Orbitarium benchmark collection</title>
   <desc id="desc">${currentRunCount} featured runs across two benchmarks: ${racingRuns.length} Racing (${escape(racingRuns.map(run => run.model).join(', '))}) and ${orbitRuns.length} Orbitarium (${escape(orbitRuns.map(run => run.model).join(', '))}).</desc>
   <defs>
@@ -87,18 +87,17 @@ const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 712" rol
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" fill="none" stroke="#4b6386" stroke-opacity=".12" stroke-width=".8"/>
     </pattern>
-    <clipPath id="canvas"><rect width="1440" height="712" rx="30"/></clipPath>
+    <clipPath id="canvas"><rect width="1440" height="650" rx="30"/></clipPath>
   </defs>
   <g clip-path="url(#canvas)" font-family="Inter,Segoe UI,Arial,sans-serif">
-    <rect width="1440" height="712" fill="url(#base)"/>
-    <rect width="1440" height="712" fill="url(#grid)"/>
-    <path d="M0 0H12V712H0Z" fill="url(#rail)"/>
+    <rect width="1440" height="650" fill="url(#base)"/>
+    <rect width="1440" height="650" fill="url(#grid)"/>
+    <path d="M0 0H12V650H0Z" fill="url(#rail)"/>
     <path d="M42 37H555" stroke="#33445b" stroke-width="1"/>
     <g opacity=".34" stroke="#50708f" stroke-width="1" fill="none">
       <path d="M0 485L585 -100M0 560L605 -45M115 560L675 0"/>
       <path d="M0 505H585M0 540H585"/>
     </g>
-    <g transform="translate(0 31)">
     <text x="66" y="220" font-size="88" font-weight="800" letter-spacing="-4" fill="#f1f6fd">FRONTIER</text>
     <text x="66" y="313" font-size="88" font-weight="800" letter-spacing="-4" fill="#f1f6fd">MODELS</text>
     <rect x="73" y="345" width="108" height="5" rx="2.5" fill="#ffb76b"/>
@@ -107,7 +106,6 @@ const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 712" rol
       <text x="69" y="448" font-size="68" font-weight="800" letter-spacing="-2" fill="#f1f6fd">${String(currentRunCount).padStart(2, '0')}</text>
       <text x="188" y="412" font-size="21" font-weight="700" fill="#b7cbe1">FEATURED RUNS</text>
       <text x="188" y="442" font-size="17" font-weight="600" fill="#85e4eb">${racingRuns.length} Racing · ${orbitRuns.length} Orbitarium</text>
-    </g>
     </g>
     <g data-benchmark="racing">
       <rect x="613" y="51" width="775" height="280" rx="22" fill="url(#race)" stroke="#7d5565" stroke-opacity=".8"/>
@@ -121,7 +119,7 @@ const hero = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 712" rol
       ${racingBadges}
     </g>
     <g data-benchmark="orbitarium">
-      <rect x="613" y="345" width="775" height="332" rx="22" fill="url(#orbit)" stroke="#3e617f" stroke-opacity=".8"/>
+      <rect x="613" y="345" width="775" height="270" rx="22" fill="url(#orbit)" stroke="#3e617f" stroke-opacity=".8"/>
       <path d="M649 362H929" stroke="#83caff" stroke-width="3" stroke-linecap="round"/>
       <g opacity=".25" fill="none" stroke="#8eb6f0" stroke-width="1.2">
         <path d="M1162 307l22 24 42 -10 26 28 39 -15 38 19"/>

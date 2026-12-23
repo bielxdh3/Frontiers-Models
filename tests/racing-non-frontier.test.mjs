@@ -15,10 +15,10 @@ test('Gemini 3.8 Flash V3.4 moves to Non-frontier, without deleting its archived
   assert.deepEqual(runs.non_frontier_runs, [source, 'sonnet-5.5-v3.4']);
   assert.ok(!runs.current_arena.includes(source));
   assert.ok(!runs.current_arena.includes('sonnet-5.5-v3.4'));
-  assert.equal(runs.current_arena.length, 8);
+  assert.equal(runs.current_arena.length, 7);
   assert.deepEqual(runs.current_arena, [
     'opus-5.6-v4', 'sonnet-5.6-v4',
-    'fable-5.2-v4','gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'
+    'fable-5.2-v4','gpt-6.2-sol-v3.5', 'gemini-4-neon-v3.5', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'
   ]);
   const gemini = runs.runs.find(r => r.id === source);
   assert.equal(gemini.role, 'non-frontier-run');
@@ -46,11 +46,11 @@ test('both languages place the V3.4 Gemini only below the current Racing listing
     const end=content.indexOf('\n\n',start);
     const current=content.slice(start,end);
     assert.doesNotMatch(current,/Gemini 3\.8 Flash|gemini-3\.8-v3\.4/);
-    assert.equal([...current.matchAll(/\*\*[^*]+\*\*/g)].length, 8);
+    assert.equal([...current.matchAll(/\*\*[^*]+\*\*/g)].length, 7);
     assert.doesNotMatch(current, /Opus 5\.5/);
     for (const [symbol, model] of [
       ['\u266c', 'Opus 5.6'], ['\u2727', 'Sonnet 5.6'],
-      ['\u2727', 'Fable 5.2'], ['\u2600\ufe0f', 'GPT-6.2 Sol (V3.5)'], ['\u25c8','Gemini 4 Neon (V3.5)'], ['\u25c6','Kimi K3.1 Pro'], ['\u2726', 'GPT-6.3 Astra Persistent'], ['\u2726', 'GPT-6.3 Astra MAX'],
+      ['\u2727', 'Fable 5.2'], ['\u2600\ufe0f', 'GPT-6.2 Sol (V3.5)'], ['\u25c8','Gemini 4 Neon (V3.5)'], ['\u2726', 'GPT-6.3 Astra Persistent'], ['\u2726', 'GPT-6.3 Astra MAX'],
     ]) assert.ok(current.includes(symbol + ' **' + model + '**'), file + ': ' + model);
     const otherHeading=pt?'Racing não frontier':'Non-frontier Racing';
     const sectionStart=content.lastIndexOf(otherHeading);
@@ -92,9 +92,9 @@ test('both languages place the V3.4 Gemini only below the current Racing listing
 
 test('SVG is current-only and excludes both Gemini 3.8 visible text and ID', () => {
   const svg=read('assets/frontier-models-hero-v7.svg');
-  assert.equal([...svg.matchAll(/data-role="run" data-benchmark="racing"/g)].length,8);
-  assert.equal([...svg.matchAll(/data-role="run" data-benchmark="orbitarium"/g)].length,8);
+  assert.equal([...svg.matchAll(/data-role="run" data-benchmark="racing"/g)].length,7);
+  assert.equal([...svg.matchAll(/data-role="run" data-benchmark="orbitarium"/g)].length,6);
   assert.ok(!svg.includes('Gemini 3.8 Flash'));
   assert.ok(!svg.includes('gemini-3.8-v3.4'));
-  assert.match(svg,/aria-label="16 featured runs: 8 Racing and 8 Orbitarium"/);
+  assert.match(svg,/aria-label="13 featured runs: 7 Racing and 6 Orbitarium"/);
 });

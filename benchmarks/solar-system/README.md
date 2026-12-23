@@ -20,8 +20,6 @@ Runs marked V3 use the current prompt; the others came before it.
 | ✧ **Sonnet 5.6 (V3)** | [Open](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Code](./runs/sonnet-5.6/source/) | ~452.2M | 10h 48m (elapsed) | $123.69 |
 | ✦ **GPT-6.3 Astra MAX (V3)** | [Open](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-max-v3/source/) | ~78.23M | 1h 30m 11s (effective) | — |
 | ✦ **GPT-6.3 Astra Persistent (V3)** | [Open](https://orbitarium-astra-6.3-persistent.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-persistent-v3/source/) | ~95.53M | 2h 02m 28s (effective) | — |
-| ☀️ **GPT-6.1 Sol** | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) | — | — | — |
-| 𝕏 **Grok 4.7** | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7/source/) | — | — | — |
 | ◈ **Gemini 4 Argon** | [Open](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code](./runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2** | [Open](https://orbitarium-fable-5.2.biel.dev.br/) | [Code](./runs/fable-5.2/source/) | ~91.74M | 7h 10m (session) | $134.32 |
 
@@ -38,6 +36,8 @@ Runs marked V3 use the current prompt; the others came before it.
 | ◆ **Fable 5.1** | Outdated | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) |
 | ✦ **GPT-6.3 Astra MAX** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-max/source/) |
 | ✦ **GPT-6.3 Astra Persistent** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-persistent/source/) |
+| ☀️ **GPT-6.1 Sol** | Outdated | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) |
+| 𝕏 **Grok 4.7** | Non-frontier | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7/source/) |
 
 ## Current edition: Orbitarium V3
 

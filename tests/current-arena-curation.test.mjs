@@ -6,13 +6,14 @@ const read=p=>readFileSync(p,'utf8');
 const R='benchmarks/racing/', O='benchmarks/solar-system/';
 const r=JSON.parse(read(R+'RUNS.json')),o=JSON.parse(read(O+'RUNS.json'));
 const archivedR=["opus-5.5-v3.4", "fable-5.2-v3.4.1", "gpt-astra-6.2-v3.4.1", "gpt-6-astra-v3.4", "gpt-6.1-sol-v3.4", "gemini-4-argon-v3.4", "gemini-4-hydrogen-v3.4"];
-const archivedO=['gpt-6-astra-max-frontier-v2','fable-5.1-frontier-v2','gpt-6.3-astra-max-source','gpt-6.3-astra-persistent-source'];
+const archivedO=['gpt-6-astra-max-frontier-v2','fable-5.1-frontier-v2','gpt-6.3-astra-max-source','gpt-6.3-astra-persistent-source','gpt-6.1-sol-source','grok-4.7-solar-source'];
 test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
- assert.equal(r.current_arena.length,8);
- assert.equal(o.current_arena.length,8);
+ assert.equal(r.current_arena.length,7);
+ assert.equal(o.current_arena.length,6);
  assert.ok(o.current_arena.includes('gpt-6.3-astra-persistent-v3-source'));
  assert.deepEqual(r.superseded_runs,archivedR);
  assert.deepEqual(r.non_frontier_runs,["gemini-3.8-v3.4", "sonnet-5.5-v3.4"]);
+ assert.deepEqual(r.open_weight_leader_runs,["kimi-k3.1-pro-v4"]);
  for(const id of archivedR) assert.equal(r.runs.find(x=>x.id===id).role,'outdated-frontier-run');
  for(const [catalog,base,ids] of [[r,R,archivedR],[o,O,archivedO]]){
   for(const id of ids){
@@ -50,12 +51,15 @@ test('all seven outdated frontier runs share one archived section in both langua
   const s=read(p), pt=p.includes('PT-BR');
   const archived=s.split(pt?'## Racing desatualizado / arquivado':'## Outdated / Archived Racing')[1]?.split('\n## ')[0];
   const nonfrontier=s.split(pt?'Racing não frontier':'Non-frontier Racing')[1]?.split('\n## ')[0];
-  assert.ok(archived && nonfrontier,p);
+  const openWeight=s.split(pt?'Líder de pesos abertos\n':'Open-weight leader\n')[1]?.split('\n## ')[0];
+  assert.ok(archived && nonfrontier && openWeight,p);
   for(const id of archivedR){
    assert.ok(archived.includes(id+'/source/'),p+': '+id);
    assert.ok(!nonfrontier.includes(id+'/source/'),p+': '+id);
   }
   assert.equal(archived.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,7);
   assert.equal(nonfrontier.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,2);
+  assert.equal(openWeight.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,1);
+  assert.ok(openWeight.includes('kimi-k3.1-pro-v4/source/')&&!nonfrontier.includes('kimi-k3.1-pro-v4/source/'),p);
  }
 });
