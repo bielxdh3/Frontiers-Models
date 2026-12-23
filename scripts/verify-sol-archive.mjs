@@ -31,8 +31,8 @@ files.sort((a, b) => a.path.localeCompare(b.path, 'en'));
 const run = registry.runs.find(r => r.id === id);
 if (!run || run.model !== 'GPT-6.1 Sol' || run.source_commit !== sha ||
     run.target_path !== 'runs/gpt-6.1-sol/source' || run.prompt !== null ||
-    run.archive_status !== 'self-contained' || run.arena_visibility !== 'current' ||
-    !registry.current_arena.includes(id)) throw new Error('Sol registry metadata mismatch');
+    run.archive_status !== 'self-contained' || run.arena_visibility !== 'non-frontier-or-outdated' ||
+    registry.current_arena.includes(id)) throw new Error('Sol registry metadata mismatch');
 if (registry.current_arena.length !== 6 || new Set(registry.current_arena).size !== 6) {
   throw new Error('Current arena should contain exactly six distinct references');
 }

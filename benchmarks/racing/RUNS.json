@@ -643,7 +643,7 @@
       "provenance": "runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-lfs-pointer-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "current-archived-source-owner-provided-site",
+      "display_status": "non-frontier-archived-source-site-owner-provided",
       "execution_integrity": "owner-reported-compromised",
       "archive_path": "runs/kimi-k3.1-pro-v4/source",
       "manifest": "runs/kimi-k3.1-pro-v4/SOURCE-FILES.json",
@@ -679,7 +679,8 @@
           "median_generation_tps": 19.36
         },
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "role": "non-frontier-run"
     },
     {
       "id": "gpt-6.3-astra-persistent-v4",
@@ -933,7 +934,6 @@
     "fable-5.2-v4",
     "gpt-6.2-sol-v3.5",
     "gemini-4-neon-v3.5",
-    "kimi-k3.1-pro-v4",
     "gpt-6.3-astra-persistent-v4",
     "gpt-6.3-astra-max-v4"
   ],
@@ -948,6 +948,7 @@
   ],
   "non_frontier_runs": [
     "gemini-3.8-v3.4",
-    "sonnet-5.5-v3.4"
+    "sonnet-5.5-v3.4",
+    "kimi-k3.1-pro-v4"
   ]
 }

@@ -78,12 +78,12 @@
     {
       "id": "gpt-6.1-sol-source",
       "model": "GPT-6.1 Sol",
-      "role": "frontier-reference",
+      "role": "outdated-frontier-run",
       "source_commit": "7caaccc7f462806de10a1981c9826d3151e85407",
       "prompt": null,
       "target_path": "runs/gpt-6.1-sol/source",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://orbitarium-gpt-6.1-sol.biel.dev.br",
       "notes": "Source project archived byte-for-byte from the pinned Git commit. The exact generating prompt has not been independently verified or archived.",
       "legacy_source_repository": "bielxdh3/6.1gptsol",
@@ -108,12 +108,12 @@
     {
       "id": "grok-4.7-solar-source",
       "model": "Grok 4.7",
-      "role": "frontier-reference",
+      "role": "non-frontier-run",
       "source_commit": "bcb1e820121754f434fa08568c04854c5dc80ab6",
       "prompt": null,
       "target_path": "runs/grok-4.7/source",
       "status": "source-pinned",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": "https://orbitarium-grok-4.7.biel.dev.br",
       "notes": "Public source repository snapshot imported from JouberthAlves/grok-4.7-solar. The source commit is pinned; the exact generating prompt is not archived.",
       "legacy_source_repository": "JouberthAlves/grok-4.7-solar",
@@ -620,8 +620,6 @@
     "sonnet-5.6-source",
     "gpt-6.3-astra-max-v3-source",
     "gpt-6.3-astra-persistent-v3-source",
-    "gpt-6.1-sol-source",
-    "grok-4.7-solar-source",
     "gemini-4-argon-source",
     "fable-5.2-source"
   ],
@@ -635,6 +633,8 @@
     "gpt-6-astra-max-frontier-v2",
     "fable-5.1-frontier-v2",
     "gpt-6.3-astra-max-source",
-    "gpt-6.3-astra-persistent-source"
+    "gpt-6.3-astra-persistent-source",
+    "gpt-6.1-sol-source",
+    "grok-4.7-solar-source"
   ]
 }

@@ -13,7 +13,7 @@ const run = id => {
   assert.ok(found,id);
   return found;
 };
-const active = ['opus-5.6-source','sonnet-5.6-source','gpt-6.3-astra-max-v3-source','gpt-6.3-astra-persistent-v3-source','gpt-6.1-sol-source','grok-4.7-solar-source','gemini-4-argon-source','fable-5.2-source'];
+const active = ['opus-5.6-source','sonnet-5.6-source','gpt-6.3-astra-max-v3-source','gpt-6.3-astra-persistent-v3-source','gemini-4-argon-source','fable-5.2-source'];
 const historical = [
   ['gpt-5.6-sun-max-original','GPT-5.6 Sol V1','Historical','Histórico'],
   ['gpt-5.6-sun-max-frontier-v2','GPT-5.6 Sol V2','Outdated','Desatualizado'],
@@ -24,6 +24,8 @@ const historical = [
   ['fable-5.1-frontier-v2','Fable 5.1','Outdated','Desatualizado'],
   ['gpt-6.3-astra-max-source','GPT-6.3 Astra MAX','Outdated','Desatualizado'],
   ['gpt-6.3-astra-persistent-source','GPT-6.3 Astra Persistent','Outdated','Desatualizado'],
+  ['gpt-6.1-sol-source','GPT-6.1 Sol','Outdated','Desatualizado'],
+  ['grok-4.7-solar-source','Grok 4.7','Non-frontier','Não frontier'],
 ];
 function table(content,title){
   const part=content.split(title)[1];
@@ -47,7 +49,7 @@ for (const [file,pt,isBench] of [
       ?(pt?'## 🗂️ Outros projetos':'## 🗂️ Other projects')
       :(pt?'## 🗂️ Outros projetos do Orbitarium':'## 🗂️ Other Orbitarium projects');
     const rows=table(content,heading);
-    assert.equal(rows.length,9);
+    assert.equal(rows.length,11);
     for(let i=0;i<rows.length;i++){
       const [id,name,en,br]=historical[i],r=run(id),row=rows[i];
       assert.equal(row.length,4,name);
@@ -69,10 +71,10 @@ for (const [file,pt,isBench] of [
     }
     assert.doesNotMatch(content,/https:\/\/github\.com\/|source commit|SHA-256\s+[a-f0-9]{64}|33\/34|unverified exact prompt|não está verificada/);
   });
-  if(isBench) test(file+': all eight current projects use uniform local source and site links',()=>{
+  if(isBench) test(file+': all six current projects use uniform local source and site links',()=>{
     const rows=table(read(file),pt?'## 🌟 Projetos atuais':'## 🌟 Current projects');
-    assert.equal(rows.length,8);
-    for(let i=0;i<8;i++){
+    assert.equal(rows.length,6);
+    for(let i=0;i<6;i++){
       const r=run(active[i]),row=rows[i];
       assert.equal(row.length,6);
       assert.ok(row[0].includes('**'+(r.display_label ?? r.model)+'**'));

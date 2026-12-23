@@ -36,7 +36,7 @@ test('Fable 5.2 V4.0 is current and V3.4.1 remains archived as superseded', () =
   assert.deepEqual(registry.current_arena, [
     'opus-5.6-v4', 'sonnet-5.6-v4', 'fable-5.2-v4',
     'gpt-6.2-sol-v3.5',
-    'gemini-4-neon-v3.5', 'kimi-k3.1-pro-v4', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'
+    'gemini-4-neon-v3.5', 'gpt-6.3-astra-persistent-v4', 'gpt-6.3-astra-max-v4'
   ]);
   assert.deepEqual(registry.superseded_runs, ['opus-5.5-v3.4', 'fable-5.2-v3.4.1', 'gpt-astra-6.2-v3.4.1', 'gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4', 'gemini-4-hydrogen-v3.4']);
   assert.ok(!registry.current_arena.includes(v341.id));
