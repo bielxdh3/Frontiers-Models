@@ -643,7 +643,7 @@
       "provenance": "runs/kimi-k3.1-pro-v4/SOURCE-PROVENANCE.md",
       "archival_status": "complete-tracked-git-snapshot-lfs-pointer-no-history-bundle",
       "gameplay_verification": "not-independently-verified",
-      "display_status": "non-frontier-archived-source-site-owner-provided",
+      "display_status": "open-weight-leader-archived-source-site-owner-provided",
       "execution_integrity": "owner-reported-compromised",
       "archive_path": "runs/kimi-k3.1-pro-v4/source",
       "manifest": "runs/kimi-k3.1-pro-v4/SOURCE-FILES.json",
@@ -680,7 +680,7 @@
         },
         "details": "EXECUTION-METRICS.md"
       },
-      "role": "non-frontier-run"
+      "role": "open-weight-leader-run"
     },
     {
       "id": "gpt-6.3-astra-persistent-v4",
@@ -948,7 +948,9 @@
   ],
   "non_frontier_runs": [
     "gemini-3.8-v3.4",
-    "sonnet-5.5-v3.4",
+    "sonnet-5.5-v3.4"
+  ],
+  "open_weight_leader_runs": [
     "kimi-k3.1-pro-v4"
   ]
 }

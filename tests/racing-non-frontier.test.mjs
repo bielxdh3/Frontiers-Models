@@ -12,7 +12,7 @@ const source = 'gemini-3.8-v3.4';
 const site = null;
 
 test('Gemini 3.8 Flash V3.4 moves to Non-frontier, without deleting its archived source', () => {
-  assert.deepEqual(runs.non_frontier_runs, [source, 'sonnet-5.5-v3.4', 'kimi-k3.1-pro-v4']);
+  assert.deepEqual(runs.non_frontier_runs, [source, 'sonnet-5.5-v3.4']);
   assert.ok(!runs.current_arena.includes(source));
   assert.ok(!runs.current_arena.includes('sonnet-5.5-v3.4'));
   assert.equal(runs.current_arena.length, 7);

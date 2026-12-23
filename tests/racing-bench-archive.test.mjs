@@ -47,7 +47,7 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
       }
       assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       assert.ok(run.manifest && run.provenance);
-    } else if (run.id !== 'kimi-k3.1-pro-v4' && [...registry.non_frontier_runs, ...registry.superseded_runs].includes(run.id)) {
+    } else if ([...registry.non_frontier_runs, ...registry.superseded_runs].includes(run.id)) {
       const outdated = ['opus-5.5-v3.4', 'gpt-6-astra-v3.4', 'gpt-6.1-sol-v3.4', 'gemini-4-argon-v3.4', 'gemini-4-hydrogen-v3.4'].includes(run.id);
       assert.equal(registry.superseded_runs.includes(run.id),outdated);
       assert.equal(run.role, outdated ? 'outdated-frontier-run' : 'non-frontier-run');
@@ -145,9 +145,9 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       } else if (run.id === 'kimi-k3.1-pro-v4') {
         assert.equal(run.model, 'Kimi K3.1 Pro');
-        assert.ok(registry.non_frontier_runs.includes(run.id));
-        assert.equal(run.role, 'non-frontier-run');
-        assert.equal(run.display_status, 'non-frontier-archived-source-site-owner-provided');
+        assert.ok(registry.open_weight_leader_runs.includes(run.id));
+        assert.equal(run.role, 'open-weight-leader-run');
+        assert.equal(run.display_status, 'open-weight-leader-archived-source-site-owner-provided');
         assert.equal(run.source_repository, null);
         assert.equal(run.source_commit, '9bf6c93c9ad6bd1b3819dc408ffcba5b43674561');
         assert.equal(run.source_tree, '0d707e213d401f307f3c1bae15bd68a61ed1e123');

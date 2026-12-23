@@ -75,7 +75,7 @@ FRONTIER MODELS                         2 benchmarks · 13 execuções atuais
 │   ├── atuais      Opus 5.6 · Sonnet 5.6 · Fable 5.2 · GPT-6.2 Sol (V3.5)
 │   │               Gemini 4 Neon (V3.5)
 │   │               GPT-6.3 Astra Persistent · GPT-6.3 Astra MAX
-│   └── histórico   substituídos / não frontier · legado V2.6 + prompts anteriores
+│   └── histórico   substituídos / pesos abertos / não frontier · legado V2.6 + prompts anteriores
 │
 ├── ORBITARIUM-BENCH (V3 padrão)        6 referências atuais
 │   ├── entradas    orbitarium-v3/ · 42 referências visuais · anterior: frontier-v2.md
@@ -107,13 +107,20 @@ Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as 
 
 \* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
 
+## 🗂️ Líder de pesos abertos
+
+Modelo de pesos abertos, fora das execuções atuais.
+
+| Modelo | Categoria | Site | Código-fonte |
+| --- | --- | --- | --- |
+| ◆ **Kimi K3.1 Pro** | Líder de pesos abertos | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) |
+
 ## 🗂️ Racing não frontier
 
 | Modelo | Categoria | Site | Código-fonte |
 | --- | --- | --- | --- |
 | ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Código](./benchmarks/racing/runs/gemini-3.8-v3.4/source/) |
 | ✧ **Sonnet 5.5** | Não frontier | [Jogar](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./benchmarks/racing/runs/sonnet-5.5-v3.4/source/) |
-| ◆ **Kimi K3.1 Pro** | Não frontier | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) |
 
 ## 🗂️ Outros projetos do Orbitarium
 

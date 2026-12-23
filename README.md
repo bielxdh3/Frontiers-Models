@@ -75,7 +75,7 @@ FRONTIER MODELS                         2 benchmarks · 13 current runs
 │   ├── current     Opus 5.6 · Sonnet 5.6 · Fable 5.2 · GPT-6.2 Sol (V3.5)
 │   │               Gemini 4 Neon (V3.5)
 │   │               GPT-6.3 Astra Persistent · GPT-6.3 Astra MAX
-│   └── history     superseded / non-frontier · legacy V2.6 + earlier prompts
+│   └── history     superseded / open-weight / non-frontier · legacy V2.6 + earlier prompts
 │
 ├── ORBITARIUM-BENCH (V3 default)       6 current references
 │   ├── inputs      orbitarium-v3/ · 42 visual references · earlier: frontier-v2.md
@@ -107,13 +107,20 @@ Browse [repository architecture](./docs/REPOSITORY-ARCHITECTURE.md) and the benc
 
 \* GPT-6.2 Astra: ~21% of the Plus weekly quota.
 
+## 🗂️ Open-weight leader
+
+Open-weight model kept outside the current runs.
+
+| Model | Category | Website | Source code |
+| --- | --- | --- | --- |
+| ◆ **Kimi K3.1 Pro** | Open-weight leader | [Play racing](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) |
+
 ## 🗂️ Non-frontier Racing
 
 | Model | Category | Website | Source code |
 | --- | --- | --- | --- |
 | ◈ **Gemini 3.8 Flash** | Non-frontier | Deleted | [Code](./benchmarks/racing/runs/gemini-3.8-v3.4/source/) |
 | ✧ **Sonnet 5.5** | Non-frontier | [Play racing](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./benchmarks/racing/runs/sonnet-5.5-v3.4/source/) |
-| ◆ **Kimi K3.1 Pro** | Non-frontier | [Play racing](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) |
 
 ## 🗂️ Other Orbitarium projects
 

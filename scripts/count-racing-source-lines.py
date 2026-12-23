@@ -1,4 +1,4 @@
-"""Count physical source lines for selected current, superseded and Non-frontier Racing archives.
+"""Count physical source lines for selected current, superseded, open-weight leader and Non-frontier Racing archives.
 
 Uses pinned Git blob IDs from SOURCE-FILES.json; works with sparse checkouts.
 Counts nonempty final lines. Own-source excludes archived dependencies,
@@ -107,6 +107,7 @@ if __name__ == "__main__":
     run_ids = [
         *catalog["current_arena"],
         *catalog.get("superseded_runs", []),
+        *catalog.get("open_weight_leader_runs", []),
         *catalog.get("non_frontier_runs", []),
     ]
     results = [count(indexed[name]) for name in run_ids if name != "kimi-k3.1-pro-v4"]

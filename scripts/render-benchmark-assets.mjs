@@ -27,7 +27,7 @@ if (JSON.stringify(racing.current_arena) !== JSON.stringify(expectedRacing) ||
     racing.current_prompt !== 'racing-v4' ||
     racing.legacy_runs.length !== 3 ||
     racingRuns.some(run => !run.display_status.startsWith('current-') ||
-      [...racing.legacy_runs, ...racing.superseded_runs, ...racing.non_frontier_runs].includes(run.id) ||
+      [...racing.legacy_runs, ...racing.superseded_runs, ...racing.open_weight_leader_runs, ...racing.non_frontier_runs].includes(run.id) ||
       (run.live_url !== null && !run.live_url?.startsWith('https://')) ||
       run.live_url !== run.site_url) ||
     orbitRuns.some(run => orbitarium.non_frontier_or_outdated.includes(run.id) ||

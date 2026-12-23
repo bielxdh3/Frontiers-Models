@@ -10,10 +10,11 @@ const run = registry.runs.find(r => r.id === 'kimi-k3.1-pro-v4');
 const manifest = JSON.parse(readFileSync(base + run.manifest, 'utf8'));
 const git = (...args) => execFileSync('git', args, {encoding:'utf8'}).trim();
 
-test('Kimi K3.1 Pro V4 is an archived non-frontier Racing run with exact archived tree', () => {
+test('Kimi K3.1 Pro V4 is the archived open-weight leader of Racing with exact archived tree', () => {
   assert.ok(!registry.current_arena.includes(run.id));
-  assert.ok(registry.non_frontier_runs.includes(run.id));
-  assert.equal(run.role, 'non-frontier-run');
+  assert.deepEqual(registry.open_weight_leader_runs, [run.id]);
+  assert.ok(!registry.non_frontier_runs.includes(run.id));
+  assert.equal(run.role, 'open-weight-leader-run');
   assert.equal(registry.current_prompt, 'racing-v4');
   assert.equal(run.model, 'Kimi K3.1 Pro');
   assert.equal(run.display_label, 'Kimi K3.1 Pro');
@@ -50,7 +51,7 @@ test('showcase links the archived Kimi source and owner-provided live site', () 
     assert.ok(row, p);
     assert.match(row, /kimi-k3\.1-pro-v4\/source\//);
     assert.ok(row.includes('](' + run.live_url + ')'), p);
-    assert.match(row, / \| (?:Non-frontier|Não frontier) \| /, p);
+    assert.match(row, / \| (?:Open-weight leader|Líder de pesos abertos) \| /, p);
     assert.doesNotMatch(row, /github\.com\/bielxdh3\/Kimi-K3\.1-Pro-racing-v4/i);
   }
 });
