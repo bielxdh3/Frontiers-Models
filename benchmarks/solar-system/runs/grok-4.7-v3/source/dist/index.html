@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orbitarium</title>
+    <style>
+      @font-face {
+        font-family: "Outfit";
+        src: url("./fonts/Outfit.ttf") format("truetype");
+        font-weight: 100 900;
+        font-display: swap;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CupAefYn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D4VZ7qu3.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="view"></canvas>
+      <div id="ui"></div>
+      <div id="load">
+        <div class="load-mark">Orbitarium</div>
+        <div class="load-bar"><span id="load-fill"></span></div>
+        <div id="load-label">Preparing the sky</div>
+      </div>
+      <div id="gpu-missing" hidden>
+        <div class="gpu-card">
+          <h1>WebGPU required</h1>
+          <p id="gpu-missing-text"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

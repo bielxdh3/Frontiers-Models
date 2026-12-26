@@ -1,0 +1,16 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ channel: "chrome", headless: false, args: ["--enable-unsafe-webgpu", "--ignore-gpu-blocklist"] });
+const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+page.on("pageerror", (e) => console.log("PAGEERROR", e.message));
+await page.goto("http://127.0.0.1:5173/?v=14", { waitUntil: "domcontentloaded" });
+await page.waitForFunction(() => document.getElementById("load")?.hidden === true, { timeout: 180000 });
+await page.keyboard.press("Escape");
+await page.click("#sandbox");
+const skip = page.locator("#tut-skip");
+if (await skip.count()) await skip.click();
+await page.click("#scenarios");
+await page.click("[data-sc='slow']");
+await page.waitForTimeout(1200);
+await page.screenshot({ path: "verification/_collide0.png" });
+await browser.close();
+console.log("done");

@@ -143,6 +143,16 @@ Source: local Codex session log, December 22, 2026 (UTC−4), Business plan, eff
 
 Source: local Codex session log, December 22, 2026 (UTC−4), Business plan, effort Persistent. Reasoning is included in output and is not counted twice. The second turn used a separate quota. Quota readings are raw and may include concurrent sessions. Codex reports no cost, and none is inferred.
 
+### Grok 4.7 (V3.0)
+
+| Measurement | Logged value |
+| --- | ---: |
+| Session span (includes idle time) | 6h 29m 27s |
+| Tokens | Not reported |
+| Estimated cost | Not reported |
+
+Source: local Grok Build session metadata, December 24, 2026 (UTC−4), model `grok-4.7-xhigh`. The session log records no token usage or cost, and none is inferred.
+
 ## Português
 
 **Normalização de cotas (somente a execução anterior do GPT-6.3 Astra MAX):** O mantenedor informa que a execução anterior do Astra MAX utilizou Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas. Nenhum plano ou fator de capacidade foi informado para o Astra Persistent; suas leituras brutas de cota são registradas separadamente, sem normalização.
@@ -285,3 +295,13 @@ Fonte: registro local da sessão do Codex, 22/12/2026 (UTC−4), plano Business,
 | Custo estimado | Não informado |
 
 Fonte: registro local da sessão do Codex, 22/12/2026 (UTC−4), plano Business, esforço Persistent. O reasoning já está incluído na saída, sem dupla contagem. A segunda rodada usou uma cota separada. As leituras são brutas e podem incluir sessões simultâneas. O Codex não informa custo, e nenhum valor é inferido.
+
+### Grok 4.7 (V3.0)
+
+| Medida | Valor registrado |
+| --- | ---: |
+| Duração da sessão (inclui tempo ocioso) | 6h 29min 27s |
+| Tokens | Não informado |
+| Custo estimado | Não informado |
+
+Fonte: metadados locais da sessão do Grok Build, 24/12/2026 (UTC−4), modelo `grok-4.7-xhigh`. O registro não traz uso de tokens nem custo, e nenhum valor é inferido.
