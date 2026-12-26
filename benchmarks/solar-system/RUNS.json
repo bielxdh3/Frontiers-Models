@@ -114,22 +114,23 @@
       "target_path": "runs/grok-4.7/source",
       "status": "source-pinned",
       "arena_visibility": "non-frontier-or-outdated",
-      "live_url": "https://orbitarium-grok-4.7.biel.dev.br",
+      "live_url": null,
       "notes": "Public source repository snapshot imported from JouberthAlves/grok-4.7-solar. The source commit is pinned; the exact generating prompt is not archived.",
       "legacy_source_repository": "JouberthAlves/grok-4.7-solar",
-      "archive_status": "self-contained"
+      "archive_status": "self-contained",
+      "site_status": "owner-reported-deleted-2026-12-26"
     },
     {
       "id": "grok-4.7-v3-source",
       "model": "Grok 4.7",
       "display_label": "Grok 4.7 (V3)",
-      "role": "frontier-reference",
+      "role": "non-frontier-run",
       "source_commit": "1d7a9a3c5f33abb34b53e4d1283c6a2821cf2bd2",
       "source_tree": "9b2eea368c82e1c3928d8b438f846867e6e214c8",
       "prompt": "prompts/orbitarium-v3/orbitarium-v3.md",
       "target_path": "runs/grok-4.7-v3/source",
       "status": "imported",
-      "arena_visibility": "current",
+      "arena_visibility": "non-frontier-or-outdated",
       "live_url": null,
       "notes": "Run folder without node_modules and temporary video frames. The V3 prompt inside it matches the archived one by SHA-256.",
       "legacy_source_repository": "bielxdh3/grok-orbitarium",
@@ -671,6 +672,7 @@
     "gpt-6.3-astra-max-source",
     "gpt-6.3-astra-persistent-source",
     "gpt-6.1-sol-source",
-    "grok-4.7-solar-source"
+    "grok-4.7-solar-source",
+    "grok-4.7-v3-source"
   ]
 }

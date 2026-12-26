@@ -19,7 +19,7 @@ test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
   for(const id of ids){
    assert.ok(!catalog.current_arena.includes(id));
    const x=catalog.runs.find(x=>x.id===id);
-   assert.ok(x.live_url);
+   assert.ok(x.live_url || x.site_status?.startsWith('owner-reported-deleted-'));
    const p=base+(x.archive_path||x.target_path);
    assert.match(execFileSync('git',['ls-tree','HEAD',p],{encoding:'utf8'}),/^040000 tree /);
    assert.ok(!read('assets/frontier-models-hero-v7.svg').includes('data-model="'+id+'"'));

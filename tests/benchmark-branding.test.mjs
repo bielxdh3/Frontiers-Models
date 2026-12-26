@@ -43,7 +43,6 @@ test('Racing current section excludes Gemini 3.8 while its archive remains disco
     const second = s.indexOf('### Orbitarium-bench — ');
     assert.ok(first >= 0 && first < second);
     const section = s.slice(first, second);
-    assert.match(section, /racing-v3\.4\.md/);
     assert.doesNotMatch(section, /gemini-3\.8-v3\.4/);
     assert.doesNotMatch(section, /https:\/\/racing-gemini-3\.8-flash\.biel\.dev\.br\//);
     assert.doesNotMatch(section, /gemini-3\.8-v3\.4\/source\//);

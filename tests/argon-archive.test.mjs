@@ -46,9 +46,9 @@ for (const path of ['README.md', 'README-PT-BR.md',
       : text.split('## ')[1];
     assert.ok(current, 'Orbitarium current section exists');
     assert.ok(current.includes('Gemini 4 Argon'));
-    assert.ok(!current.includes('**Gemini 3.8 Flash**'));
+    assert.ok(!current.includes('**Gemini 3.8 Flash'));
     assert.ok(text.includes('https://orbitarium-gemini-4-argon.biel.dev.br'));
-    assert.ok(text.includes('**Gemini 3.8 Flash**'));
+    assert.ok(text.includes('**Gemini 3.8 Flash (V2)**'));
     assert.ok(!text.includes('https://orbitarium-gemini-3.8-flash.biel.dev.br'));
   });
 }
