@@ -131,7 +131,7 @@
       "target_path": "runs/grok-4.7-v3/source",
       "status": "imported",
       "arena_visibility": "non-frontier-or-outdated",
-      "live_url": null,
+      "live_url": "https://orbitarium-grok-4.7.biel.dev.br",
       "notes": "Run folder without node_modules and temporary video frames. The V3 prompt inside it matches the archived one by SHA-256.",
       "legacy_source_repository": "bielxdh3/grok-orbitarium",
       "archive_status": "self-contained",
@@ -154,7 +154,8 @@
         "active_minutes_estimate": null,
         "primary_time_metric": "project_elapsed_seconds",
         "details": "EXECUTION-METRICS.md"
-      }
+      },
+      "site_status": "owner-provided-url-http-404-on-2026-12-26"
     },
     {
       "id": "fable-5.1-frontier-v2",

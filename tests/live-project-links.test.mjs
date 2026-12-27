@@ -13,6 +13,7 @@ const orbitariumSites = new Map([
   ['gpt-5.6-sun-max-frontier-v2', 'https://orbitarium-gpt-5.6-sol-v2.biel.dev.br'],
   ['gpt-6-astra-max-frontier-v2', 'https://orbitarium-gpt-6-astra.biel.dev.br'],
   ['gpt-6.1-sol-source', 'https://orbitarium-gpt-6.1-sol.biel.dev.br'],
+  ['grok-4.7-v3-source', 'https://orbitarium-grok-4.7.biel.dev.br'],
   ['gemini-4-argon-source', 'https://orbitarium-gemini-4-argon.biel.dev.br'],
   ['fable-5.2-source', 'https://orbitarium-fable-5.2.biel.dev.br/'],
   ['opus-5.6-source', 'https://orbitarium-opus-5.6.biel.dev.br/'],
@@ -23,7 +24,7 @@ const orbitariumSites = new Map([
   ['gpt-6.3-astra-persistent-source', 'https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/']
 ]);
 
-test('all eleven indexed Orbitarium sites retain their owner-provided links', () => {
+test('all twelve indexed Orbitarium sites retain their owner-provided links', () => {
   for (const [id, url] of orbitariumSites) {
     const run = orbitarium.find(run => run.id === id);
     assert.equal(run?.live_url, url, id);

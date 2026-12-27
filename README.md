@@ -129,7 +129,7 @@ Earlier runs and references outside the current arena.
 | ✦ **GPT-6.3 Astra Persistent (V2)** | Outdated | [Open](https://orbitarium-gpt-63-astra-persistent.bielxdh.chatgpt.site/) | [Code](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) |
 | ☀️ **GPT-6.1 Sol (V2)** | Outdated | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) |
 | 𝕏 **Grok 4.7 (V2)** | Non-frontier | Deleted | [Code](./benchmarks/solar-system/runs/grok-4.7/source/) |
-| 𝕏 **Grok 4.7 (V3)** | Non-frontier | — | [Code](./benchmarks/solar-system/runs/grok-4.7-v3/source/) |
+| 𝕏 **Grok 4.7 (V3)** | Non-frontier | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./benchmarks/solar-system/runs/grok-4.7-v3/source/) |
 
 ## What is Frontier Models?
 

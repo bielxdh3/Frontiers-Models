@@ -38,7 +38,7 @@ Runs marked V3 use the current prompt; the others came before it.
 | ✦ **GPT-6.3 Astra Persistent (V2)** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-persistent/source/) |
 | ☀️ **GPT-6.1 Sol (V2)** | Outdated | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) |
 | 𝕏 **Grok 4.7 (V2)** | Non-frontier | Deleted | [Code](./runs/grok-4.7/source/) |
-| 𝕏 **Grok 4.7 (V3)** | Non-frontier | — | [Code](./runs/grok-4.7-v3/source/) |
+| 𝕏 **Grok 4.7 (V3)** | Non-frontier | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7-v3/source/) |
 
 ## Current edition: Orbitarium V3
 
