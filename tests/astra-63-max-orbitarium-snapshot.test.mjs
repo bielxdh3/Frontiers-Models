@@ -39,7 +39,7 @@ test('Astra-only execution excludes publishing work and distinguishes quota obse
  assert.match(m.quota_readings.attribution,/concurrent/);
  assert.equal(m.reasoning_effort,'max');
  for(const p of ['README.md','README-PT-BR.md',base+'README.md',base+'README-PT-BR.md']){
-  const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra MAX**')&&l.includes('runs/gpt-6.3-astra-max/source/'));
+  const row=readFileSync(p,'utf8').split('\n').find(l=>l.startsWith('|')&&l.includes('**GPT-6.3 Astra MAX (V2)**')&&l.includes('runs/gpt-6.3-astra-max/source/'));
   assert.match(row,/Outdated|Desatualizado/);
   assert.ok(row.includes('runs/gpt-6.3-astra-max/source/'));
  }

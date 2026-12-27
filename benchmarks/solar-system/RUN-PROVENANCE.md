@@ -21,6 +21,7 @@
 | **GPT-6.3 Astra MAX** | Git `5b5adb6635…` | Outdated | Archived |
 | **GPT-6.3 Astra Persistent** | Git `0c94995ee3…` | Outdated | Archived |
 | **Grok 4.7** | Git `bcb1e82012…` | Non-frontier | Archived |
+| **Grok 4.7 (V3)** | Git `1d7a9a3c5f…` | Non-frontier | Archived |
 | **Gemini 3.8 Flash** | Git `805cfe87a6…` | Non-frontier | Pinned only |
 | **GPT-5.6 Luna** | Git `5fdc036884…` | Non-frontier | Pinned only |
 
@@ -51,6 +52,7 @@ Opus 5.6, Sonnet 5.6, GPT-6.3 Astra MAX (V3) and GPT-6.3 Astra Persistent (V3) u
 | **GPT-6.3 Astra MAX** | Git `5b5adb6635…` | Desatualizado | Arquivado |
 | **GPT-6.3 Astra Persistent** | Git `0c94995ee3…` | Desatualizado | Arquivado |
 | **Grok 4.7** | Git `bcb1e82012…` | Non-frontier | Arquivado |
+| **Grok 4.7 (V3)** | Git `1d7a9a3c5f…` | Non-frontier | Arquivado |
 | **Gemini 3.8 Flash** | Git `805cfe87a6…` | Non-frontier | Apenas fonte fixada |
 | **GPT-5.6 Luna** | Git `5fdc036884…` | Non-frontier | Apenas fonte fixada |
 

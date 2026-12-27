@@ -15,17 +15,18 @@ const run = id => {
 };
 const active = ['opus-5.6-source','sonnet-5.6-source','gpt-6.3-astra-max-v3-source','gpt-6.3-astra-persistent-v3-source','gemini-4-argon-source','fable-5.2-source'];
 const historical = [
-  ['gpt-5.6-sun-max-original','GPT-5.6 Sol V1','Historical','Histórico'],
-  ['gpt-5.6-sun-max-frontier-v2','GPT-5.6 Sol V2','Outdated','Desatualizado'],
-  ['gpt-5.6-luna-max-orbitario','GPT-5.6 Luna','Non-frontier','Não frontier'],
-  ['grok-4.6-frontier-v2','Grok 4.6','Outdated','Desatualizado'],
-  ['gemini-3.8-flash-high-frontier-v2','Gemini 3.8 Flash','Non-frontier','Não frontier'],
-  ['gpt-6-astra-max-frontier-v2','GPT-6 Astra','Outdated','Desatualizado'],
-  ['fable-5.1-frontier-v2','Fable 5.1','Outdated','Desatualizado'],
-  ['gpt-6.3-astra-max-source','GPT-6.3 Astra MAX','Outdated','Desatualizado'],
-  ['gpt-6.3-astra-persistent-source','GPT-6.3 Astra Persistent','Outdated','Desatualizado'],
-  ['gpt-6.1-sol-source','GPT-6.1 Sol','Outdated','Desatualizado'],
-  ['grok-4.7-solar-source','Grok 4.7','Non-frontier','Não frontier'],
+  ['gpt-5.6-sun-max-original','GPT-5.6 Sol (V1)','Historical','Histórico'],
+  ['gpt-5.6-sun-max-frontier-v2','GPT-5.6 Sol (V2)','Outdated','Desatualizado'],
+  ['gpt-5.6-luna-max-orbitario','GPT-5.6 Luna (V2)','Non-frontier','Não frontier'],
+  ['grok-4.6-frontier-v2','Grok 4.6 (V2)','Outdated','Desatualizado'],
+  ['gemini-3.8-flash-high-frontier-v2','Gemini 3.8 Flash (V2)','Non-frontier','Não frontier'],
+  ['gpt-6-astra-max-frontier-v2','GPT-6 Astra (V2)','Outdated','Desatualizado'],
+  ['fable-5.1-frontier-v2','Fable 5.1 (V2)','Outdated','Desatualizado'],
+  ['gpt-6.3-astra-max-source','GPT-6.3 Astra MAX (V2)','Outdated','Desatualizado'],
+  ['gpt-6.3-astra-persistent-source','GPT-6.3 Astra Persistent (V2)','Outdated','Desatualizado'],
+  ['gpt-6.1-sol-source','GPT-6.1 Sol (V2)','Outdated','Desatualizado'],
+  ['grok-4.7-solar-source','Grok 4.7 (V2)','Non-frontier','Não frontier'],
+  ['grok-4.7-v3-source','Grok 4.7 (V3)','Non-frontier','Não frontier'],
 ];
 function table(content,title){
   const part=content.split(title)[1];
@@ -49,7 +50,7 @@ for (const [file,pt,isBench] of [
       ?(pt?'## 🗂️ Outros projetos':'## 🗂️ Other projects')
       :(pt?'## 🗂️ Outros projetos do Orbitarium':'## 🗂️ Other Orbitarium projects');
     const rows=table(content,heading);
-    assert.equal(rows.length,11);
+    assert.equal(rows.length,12);
     for(let i=0;i<rows.length;i++){
       const [id,name,en,br]=historical[i],r=run(id),row=rows[i];
       assert.equal(row.length,4,name);

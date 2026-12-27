@@ -27,17 +27,18 @@ Runs marked V3 use the current prompt; the others came before it.
 
 | Model | Category | Website | Source / record |
 | --- | --- | --- | --- |
-| ☀️ **GPT-5.6 Sol V1** | Historical | Deleted | [Code](./runs/gpt-5.6-sun-max/original/) |
-| ☀️ **GPT-5.6 Sol V2** | Outdated | [Open](https://orbitarium-gpt-5.6-sol-v2.biel.dev.br) | [Code](./runs/gpt-5.6-sun-max/rebuild/) |
-| 🌙 **GPT-5.6 Luna** | Non-frontier | Deleted | [Record](./RUN-PROVENANCE.md) |
-| 𝕏 **Grok 4.6** | Outdated | [Open](https://grok-4-6-solar-system.vercel.app) | [Code](./runs/grok-4.6/frontier-v2/) |
-| ◈ **Gemini 3.8 Flash** | Non-frontier | Deleted | [Record](./GEMINI-3.8-FLASH-PROVENANCE.md) |
-| ✦ **GPT-6 Astra** | Outdated | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./runs/gpt-6-astra-max/frontier-v2/) |
-| ◆ **Fable 5.1** | Outdated | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) |
-| ✦ **GPT-6.3 Astra MAX** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-max/source/) |
-| ✦ **GPT-6.3 Astra Persistent** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-persistent/source/) |
-| ☀️ **GPT-6.1 Sol** | Outdated | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) |
-| 𝕏 **Grok 4.7** | Non-frontier | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7/source/) |
+| ☀️ **GPT-5.6 Sol (V1)** | Historical | Deleted | [Code](./runs/gpt-5.6-sun-max/original/) |
+| ☀️ **GPT-5.6 Sol (V2)** | Outdated | [Open](https://orbitarium-gpt-5.6-sol-v2.biel.dev.br) | [Code](./runs/gpt-5.6-sun-max/rebuild/) |
+| 🌙 **GPT-5.6 Luna (V2)** | Non-frontier | Deleted | [Record](./RUN-PROVENANCE.md) |
+| 𝕏 **Grok 4.6 (V2)** | Outdated | [Open](https://grok-4-6-solar-system.vercel.app) | [Code](./runs/grok-4.6/frontier-v2/) |
+| ◈ **Gemini 3.8 Flash (V2)** | Non-frontier | Deleted | [Record](./GEMINI-3.8-FLASH-PROVENANCE.md) |
+| ✦ **GPT-6 Astra (V2)** | Outdated | [Open](https://orbitarium-gpt-6-astra.biel.dev.br) | [Code](./runs/gpt-6-astra-max/frontier-v2/) |
+| ◆ **Fable 5.1 (V2)** | Outdated | [Open](https://fable-solar-system.vercel.app) | [Code](./runs/fable/frontier-v2/) |
+| ✦ **GPT-6.3 Astra MAX (V2)** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-max/source/) |
+| ✦ **GPT-6.3 Astra Persistent (V2)** | Outdated | [Open](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Code](./runs/gpt-6.3-astra-persistent/source/) |
+| ☀️ **GPT-6.1 Sol (V2)** | Outdated | [Open](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Code](./runs/gpt-6.1-sol/source/) |
+| 𝕏 **Grok 4.7 (V2)** | Non-frontier | Deleted | [Code](./runs/grok-4.7/source/) |
+| 𝕏 **Grok 4.7 (V3)** | Non-frontier | [Open](https://orbitarium-grok-4.7.biel.dev.br) | [Code](./runs/grok-4.7-v3/source/) |
 
 ## Current edition: Orbitarium V3
 

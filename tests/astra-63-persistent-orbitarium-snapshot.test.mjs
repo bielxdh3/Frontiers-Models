@@ -114,7 +114,7 @@ test('Astra-only consumption preserves exact token arithmetic, both durations an
 test('both homepages list the local Astra Persistent source with the owner-provided live site', () => {
   for (const path of ['README.md', 'README-PT-BR.md', base + 'README.md', base + 'README-PT-BR.md']) {
     const row = read(path).split('\n').find(line => line.startsWith('|') &&
-      line.includes('**GPT-6.3 Astra Persistent**') &&
+      line.includes('**GPT-6.3 Astra Persistent (V2)**') &&
       line.includes('runs/gpt-6.3-astra-persistent/source/'));
     assert.ok(row, path + ': outdated Astra Persistent row');
     assert.ok(row.includes('](' + run.live_url + ')'), path + ': owner-provided live URL');

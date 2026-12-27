@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html><body>
+<pre id="out">checking...</pre>
+<script>
+(async () => {
+  const out = document.getElementById('out');
+  if (!navigator.gpu) { out.textContent = 'NO navigator.gpu'; return; }
+  const adapter = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
+  if (!adapter) { out.textContent = 'NO adapter'; return; }
+  const info = adapter.info || {};
+  const device = await adapter.requestDevice();
+  out.textContent = JSON.stringify({
+    vendor: info.vendor, architecture: info.architecture, device: info.device, description: info.description,
+    isFallbackAdapter: adapter.isFallbackAdapter,
+    features: [...adapter.features],
+    limits: { maxComputeWorkgroupSizeX: adapter.limits.maxComputeWorkgroupSizeX, maxStorageBufferBindingSize: adapter.limits.maxStorageBufferBindingSize }
+  }, null, 2);
+})();
+</script>
+</body></html>

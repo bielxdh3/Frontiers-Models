@@ -13,7 +13,7 @@ const orbitariumSites = new Map([
   ['gpt-5.6-sun-max-frontier-v2', 'https://orbitarium-gpt-5.6-sol-v2.biel.dev.br'],
   ['gpt-6-astra-max-frontier-v2', 'https://orbitarium-gpt-6-astra.biel.dev.br'],
   ['gpt-6.1-sol-source', 'https://orbitarium-gpt-6.1-sol.biel.dev.br'],
-  ['grok-4.7-solar-source', 'https://orbitarium-grok-4.7.biel.dev.br'],
+  ['grok-4.7-v3-source', 'https://orbitarium-grok-4.7.biel.dev.br'],
   ['gemini-4-argon-source', 'https://orbitarium-gemini-4-argon.biel.dev.br'],
   ['fable-5.2-source', 'https://orbitarium-fable-5.2.biel.dev.br/'],
   ['opus-5.6-source', 'https://orbitarium-opus-5.6.biel.dev.br/'],
@@ -37,6 +37,12 @@ test('all twelve indexed Orbitarium sites retain their owner-provided links', ()
     assert.equal(run?.live_url, null, id);
     assert.equal(run?.site_status, 'owner-reported-deleted-2026-11-16', id);
   }
+});
+
+test('the deleted Grok 4.7 V2 site is no longer linked', () => {
+  const run = orbitarium.find(x => x.id === 'grok-4.7-solar-source');
+  assert.equal(run?.live_url, null);
+  assert.equal(run?.site_status, 'owner-reported-deleted-2026-12-26');
 });
 
 test('new Racing V4 sites are registered and linked from all four homepages', () => {
@@ -153,7 +159,7 @@ test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provi
     'benchmarks/racing/README.md', 'benchmarks/racing/README-PT-BR.md']) {
     const s = read(path);
     assert.match(s, /racing-v3\.1\.md/);
-    assert.match(s, /racing-v3\.4/);
+    if (path.startsWith('benchmarks/')) assert.match(s, /racing-v3\.4/);
     assert.doesNotMatch(s, /racing-gemini-3\.8-flash\.biel\.dev\.br/);
     assert.ok(s.includes('**Gemini 3.8 Flash**'));
     assert.ok(s.includes(' | Deleted | '));
@@ -206,7 +212,7 @@ test('Orbitarium homepage retains active links and labels the deleted sites', ()
     const s = read(path);
     for (const [id, url] of orbitariumSites) assert.ok(s.includes('](' + url + ')'), path + ': ' + id);
     assert.doesNotMatch(s, /orbitarium-gpt-5\.6-sol\.v1\.biel\.dev\.br/);
-    for (const model of ['GPT-5.6 Sol V1', 'GPT-5.6 Luna', 'Gemini 3.8 Flash']) {
+    for (const model of ['GPT-5.6 Sol (V1)', 'GPT-5.6 Luna (V2)', 'Gemini 3.8 Flash (V2)', 'Grok 4.7 (V2)']) {
       const row = s.split('\n').filter(line => line.includes('**' + model + '**')).at(-1);
       assert.ok(row?.includes(' | Deleted | '), path + ': ' + model);
     }

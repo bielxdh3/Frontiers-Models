@@ -20,6 +20,14 @@
 
 </div>
 
+## 🏆 Líder de pesos abertos
+
+Modelo de pesos abertos, fora das execuções atuais.
+
+| Modelo | Categoria | Site | Código-fonte |
+| --- | --- | --- | --- |
+| ◆ **Kimi K3.1 Pro** | Líder de pesos abertos | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) |
+
 ## ⚔️ Execuções atuais por benchmark
 
 ### Racing-bench V4.0 — versão atual, focada na corrida
@@ -40,14 +48,6 @@ V4.0 é o padrão; execuções anteriores indicam a versão.
 
 \* GPT-6.2 Sol: 5,75% da cota semanal, confirmado pelo mantenedor; contagem de tokens e plano não informados. Sol: duração informada; Neon: tempo total conferido pelo transcript, não tempo ativo isolado.
 
-**Entradas V3.5:** [Prompt](./benchmarks/racing/prompts/racing-v3.5/racing-v3.5.md) · [14 referências](./benchmarks/racing/prompts/racing-v3.5/refs/).
-
-**Entradas V4.0:** [Prompt](./benchmarks/racing/prompts/racing-v4/racing-v4.md) · [14 referências](./benchmarks/racing/prompts/racing-v4/refs/).
-
-**Entradas V3.4:** [Prompt](./benchmarks/racing/prompts/racing-v3.4/racing-v3.4.md) · [14 imagens](./benchmarks/racing/prompts/racing-v3.4/refs/) · [Anexo operacional](./benchmarks/racing/EXECUTION-ADDENDUM.md).
-
-**Arquivo Racing V2.6:** [Execuções históricas e código](./benchmarks/racing/README-PT-BR.md).
-
 ### Orbitarium-bench — referências atuais
 
 Execuções marcadas com V3 usam o prompt atual; as outras são anteriores a ele.
@@ -62,8 +62,6 @@ Execuções marcadas com V3 usam o prompt atual; as outras são anteriores a ele
 | ◆ **Fable 5.2** | [Abrir Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Código: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
 
 **Entradas V3:** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 imagens de referência](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
-
-**Entradas Frontier V2:** [Prompt](./benchmarks/solar-system/prompts/frontier-v2.md).
 
 ## Como se organiza
 
@@ -107,14 +105,6 @@ Explore a [arquitetura do repositório](./docs/REPOSITORY-ARCHITECTURE.md) e as 
 
 \* GPT-6.2 Astra: ~21% da cota semanal do Plus (informado pelo mantenedor; sem contagem de tokens). 5 h 02 min = intervalo decorrido observado, não tempo ativo comprovado. Relatório: 21,55% da cota semanal do chat, com 98% de participação atribuída ao Astra; valor aproximado.
 
-## 🗂️ Líder de pesos abertos
-
-Modelo de pesos abertos, fora das execuções atuais.
-
-| Modelo | Categoria | Site | Código-fonte |
-| --- | --- | --- | --- |
-| ◆ **Kimi K3.1 Pro** | Líder de pesos abertos | [Jogar](https://racing-kimi-k3.1-pro.biel.dev.br/) | [Kimi K3.1 Pro](./benchmarks/racing/runs/kimi-k3.1-pro-v4/source/) |
-
 ## 🗂️ Racing não frontier
 
 | Modelo | Categoria | Site | Código-fonte |
@@ -128,17 +118,18 @@ Execuções anteriores e referências fora da arena atual.
 
 | Modelo | Categoria | Site | Código / registro |
 | --- | --- | --- | --- |
-| ☀️ **GPT-5.6 Sol V1** | Histórico | Deleted | [Código](./benchmarks/solar-system/runs/gpt-5.6-sun-max/original/) |
-| ☀️ **GPT-5.6 Sol V2** | Desatualizado | [Abrir](https://orbitarium-gpt-5.6-sol-v2.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-5.6-sun-max/rebuild/) |
-| 🌙 **GPT-5.6 Luna** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/RUN-PROVENANCE.md) |
-| 𝕏 **Grok 4.6** | Desatualizado | [Abrir](https://grok-4-6-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/grok-4.6/frontier-v2/) |
-| ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/GEMINI-3.8-FLASH-PROVENANCE.md) |
-| ✦ **GPT-6 Astra** | Desatualizado | [Abrir](https://orbitarium-gpt-6-astra.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) |
-| ◆ **Fable 5.1** | Desatualizado | [Abrir](https://fable-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/fable/frontier-v2/) |
-| ✦ **GPT-6.3 Astra MAX** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) |
-| ✦ **GPT-6.3 Astra Persistent** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) |
-| ☀️ **GPT-6.1 Sol** | Desatualizado | [Abrir](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) |
-| 𝕏 **Grok 4.7** | Não frontier | [Abrir](https://orbitarium-grok-4.7.biel.dev.br) | [Código](./benchmarks/solar-system/runs/grok-4.7/source/) |
+| ☀️ **GPT-5.6 Sol (V1)** | Histórico | Deleted | [Código](./benchmarks/solar-system/runs/gpt-5.6-sun-max/original/) |
+| ☀️ **GPT-5.6 Sol (V2)** | Desatualizado | [Abrir](https://orbitarium-gpt-5.6-sol-v2.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-5.6-sun-max/rebuild/) |
+| 🌙 **GPT-5.6 Luna (V2)** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/RUN-PROVENANCE.md) |
+| 𝕏 **Grok 4.6 (V2)** | Desatualizado | [Abrir](https://grok-4-6-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/grok-4.6/frontier-v2/) |
+| ◈ **Gemini 3.8 Flash (V2)** | Não frontier | Deleted | [Registro](./benchmarks/solar-system/GEMINI-3.8-FLASH-PROVENANCE.md) |
+| ✦ **GPT-6 Astra (V2)** | Desatualizado | [Abrir](https://orbitarium-gpt-6-astra.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6-astra-max/frontier-v2/) |
+| ◆ **Fable 5.1 (V2)** | Desatualizado | [Abrir](https://fable-solar-system.vercel.app) | [Código](./benchmarks/solar-system/runs/fable/frontier-v2/) |
+| ✦ **GPT-6.3 Astra MAX (V2)** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-max.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-max/source/) |
+| ✦ **GPT-6.3 Astra Persistent (V2)** | Desatualizado | [Abrir](https://orbitarium-gpt-6.3-astra-persistent.biel.dev.br/) | [Código](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/) |
+| ☀️ **GPT-6.1 Sol (V2)** | Desatualizado | [Abrir](https://orbitarium-gpt-6.1-sol.biel.dev.br) | [Código](./benchmarks/solar-system/runs/gpt-6.1-sol/source/) |
+| 𝕏 **Grok 4.7 (V2)** | Não frontier | Deleted | [Código](./benchmarks/solar-system/runs/grok-4.7/source/) |
+| 𝕏 **Grok 4.7 (V3)** | Não frontier | [Abrir](https://orbitarium-grok-4.7.biel.dev.br) | [Código](./benchmarks/solar-system/runs/grok-4.7-v3/source/) |
 
 ## O que é Frontier Models?
 
