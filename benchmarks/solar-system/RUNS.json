@@ -155,7 +155,7 @@
         "primary_time_metric": "project_elapsed_seconds",
         "details": "EXECUTION-METRICS.md"
       },
-      "site_status": "owner-provided-url-http-404-on-2026-12-26"
+      "site_status": "owner-provided-url-reachability-not-independently-verified"
     },
     {
       "id": "fable-5.1-frontier-v2",
