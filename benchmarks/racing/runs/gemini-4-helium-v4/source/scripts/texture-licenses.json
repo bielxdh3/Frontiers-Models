@@ -1,0 +1,170 @@
+[
+  {
+    "file": "assets/hdri/golden_hour.hdr",
+    "source": "Poly Haven (qwantani_sunset_puresky)",
+    "url": "https://polyhaven.com/a/qwantani_sunset_puresky",
+    "license": "CC0 1.0 Universal",
+    "usage": "Golden Hour clear low sunset sky & IBL"
+  },
+  {
+    "file": "assets/hdri/night.hdr",
+    "source": "Poly Haven (rogland_moonlit_night)",
+    "url": "https://polyhaven.com/a/rogland_moonlit_night",
+    "license": "CC0 1.0 Universal",
+    "usage": "Night moonlit starry sky & IBL"
+  },
+  {
+    "file": "assets/textures/asphalt/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (asphalt_02)",
+    "url": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0 1.0 Universal",
+    "usage": "Primary road asphalt (2048x2048)"
+  },
+  {
+    "file": "assets/textures/sand/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (coast_sand_01)",
+    "url": "https://polyhaven.com/a/coast_sand_01",
+    "license": "CC0 1.0 Universal",
+    "usage": "Beach sand, dunes, and road-edge sand drifts"
+  },
+  {
+    "file": "assets/textures/cliff/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (cliff_side)",
+    "url": "https://polyhaven.com/a/cliff_side",
+    "license": "CC0 1.0 Universal",
+    "usage": "Z2 coastal cliff limestone (triplanar mapped)"
+  },
+  {
+    "file": "assets/textures/rock/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (rock_boulder_dry)",
+    "url": "https://polyhaven.com/a/rock_boulder_dry",
+    "license": "CC0 1.0 Universal",
+    "usage": "Coastal rocks and boulders"
+  },
+  {
+    "file": "assets/textures/plaster_cream/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (painted_plaster_wall)",
+    "url": "https://polyhaven.com/a/painted_plaster_wall",
+    "license": "CC0 1.0 Universal",
+    "usage": "Village weathered painted plaster"
+  },
+  {
+    "file": "assets/textures/plaster_weathered/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (damaged_plaster)",
+    "url": "https://polyhaven.com/a/damaged_plaster",
+    "license": "CC0 1.0 Universal",
+    "usage": "Village aged plaster variation"
+  },
+  {
+    "file": "assets/textures/stone_wall/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (stone_wall_04)",
+    "url": "https://polyhaven.com/a/stone_wall_04",
+    "license": "CC0 1.0 Universal",
+    "usage": "Village stone facades, seaside walls, bridge masonry"
+  },
+  {
+    "file": "assets/textures/roof_tile/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (clay_roof_tiles_02)",
+    "url": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "license": "CC0 1.0 Universal",
+    "usage": "Mediterranean terracotta roof tiles"
+  },
+  {
+    "file": "assets/textures/cobblestone/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (cobblestone_02)",
+    "url": "https://polyhaven.com/a/cobblestone_02",
+    "license": "CC0 1.0 Universal",
+    "usage": "Village sidewalks, curbs, plaza, and side alleys"
+  },
+  {
+    "file": "assets/textures/terrain_grass/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (aerial_grass_rock)",
+    "url": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0 Universal",
+    "usage": "Mediterranean hillside grass & rock ground"
+  },
+  {
+    "file": "assets/textures/forest_floor/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (forest_leaves_02)",
+    "url": "https://polyhaven.com/a/forest_leaves_02",
+    "license": "CC0 1.0 Universal",
+    "usage": "Z4 woods floor & pine-needle/dirt shoulder"
+  },
+  {
+    "file": "assets/textures/bark/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (bark_brown_01)",
+    "url": "https://polyhaven.com/a/bark_brown_01",
+    "license": "CC0 1.0 Universal",
+    "usage": "Olive, pine, and cypress bark"
+  },
+  {
+    "file": "assets/textures/pine_bark/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (pine_bark)",
+    "url": "https://polyhaven.com/a/pine_bark",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stone pine & coastal palm trunk bark"
+  },
+  {
+    "file": "assets/textures/wood/{albedo.jpg,normal.jpg,rough.jpg,ao.jpg}",
+    "source": "Poly Haven (brown_planks_04)",
+    "url": "https://polyhaven.com/a/brown_planks_04",
+    "license": "CC0 1.0 Universal",
+    "usage": "Doors, shutters, beach fences, benches"
+  },
+  {
+    "file": "assets/textures/rubber/{albedo.jpg,normal.jpg,rough.jpg}",
+    "source": "ambientCG (Rubber004)",
+    "url": "https://ambientcg.com/view?id=Rubber004",
+    "license": "CC0 1.0 Universal",
+    "usage": "Car tire rubber PBR texture"
+  },
+  {
+    "file": "assets/foliage/pine/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (PineNeedles001)",
+    "url": "https://ambientcg.com/view?id=PineNeedles001",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stone pine & cypress needle alpha-cutout atlas"
+  },
+  {
+    "file": "assets/foliage/branch_leaf/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (LeafSet005)",
+    "url": "https://ambientcg.com/view?id=LeafSet005",
+    "license": "CC0 1.0 Universal",
+    "usage": "Mediterranean tree branch & leaf alpha-cutout atlas"
+  },
+  {
+    "file": "assets/foliage/olive_leaf/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (LeafSet024)",
+    "url": "https://ambientcg.com/view?id=LeafSet024",
+    "license": "CC0 1.0 Universal",
+    "usage": "Bright green olive/maquis leaf alpha-cutout atlas"
+  },
+  {
+    "file": "assets/foliage/shrub_leaf/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (LeafSet022)",
+    "url": "https://ambientcg.com/view?id=LeafSet022",
+    "license": "CC0 1.0 Universal",
+    "usage": "Dense shrub foliage alpha-cutout atlas"
+  },
+  {
+    "file": "assets/foliage/grass_tuft/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (Foliage001)",
+    "url": "https://ambientcg.com/view?id=Foliage001",
+    "license": "CC0 1.0 Universal",
+    "usage": "Coastal grass clump alpha-cutout atlas"
+  },
+  {
+    "file": "assets/foliage/palm_frond/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (Foliage006)",
+    "url": "https://ambientcg.com/view?id=Foliage006",
+    "license": "CC0 1.0 Universal",
+    "usage": "Long narrow frond/blade alpha-cutout atlas (coastal palm & beach grass)"
+  },
+  {
+    "file": "assets/foliage/maquis/{albedo.png,normal.png,rough.png,opacity.png}",
+    "source": "ambientCG (Foliage003)",
+    "url": "https://ambientcg.com/view?id=Foliage003",
+    "license": "CC0 1.0 Universal",
+    "usage": "Coastal weed/maquis groundcover alpha-cutout atlas"
+  }
+]

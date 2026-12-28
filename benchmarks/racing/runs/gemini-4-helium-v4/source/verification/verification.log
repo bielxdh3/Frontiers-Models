@@ -1,0 +1,24 @@
+=== TEST 8: Scene, Asset & Pipeline Audit ===
+T8: PASS 
+=== TEST 7: validateWorld() ===
+T7: PASS (0 errors)
+=== TEST 4: Steering & Control Integrity ===
+T4: PASS (D: dLat=3.91 dYaw=-0.320 | A: lat=-3.55 yaw=0.337 | Nitro: +25km/h -18.2)
+=== TEST 5: Anti-Cut ===
+T5: PASS (lap 1 -> 1)
+=== TEST 3: State & Memory Hygiene ===
+T3: PASS (voices 5->8, heap 110.1->156.6 MB)
+=== TEST 2: 6-Lap & Night Mode Boot ===
+T2: PASS
+=== FPS Benchmarks (Z3 with 5 AI cars) ===
+  FPS high_golden_hour_z3: avg=61.2, 1%low=33.3
+  FPS high_night_z3: avg=60.8, 1%low=49.8
+  FPS low_golden_hour_z3: avg=100, 1%low=99
+=== Capturing S1-S15 Screenshots ===
+=== TEST 9: 25m Track Sweep ===
+T9: Captured 115 sweep frames
+=== Generating compare/sN.png & sweep-sheet.png ===
+=== Recording Full-Lap volta.webm + audio-volta.wav ===
+Full Lap: lap=2, time=69.5s, resets=0, overtakes=24
+Audio WAV: 22.98 MB, dur=125.53s, peak=-7.68 dBFS (<= -1.0? true)
+Saved volta.webm (22.93 MB)

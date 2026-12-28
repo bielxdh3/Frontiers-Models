@@ -193,6 +193,20 @@ Source: owner-provided Claude Code usage report, with rounded token figures; Hai
 
 Source: local OpenCode session database, December 28, 2026 (UTC−4), model `muse-ember-1.1-free`, variant `max`. 165.5 tok/s is the client's own display, taken from the maintainer's screenshot. 49.1 tok/s is output plus reasoning tokens divided by the whole session time, tool runs included.
 
+### Gemini 4 Helium (V4.0)
+
+| Measurement | Logged value |
+| --- | ---: |
+| Active session time (two parts, night excluded) | 2h 41m 52s |
+| Input tokens (uncached) | 739,479 |
+| Cache read tokens | 19,288,371 |
+| Output tokens (48,683 of them reasoning) | 265,868 |
+| Total tokens | 20,293,718 |
+| Output speed while streaming | 313.8 tok/s |
+| Average over the active session | 27.4 tok/s |
+
+Source: local Antigravity conversation database, December 27–28, 2026 (UTC−4), model `gemini-4-helium` (XHigh), 88 generations. 313.8 tok/s is output divided by streaming time only, without the wait for the first token. 27.4 tok/s divides output by the active session time, tool runs included.
+
 ## Português
 
 **Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
@@ -386,3 +400,17 @@ Fonte: relatório de uso do Claude Code fornecido pelo mantenedor, com tokens ar
 | Média da sessão inteira | 49,1 tok/s |
 
 Fonte: banco local de sessões do OpenCode, 28/12/2026 (UTC−4), modelo `muse-ember-1.1-free`, variante `max`. 165,5 tok/s é o número exibido pelo próprio cliente, do print do mantenedor. 49,1 tok/s é saída mais raciocínio dividido pelo tempo total da sessão, incluindo as ferramentas.
+
+### Gemini 4 Helium (V4.0)
+
+| Medida | Valor registrado |
+| --- | ---: |
+| Tempo ativo da sessão (duas partes, sem a noite) | 2h 41min 52s |
+| Tokens de entrada (sem cache) | 739.479 |
+| Tokens lidos do cache | 19.288.371 |
+| Tokens de saída (48.683 de raciocínio) | 265.868 |
+| Total de tokens | 20.293.718 |
+| Velocidade de saída durante a escrita | 313,8 tok/s |
+| Média da sessão ativa | 27,4 tok/s |
+
+Fonte: banco local de conversas do Antigravity, 27–28/12/2026 (UTC−4), modelo `gemini-4-helium` (XHigh), 88 gerações. 313,8 tok/s é a saída dividida só pelo tempo de escrita, sem a espera pelo primeiro token. 27,4 tok/s divide a saída pelo tempo ativo da sessão, incluindo as ferramentas.
