@@ -89,9 +89,9 @@ test('Racing-bench source runs have provenance records, without claiming gamepla
         assert.equal(run.source_repository, 'https://github.com/bielxdh3/opus55');
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
       } else if (run.id === 'muse-ember-1.1-v4') {
-        assert.equal(run.display_status, 'non-frontier-archived-source-no-site');
-        assert.equal(run.live_url, null);
-        assert.equal(run.site_url, null);
+        assert.equal(run.display_status, 'non-frontier-archived-source-site-owner-provided');
+        assert.equal(run.live_url, 'https://racing-muse-ember-1.1.biel.dev.br/');
+        assert.equal(run.site_url, run.live_url);
         assert.equal(run.source_repository, null);
         assert.equal(run.source_file_count, 574);
         assert.equal(run.archival_status, 'complete-tracked-git-snapshot-no-history-bundle');
