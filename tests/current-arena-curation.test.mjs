@@ -12,7 +12,7 @@ test('retired Racing and Orbitarium runs remain archived but not featured',()=>{
  assert.equal(o.current_arena.length,6);
  assert.ok(o.current_arena.includes('gpt-6.3-astra-persistent-v3-source'));
  assert.deepEqual(r.superseded_runs,archivedR);
- assert.deepEqual(r.non_frontier_runs,["gemini-3.8-v3.4", "sonnet-5.5-v3.4"]);
+ assert.deepEqual(r.non_frontier_runs,["gemini-3.8-v3.4", "sonnet-5.5-v3.4", "muse-ember-1.1-v4"]);
  assert.deepEqual(r.open_weight_leader_runs,["kimi-k3.1-pro-v4"]);
  for(const id of archivedR) assert.equal(r.runs.find(x=>x.id===id).role,'outdated-frontier-run');
  for(const [catalog,base,ids] of [[r,R,archivedR],[o,O,archivedO]]){
@@ -58,7 +58,7 @@ test('all seven outdated frontier runs share one archived section in both langua
    assert.ok(!nonfrontier.includes(id+'/source/'),p+': '+id);
   }
   assert.equal(archived.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,7);
-  assert.equal(nonfrontier.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,2);
+  assert.equal(nonfrontier.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,3);
   assert.equal(openWeight.split('\n').filter(l=>l.startsWith('|')&&l.includes('/source/')).length,1);
   assert.ok(openWeight.includes('kimi-k3.1-pro-v4/source/')&&!nonfrontier.includes('kimi-k3.1-pro-v4/source/'),p);
  }

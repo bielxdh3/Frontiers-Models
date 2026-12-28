@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costa Verde — Gran Premio del Litoral</title>
+<style>
+  :root{ --ink:#f5f1e8; --amber:#ffb45e; --red:#e2483d; --teal:#59d6e6; --panel:rgba(10,14,20,.72); --line:rgba(245,241,232,.16); }
+  *{box-sizing:border-box} html,body{margin:0;height:100%;overflow:hidden;background:#0b0e13;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink)}
+  #app{position:fixed;inset:0} canvas{display:block}
+  .hidden{display:none!important}
+  /* ---------- loading ---------- */
+  #loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% 20%,#233044 0%,#0b0e13 70%);z-index:60;gap:16px}
+  #loading h1{font-size:15px;letter-spacing:.42em;font-weight:600;margin:0;text-transform:uppercase;color:#d8e2ec}
+  #loadbar{width:min(440px,70vw);height:4px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+  #loadfill{height:100%;width:0%;background:linear-gradient(90deg,var(--amber),var(--red));transition:width .25s}
+  #loadmsg{font-size:12px;letter-spacing:.18em;color:#8fa3b8;text-transform:uppercase}
+  /* ---------- menus ---------- */
+  .screen{position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+  .screen>*{pointer-events:auto}
+  .brand{text-align:center;text-shadow:0 2px 18px rgba(0,0,0,.8);margin-bottom:8px}
+  .brand .kicker{font-size:12px;letter-spacing:.5em;color:var(--amber);text-transform:uppercase}
+  .brand h1{margin:6px 0 0;font-size:clamp(38px,6vw,74px);font-weight:800;letter-spacing:.06em;line-height:1;text-transform:uppercase}
+  .brand h1 span{color:var(--amber)}
+  .brand p{margin:8px 0 0;font-size:13px;letter-spacing:.28em;color:#cfe0ee;text-transform:uppercase}
+  .menucol{display:flex;flex-direction:column;gap:10px;margin-top:26px;min-width:280px}
+  .btn{appearance:none;border:1px solid var(--line);background:linear-gradient(180deg,rgba(22,30,42,.88),rgba(10,14,20,.88));color:var(--ink);
+    font:600 15px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;padding:15px 26px;border-radius:3px;cursor:pointer;
+    clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:background .15s,transform .15s}
+  .btn:hover,.btn:focus-visible{background:linear-gradient(180deg,rgba(214,120,52,.92),rgba(150,62,30,.92));transform:translateX(4px);outline:none}
+  .btn.primary{background:linear-gradient(180deg,rgba(214,120,52,.95),rgba(150,62,30,.95))}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;backdrop-filter:blur(8px);padding:20px 24px;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+  .panel h2{margin:0 0 4px;font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--amber)}
+  .panel .sub{font-size:12px;color:#9db4c8;letter-spacing:.08em;margin-bottom:14px}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .seg{display:flex;gap:6px}
+  .seg button{appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);padding:9px 14px;border-radius:3px;cursor:pointer;font:600 12px "Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .seg button.on{background:var(--amber);color:#1a1206;border-color:var(--amber)}
+  .seg button:hover{border-color:var(--amber)}
+  .field{margin-bottom:16px} .field label{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#9db4c8;margin-bottom:7px}
+  .carcards{display:flex;gap:14px}
+  .carcard{width:250px;border:1px solid var(--line);border-radius:6px;padding:14px;background:rgba(255,255,255,.04);cursor:pointer;text-align:left;color:var(--ink)}
+  .carcard.on{border-color:var(--amber);background:rgba(255,180,94,.12)}
+  .carcard h3{margin:2px 0 4px;font-size:17px;letter-spacing:.06em}
+  .carcard .dims{font-size:11px;color:#9db4c8;letter-spacing:.1em;text-transform:uppercase;line-height:1.7}
+  .swatches{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .sw{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;padding:0}
+  .sw.on{border-color:#fff;box-shadow:0 0 0 2px var(--amber)}
+  .hintbar{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:11px;letter-spacing:.2em;color:rgba(230,238,246,.75);text-transform:uppercase;text-shadow:0 1px 8px #000}
+  kbd{border:1px solid rgba(255,255,255,.35);border-bottom-width:2px;border-radius:3px;padding:1px 5px;font-family:inherit;font-size:10px;background:rgba(0,0,0,.35)}
+  /* ---------- HUD ---------- */
+  #hud{position:absolute;inset:0;z-index:30;pointer-events:none;font-variant-numeric:tabular-nums}
+  #hudTL{position:absolute;top:18px;left:20px;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+  #posBig{font-size:44px;font-weight:800;line-height:.95} #posBig small{font-size:20px;color:#c9d6e4;font-weight:600}
+  #lapLine{font-size:14px;letter-spacing:.18em;margin-top:4px;text-transform:uppercase}
+  #timesBox{margin-top:8px;font-size:13px;color:#dce8f2;line-height:1.55;background:linear-gradient(90deg,rgba(8,12,18,.55),transparent);padding:6px 26px 6px 10px;border-left:3px solid var(--amber)}
+  #timesBox b{color:var(--amber)}
+  #msgCenter{position:absolute;top:14%;left:0;right:0;text-align:center;font-size:clamp(30px,5vw,58px);font-weight:800;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 4px 24px rgba(0,0,0,.9)}
+  #msgSub{position:absolute;top:calc(14% + 74px);left:0;right:0;text-align:center;font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:#dbe7f2;text-shadow:0 2px 12px #000}
+  #hudBR{position:absolute;right:22px;bottom:16px;width:230px;text-align:right;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+  #speedo{width:230px;height:150px}
+  #gearLine{font-size:13px;letter-spacing:.24em;margin-top:-8px}
+  #nitroWrap{margin-top:8px}
+  #nitroWrap .lab{font-size:10px;letter-spacing:.3em;color:var(--teal);text-transform:uppercase;margin-bottom:4px}
+  #nitroBar{height:9px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);border-radius:5px;overflow:hidden;transform:skewX(-14deg)}
+  #nitroFill{height:100%;width:65%;background:linear-gradient(90deg,#1b7f9e,var(--teal),#bffbff);transition:width .12s}
+  #nitroFill.active{background:linear-gradient(90deg,#ff8a3d,#ffd23d,#fff3b0)}
+  #minimapBox{position:absolute;left:20px;bottom:16px;background:rgba(8,12,18,.5);border:1px solid var(--line);border-radius:6px;padding:8px;backdrop-filter:blur(4px)}
+  #minimapBox .lab{font-size:9px;letter-spacing:.3em;color:#9db4c8;text-transform:uppercase;text-align:center;margin-top:4px}
+  #wrongWay{position:absolute;top:26%;left:0;right:0;text-align:center;color:var(--red);font-weight:800;letter-spacing:.3em;font-size:22px;text-transform:uppercase;text-shadow:0 2px 12px #000}
+  /* ---------- pause / results ---------- */
+  .overlayDim{background:radial-gradient(90% 90% at 50% 40%,rgba(4,6,10,.35),rgba(4,6,10,.78))}
+  table.results{border-collapse:collapse;min-width:420px;font-size:14px}
+  table.results th{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#9db4c8;text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+  table.results td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.06)}
+  table.results tr.me td{color:var(--amber);font-weight:700}
+  .sliderRow{display:flex;align-items:center;gap:12px;margin:10px 0;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+  .sliderRow input{flex:1;accent-color:var(--amber)}
+  #toast{position:absolute;top:16px;right:18px;z-index:50;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);padding:10px 14px;font-size:12px;max-width:360px;border-radius:4px}
+  @media (max-width:760px){ .carcards{flex-direction:column} #minimapBox{display:none} }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div id="loading">
+  <h1>Costa Verde</h1>
+  <div id="loadbar"><div id="loadfill"></div></div>
+  <div id="loadmsg">Loading circuit…</div>
+</div>
+
+<!-- HUD -->
+<div id="hud" class="hidden">
+  <div id="hudTL">
+    <div id="posBig">6<small>/6</small></div>
+    <div id="lapLine">LAP 1/3</div>
+    <div id="timesBox">TIME <b id="tCur">0:00.0</b><br>LAST <span id="tLast">—</span> · BEST <span id="tBest">—</span></div>
+  </div>
+  <div id="msgCenter" class="hidden"></div><div id="msgSub" class="hidden"></div>
+  <div id="wrongWay" class="hidden">Wrong way</div>
+  <div id="hudBR">
+    <svg id="speedo" viewBox="0 0 230 150" aria-hidden="true">
+      <path d="M18 128 A97 97 0 0 1 212 128" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="7"/>
+      <path id="tachArc" d="M18 128 A97 97 0 0 1 212 128" fill="none" stroke="#ffb45e" stroke-width="7" stroke-dasharray="305" stroke-dashoffset="305" stroke-linecap="round"/>
+      <g id="tachTicks" font-size="10" fill="#c9d6e4" text-anchor="middle"></g>
+      <text id="speedNum" x="115" y="112" text-anchor="middle" font-size="46" font-weight="800" fill="#f5f1e8">0</text>
+      <text x="115" y="132" text-anchor="middle" font-size="11" letter-spacing="3" fill="#9db4c8">KM/H</text>
+    </svg>
+    <div id="gearLine">GEAR <span id="gearNum">1</span> · <span id="rpmText">1.2k RPM</span></div>
+    <div id="nitroWrap"><div class="lab">Mini-Nitro · Shift</div><div id="nitroBar"><div id="nitroFill"></div></div></div>
+  </div>
+  <div id="minimapBox"><canvas id="minimap" width="172" height="132"></canvas><div class="lab">Costa Verde · 2.99 km</div></div>
+</div>
+
+<!-- Main menu -->
+<div id="scrMenu" class="screen hidden">
+  <div class="brand"><div class="kicker">Gran Premio del Litoral</div><h1>Costa <span>Verde</span></h1><p>Golden hour · Night · 5 rivals · 3 laps</p></div>
+  <div class="menucol">
+    <button class="btn primary" id="btnRace">Race</button>
+    <button class="btn" id="btnGarage">Garage</button>
+    <button class="btn" id="btnSettings">Settings</button>
+  </div>
+  <div class="hintbar"><kbd>W A S D</kbd> drive · <kbd>Shift</kbd> nitro · <kbd>C</kbd> cockpit · <kbd>Esc</kbd> pause</div>
+</div>
+
+<!-- Garage -->
+<div id="scrGarage" class="screen hidden">
+  <div class="panel" style="max-width:640px">
+    <h2>Garage</h2><div class="sub">Two hand-built machines. Six liveries. Drag the view — the car rotates on the grid.</div>
+    <div class="carcards" id="carCards"></div>
+    <div class="field" style="margin-top:16px"><label>Livery — <span id="liveryName"></span></label><div class="swatches" id="swatches"></div></div>
+    <div class="row" style="justify-content:space-between"><button class="btn" id="btnGarageBack">Back</button><button class="btn primary" id="btnGarageGo">Race Setup</button></div>
+  </div>
+</div>
+
+<!-- Setup -->
+<div id="scrSetup" class="screen hidden">
+  <div class="panel" style="width:min(520px,92vw)">
+    <h2>Race Setup</h2><div class="sub">Costa Verde Circuit · 2.99 km coastal loop</div>
+    <div class="field"><label>Laps</label><div class="seg" id="segLaps"><button data-v="3" class="on">3</button><button data-v="6">6</button></div></div>
+    <div class="field"><label>Difficulty</label><div class="seg" id="segDiff"><button data-v="easy">Easy</button><button data-v="normal" class="on">Normal</button><button data-v="hard">Hard</button></div></div>
+    <div class="field"><label>Time of day</label><div class="seg" id="segTod"><button data-v="golden" class="on">Golden Hour</button><button data-v="night">Night</button></div></div>
+    <div class="field"><label>Quality</label><div class="seg" id="segQuality"><button data-v="low">Low</button><button data-v="high" class="on">High</button></div></div>
+    <div class="row" style="justify-content:space-between"><button class="btn" id="btnSetupBack">Back</button><button class="btn primary" id="btnStartRace">Start Race</button></div>
+  </div>
+</div>
+
+<!-- Pause -->
+<div id="scrPause" class="screen overlayDim hidden">
+  <div class="panel" style="width:min(440px,92vw)">
+    <h2>Paused</h2><div class="sub">Costa Verde · race held</div>
+    <div class="menucol" style="margin-top:8px;min-width:0">
+      <button class="btn primary" id="btnResume">Resume</button>
+      <button class="btn" id="btnRestart">Restart Race</button>
+      <button class="btn" id="btnQuitMenu">Main Menu</button>
+    </div>
+    <div style="margin-top:18px">
+      <div class="sliderRow"><span>Master</span><input type="range" id="volMaster" min="0" max="100" value="80"></div>
+      <div class="sliderRow"><span>SFX</span><input type="range" id="volSfx" min="0" max="100" value="90"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Settings -->
+<div id="scrSettings" class="screen overlayDim hidden">
+  <div class="panel" style="width:min(480px,92vw)">
+    <h2>Settings</h2><div class="sub">Audio initializes after your first click (browser rule).</div>
+    <div class="sliderRow"><span>Master</span><input type="range" id="volMaster2" min="0" max="100" value="80"></div>
+    <div class="sliderRow"><span>SFX</span><input type="range" id="volSfx2" min="0" max="100" value="90"></div>
+    <div class="field" style="margin-top:14px"><label>Quality</label><div class="seg" id="segQuality2"><button data-v="low">Low</button><button data-v="high" class="on">High</button></div></div>
+    <div class="field"><label>Controls</label>
+      <div style="font-size:13px;line-height:2;color:#cfe0ee">
+        Accelerate <kbd>W</kbd>/<kbd>↑</kbd> · Brake/Reverse <kbd>S</kbd>/<kbd>↓</kbd> · Steer <kbd>A</kbd><kbd>D</kbd> / <kbd>←</kbd><kbd>→</kbd><br>
+        Mini-Nitro <kbd>Shift</kbd> · Camera <kbd>C</kbd> · Pause <kbd>Esc</kbd><br>Gamepad: RT/LT, stick, A/X nitro, Y camera.
+      </div></div>
+    <button class="btn" id="btnSettingsBack">Back</button>
+  </div>
+</div>
+
+<!-- Results -->
+<div id="scrResults" class="screen overlayDim hidden">
+  <div class="panel">
+    <h2 id="resTitle">Results</h2><div class="sub" id="resSub">Costa Verde</div>
+    <table class="results"><thead><tr><th>Pos</th><th>Driver</th><th>Car</th><th>Best lap</th><th>Time</th></tr></thead><tbody id="resBody"></tbody></table>
+    <div class="row" style="justify-content:space-between;margin-top:18px">
+      <button class="btn" id="btnResMenu">Main Menu</button><button class="btn primary" id="btnResAgain">Race Again</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="hidden"></div>
+
+<script type="importmap">
+{"imports":{
+  "three":"./vendor/three.module.js",
+  "three/addons/":"./vendor/addons/"
+}}
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

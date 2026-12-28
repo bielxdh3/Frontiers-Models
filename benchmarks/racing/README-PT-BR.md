@@ -56,7 +56,8 @@ Modelo de pesos abertos, fora das execuções atuais.
 
 ## Racing não frontier
 
-| Modelo | Categoria | Site | Código-fonte |
-| --- | --- | --- | --- |
-| ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Código](./runs/gemini-3.8-v3.4/source/) |
-| ✧ **Sonnet 5.5** | Não frontier | [Jogar](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./runs/sonnet-5.5-v3.4/source/) |
+| Modelo | Categoria | Site | Código-fonte | Tokens | Tempo | TPS |
+| --- | --- | --- | --- | ---: | ---: | ---: |
+| ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Código](./runs/gemini-3.8-v3.4/source/) | — | — | — |
+| ✧ **Sonnet 5.5** | Não frontier | [Jogar](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./runs/sonnet-5.5-v3.4/source/) | — | — | — |
+| ✺ **Muse Ember 1.1** | Não frontier | — | [Muse Ember 1.1](./runs/muse-ember-1.1-v4/source/) | ~52,94M | 1h 24min 11s | 165,5 |

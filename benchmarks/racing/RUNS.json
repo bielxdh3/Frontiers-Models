@@ -920,6 +920,49 @@
         "primary_time_metric": "project_elapsed_seconds",
         "details": "EXECUTION-METRICS.md"
       }
+    },
+    {
+      "id": "muse-ember-1.1-v4",
+      "model": "Muse Ember 1.1",
+      "live_url": null,
+      "site_url": null,
+      "site_status": "no-site-yet",
+      "source_repository": null,
+      "source_branch": "main",
+      "source_commit": "dafe9c607b862570c75ef1d9a0f026baa7032955",
+      "source_tree": "3d953f053483e81afdcd576f1900673bbe3b1867",
+      "prompt": "prompts/racing-v4/racing-v4.md",
+      "prompt_association": "prompt file in the run folder is byte-identical to the archived V4.0 prompt",
+      "provenance": "runs/muse-ember-1.1-v4/SOURCE-PROVENANCE.md",
+      "archival_status": "complete-tracked-git-snapshot-no-history-bundle",
+      "gameplay_verification": "not-independently-verified",
+      "display_status": "non-frontier-archived-source-no-site",
+      "archive_path": "runs/muse-ember-1.1-v4/source",
+      "manifest": "runs/muse-ember-1.1-v4/SOURCE-FILES.json",
+      "source_file_count": 574,
+      "source_bytes": 294879895,
+      "git_bundle": null,
+      "role": "non-frontier-run",
+      "execution_metrics": {
+        "status": "local-session-log-not-independently-verified",
+        "client": "OpenCode 2.6.7",
+        "model_id": "muse-ember-1.1-free",
+        "variant": "max",
+        "date_local": "2026-12-28",
+        "utc_offset": "-04:00",
+        "tokens": {
+          "input_uncached": 490758,
+          "cache_write": 0,
+          "cache_read": 52198372,
+          "output": 141126,
+          "reasoning": 107001,
+          "total": 52937257
+        },
+        "project_elapsed_seconds": 5051,
+        "tokens_per_second_client_display": 165.5,
+        "tokens_per_second_session_average": 49.1,
+        "details": "EXECUTION-METRICS.md"
+      }
     }
   ],
   "current_prompt": "racing-v4",
@@ -948,7 +991,8 @@
   ],
   "non_frontier_runs": [
     "gemini-3.8-v3.4",
-    "sonnet-5.5-v3.4"
+    "sonnet-5.5-v3.4",
+    "muse-ember-1.1-v4"
   ],
   "open_weight_leader_runs": [
     "kimi-k3.1-pro-v4"

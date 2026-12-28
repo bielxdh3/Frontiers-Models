@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-12-28T05:37:42.120Z",
+  "durationS": 644.5,
+  "failures": 0,
+  "consoleErrors": [],
+  "checks": [
+    {
+      "name": "build: dist produced, no refs/ shipped",
+      "ok": true,
+      "detail": "distHasRefs=false"
+    },
+    {
+      "name": "boot: main menu visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "validateWorld() clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "track length 2.5-3.5 km",
+      "ok": true,
+      "detail": "2997.8 m"
+    },
+    {
+      "name": "both car models >=15k tris, >=6 materials, chassis-parented wheels, cockpit + steering wheel",
+      "ok": true,
+      "detail": "Volante GT:26432t/35m Volante GT:26432t/35m Stradale R:26382t/35m Volante GT:26432t/35m Stradale R:26382t/35m Volante GT:26432t/35m"
+    },
+    {
+      "name": "2 distinct car models on grid",
+      "ok": true,
+      "detail": "gt,hatch"
+    },
+    {
+      "name": "village >=60 units, >=5 archetypes",
+      "ok": true,
+      "detail": "{\"buildings\":282,\"archetypes\":5,\"plazaS\":2218.7046581422237}"
+    },
+    {
+      "name": "woods >=4 tree species",
+      "ok": true,
+      "detail": "pine,olive,cypress,palm"
+    },
+    {
+      "name": "asphalt texture >=2048 wide + anisotropy >=8x",
+      "ok": true,
+      "detail": "w=2048 aniso=16"
+    },
+    {
+      "name": "backend textures file-backed (distinct >=15)",
+      "ok": true,
+      "detail": "17"
+    },
+    {
+      "name": "ACES tone mapping + MSAA canvas",
+      "ok": true,
+      "detail": "ACESFilmic"
+    },
+    {
+      "name": "UI: garage opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "UI: garage selects Stradale R",
+      "ok": true,
+      "detail": "{\"model\":\"hatch\",\"livery\":0}"
+    },
+    {
+      "name": "UI: setup opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "UI: race reaches green",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "steering: D moves car RIGHT (lateral +)",
+      "ok": true,
+      "detail": "lat -0.02 -> 1.94"
+    },
+    {
+      "name": "steering: D yaws clockwise (yaw decreases)",
+      "ok": true,
+      "detail": "yawΔ -0.624"
+    },
+    {
+      "name": "steering: A moves car LEFT (lateral -)",
+      "ok": true,
+      "detail": "lat -0.05 -> -1.96"
+    },
+    {
+      "name": "nitro: drains meter + adds speed",
+      "ok": true,
+      "detail": "nitro 0.70->0.41 speed 18.0->26.1"
+    },
+    {
+      "name": "camera: C toggles cockpit/chase",
+      "ok": true,
+      "detail": "cockpit"
+    },
+    {
+      "name": "anti-cut: crossing line without gates does not count lap",
+      "ok": true,
+      "detail": "{\"beforeLap\":1,\"afterLap\":1,\"rel\":3399.7}"
+    },
+    {
+      "name": "journey: player finishes 3 laps",
+      "ok": true,
+      "detail": "lap=4 finished=true"
+    },
+    {
+      "name": "journey: player best lap recorded",
+      "ok": true,
+      "detail": "best=105.5s"
+    },
+    {
+      "name": "AI competence: >=4 AI travel >1.5 km without teleport",
+      "ok": true,
+      "detail": "moving=6"
+    },
+    {
+      "name": "AI competence: no AI stuck >12 s (sampled)",
+      "ok": true,
+      "detail": "stuckBad=0"
+    },
+    {
+      "name": "AI competence: at least 1 rank change (overtake activity)",
+      "ok": true,
+      "detail": "overtakes=34"
+    },
+    {
+      "name": "world integrity: zero safety resets during journey",
+      "ok": true,
+      "detail": "resets=0"
+    },
+    {
+      "name": "results screen shown after finish",
+      "ok": true,
+      "detail": "mode=results visible=true"
+    },
+    {
+      "name": "race again restarts",
+      "ok": true,
+      "detail": "gridintro"
+    },
+    {
+      "name": "audio: engine voices stable across restarts (no duplication)",
+      "ok": true,
+      "detail": "before=79 after=79"
+    },
+    {
+      "name": "audio: >=4 RPM bands per car (load+decel sets)",
+      "ok": true,
+      "detail": "bands=6"
+    },
+    {
+      "name": "night: active headlight spotlights",
+      "ok": true,
+      "detail": "activeSpots=3"
+    },
+    {
+      "name": "audio capture: wav written, peak <= -0.8 dBFS (and real signal present)",
+      "ok": true,
+      "detail": "peak=-11.76 dBFS (7.0s)"
+    },
+    {
+      "name": "screenshot s1-reta-orla",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s2-grid-3-4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s3-praia-espuma",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s4-falesia-mirante",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s5-vila-rua",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s6-bosque-luz",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s7-ponte-ou-tunel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s8-disputa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s9-close-pista",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s10-baixa-vila",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s11-escala",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s12-mapa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s13-night-coast",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s14-night-village",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "screenshot s15-cockpit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 m sweep captured",
+      "ok": true,
+      "detail": "120 frames step=25m"
+    },
+    {
+      "name": "sweep-sheet composed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "compare sheets generated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "volta.webm: full lap recorded on High",
+      "ok": true,
+      "detail": "lapDone=true"
+    },
+    {
+      "name": "session-js-heap",
+      "ok": true,
+      "detail": "125 MB"
+    }
+  ]
+}

@@ -178,6 +178,21 @@ Source: owner-provided Claude Code usage panel, Sonnet 5.6 column only; token fi
 
 Source: owner-provided Claude Code usage report, with rounded token figures; Haiku 5.5 helper usage (about 1.7K tokens) is excluded from the tokens but included in the cost. Elapsed time comes from the local session log, December 21–22, 2026 (UTC−4). It includes about 5h 30m in two long pauses while a measurement waited for an idle machine, so it is not active time. The report's own wall time (16m) covers only the resumed part. The cost is an estimate, not a charge.
 
+### Muse Ember 1.1 (V4.0)
+
+| Measurement | Logged value |
+| --- | ---: |
+| Session time | 1h 24m 11s |
+| Input tokens (uncached) | 490,758 |
+| Cache read tokens | 52,198,372 |
+| Output tokens | 141,126 |
+| Reasoning tokens | 107,001 |
+| Total tokens | 52,937,257 |
+| TPS shown by OpenCode | 165.5 |
+| Average over the whole session | 49.1 tok/s |
+
+Source: local OpenCode session database, December 28, 2026 (UTC−4), model `muse-ember-1.1-free`, variant `max`. 165.5 tok/s is the client's own display, taken from the maintainer's screenshot. 49.1 tok/s is output plus reasoning tokens divided by the whole session time, tool runs included.
+
 ## Português
 
 **Normalização de cotas (GPT-6.3 Astra):** O mantenedor informa que essas execuções utilizaram Business com o dobro da capacidade de cota do Plus na ocasião (2×). As leituras brutas são preservadas. Os percentuais equivalentes ao Plus multiplicam as variações observadas por dois, não tokens ou duração; são estimativas sob a razão informada, não cobranças Plus verificadas. Reinícios de janela impedem inferir consumo líquido. Sessões simultâneas podem influenciar as variações observadas.
@@ -356,3 +371,18 @@ Fonte: painel de uso do Claude Code fornecido pelo mantenedor, somente a coluna 
 | Custo estimado (US$) | 134,52 |
 
 Fonte: relatório de uso do Claude Code fornecido pelo mantenedor, com tokens arredondados; o uso auxiliar do Haiku 5.5 (cerca de 1,7 mil tokens) fica fora dos tokens, mas está incluído no custo. O tempo decorrido vem do registro local da sessão, 21–22/12/2026 (UTC−4). Inclui cerca de 5h 30min em duas pausas longas, enquanto uma medição esperava a máquina ficar livre; não é tempo ativo. O tempo total do próprio relatório (16 min) cobre só a parte retomada. O custo é uma estimativa, não uma cobrança.
+
+### Muse Ember 1.1 (V4.0)
+
+| Medida | Valor registrado |
+| --- | ---: |
+| Tempo da sessão | 1h 24min 11s |
+| Tokens de entrada (sem cache) | 490.758 |
+| Tokens lidos do cache | 52.198.372 |
+| Tokens de saída | 141.126 |
+| Tokens de raciocínio | 107.001 |
+| Total de tokens | 52.937.257 |
+| TPS mostrado pelo OpenCode | 165,5 |
+| Média da sessão inteira | 49,1 tok/s |
+
+Fonte: banco local de sessões do OpenCode, 28/12/2026 (UTC−4), modelo `muse-ember-1.1-free`, variante `max`. 165,5 tok/s é o número exibido pelo próprio cliente, do print do mantenedor. 49,1 tok/s é saída mais raciocínio dividido pelo tempo total da sessão, incluindo as ferramentas.
