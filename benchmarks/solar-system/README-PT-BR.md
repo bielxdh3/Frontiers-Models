@@ -12,14 +12,14 @@
 
 ## 🌟 Projetos atuais
 
-Execuções marcadas com V3 usam o prompt atual; as outras são anteriores a ele.
+O V3 é o prompt atual; execuções anteriores trazem a versão.
 
 | Modelo | Site | Código / registro | Tokens | Tempo | Custo estimado |
 | --- | --- | --- | ---: | ---: | ---: |
-| ♬ **Opus 5.6 (V3)** | [Abrir](https://orbitarium-opus-5.6.biel.dev.br/) | [Código](./runs/opus-5.6/source/) | ~330,5 M | 11h 11min (decorrido) | US$ 137,58 |
-| ✧ **Sonnet 5.6 (V3)** | [Abrir](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Código](./runs/sonnet-5.6/source/) | ~452,2 M | 10h 48min (decorrido) | US$ 123,69 |
-| ✦ **GPT-6.3 Astra MAX (V3)** | [Abrir](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-max-v3/source/) | ~78,23 M | 1h 30min 11s (efetivo) | — |
-| ✦ **GPT-6.3 Astra Persistent (V3)** | [Abrir](https://orbitarium-astra-6.3-persistent.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-persistent-v3/source/) | ~95,53 M | 2h 02min 28s (efetivo) | — |
+| ♬ **Opus 5.6** | [Abrir](https://orbitarium-opus-5.6.biel.dev.br/) | [Código](./runs/opus-5.6/source/) | ~330,5 M | 11h 11min (decorrido) | US$ 137,58 |
+| ✧ **Sonnet 5.6** | [Abrir](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Código](./runs/sonnet-5.6/source/) | ~452,2 M | 10h 48min (decorrido) | US$ 123,69 |
+| ✦ **GPT-6.3 Astra MAX** | [Abrir](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-max-v3/source/) | ~78,23 M | 1h 30min 11s (efetivo) | — |
+| ✦ **GPT-6.3 Astra Persistent** | [Abrir](https://orbitarium-astra-6.3-persistent.biel.dev.br/) | [Código](./runs/gpt-6.3-astra-persistent-v3/source/) | ~95,53 M | 2h 02min 28s (efetivo) | — |
 | ◈ **Gemini 4 Argon (V2)** | [Abrir](https://orbitarium-gemini-4-argon.biel.dev.br) | [Código](./runs/gemini-4-argon/source/) | — | — | — |
 | ◆ **Fable 5.2 (V2)** | [Abrir](https://orbitarium-fable-5.2.biel.dev.br/) | [Código](./runs/fable-5.2/source/) | ~91,74 M | 7h 10min (sessão) | US$ 134,32 |
 

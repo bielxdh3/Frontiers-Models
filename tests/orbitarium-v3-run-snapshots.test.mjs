@@ -23,8 +23,8 @@ for (const [id, tree, count, bytes] of [
   });
 
 for (const [id, name, en, pt, expected] of [
-  ['gpt-6.3-astra-max-v3', 'GPT-6.3 Astra MAX (V3)', '78,229,275', '78.229.275', /78[.,]23.*1h 30m/],
-  ['gpt-6.3-astra-persistent-v3', 'GPT-6.3 Astra Persistent (V3)', '95,525,151', '95.525.151', /95[.,]53.*2h 02m/],
+  ['gpt-6.3-astra-max-v3', 'GPT-6.3 Astra MAX', '78,229,275', '78.229.275', /78[.,]23.*1h 30m/],
+  ['gpt-6.3-astra-persistent-v3', 'GPT-6.3 Astra Persistent', '95,525,151', '95.525.151', /95[.,]53.*2h 02m/],
 ]) test(name + ' metrics count the build turns once and stay consistent in both languages', () => {
   const base = 'benchmarks/solar-system/';
   const { runs, current_arena } = JSON.parse(readFileSync(base + 'RUNS.json', 'utf8'));
@@ -37,7 +37,7 @@ for (const [id, name, en, pt, expected] of [
   const metrics = readFileSync(base + 'EXECUTION-METRICS.md', 'utf8');
   assert.ok(metrics.includes(en) && metrics.includes(pt));
   for (const p of ['README.md', 'README-PT-BR.md', base + 'README.md', base + 'README-PT-BR.md']) {
-    const row = readFileSync(p, 'utf8').split('\n').find(l => l.includes('**' + name + '**'));
+    const row = readFileSync(p, 'utf8').split('\n').find(l => l.includes('**' + name + '**') && l.includes('runs/' + id + '/source/'));
     assert.ok(row.includes('runs/' + id + '/source/'), p);
     assert.match(row, expected, p);
   }
