@@ -58,8 +58,8 @@ Runs marked V3 use the current prompt; the others came before it.
 | ✧ **Sonnet 5.6 (V3)** | [Open Sonnet 5.6](https://orbitarium-sonnet-5.6.biel.dev.br/) | [Code: Sonnet 5.6](./benchmarks/solar-system/runs/sonnet-5.6/source/) | ~452.2M | 10h 48m (elapsed) | $123.69 |
 | ✦ **GPT-6.3 Astra MAX (V3)** | [Open GPT-6.3 Astra MAX](https://orbitarium-gpt-astra-6.3-v3.biel.dev.br/) | [Code: GPT-6.3 Astra MAX](./benchmarks/solar-system/runs/gpt-6.3-astra-max-v3/source/) | ~78.23M | 1h 30m 11s (effective) | — |
 | ✦ **GPT-6.3 Astra Persistent (V3)** | [Open GPT-6.3 Astra Persistent](https://orbitarium-astra-6.3-persistent.biel.dev.br/) | [Code: GPT-6.3 Astra Persistent](./benchmarks/solar-system/runs/gpt-6.3-astra-persistent-v3/source/) | ~95.53M | 2h 02m 28s (effective) | — |
-| ◈ **Gemini 4 Argon** | [Open Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
-| ◆ **Fable 5.2** | [Open Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Code: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91.74M | 7h 10m (session) | $134.32 |
+| ◈ **Gemini 4 Argon (V2)** | [Open Gemini 4 Argon](https://orbitarium-gemini-4-argon.biel.dev.br) | [Code: Gemini 4 Argon](./benchmarks/solar-system/runs/gemini-4-argon/source/) | — | — | — |
+| ◆ **Fable 5.2 (V2)** | [Open Fable 5.2](https://orbitarium-fable-5.2.biel.dev.br/) | [Code: Fable 5.2](./benchmarks/solar-system/runs/fable-5.2/source/) | ~91.74M | 7h 10m (session) | $134.32 |
 
 **V3 inputs:** [Prompt](./benchmarks/solar-system/prompts/orbitarium-v3/orbitarium-v3.md) · [42 reference images](./benchmarks/solar-system/prompts/orbitarium-v3/refs/).
 
