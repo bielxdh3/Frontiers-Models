@@ -61,3 +61,4 @@ Modelo de pesos abertos, fora das execuções atuais.
 | ◈ **Gemini 3.8 Flash (V3.4)** | Não frontier | Deleted | [Código](./runs/gemini-3.8-v3.4/source/) | — | — | — |
 | ✧ **Sonnet 5.5 (V3.4)** | Não frontier | [Jogar](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./runs/sonnet-5.5-v3.4/source/) | — | — | — |
 | ✺ **Muse Ember 1.1** | Não frontier | [Jogar](https://racing-muse-ember-1.1.biel.dev.br/) | [Muse Ember 1.1](./runs/muse-ember-1.1-v4/source/) | ~52,94M | 1h 24min 11s | 165,5 |
+| ◈ **Gemini 4 Helium** | Não frontier | [Jogar](https://racing-gemini-helium.biel.dev.br/) | [Gemini 4 Helium](./runs/gemini-4-helium-v4/source/) | ~20,29M | 2h 41min 52s | 313,8 |

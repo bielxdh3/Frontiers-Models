@@ -2,3 +2,4 @@ benchmarks/solar-system/runs/gpt-6.3-astra-persistent/source/** -text
 benchmarks/solar-system/prompts/orbitarium-v3/** -text
 benchmarks/solar-system/runs/grok-4.7-v3/source/** -text
 benchmarks/racing/runs/muse-ember-1.1-v4/source/** -text
+benchmarks/racing/runs/gemini-4-helium-v4/source/** -text

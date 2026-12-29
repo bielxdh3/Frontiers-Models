@@ -1,0 +1,306 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "resolution": "1920x1080",
+  "rendererInfo": {
+    "calls": 1,
+    "triangles": 1,
+    "geometries": 427,
+    "textures": 76
+  },
+  "cars": [
+    {
+      "id": "veloce_gt",
+      "name": "Veloce GT-S",
+      "lod0Triangles": 24806,
+      "materialCount": 27,
+      "wheelsParentedToChassis": true,
+      "hasCockpitSteeringWheel": true
+    },
+    {
+      "id": "solara_rs",
+      "name": "Solara RS",
+      "lod0Triangles": 24638,
+      "materialCount": 27,
+      "wheelsParentedToChassis": true,
+      "hasCockpitSteeringWheel": true
+    }
+  ],
+  "pipeline": {
+    "csmActive": true,
+    "csmCascades": 3,
+    "csmShadowMapSize": 2048,
+    "aoActive": true,
+    "aoMethod": "N8AO",
+    "toneMapping": "AgXToneMapping",
+    "antiAliasing": "SMAA + EffectComposer",
+    "bloomActive": true,
+    "motionBlurActive": true,
+    "hdriMode": "golden_hour"
+  },
+  "triplanarCliffActive": true,
+  "foliageTranslucencyActive": true,
+  "textures": [
+    {
+      "name": "rock",
+      "path": "./assets/textures/rock/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "sand",
+      "path": "./assets/textures/sand/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "cliff",
+      "path": "./assets/textures/cliff/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "plaster_cream",
+      "path": "./assets/textures/plaster_cream/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "plaster_weathered",
+      "path": "./assets/textures/plaster_weathered/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "rubber",
+      "path": "./assets/textures/rubber/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "forest_floor",
+      "path": "./assets/textures/forest_floor/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "terrain_grass",
+      "path": "./assets/textures/terrain_grass/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "bark",
+      "path": "./assets/textures/bark/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "cobblestone",
+      "path": "./assets/textures/cobblestone/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "roof_tile",
+      "path": "./assets/textures/roof_tile/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "wood",
+      "path": "./assets/textures/wood/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "stone_wall",
+      "path": "./assets/textures/stone_wall/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "pine_bark",
+      "path": "./assets/textures/pine_bark/albedo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "asphalt",
+      "path": "./assets/textures/asphalt/albedo.jpg",
+      "width": 2048,
+      "height": 2048,
+      "hasNormal": true,
+      "anisotropy": 16
+    },
+    {
+      "name": "foliage_palm_frond",
+      "path": "./assets/foliage/palm_frond/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_plant_green",
+      "path": "./assets/foliage/plant_green/albedo.png",
+      "width": 1024,
+      "height": 512,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_branch_leaf",
+      "path": "./assets/foliage/branch_leaf/albedo.png",
+      "width": 1024,
+      "height": 512,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_maquis",
+      "path": "./assets/foliage/maquis/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_needles_green",
+      "path": "./assets/foliage/needles_green/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_olive_leaf",
+      "path": "./assets/foliage/olive_leaf/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_grass_tuft",
+      "path": "./assets/foliage/grass_tuft/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_ivy_leaf",
+      "path": "./assets/foliage/ivy_leaf/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    },
+    {
+      "name": "foliage_shrub_leaf",
+      "path": "./assets/foliage/shrub_leaf/albedo.png",
+      "width": 1024,
+      "height": 1024,
+      "hasNormal": true,
+      "anisotropy": 8
+    }
+  ],
+  "world": {
+    "roadLengthM": 2868.3,
+    "maxTerrainPokeM": 0,
+    "maxEdgeGapM": 0.0961,
+    "exclusionViolations": 0,
+    "floatingOrBuriedCount": 0,
+    "buildingOverlaps": 0,
+    "maxBankDeg": 3.5,
+    "maxGradePct": 7.94,
+    "minCornerRadiusM": 40.8,
+    "checkpointErrors": 0,
+    "villageUnits": 250,
+    "villageArchetypes": 6,
+    "treeSpecies": 4,
+    "propsPer100m": 36.4
+  },
+  "audio": {
+    "initialized": true,
+    "engineLoopBands": 6,
+    "maxSimultaneousVoices": 10,
+    "activeVoices": 4,
+    "masterPeakDbfs": -7.68,
+    "recording": false,
+    "events": [
+      {
+        "timeS": 1.8,
+        "type": "ai_passby"
+      },
+      {
+        "timeS": 11.5,
+        "type": "ai_passby"
+      },
+      {
+        "timeS": 18.9,
+        "type": "ai_passby"
+      },
+      {
+        "timeS": 33.5,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 40.1,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 44.2,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 48.3,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 52.3,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 61.5,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 63.5,
+        "type": "bridge_transition"
+      },
+      {
+        "timeS": 65.8,
+        "type": "nitro_boost"
+      }
+    ]
+  }
+}

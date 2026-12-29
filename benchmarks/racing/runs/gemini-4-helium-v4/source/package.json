@@ -1,0 +1,26 @@
+{
+  "name": "costa-aurelia-racing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "generate-track": "node scripts/generate-track.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "three": "^0.175.0",
+    "n8ao": "^1.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/three": "^0.175.0",
+    "playwright": "^1.51.1",
+    "pngjs": "^7.0.0",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.6"
+  }
+}

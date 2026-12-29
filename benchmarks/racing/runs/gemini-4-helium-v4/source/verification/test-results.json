@@ -1,0 +1,258 @@
+{
+  "tests": {
+    "T8_sceneAudit": {
+      "pass": true,
+      "failures": []
+    },
+    "T7_worldValidation": {
+      "pass": true,
+      "summary": {
+        "roadLengthM": 2868.3,
+        "maxTerrainPokeM": 0,
+        "maxEdgeGapM": 0.0961,
+        "exclusionViolations": 0,
+        "floatingOrBuriedCount": 0,
+        "buildingOverlaps": 0,
+        "maxBankDeg": 3.5,
+        "maxGradePct": 7.94,
+        "minCornerRadiusM": 40.8,
+        "checkpointErrors": 0,
+        "villageUnits": 250,
+        "villageArchetypes": 6,
+        "treeSpecies": 4,
+        "propsPer100m": 36.4
+      },
+      "errorCount": 0
+    },
+    "T4_steeringAndNitro": {
+      "pass": true,
+      "dLatD": 3.9071127570801165,
+      "dYawD": -0.3201538723586938,
+      "latA": -3.554302727110838,
+      "yawA": 0.33684680060736144,
+      "nitroSpeedGain": 24.51094421972266,
+      "nitroDrain": 18.20000000000016
+    },
+    "T5_antiCut": {
+      "pass": true,
+      "lapBefore": 1,
+      "lapAfter": 1
+    },
+    "T3_hygiene": {
+      "pass": true,
+      "voicesBefore": 5,
+      "voicesAfter": 8,
+      "heapBeforeMB": 110.1,
+      "heapAfterMB": 156.6
+    },
+    "T2_nightAnd6Lap": {
+      "pass": true,
+      "laps": 6,
+      "timeOfDay": "night"
+    },
+    "T9_sweep": {
+      "pass": true,
+      "count": 115
+    },
+    "T1_fullLap": {
+      "pass": true,
+      "lapTimeS": 69.5,
+      "resets": 0,
+      "overtakes": 24
+    },
+    "T6_aiCompetence": {
+      "pass": true,
+      "overtakes": [
+        {
+          "timeS": 2,
+          "carId": "ai_5",
+          "newPos": 1
+        },
+        {
+          "timeS": 2,
+          "carId": "ai_4",
+          "newPos": 2
+        },
+        {
+          "timeS": 2,
+          "carId": "ai_2",
+          "newPos": 3
+        },
+        {
+          "timeS": 2,
+          "carId": "ai_1",
+          "newPos": 4
+        },
+        {
+          "timeS": 2.3,
+          "carId": "ai_4",
+          "newPos": 1
+        },
+        {
+          "timeS": 2.3,
+          "carId": "ai_2",
+          "newPos": 2
+        },
+        {
+          "timeS": 2.3,
+          "carId": "ai_1",
+          "newPos": 3
+        },
+        {
+          "timeS": 2.3,
+          "carId": "player",
+          "newPos": 4
+        },
+        {
+          "timeS": 2.3,
+          "carId": "ai_3",
+          "newPos": 5
+        },
+        {
+          "timeS": 2.4,
+          "carId": "ai_2",
+          "newPos": 1
+        },
+        {
+          "timeS": 2.4,
+          "carId": "ai_1",
+          "newPos": 2
+        },
+        {
+          "timeS": 2.4,
+          "carId": "player",
+          "newPos": 3
+        },
+        {
+          "timeS": 2.4,
+          "carId": "ai_3",
+          "newPos": 4
+        },
+        {
+          "timeS": 2.4,
+          "carId": "ai_5",
+          "newPos": 5
+        },
+        {
+          "timeS": 12.9,
+          "carId": "player",
+          "newPos": 2
+        },
+        {
+          "timeS": 15.1,
+          "carId": "ai_3",
+          "newPos": 3
+        },
+        {
+          "timeS": 15.7,
+          "carId": "ai_5",
+          "newPos": 4
+        },
+        {
+          "timeS": 17.5,
+          "carId": "player",
+          "newPos": 1
+        },
+        {
+          "timeS": 17.9,
+          "carId": "ai_4",
+          "newPos": 5
+        },
+        {
+          "timeS": 37.6,
+          "carId": "ai_5",
+          "newPos": 3
+        },
+        {
+          "timeS": 38.6,
+          "carId": "ai_5",
+          "newPos": 2
+        },
+        {
+          "timeS": 45.7,
+          "carId": "ai_3",
+          "newPos": 3
+        },
+        {
+          "timeS": 49.3,
+          "carId": "ai_4",
+          "newPos": 4
+        },
+        {
+          "timeS": 53.4,
+          "carId": "ai_4",
+          "newPos": 3
+        }
+      ]
+    }
+  },
+  "fps": {
+    "high_golden_hour_z3": {
+      "avg": 61.2,
+      "p1Low": 33.3
+    },
+    "high_night_z3": {
+      "avg": 60.8,
+      "p1Low": 49.8
+    },
+    "low_golden_hour_z3": {
+      "avg": 100,
+      "p1Low": 99
+    }
+  },
+  "audio": {
+    "wavBytes": 24100908,
+    "durationS": 125.53,
+    "peakDbfs": -7.68,
+    "passPeakCeiling": true,
+    "engineLoopBands": 6,
+    "maxSimultaneousVoices": 10,
+    "events": [
+      {
+        "timeS": 1.8,
+        "type": "ai_passby"
+      },
+      {
+        "timeS": 11.5,
+        "type": "ai_passby"
+      },
+      {
+        "timeS": 18.9,
+        "type": "ai_passby"
+      },
+      {
+        "timeS": 33.5,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 40.1,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 44.2,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 48.3,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 52.3,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 61.5,
+        "type": "nitro_boost"
+      },
+      {
+        "timeS": 63.5,
+        "type": "bridge_transition"
+      },
+      {
+        "timeS": 65.8,
+        "type": "nitro_boost"
+      }
+    ]
+  },
+  "consoleErrors": []
+}

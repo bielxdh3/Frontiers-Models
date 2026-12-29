@@ -1,0 +1,100 @@
+[
+  {
+    "file": "assets/audio/engine_a_0.wav",
+    "source": "OpenGameArt (racing-car-engine-sound-loops by domasx2)",
+    "url": "https://opengameart.org/content/racing-car-engine-sound-loops",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stationary RPM engine loop band 0 (idle)"
+  },
+  {
+    "file": "assets/audio/engine_a_1.wav",
+    "source": "OpenGameArt (racing-car-engine-sound-loops by domasx2)",
+    "url": "https://opengameart.org/content/racing-car-engine-sound-loops",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stationary RPM engine loop band 1 (low)"
+  },
+  {
+    "file": "assets/audio/engine_a_2.wav",
+    "source": "OpenGameArt (racing-car-engine-sound-loops by domasx2)",
+    "url": "https://opengameart.org/content/racing-car-engine-sound-loops",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stationary RPM engine loop band 2 (low-mid)"
+  },
+  {
+    "file": "assets/audio/engine_a_3.wav",
+    "source": "OpenGameArt (racing-car-engine-sound-loops by domasx2)",
+    "url": "https://opengameart.org/content/racing-car-engine-sound-loops",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stationary RPM engine loop band 3 (mid)"
+  },
+  {
+    "file": "assets/audio/engine_a_4.wav",
+    "source": "OpenGameArt (racing-car-engine-sound-loops by domasx2)",
+    "url": "https://opengameart.org/content/racing-car-engine-sound-loops",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stationary RPM engine loop band 4 (high)"
+  },
+  {
+    "file": "assets/audio/engine_a_5.wav",
+    "source": "OpenGameArt (racing-car-engine-sound-loops by domasx2)",
+    "url": "https://opengameart.org/content/racing-car-engine-sound-loops",
+    "license": "CC0 1.0 Universal",
+    "usage": "Stationary RPM engine loop band 5 (redline)"
+  },
+  {
+    "file": "assets/audio/wind.wav",
+    "source": "OpenGameArt (wind1 by Luke.RUSTLTD)",
+    "url": "https://opengameart.org/content/wind1",
+    "license": "CC0 1.0 Universal",
+    "usage": "Coastal wind ambience & speed rush"
+  },
+  {
+    "file": "assets/audio/whoosh_loop.ogg",
+    "source": "OpenGameArt (wind whoosh loop)",
+    "url": "https://opengameart.org/content/wind-whoosh-loop",
+    "license": "CC0 1.0 Universal",
+    "usage": "High-speed wind / nitro induction whoosh loop"
+  },
+  {
+    "file": "assets/audio/crickets.mp3",
+    "source": "OpenGameArt (Crickets Ambient Noise by Wolfgang)",
+    "url": "https://opengameart.org/content/crickets-ambient-noise-loopable",
+    "license": "CC0 1.0 Universal",
+    "usage": "Night ambience crickets loop"
+  },
+  {
+    "file": "assets/audio/ocean_waves.flac",
+    "source": "OpenGameArt (Beach Ocean Waves / Freesound 18363 jasinski)",
+    "url": "https://opengameart.org/content/beach-ocean-waves",
+    "license": "CC0 1.0 Universal",
+    "usage": "Z1 ocean surf ambience"
+  },
+  {
+    "file": "assets/audio/birds.ogg",
+    "source": "OpenGameArt (Ambient Bird Sounds by isaiah658)",
+    "url": "https://opengameart.org/content/ambient-bird-sounds",
+    "license": "CC0 1.0 Universal",
+    "usage": "Z4 daytime forest birds ambience"
+  },
+  {
+    "file": "assets/audio/crash.ogg",
+    "source": "OpenGameArt (Crash Collision by qubodup)",
+    "url": "https://opengameart.org/content/crash-collision",
+    "license": "CC0 1.0 Universal",
+    "usage": "Car/barrier collision impact"
+  },
+  {
+    "file": "assets/audio/countdown.ogg",
+    "source": "OpenGameArt (Race Start Countdown)",
+    "url": "https://opengameart.org/content/race-start-countdown",
+    "license": "CC0 1.0 Universal",
+    "usage": "Race start countdown audio"
+  },
+  {
+    "file": "assets/audio/rumble.ogg",
+    "source": "OpenGameArt (underwater or space engine rumble)",
+    "url": "https://opengameart.org/content/underwater-or-space-engine-rumble",
+    "license": "CC0 1.0 Universal",
+    "usage": "Rolling resonance / sub-rumble / bridge layer"
+  }
+]
