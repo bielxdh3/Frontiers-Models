@@ -80,7 +80,7 @@ test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provi
   assert.equal(fableV341.display_status, 'superseded-archived-source-site-owner-provided');
   assert.ok(!racing.current_arena.includes(fableV341.id));
   assert.deepEqual(racing.legacy_runs, ['gpt-6.1-sol', 'gemini-3.8-flash', 'gpt-6-astra']);
-  assert.deepEqual(racing.non_frontier_runs, ['gemini-3.8-v3.4', 'sonnet-5.5-v3.4']);
+  assert.deepEqual(racing.non_frontier_runs, ['gemini-3.8-v3.4', 'sonnet-5.5-v3.4', 'muse-ember-1.1-v4']);
   assert.deepEqual(racing.open_weight_leader_runs, ['kimi-k3.1-pro-v4']);
   const current = racing.runs.find(run => run.id === 'gemini-3.8-v3.4');
   assert.equal(current.model, 'Gemini 3.8 Flash');
@@ -161,7 +161,7 @@ test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provi
     assert.match(s, /racing-v3\.1\.md/);
     if (path.startsWith('benchmarks/')) assert.match(s, /racing-v3\.4/);
     assert.doesNotMatch(s, /racing-gemini-3\.8-flash\.biel\.dev\.br/);
-    assert.ok(s.includes('**Gemini 3.8 Flash**'));
+    assert.ok(s.includes('**Gemini 3.8 Flash (V3.4)**'));
     assert.ok(s.includes(' | Deleted | '));
     const localGemini = path.startsWith('benchmarks/racing/')
       ? './runs/gemini-3.8-v3.4/source/'

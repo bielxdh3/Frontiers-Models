@@ -1,0 +1,583 @@
+[
+  {
+    "slug": "asphalt_track",
+    "map": "Diffuse",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_track/asphalt_track_diff_2k.jpg",
+    "file": "assets\\textures\\asphalt_track_Diffuse_2k.jpg"
+  },
+  {
+    "slug": "asphalt_track",
+    "map": "nor_dx",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_track/asphalt_track_nor_dx_2k.jpg",
+    "file": "assets\\textures\\asphalt_track_nor_dx_2k.jpg"
+  },
+  {
+    "slug": "asphalt_track",
+    "map": "Rough",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_track/asphalt_track_rough_2k.jpg",
+    "file": "assets\\textures\\asphalt_track_Rough_2k.jpg"
+  },
+  {
+    "slug": "asphalt_track",
+    "map": "AO",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_track/asphalt_track_ao_2k.jpg",
+    "file": "assets\\textures\\asphalt_track_AO_2k.jpg"
+  },
+  {
+    "slug": "coast_sand_02",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_02/coast_sand_02_diff_1k.jpg",
+    "file": "assets\\textures\\coast_sand_02_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "coast_sand_02",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_02/coast_sand_02_nor_dx_1k.jpg",
+    "file": "assets\\textures\\coast_sand_02_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "coast_sand_02",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_02/coast_sand_02_rough_1k.jpg",
+    "file": "assets\\textures\\coast_sand_02_Rough_1k.jpg"
+  },
+  {
+    "slug": "coast_sand_02",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_02/coast_sand_02_ao_1k.jpg",
+    "file": "assets\\textures\\coast_sand_02_AO_1k.jpg"
+  },
+  {
+    "slug": "damp_sand",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_sand/damp_sand_diff_1k.jpg",
+    "file": "assets\\textures\\damp_sand_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "damp_sand",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_sand/damp_sand_nor_dx_1k.jpg",
+    "file": "assets\\textures\\damp_sand_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "damp_sand",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_sand/damp_sand_rough_1k.jpg",
+    "file": "assets\\textures\\damp_sand_Rough_1k.jpg"
+  },
+  {
+    "slug": "damp_sand",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_sand/damp_sand_ao_1k.jpg",
+    "file": "assets\\textures\\damp_sand_AO_1k.jpg"
+  },
+  {
+    "slug": "rock_wall_07",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_07/rock_wall_07_diff_1k.jpg",
+    "file": "assets\\textures\\rock_wall_07_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "rock_wall_07",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_07/rock_wall_07_nor_dx_1k.jpg",
+    "file": "assets\\textures\\rock_wall_07_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "rock_wall_07",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_07/rock_wall_07_rough_1k.jpg",
+    "file": "assets\\textures\\rock_wall_07_Rough_1k.jpg"
+  },
+  {
+    "slug": "rock_wall_07",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_07/rock_wall_07_ao_1k.jpg",
+    "file": "assets\\textures\\rock_wall_07_AO_1k.jpg"
+  },
+  {
+    "slug": "leaves_forest_ground",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaves_forest_ground/leaves_forest_ground_diff_1k.jpg",
+    "file": "assets\\textures\\leaves_forest_ground_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "leaves_forest_ground",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaves_forest_ground/leaves_forest_ground_nor_dx_1k.jpg",
+    "file": "assets\\textures\\leaves_forest_ground_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "leaves_forest_ground",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaves_forest_ground/leaves_forest_ground_rough_1k.jpg",
+    "file": "assets\\textures\\leaves_forest_ground_Rough_1k.jpg"
+  },
+  {
+    "slug": "leaves_forest_ground",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaves_forest_ground/leaves_forest_ground_ao_1k.jpg",
+    "file": "assets\\textures\\leaves_forest_ground_AO_1k.jpg"
+  },
+  {
+    "slug": "forest_ground_04",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg",
+    "file": "assets\\textures\\forest_ground_04_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "forest_ground_04",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_nor_dx_1k.jpg",
+    "file": "assets\\textures\\forest_ground_04_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "forest_ground_04",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_rough_1k.jpg",
+    "file": "assets\\textures\\forest_ground_04_Rough_1k.jpg"
+  },
+  {
+    "slug": "forest_ground_04",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_ao_1k.jpg",
+    "file": "assets\\textures\\forest_ground_04_AO_1k.jpg"
+  },
+  {
+    "slug": "cobblestone_pavement",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_diff_1k.jpg",
+    "file": "assets\\textures\\cobblestone_pavement_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "cobblestone_pavement",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_nor_dx_1k.jpg",
+    "file": "assets\\textures\\cobblestone_pavement_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "cobblestone_pavement",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_rough_1k.jpg",
+    "file": "assets\\textures\\cobblestone_pavement_Rough_1k.jpg"
+  },
+  {
+    "slug": "cobblestone_pavement",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_ao_1k.jpg",
+    "file": "assets\\textures\\cobblestone_pavement_AO_1k.jpg"
+  },
+  {
+    "slug": "concrete_pavement",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_diff_1k.jpg",
+    "file": "assets\\textures\\concrete_pavement_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "concrete_pavement",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_nor_dx_1k.jpg",
+    "file": "assets\\textures\\concrete_pavement_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "concrete_pavement",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_rough_1k.jpg",
+    "file": "assets\\textures\\concrete_pavement_Rough_1k.jpg"
+  },
+  {
+    "slug": "concrete_pavement",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_ao_1k.jpg",
+    "file": "assets\\textures\\concrete_pavement_AO_1k.jpg"
+  },
+  {
+    "slug": "gravel_road",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_diff_1k.jpg",
+    "file": "assets\\textures\\gravel_road_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "gravel_road",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_nor_dx_1k.jpg",
+    "file": "assets\\textures\\gravel_road_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "gravel_road",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_rough_1k.jpg",
+    "file": "assets\\textures\\gravel_road_Rough_1k.jpg"
+  },
+  {
+    "slug": "gravel_road",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_ao_1k.jpg",
+    "file": "assets\\textures\\gravel_road_AO_1k.jpg"
+  },
+  {
+    "slug": "clay_roof_tiles",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_diff_1k.jpg",
+    "file": "assets\\textures\\clay_roof_tiles_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "clay_roof_tiles",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_nor_dx_1k.jpg",
+    "file": "assets\\textures\\clay_roof_tiles_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "clay_roof_tiles",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_rough_1k.jpg",
+    "file": "assets\\textures\\clay_roof_tiles_Rough_1k.jpg"
+  },
+  {
+    "slug": "clay_roof_tiles",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_ao_1k.jpg",
+    "file": "assets\\textures\\clay_roof_tiles_AO_1k.jpg"
+  },
+  {
+    "slug": "white_plaster_rough_01",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_diff_1k.jpg",
+    "file": "assets\\textures\\white_plaster_rough_01_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "white_plaster_rough_01",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_nor_dx_1k.jpg",
+    "file": "assets\\textures\\white_plaster_rough_01_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "white_plaster_rough_01",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_rough_1k.jpg",
+    "file": "assets\\textures\\white_plaster_rough_01_Rough_1k.jpg"
+  },
+  {
+    "slug": "white_plaster_rough_01",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_ao_1k.jpg",
+    "file": "assets\\textures\\white_plaster_rough_01_AO_1k.jpg"
+  },
+  {
+    "slug": "yellow_plaster",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_diff_1k.jpg",
+    "file": "assets\\textures\\yellow_plaster_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "yellow_plaster",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_nor_dx_1k.jpg",
+    "file": "assets\\textures\\yellow_plaster_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "yellow_plaster",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_rough_1k.jpg",
+    "file": "assets\\textures\\yellow_plaster_Rough_1k.jpg"
+  },
+  {
+    "slug": "yellow_plaster",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_ao_1k.jpg",
+    "file": "assets\\textures\\yellow_plaster_AO_1k.jpg"
+  },
+  {
+    "slug": "worn_plaster_wall",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_diff_1k.jpg",
+    "file": "assets\\textures\\worn_plaster_wall_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "worn_plaster_wall",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_nor_dx_1k.jpg",
+    "file": "assets\\textures\\worn_plaster_wall_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "worn_plaster_wall",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_rough_1k.jpg",
+    "file": "assets\\textures\\worn_plaster_wall_Rough_1k.jpg"
+  },
+  {
+    "slug": "worn_plaster_wall",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_ao_1k.jpg",
+    "file": "assets\\textures\\worn_plaster_wall_AO_1k.jpg"
+  },
+  {
+    "slug": "painted_plaster_wall",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_diff_1k.jpg",
+    "file": "assets\\textures\\painted_plaster_wall_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "painted_plaster_wall",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_nor_dx_1k.jpg",
+    "file": "assets\\textures\\painted_plaster_wall_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "painted_plaster_wall",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_rough_1k.jpg",
+    "file": "assets\\textures\\painted_plaster_wall_Rough_1k.jpg"
+  },
+  {
+    "slug": "painted_plaster_wall",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_ao_1k.jpg",
+    "file": "assets\\textures\\painted_plaster_wall_AO_1k.jpg"
+  },
+  {
+    "slug": "old_stone_wall_02",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall_02/old_stone_wall_02_diff_1k.jpg",
+    "file": "assets\\textures\\old_stone_wall_02_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "old_stone_wall_02",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall_02/old_stone_wall_02_nor_dx_1k.jpg",
+    "file": "assets\\textures\\old_stone_wall_02_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "old_stone_wall_02",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall_02/old_stone_wall_02_rough_1k.jpg",
+    "file": "assets\\textures\\old_stone_wall_02_Rough_1k.jpg"
+  },
+  {
+    "slug": "old_stone_wall_02",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall_02/old_stone_wall_02_ao_1k.jpg",
+    "file": "assets\\textures\\old_stone_wall_02_AO_1k.jpg"
+  },
+  {
+    "slug": "wood_planks",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_diff_1k.jpg",
+    "file": "assets\\textures\\wood_planks_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "wood_planks",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_nor_dx_1k.jpg",
+    "file": "assets\\textures\\wood_planks_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "wood_planks",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_rough_1k.jpg",
+    "file": "assets\\textures\\wood_planks_Rough_1k.jpg"
+  },
+  {
+    "slug": "wood_planks",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_ao_1k.jpg",
+    "file": "assets\\textures\\wood_planks_AO_1k.jpg"
+  },
+  {
+    "slug": "brick_wall_04",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_diff_1k.jpg",
+    "file": "assets\\textures\\brick_wall_04_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "brick_wall_04",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_nor_dx_1k.jpg",
+    "file": "assets\\textures\\brick_wall_04_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "brick_wall_04",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_rough_1k.jpg",
+    "file": "assets\\textures\\brick_wall_04_Rough_1k.jpg"
+  },
+  {
+    "slug": "brick_wall_04",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_ao_1k.jpg",
+    "file": "assets\\textures\\brick_wall_04_AO_1k.jpg"
+  },
+  {
+    "slug": "grey_roof_tiles",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_diff_1k.jpg",
+    "file": "assets\\textures\\grey_roof_tiles_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "grey_roof_tiles",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_nor_dx_1k.jpg",
+    "file": "assets\\textures\\grey_roof_tiles_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "grey_roof_tiles",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_rough_1k.jpg",
+    "file": "assets\\textures\\grey_roof_tiles_Rough_1k.jpg"
+  },
+  {
+    "slug": "grey_roof_tiles",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_ao_1k.jpg",
+    "file": "assets\\textures\\grey_roof_tiles_AO_1k.jpg"
+  },
+  {
+    "slug": "rock_05",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_05/rock_05_diff_1k.jpg",
+    "file": "assets\\textures\\rock_05_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "rock_05",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_05/rock_05_nor_dx_1k.jpg",
+    "file": "assets\\textures\\rock_05_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "rock_05",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_05/rock_05_rough_1k.jpg",
+    "file": "assets\\textures\\rock_05_Rough_1k.jpg"
+  },
+  {
+    "slug": "rock_05",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_05/rock_05_ao_1k.jpg",
+    "file": "assets\\textures\\rock_05_AO_1k.jpg"
+  },
+  {
+    "slug": "grass_ground",
+    "map": "Diffuse",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+    "file": "assets\\textures\\grass_ground_Diffuse_1k.jpg"
+  },
+  {
+    "slug": "grass_ground",
+    "map": "nor_dx",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_nor_dx_1k.jpg",
+    "file": "assets\\textures\\grass_ground_nor_dx_1k.jpg"
+  },
+  {
+    "slug": "grass_ground",
+    "map": "Rough",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_rough_1k.jpg",
+    "file": "assets\\textures\\grass_ground_Rough_1k.jpg"
+  },
+  {
+    "slug": "grass_ground",
+    "map": "AO",
+    "res": "1k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_ao_1k.jpg",
+    "file": "assets\\textures\\grass_ground_AO_1k.jpg"
+  },
+  {
+    "slug": "venice_sunset",
+    "map": "hdri",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/venice_sunset_2k.hdr",
+    "file": "assets\\hdri\\venice_sunset_2k.hdr"
+  },
+  {
+    "slug": "rogland_moonlit_night",
+    "map": "hdri",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rogland_moonlit_night_2k.hdr",
+    "file": "assets\\hdri\\rogland_moonlit_night_2k.hdr"
+  },
+  {
+    "slug": "belfast_sunset_puresky",
+    "map": "hdri",
+    "res": "2k",
+    "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/belfast_sunset_puresky_2k.hdr",
+    "file": "assets/hdri/belfast_sunset_puresky_2k.hdr"
+  }
+]

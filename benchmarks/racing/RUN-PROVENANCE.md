@@ -26,6 +26,7 @@
 | **Kimi K3.1 Pro** | Git `9bf6c93c9a…` | Open-weight leader | Archived |
 | **Gemini 3.8 Flash** | Git `8f1992b88c…` | Non-frontier | Archived |
 | **Sonnet 5.5** | Git `f2400ade4b…` | Non-frontier | Archived |
+| **Muse Ember 1.1** | Git `dafe9c607b…` | Non-frontier | Archived |
 
 Exact source hashes and project copies are indexed by [RUNS.json](./RUNS.json) and each run's source manifest.
 
@@ -55,5 +56,6 @@ Exact source hashes and project copies are indexed by [RUNS.json](./RUNS.json) a
 | **Kimi K3.1 Pro** | Git `9bf6c93c9a…` | Líder de pesos abertos | Arquivado |
 | **Gemini 3.8 Flash** | Git `8f1992b88c…` | Non-frontier | Arquivado |
 | **Sonnet 5.5** | Git `f2400ade4b…` | Non-frontier | Arquivado |
+| **Muse Ember 1.1** | Git `dafe9c607b…` | Non-frontier | Arquivado |
 
 Os três snapshots históricos do Racing incluem bundles Git completos. Na V3.4, Gemini 3.8 possui 188 arquivos Git (vídeo externo LFS não incluído) e Gemini 4 Argon possui 450 arquivos Git e 382.941.704 bytes, ambos com manifestos SHA-256 e sem bundle de histórico.
