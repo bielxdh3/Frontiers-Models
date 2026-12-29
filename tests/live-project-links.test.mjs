@@ -161,7 +161,7 @@ test('Racing V3.4 includes Argon and Sonnet with archived source and owner-provi
     assert.match(s, /racing-v3\.1\.md/);
     if (path.startsWith('benchmarks/')) assert.match(s, /racing-v3\.4/);
     assert.doesNotMatch(s, /racing-gemini-3\.8-flash\.biel\.dev\.br/);
-    assert.ok(s.includes('**Gemini 3.8 Flash**'));
+    assert.ok(s.includes('**Gemini 3.8 Flash (V3.4)**'));
     assert.ok(s.includes(' | Deleted | '));
     const localGemini = path.startsWith('benchmarks/racing/')
       ? './runs/gemini-3.8-v3.4/source/'

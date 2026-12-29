@@ -73,12 +73,12 @@ test('both languages place the V3.4 Gemini only below the current Racing listing
     const astraRow=superseded.split('\n').find(line => line.includes('**GPT-6 Astra (V3.4)**'));
     assert.ok(astraRow && astraRow.includes('gpt-6-astra-v3.4/source/'), file);
     assert.ok(!nonfrontier.includes('gpt-6-astra-v3.4/source/'), file);
-    const sonnetRow=nonfrontier.split('\n').find(line => line.includes('**Sonnet 5.5**'));
+    const sonnetRow=nonfrontier.split('\n').find(line => line.includes('**Sonnet 5.5 (V3.4)**'));
     assert.ok(sonnetRow, file + ' Sonnet must be in the same table');
     assert.ok(sonnetRow.includes(pt ? ' | Não frontier | ' : ' | Non-frontier | '));
     assert.ok(sonnetRow.includes('https://racing-sonnet-5.5.biel.dev.br/'));
     assert.ok(sonnetRow.includes('sonnet-5.5-v3.4/source/'));
-    assert.ok(nonfrontier.includes('**Gemini 3.8 Flash**'));
+    assert.ok(nonfrontier.includes('**Gemini 3.8 Flash (V3.4)**'));
     assert.ok(nonfrontier.includes(' | Deleted | '));
     assert.ok(nonfrontier.includes(pt?'Não frontier':'Non-frontier'));
     const local=(file.startsWith('benchmarks/racing/')?'./runs/':'./benchmarks/racing/runs/')
