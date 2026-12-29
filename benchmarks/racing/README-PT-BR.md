@@ -40,9 +40,9 @@ O pacote atual é o [prompt V4.0](./prompts/racing-v4/racing-v4.md), com [14 ref
 
 | Modelo histórico | Código arquivado | Proveniência | Histórico Git |
 | --- | --- | --- | --- |
-| **GPT-6.1 Sol** | [Código](./runs/gpt-6.1-sol/source/) | [Proveniência](./runs/gpt-6.1-sol/SOURCE-PROVENANCE.md) | [Bundle](./runs/gpt-6.1-sol/SOURCE-REPOSITORY.bundle) |
+| **GPT-6.1 Sol (V2.6)** | [Código](./runs/gpt-6.1-sol/source/) | [Proveniência](./runs/gpt-6.1-sol/SOURCE-PROVENANCE.md) | [Bundle](./runs/gpt-6.1-sol/SOURCE-REPOSITORY.bundle) |
 | **Gemini 3.8 Flash (V2.6)** | [Código](./runs/gemini-3.8-flash/source/) | [Proveniência](./runs/gemini-3.8-flash/SOURCE-PROVENANCE.md) | [Bundle](./runs/gemini-3.8-flash/SOURCE-REPOSITORY.bundle) |
-| **GPT-6 Astra** | [Código](./runs/gpt-6-astra/source/) | [Proveniência](./runs/gpt-6-astra/SOURCE-PROVENANCE.md) | [Bundle](./runs/gpt-6-astra/SOURCE-REPOSITORY.bundle) |
+| **GPT-6 Astra (V2.6)** | [Código](./runs/gpt-6-astra/source/) | [Proveniência](./runs/gpt-6-astra/SOURCE-PROVENANCE.md) | [Bundle](./runs/gpt-6-astra/SOURCE-REPOSITORY.bundle) |
 
 Para reproduzir a V2.6, forneça **OS DOIS** documentos: o [prompt original](./prompts/racing-v2.6.md) e o [adendo operacional atemporal](./EXECUTION-ADDENDUM.md). Os prompts [V3.1](./prompts/racing-v3.1.md), [V3.2](./prompts/racing-v3.2.md) e [V3.3](./prompts/racing-v3.3.md) permanecem intactos.
 
@@ -58,7 +58,7 @@ Modelo de pesos abertos, fora das execuções atuais.
 
 | Modelo | Categoria | Site | Código-fonte | Tokens | Tempo | TPS |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| ◈ **Gemini 3.8 Flash** | Não frontier | Deleted | [Código](./runs/gemini-3.8-v3.4/source/) | — | — | — |
-| ✧ **Sonnet 5.5** | Não frontier | [Jogar](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./runs/sonnet-5.5-v3.4/source/) | — | — | — |
+| ◈ **Gemini 3.8 Flash (V3.4)** | Não frontier | Deleted | [Código](./runs/gemini-3.8-v3.4/source/) | — | — | — |
+| ✧ **Sonnet 5.5 (V3.4)** | Não frontier | [Jogar](https://racing-sonnet-5.5.biel.dev.br/) | [Sonnet 5.5](./runs/sonnet-5.5-v3.4/source/) | — | — | — |
 | ✺ **Muse Ember 1.1** | Não frontier | [Jogar](https://racing-muse-ember-1.1.biel.dev.br/) | [Muse Ember 1.1](./runs/muse-ember-1.1-v4/source/) | ~52,94M | 1h 24min 11s | 165,5 |
 | ◈ **Gemini 4 Helium** | Não frontier | [Jogar](https://racing-gemini-helium.biel.dev.br/) | [Gemini 4 Helium](./runs/gemini-4-helium-v4/source/) | ~20,29M | 2h 41min 52s | 313,8 |
